@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:ae35d530-0f0b-5ed4-9b36-4bc049ef4fcc</id>
   <title>All Items — Feeds</title>
-  <updated>2026-12-04T18:11:03.000Z</updated>
+  <updated>2026-12-04T23:43:33.724Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -11,47 +11,13 @@
   <link rel="alternate" type="text/html" href="https://yunxiansy.github.io/yunxian-feeds/"/>
   <subtitle>All distinct items currently stored by the app</subtitle>
   <entry>
-    <id>urn:uuid:294789fb-31cf-5ac1-a5f6-baa0c9725f89</id>
-    <title>OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘</title>
-    <updated>2026-12-04T18:11:03.000Z</updated>
-    <author>
-      <name>InfoQ 中文站</name>
-    </author>
-    <published>2026-12-04T18:11:03.000Z</published>
-    <link rel="alternate" href="https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&amp;utm_medium=article"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;div&gt;&lt;a href="https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&amp;amp;utm_medium=article"&gt;点击查看原文&amp;gt;&lt;/a&gt;&lt;/div&gt;</content>
-    <source>
-      <title>InfoQ 中文站</title>
-      <link rel="self" href="https://www.infoq.cn/feed.xml"/>
-      <link rel="alternate" href="https://www.infoq.cn"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:d102c20c-8215-5a96-ba89-e627a2773189</id>
-    <title>数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案</title>
-    <updated>2026-12-04T17:21:24.000Z</updated>
-    <author>
-      <name>InfoQ 中文站</name>
-    </author>
-    <published>2026-12-04T17:21:24.000Z</published>
-    <link rel="alternate" href="https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&amp;utm_medium=article"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;div&gt;&lt;a href="https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&amp;amp;utm_medium=article"&gt;点击查看原文&amp;gt;&lt;/a&gt;&lt;/div&gt;</content>
-    <source>
-      <title>InfoQ 中文站</title>
-      <link rel="self" href="https://www.infoq.cn/feed.xml"/>
-      <link rel="alternate" href="https://www.infoq.cn"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:6f8eed6c-751e-5012-b68c-368f7e4b4ff5</id>
     <title>MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践</title>
-    <updated>2026-12-04T16:46:41.414Z</updated>
+    <updated>2026-12-04T23:43:33.724Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.414Z</published>
+    <published>2026-12-04T23:43:33.724Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html"/>
     <category term="AI"/>
     <content type="html">&lt;blockquote&gt;
@@ -211,13 +177,142 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:bc2337d6-e6f5-5306-b1d5-4bc14ddd4567</id>
-    <title>SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化</title>
-    <updated>2026-12-04T16:46:41.409Z</updated>
+    <id>urn:uuid:64ff4492-b697-5bbb-ad9f-48b69293e53c</id>
+    <title>从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路</title>
+    <updated>2026-12-04T23:43:33.720Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.409Z</published>
+    <published>2026-12-04T23:43:33.720Z</published>
+    <link rel="alternate" href="https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html"/>
+    <category term="AI"/>
+    <content type="html">&lt;p&gt;算法工程师的一天是“改代码—提交训练—等待—看日志—决定下一步”，过程中还经常被打断。我们团队从 Karpathy 的 AutoResearch 出发，经过三次架构重构，搭建出一套可在企业云端训练平台使用的算法研究自进化系统：系统从单线程 LOOP 探索升级为 CyclicGraph Engine 图探索架构，用状态机保证长周期运行的稳定性，并通过“业务知识库 + 真实大闭环 + 经验自动沉淀”实现系统自进化、越用越好用。&lt;/p&gt;
+&lt;p&gt;在结构、目标与场景均不相同的两个业务建模项目中，单任务完成耗时较人工基线分别减少约 85% 与 83%，其中一个算法模型已将系统自主推导的方案推全上线，并取得线上收益；另一个多目标项目中，系统产出的方案在全部 12 个预估目标上同时超过人工基线。两个项目唯一的共同点是同一套系统架构，说明增益来自架构本身。本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。&lt;/p&gt;
+&lt;h2&gt;1 背景：算法工程师的时间都去哪了？&lt;/h2&gt;
+&lt;p&gt;一个算法工程师的典型工作流是：修改代码、推送代码、提交训练、等待、查看日志提取指标、与上一轮对比、决定下一步。等待的间隙，工程师会切换到其他任务，但切换有成本，时间利用不充分；如果训练在凌晨完成，还要等到第二天继续。一天下来，大约完成 2~3 次实质性迭代。真正需要判断力的环节，反而被切换和等待挤压得所剩无几。&lt;/p&gt;
+&lt;p&gt;2025 年底，Andrej Karpathy 开源了 &lt;a href="https://github.com/karpathy/autoresearch" target="_blank"&gt;AutoResearch&lt;/a&gt;：一个在单张 H100 上训练 5000 万参数教学级 GPT 的实验原型。仓库只有三个文件：program.md 用自然语言描述研究规则，train.py 是 Agent 唯一可自主修改的训练代码，prepare.py 负责评估。正是这个极简组合，让 LLM 驱动的研究在夜间和周末自动运行。约两天内，系统运行约 700 次实验，产出约 20 个针对 val_bpb 的正向提交。这套循环背后有一个刻意的信任设计：负责评估的 prepare.py 被冻结为不可修改文件，Agent 只能改训练代码而不能改评估函数，从机制上杜绝了“篡改裁判”的可能；而 keep/reset 的 Git 棘轮机制让每一步改进都可审计、可回滚。&lt;/p&gt;
+&lt;p&gt;这让我们看到了“让 Agent 自主迭代”的可能性。但把它搬进企业场景后，三个问题很快暴露：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;可信度问题&lt;/strong&gt;：规则全部以自然语言 Prompt 声明，模型幻觉会导致执行不完全可信；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;运行环境差异&lt;/strong&gt;：本地单机与企业云端训练平台差异巨大，Agent 需要异步执行，评价指标要体现业务差异性；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;LOOP 架构的根本局限&lt;/strong&gt;：keep/reset 本质是可回滚的单线程串行 LOOP，效果改善就 commit、退化就 reset，同一时刻只能维护一条时间线。多数 AutoResearch 实践者（包括最初的我们）都沿用了这套单线程思路。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ea83dd72845088fba07c6745e33de0032a717ded29ebac45878d149d830bef0a.png" alt="Karpathy AutoResearch 的 LOOP 机制：keep/reset 单线程串行循环" /&gt;&lt;figcaption&gt;Karpathy AutoResearch 的 LOOP 机制：keep/reset 单线程串行循环&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;本文要讲的，是我们如何在三个月内经历三次架构重构，最终跳出 LOOP 架构，从“跑起来”走到“能自动化、自进化”：V1 回答“能不能跑”，V2 回答“能不能稳定地跑”，V3 回答“能不能跑得又快又准”。&lt;/p&gt;
+&lt;h2&gt;2 设计理念：我们想造一个什么样的系统？&lt;/h2&gt;
+&lt;p&gt;在展开架构细节之前，先说清楚我们的五条设计理念，后面所有取舍都由此推导：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;高效、高性价比&lt;/strong&gt;。Agent 的夜间与周末算力是“闲置产能”，系统要能把人的注意力从执行中解放出来，只保留在高价值判断上。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;与底层 Agent 基座解耦&lt;/strong&gt;。Agent 基座能力在快速进步，模型每几个月就有性价比更优的选择。系统不应该绑死在任何一家基座上，而是通过良好的 Harness 设计“搭便车”——基座升级，系统免费受益。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;系统自进化，越用越好用&lt;/strong&gt;。经验、工具、Skill 不应该每次从零开始，而应在使用中自动总结、经人工校验后沉淀回系统。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;用真实的大闭环获取优质数据&lt;/strong&gt;。离线指标提升只是中间站，方案上线后的真实反馈回流知识库，才是垂直场景里最稀缺的数据。系统在使用中不断积累业务知识，形成自进化的飞轮。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;可信优先&lt;/strong&gt;。无人值守的长周期循环里，一次错误会成为下一轮决策的输入，逐轮放大。凡是能用代码表达的约束，一律不放在 prompt 里。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2&gt;3 三次架构演进：从 LOOP 到 CyclicGraph Engine&lt;/h2&gt;
+&lt;p&gt;三个版本不是提前规划的路线图，而是被真实问题驱动的演进。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/a0f9b10b56eb0519a6e4fc493dacdf9a72317d97f454164382c181018090c392.png" alt="AutoResearch 架构演进：V1 LOOP → V2 状态机 → V3 图探索（Spawn-Converge）" /&gt;&lt;figcaption&gt;AutoResearch 架构演进：V1 LOOP → V2 状态机 → V3 图探索（Spawn-Converge）&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3&gt;3.1 V1 把 LOOP 搬上企业云端&lt;/h3&gt;
+&lt;p&gt;定时任务 + Shell 脚本周期性触发，单个 Agent 串行完成检查、提取、分析、改代码的全链路，报告归档到云端协作文档。V1 实现了企业云端的 AutoResearch，但上下文爆炸、状态同步不及时等问题造成了低效。&lt;/p&gt;
+&lt;h3&gt;3.2 V2 异步循环与显式状态机&lt;/h3&gt;
+&lt;p&gt;每次触发创建全新会话，状态持久化在 JSON 状态文件中，解决了长会话带来的上下文爆炸问题。架构拆分为 Monitor 与 Iterator 两个角色，依靠状态文件的 phase 字段互斥路由，同一时刻只有一个角色工作。状态文件只保留决策所需的最小信息，目标是把探索结果压缩为可复用的决策依据；这是针对 ML 迭代场景的定制设计，与通用图编排框架的“全量状态”思路不同。另一个关键决策是“无状态触发 + 有状态文件”：Agent 不同步等待训练（训练动辄数小时，长会话等待既浪费上下文也不可靠），而是靠定时触发的新会话在下一次唤起时从状态文件恢复现场，这为 V3 的异步并行打下了地基。&lt;/p&gt;
+&lt;h3&gt;3.3 V3 CyclicGraph Engine 图探索架构&lt;/h3&gt;
+&lt;p&gt;V3 打破了 V1、V2 沿用的单线程 LOOP 限制，核心机制是 Spawn-Converge：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Spawn&lt;/strong&gt;：决策层的主 Agent 把一个大问题拆成 3~4 个互斥的差异化假设（例如“特征不足”与“结构不足”），派发给执行层；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;执行&lt;/strong&gt;：子 Agent 通过上下文隔离并行地各自修改代码、提交训练，互不知情，因而不会被彼此的中间结论带偏；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Converge&lt;/strong&gt;：训练完成后，主 Agent 汇总对比几份独立结果、提炼洞察，并决策下一轮方向组合。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ab4af005ac204247c20ae7e2bc1e211f14d230c130c09b28edc2f0d84fc0d120.png" alt="AutoResearch V3 全景架构：论文雷达 + CyclicGraph Engine 图探索" /&gt;&lt;figcaption&gt;AutoResearch V3 全景架构：论文雷达 + CyclicGraph Engine 图探索&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;需要强调的是，这与“多开几个实验同时跑”有本质区别。并行只是手段，配套的是三步闭环：主 Agent 先拆互斥假设，子 Agent 各自独立验证，主 Agent 最后收拢对比做决策。如果只并行、不收拢，就退化成了多开实验。&lt;/p&gt;
+&lt;p&gt;调度层面，系统自 V2 起逐步演进为&lt;strong&gt;状态机驱动&lt;/strong&gt;：异步触发 + 状态恢复，Agent 不同步等待训练，而是依靠状态机在下次触发时查询结果。这是对“训练需要数小时”这一物理约束的合理架构回应，也显著提升了系统稳定性与流程灵活度。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/2e037ae1c90b0ee3645d98b093a3ecadeeb197a4509d4e8f2d231c972e702756.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3&gt;3.4 图架构带来的探索效率跃升&lt;/h3&gt;
+&lt;p&gt;图架构的效率收益可以直接量化。在同一个建模项目上：LOOP 架构下 10 次迭代耗时 3 天（0.14 次/小时）且未取得突破；切换为图架构后，12 次迭代仅耗时 4.7 小时（2.55 次/小时）并达成目标，迭代速度相差 18 倍（完整效果见第 8 节）。&lt;/p&gt;
+&lt;p&gt;差异并非来自单次训练变快，而是来自四点：正交并行把每轮的信息获取量提升约 3 倍；“汇总—分发”的组织形式提高了单位时间内的有效决策数；边界探针快速确定参数的上下界；单变量控制避免了因变量混淆产生的无效迭代。&lt;/p&gt;
+&lt;h2&gt;4 垂直耦合：把 AutoResearch 长在业务场景里&lt;/h2&gt;
+&lt;p&gt;通用 Agent 不懂你的业务。让系统真正可用的关键，是把它垂直耦合到具体业务场景，而这靠的是&lt;strong&gt;业务知识库 + 真实大闭环&lt;/strong&gt;。&lt;/p&gt;
+&lt;h3&gt;4.1 业务知识库 系统的“入职培训”&lt;/h3&gt;
+&lt;p&gt;初始化一个新项目时，系统会要求提供基础业务知识库（建模目标、样本口径、历史结论、约束边界），并结合自动化的初始调研构建方向池，保证知识库的起点是干净的。&lt;/p&gt;
+&lt;h3&gt;4.2 渐进式调研机制&lt;/h3&gt;
+&lt;p&gt;系统的调研方式分三层：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;初始化调研&lt;/strong&gt;：项目启动时建立方向池，对调研来源做筛选；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;渐进式调研&lt;/strong&gt;：研究过程中按需补充，而不是一次性塞满上下文；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;强制调研&lt;/strong&gt;：当指标边际提升缓慢、连续多轮在同一方案内打转时，触发逃逸机制，强制切换维度并重新调研——避免系统在局部最优里空转烧资源。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;4.3 真实大闭环 自进化飞轮的燃料&lt;/h3&gt;
+&lt;p&gt;离线指标提升只是中间站。方案上线后的真实反馈（线上实验结论、业务口径的指标变化）会回流进知识库，成为系统在垂直场景内最稀缺的优质数据。离线指标升降是明确的、可机器判读的；线上闭环数据则校准“离线好”与“线上好”之间的偏差。在系统使用过程中，通过知识、经验与工具的持续积累与回流，实现系统在垂直场景的自进化。&lt;/p&gt;
+&lt;h2&gt;5 可信度设计：无人值守时，凭什么相信系统？&lt;/h2&gt;
+&lt;p&gt;长周期自动循环中，Agent 的不可靠行为分为两类，成因和治理手段完全不同：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;认知层幻觉&lt;/strong&gt;：输出在语言上自洽、在事实上错误，例如把训练波动归因为某个并不存在的因素，或把参数填成不存在的取值。它不会报错，只会悄悄把后续决策引向错误方向。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;执行层偏差&lt;/strong&gt;：工具调用失败、返回结果与预期不符，例如平台接口超时、任务 ID 过期、日志字段缺失导致指标解析为空。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;治理原则是一句话：&lt;strong&gt;凡是能用代码表达的约束，一律不放在 Prompt 里&lt;/strong&gt;。Prompt 里写“不要重复已证伪方向”并不足够，Agent 仍可能认为“这次情况不同”；但已证伪方向一旦写入状态文件的硬约束列表，下一轮就会在代码逻辑层面被直接跳过。针对执行层偏差，系统在三个环节设防：关键状态以状态文件为唯一事实源，易过期字段（如任务 ID）每轮强制重新读取，禁止复用上下文旧值；所有平台调用封装为幂等化工具，返回值做结构化校验，字段缺失或格式异常即判定失败，而非带着空值继续执行；区分代码故障与基础设施故障，前者计入证伪记录并触发方案调整，后者自动重试且不占用轮次预算。&lt;/p&gt;
+&lt;h3&gt;5.1 原始证据优先：指标与 diff 都要“原件”&lt;/h3&gt;
+&lt;p&gt;系统保留每一轮探索的原始指标提升和原始代码 diff。Agent 的分析可能有幻觉，但指标数据和代码修改本身是确定真实的。任何一轮的结论都可以回溯到证据链，而不是回溯到某段叙述。这一点来自我们对幻觉复合效应的观察：循环里错误结论一旦被喂入下一轮上下文，就会在错误前提上叠加错误推理，步步错但步步“看起来合理”；唯一的反制，是让训练结果这样的物理事实成为不可绕过的校验锚点——模型可以幻觉“学习率太小”，但训练跑完后的指标曲线不会配合它幻觉。&lt;/p&gt;
+&lt;h3&gt;5.2 上下文隔离与交叉验证&lt;/h3&gt;
+&lt;p&gt;子 Agent 探索时上下文相互隔离，或改用不同模型，从两条路径验证同一个假设，检测分歧。汇总时主 Agent 对照几份独立结果再做决策，天然带一层交叉验证。交叉验证并非每轮都做（成本太高），而是在主 Agent 置信度偏低、连续多轮指标同向恶化、或归因涉及方向性决策时触发；分歧结论同时保留并转入人工审查，而非简单投票取多数。&lt;/p&gt;
+&lt;h3&gt;5.3 二级人机校验 Skill 草稿机制&lt;/h3&gt;
+&lt;p&gt;系统在执行过程中会自动总结工具使用经验与踩坑处理方法，沉淀出可复用的 Skill 草稿，经过“系统初筛 + 人工审核”的两级校验后，正式写入系统工具集。一个真实例子：早期批次中训练平台参数服务器连接异常的处理经验被系统自动整理为 Skill 草稿，人工审核后反哺至工具集，此后系统自主应对数百次同类基础设施故障，全程无需人工介入。已入库的 Skill 也会在后续使用中通过审核机制持续自完善。这背后是一条反幻觉的晋升链：经验先作为带证据的低层级记录存在，满足复用规则并通过人工审核后才晋升为正式 Skill，未经外部验证的结论永远不进入知识库，只暂存在临时区。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/1b0054f60a1ddd0e636257b0dc597e6509fd467ea657810cf545f7d9ab6e0c05.png" alt="主 Agent 与系统记忆交互架构" /&gt;&lt;figcaption&gt;主 Agent 与系统记忆交互架构&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3&gt;5.4 归因：自进化系统的“慢变量”&lt;/h3&gt;
+&lt;p&gt;Agent 的归因（“为什么这个方向有效”）仍是开放难题。我们的答案不是某个单点技术，而是三方面积累：知识库的积累让归因有业务依据，调研的积累让归因有论文依据，真实实验数据的积累让归因有证据依据。归因能力是慢变量——Harness 建设得好，它会随使用时长持续变好；这本身就是自进化系统设计的一部分。&lt;/p&gt;
+&lt;h3&gt;5.5 Harness 决定系统上限&lt;/h3&gt;
+&lt;p&gt;我们把套在通用 Agent 外、让它在生产流程中稳定行动的一组运行规则（状态文件、工具返回校验、失败恢复、经验库、硬约束、提示词）称为 Harness。外部也有同方向的实证：LangChain 的编码 Agent 全程使用同一个模型，仅调整 System Prompt、Tools、Middleware 三个 Harness 维度，在 Terminal Bench 2.0 的 89 个跨领域任务上得分从 52.8% 提升至 66.5%。同一个模型，换一套工作机制，差异达到 14 个百分点。我们的三次重构，本质上就是在与底层通用 Agent 解耦的前提下，打磨这套领域特定的 Harness，它决定系统是加速发现真理，还是加速传播错误。基座模型的能力红利人人可得，而 Harness 是差异化竞争力的所在。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/bf98e821585c7a6b3965765f7dc9a2c7534f627bb575e0a24b6855cb0769b15c.jpg" alt="Agent Harness 与能力层级：L2 状态记忆 → L3 自主调度 → L4 自主研究" /&gt;&lt;figcaption&gt;Agent Harness 与能力层级：L2 状态记忆 → L3 自主调度 → L4 自主研究&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h2&gt;6 与 Agent 基座解耦，享受 Agent 红利&lt;/h2&gt;
+&lt;p&gt;系统与底层 Agent 基座彻底解耦，核心设计是“无状态触发 + 有状态文件”：状态全部落在 JSON 文件里，每次触发都是全新会话。这个设计带来三重收益：随时可触发——不受会话生命周期限制，定时、手动、事件驱动任意唤起；零空转——Agent 不同步等待动辄数小时的训练，触发即工作、完成即退出，长周期任务中也能充分利用计算资源；基座自由——不依赖任何基座的会话记忆或专有能力，Agent 基座升级后，系统可无缝切换。&lt;/p&gt;
+&lt;p&gt;在前端交互层，我们尝试过 IM 机器人、内部 Agent 平台、自建沙箱等多种形态，框架设计与交互形态完全解耦——换个入口，系统照常运转。&lt;/p&gt;
+&lt;h2&gt;7 真实使用体验：从一句需求到自主迭代&lt;/h2&gt;
+&lt;p&gt;对使用者来说，开启一个新项目非常轻：&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;用户&lt;/strong&gt;：我要开始一个新项目，需要给你提供什么？&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;系统&lt;/strong&gt;：需要提供基础业务知识库（若有缺失，会询问补充）、需要优化的业务指标、报告归档的云端文档目录、迭代上限和阈值指标（主要用来防止无限制消耗资源），并给出一份可直接填写的需求模板。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;用户&lt;/strong&gt;：填写模板文档，把链接发给系统。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;系统&lt;/strong&gt;：启动自动迭代。中途用户可随时询问进度、打断；如果不打断，系统会在达成目标或达到上限时自行停止。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;项目启动后的典型体验是&lt;/strong&gt;：周五启动，周一回来发现系统已自主完成十余轮迭代，核心指标显著改善，期间零人工介入。这直接修正了我们对人机分工的初始设定（“AI 执行、人监督每一轮方向”）；实践后收敛出的分工边界是：人的价值集中在少数几个高杠杆节点上，而非分散在每一轮的执行监督中。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/14e33c3564a2622108b3b8d347f17e8f3b2d8ffbfa33f49e44246b14eefba85f.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h2&gt;8 效果、验证与边界&lt;/h2&gt;
+&lt;h3&gt;8.1 效果：效率增益来自架构本身&lt;/h3&gt;
+&lt;p&gt;在两个模型结构、优化目标、场景均不相同的建模项目上，系统给出了高度一致的答案：单任务完成耗时较人工基线分别减少约 85% 与 83%。两个项目唯一的共同点是同一套系统架构，这说明增益来自架构，而不是某个项目的特殊性。其中一个项目中，系统自主推导出的优化方案（不在任何参考论文中）已通过全部验证并推全上线，取得线上收益；另一个多目标项目中，全部 12 个预估目标均超过人工基线。&lt;/p&gt;
+&lt;h3&gt;8.2 与传统 AutoML 的差异&lt;/h3&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/497fdd362d6ebd6b8a0237e2e85fbaa91f56b7cb5ab4b648792b6e3e85d1b3a8.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;最关键的一点：工程界主流的 AutoML 默认“正确答案在预定义搜索空间内”。而在我们的实际案例中，正确答案恰恰不在初始空间内——系统需要先证伪并退出一个错误的问题框架，再从论文的数学结构中推导出新的候选方案。这是能力层级的差异（从“执行给定方向”到“自主生成假设”），而非搜索效率的差异。&lt;/p&gt;
+&lt;h3&gt;8.3 三层验证：自主方案上线和反哺经验&lt;/h3&gt;
+&lt;p&gt;验证覆盖三件事：离线指标、线上实验、可解释性检验。前两件决定上线和推全——离线指标达标后，用线上 A/B 实验结果的置信区间判断是否推全；第三件决定能不能进硬约束库——若 Agent 给不出合理的推导，即使指标好也不入库，避免错误经验污染知识库，无法判断是否可入库时转人工审核。&lt;/p&gt;
+&lt;h3&gt;8.4 适用边界与诚实的局限&lt;/h3&gt;
+&lt;p&gt;这套架构适用于同时满足三个条件的场景：有明确的可量化指标；单次实验成本可接受；实验结果可逆。它不适用于评价高度主观、搜索空间完全开放、或单次实验成本极高且不可逆的场景。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;基础设施依赖&lt;/strong&gt;：训练资源是最大的外部瓶颈，系统只能降低资源消耗，无法从根源消除资源紧张；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;经验迁移的幻觉风险&lt;/strong&gt;：涉及垂直业务领域的经验库跨项目复用，可能把局部经验错误泛化，当前靠人工审核卡点拦截；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;归因可解释性有限&lt;/strong&gt;：系统能推导出有效方案，但“为什么有效”的归因解释仍不够严谨，需人工交叉验证后才能进入硬约束库。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;下一步的方向：一是提升自进化稳定性 —— 自进化技术架构方向已确定，后续持续打磨状态机与流程稳定性；二是知识迁移中的幻觉问题 —— 如何稳定复用跨业务的经验，保证经验库干净稳定；三是探索更友好的交互与使用体验。&lt;/p&gt;
+&lt;h2&gt;9 结语：从 Karpathy 出发，走到更远的地方&lt;/h2&gt;
+&lt;p&gt;Karpathy 的 AutoResearch 是一个在单张 H100 上跑教学级 GPT 的实验原型。我们所做的，是把这套理念搬进企业云端的真实业务场景：在工程化过程中发现单线程 LOOP 的根本局限，用 CyclicGraph Engine 的图探索架构打破它；用状态机保障长周期运行的稳定性；用业务知识库和真实大闭环，让系统在垂直场景里越用越好用。&lt;/p&gt;
+&lt;p&gt;我们相信，Agent 自主研究的真正价值不在于“比人更快地搜索已有空间”，而在于“能够证伪错误的前提，并主动扩展搜索空间”。当系统能够从论文的数学结构中推导出人类未给定的方案，并在真实业务中验证有效时，它已经从“执行工具”走向了“研究伙伴”。这条路才刚刚开始。&lt;/p&gt;
+&lt;p&gt;最后回到方法论本身。三个月三次重构给我们的最大启发是：自主研究系统的核心工程量不在模型侧，而在 Harness 侧——状态机、硬约束、证据链、晋升门槛这些“不性感”的基础设施，才是决定系统可信度的分水岭。评估这套系统的正确方式也不是看它跑得多快，而是看它犯错之后能否被证据纠正、被约束拦住、被经验库记住。可复现、可审计、可回滚，是自主研究系统比效率更重要的底座。&lt;/p&gt;
+&lt;h2&gt;10 参考文献及补充说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;[1] Andrej Karpathy. &lt;a href="https://github.com/karpathy/autoresearch" target="_blank"&gt;AutoResearch&lt;/a&gt;. GitHub, 2025&lt;/li&gt;
+&lt;li&gt;[2] Ryan Lopopolo. &lt;a href="https://openai.com/index/harness-engineering/" target="_blank"&gt;Harness engineering: leveraging Codex in an agent-first world&lt;/a&gt;. OpenAI, 2026&lt;/li&gt;
+&lt;li&gt;[3] LangChain. &lt;a href="https://blog.langchain.com/the-anatomy-of-an-agent-harness/" target="_blank"&gt;The Anatomy of an Agent Harness&lt;/a&gt;. LangChain Blog&lt;/li&gt;
+&lt;li&gt;[4] 统计口径说明：本文统一以“一个训练任务”作为一次迭代的计数单位（并行方向分别计入），含因指标崩溃被证伪的探索性失败；人工基线按实际投入迭代的工作日折算；系统侧仅统计正常执行批次，基础设施故障导致的批次不计入分母。18 倍为图架构相对本系统自身 LOOP 架构的提升；85% 与 83% 为相对人工基线的单任务耗时减少，两者分母不同。&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <source>
+      <title>美团技术团队</title>
+      <link rel="self" href="https://tech.meituan.com/feed"/>
+      <link rel="alternate" href="https://tech.meituan.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:bc2337d6-e6f5-5306-b1d5-4bc14ddd4567</id>
+    <title>SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化</title>
+    <updated>2026-12-04T23:43:33.720Z</updated>
+    <author>
+      <name>美团技术团队</name>
+    </author>
+    <published>2026-12-04T23:43:33.720Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;blockquote&gt;
@@ -569,142 +664,13 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:64ff4492-b697-5bbb-ad9f-48b69293e53c</id>
-    <title>从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路</title>
-    <updated>2026-12-04T16:46:41.408Z</updated>
-    <author>
-      <name>美团技术团队</name>
-    </author>
-    <published>2026-12-04T16:46:41.408Z</published>
-    <link rel="alternate" href="https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html"/>
-    <category term="AI"/>
-    <content type="html">&lt;p&gt;算法工程师的一天是“改代码—提交训练—等待—看日志—决定下一步”，过程中还经常被打断。我们团队从 Karpathy 的 AutoResearch 出发，经过三次架构重构，搭建出一套可在企业云端训练平台使用的算法研究自进化系统：系统从单线程 LOOP 探索升级为 CyclicGraph Engine 图探索架构，用状态机保证长周期运行的稳定性，并通过“业务知识库 + 真实大闭环 + 经验自动沉淀”实现系统自进化、越用越好用。&lt;/p&gt;
-&lt;p&gt;在结构、目标与场景均不相同的两个业务建模项目中，单任务完成耗时较人工基线分别减少约 85% 与 83%，其中一个算法模型已将系统自主推导的方案推全上线，并取得线上收益；另一个多目标项目中，系统产出的方案在全部 12 个预估目标上同时超过人工基线。两个项目唯一的共同点是同一套系统架构，说明增益来自架构本身。本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。&lt;/p&gt;
-&lt;h2&gt;1 背景：算法工程师的时间都去哪了？&lt;/h2&gt;
-&lt;p&gt;一个算法工程师的典型工作流是：修改代码、推送代码、提交训练、等待、查看日志提取指标、与上一轮对比、决定下一步。等待的间隙，工程师会切换到其他任务，但切换有成本，时间利用不充分；如果训练在凌晨完成，还要等到第二天继续。一天下来，大约完成 2~3 次实质性迭代。真正需要判断力的环节，反而被切换和等待挤压得所剩无几。&lt;/p&gt;
-&lt;p&gt;2025 年底，Andrej Karpathy 开源了 &lt;a href="https://github.com/karpathy/autoresearch" target="_blank"&gt;AutoResearch&lt;/a&gt;：一个在单张 H100 上训练 5000 万参数教学级 GPT 的实验原型。仓库只有三个文件：program.md 用自然语言描述研究规则，train.py 是 Agent 唯一可自主修改的训练代码，prepare.py 负责评估。正是这个极简组合，让 LLM 驱动的研究在夜间和周末自动运行。约两天内，系统运行约 700 次实验，产出约 20 个针对 val_bpb 的正向提交。这套循环背后有一个刻意的信任设计：负责评估的 prepare.py 被冻结为不可修改文件，Agent 只能改训练代码而不能改评估函数，从机制上杜绝了“篡改裁判”的可能；而 keep/reset 的 Git 棘轮机制让每一步改进都可审计、可回滚。&lt;/p&gt;
-&lt;p&gt;这让我们看到了“让 Agent 自主迭代”的可能性。但把它搬进企业场景后，三个问题很快暴露：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;可信度问题&lt;/strong&gt;：规则全部以自然语言 Prompt 声明，模型幻觉会导致执行不完全可信；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;运行环境差异&lt;/strong&gt;：本地单机与企业云端训练平台差异巨大，Agent 需要异步执行，评价指标要体现业务差异性；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;LOOP 架构的根本局限&lt;/strong&gt;：keep/reset 本质是可回滚的单线程串行 LOOP，效果改善就 commit、退化就 reset，同一时刻只能维护一条时间线。多数 AutoResearch 实践者（包括最初的我们）都沿用了这套单线程思路。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ea83dd72845088fba07c6745e33de0032a717ded29ebac45878d149d830bef0a.png" alt="Karpathy AutoResearch 的 LOOP 机制：keep/reset 单线程串行循环" /&gt;&lt;figcaption&gt;Karpathy AutoResearch 的 LOOP 机制：keep/reset 单线程串行循环&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;本文要讲的，是我们如何在三个月内经历三次架构重构，最终跳出 LOOP 架构，从“跑起来”走到“能自动化、自进化”：V1 回答“能不能跑”，V2 回答“能不能稳定地跑”，V3 回答“能不能跑得又快又准”。&lt;/p&gt;
-&lt;h2&gt;2 设计理念：我们想造一个什么样的系统？&lt;/h2&gt;
-&lt;p&gt;在展开架构细节之前，先说清楚我们的五条设计理念，后面所有取舍都由此推导：&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;高效、高性价比&lt;/strong&gt;。Agent 的夜间与周末算力是“闲置产能”，系统要能把人的注意力从执行中解放出来，只保留在高价值判断上。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;与底层 Agent 基座解耦&lt;/strong&gt;。Agent 基座能力在快速进步，模型每几个月就有性价比更优的选择。系统不应该绑死在任何一家基座上，而是通过良好的 Harness 设计“搭便车”——基座升级，系统免费受益。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;系统自进化，越用越好用&lt;/strong&gt;。经验、工具、Skill 不应该每次从零开始，而应在使用中自动总结、经人工校验后沉淀回系统。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;用真实的大闭环获取优质数据&lt;/strong&gt;。离线指标提升只是中间站，方案上线后的真实反馈回流知识库，才是垂直场景里最稀缺的数据。系统在使用中不断积累业务知识，形成自进化的飞轮。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;可信优先&lt;/strong&gt;。无人值守的长周期循环里，一次错误会成为下一轮决策的输入，逐轮放大。凡是能用代码表达的约束，一律不放在 prompt 里。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2&gt;3 三次架构演进：从 LOOP 到 CyclicGraph Engine&lt;/h2&gt;
-&lt;p&gt;三个版本不是提前规划的路线图，而是被真实问题驱动的演进。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/a0f9b10b56eb0519a6e4fc493dacdf9a72317d97f454164382c181018090c392.png" alt="AutoResearch 架构演进：V1 LOOP → V2 状态机 → V3 图探索（Spawn-Converge）" /&gt;&lt;figcaption&gt;AutoResearch 架构演进：V1 LOOP → V2 状态机 → V3 图探索（Spawn-Converge）&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h3&gt;3.1 V1 把 LOOP 搬上企业云端&lt;/h3&gt;
-&lt;p&gt;定时任务 + Shell 脚本周期性触发，单个 Agent 串行完成检查、提取、分析、改代码的全链路，报告归档到云端协作文档。V1 实现了企业云端的 AutoResearch，但上下文爆炸、状态同步不及时等问题造成了低效。&lt;/p&gt;
-&lt;h3&gt;3.2 V2 异步循环与显式状态机&lt;/h3&gt;
-&lt;p&gt;每次触发创建全新会话，状态持久化在 JSON 状态文件中，解决了长会话带来的上下文爆炸问题。架构拆分为 Monitor 与 Iterator 两个角色，依靠状态文件的 phase 字段互斥路由，同一时刻只有一个角色工作。状态文件只保留决策所需的最小信息，目标是把探索结果压缩为可复用的决策依据；这是针对 ML 迭代场景的定制设计，与通用图编排框架的“全量状态”思路不同。另一个关键决策是“无状态触发 + 有状态文件”：Agent 不同步等待训练（训练动辄数小时，长会话等待既浪费上下文也不可靠），而是靠定时触发的新会话在下一次唤起时从状态文件恢复现场，这为 V3 的异步并行打下了地基。&lt;/p&gt;
-&lt;h3&gt;3.3 V3 CyclicGraph Engine 图探索架构&lt;/h3&gt;
-&lt;p&gt;V3 打破了 V1、V2 沿用的单线程 LOOP 限制，核心机制是 Spawn-Converge：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Spawn&lt;/strong&gt;：决策层的主 Agent 把一个大问题拆成 3~4 个互斥的差异化假设（例如“特征不足”与“结构不足”），派发给执行层；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;执行&lt;/strong&gt;：子 Agent 通过上下文隔离并行地各自修改代码、提交训练，互不知情，因而不会被彼此的中间结论带偏；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Converge&lt;/strong&gt;：训练完成后，主 Agent 汇总对比几份独立结果、提炼洞察，并决策下一轮方向组合。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ab4af005ac204247c20ae7e2bc1e211f14d230c130c09b28edc2f0d84fc0d120.png" alt="AutoResearch V3 全景架构：论文雷达 + CyclicGraph Engine 图探索" /&gt;&lt;figcaption&gt;AutoResearch V3 全景架构：论文雷达 + CyclicGraph Engine 图探索&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;需要强调的是，这与“多开几个实验同时跑”有本质区别。并行只是手段，配套的是三步闭环：主 Agent 先拆互斥假设，子 Agent 各自独立验证，主 Agent 最后收拢对比做决策。如果只并行、不收拢，就退化成了多开实验。&lt;/p&gt;
-&lt;p&gt;调度层面，系统自 V2 起逐步演进为&lt;strong&gt;状态机驱动&lt;/strong&gt;：异步触发 + 状态恢复，Agent 不同步等待训练，而是依靠状态机在下次触发时查询结果。这是对“训练需要数小时”这一物理约束的合理架构回应，也显著提升了系统稳定性与流程灵活度。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/2e037ae1c90b0ee3645d98b093a3ecadeeb197a4509d4e8f2d231c972e702756.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h3&gt;3.4 图架构带来的探索效率跃升&lt;/h3&gt;
-&lt;p&gt;图架构的效率收益可以直接量化。在同一个建模项目上：LOOP 架构下 10 次迭代耗时 3 天（0.14 次/小时）且未取得突破；切换为图架构后，12 次迭代仅耗时 4.7 小时（2.55 次/小时）并达成目标，迭代速度相差 18 倍（完整效果见第 8 节）。&lt;/p&gt;
-&lt;p&gt;差异并非来自单次训练变快，而是来自四点：正交并行把每轮的信息获取量提升约 3 倍；“汇总—分发”的组织形式提高了单位时间内的有效决策数；边界探针快速确定参数的上下界；单变量控制避免了因变量混淆产生的无效迭代。&lt;/p&gt;
-&lt;h2&gt;4 垂直耦合：把 AutoResearch 长在业务场景里&lt;/h2&gt;
-&lt;p&gt;通用 Agent 不懂你的业务。让系统真正可用的关键，是把它垂直耦合到具体业务场景，而这靠的是&lt;strong&gt;业务知识库 + 真实大闭环&lt;/strong&gt;。&lt;/p&gt;
-&lt;h3&gt;4.1 业务知识库 系统的“入职培训”&lt;/h3&gt;
-&lt;p&gt;初始化一个新项目时，系统会要求提供基础业务知识库（建模目标、样本口径、历史结论、约束边界），并结合自动化的初始调研构建方向池，保证知识库的起点是干净的。&lt;/p&gt;
-&lt;h3&gt;4.2 渐进式调研机制&lt;/h3&gt;
-&lt;p&gt;系统的调研方式分三层：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;初始化调研&lt;/strong&gt;：项目启动时建立方向池，对调研来源做筛选；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;渐进式调研&lt;/strong&gt;：研究过程中按需补充，而不是一次性塞满上下文；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;强制调研&lt;/strong&gt;：当指标边际提升缓慢、连续多轮在同一方案内打转时，触发逃逸机制，强制切换维度并重新调研——避免系统在局部最优里空转烧资源。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;4.3 真实大闭环 自进化飞轮的燃料&lt;/h3&gt;
-&lt;p&gt;离线指标提升只是中间站。方案上线后的真实反馈（线上实验结论、业务口径的指标变化）会回流进知识库，成为系统在垂直场景内最稀缺的优质数据。离线指标升降是明确的、可机器判读的；线上闭环数据则校准“离线好”与“线上好”之间的偏差。在系统使用过程中，通过知识、经验与工具的持续积累与回流，实现系统在垂直场景的自进化。&lt;/p&gt;
-&lt;h2&gt;5 可信度设计：无人值守时，凭什么相信系统？&lt;/h2&gt;
-&lt;p&gt;长周期自动循环中，Agent 的不可靠行为分为两类，成因和治理手段完全不同：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;认知层幻觉&lt;/strong&gt;：输出在语言上自洽、在事实上错误，例如把训练波动归因为某个并不存在的因素，或把参数填成不存在的取值。它不会报错，只会悄悄把后续决策引向错误方向。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;执行层偏差&lt;/strong&gt;：工具调用失败、返回结果与预期不符，例如平台接口超时、任务 ID 过期、日志字段缺失导致指标解析为空。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;治理原则是一句话：&lt;strong&gt;凡是能用代码表达的约束，一律不放在 Prompt 里&lt;/strong&gt;。Prompt 里写“不要重复已证伪方向”并不足够，Agent 仍可能认为“这次情况不同”；但已证伪方向一旦写入状态文件的硬约束列表，下一轮就会在代码逻辑层面被直接跳过。针对执行层偏差，系统在三个环节设防：关键状态以状态文件为唯一事实源，易过期字段（如任务 ID）每轮强制重新读取，禁止复用上下文旧值；所有平台调用封装为幂等化工具，返回值做结构化校验，字段缺失或格式异常即判定失败，而非带着空值继续执行；区分代码故障与基础设施故障，前者计入证伪记录并触发方案调整，后者自动重试且不占用轮次预算。&lt;/p&gt;
-&lt;h3&gt;5.1 原始证据优先：指标与 diff 都要“原件”&lt;/h3&gt;
-&lt;p&gt;系统保留每一轮探索的原始指标提升和原始代码 diff。Agent 的分析可能有幻觉，但指标数据和代码修改本身是确定真实的。任何一轮的结论都可以回溯到证据链，而不是回溯到某段叙述。这一点来自我们对幻觉复合效应的观察：循环里错误结论一旦被喂入下一轮上下文，就会在错误前提上叠加错误推理，步步错但步步“看起来合理”；唯一的反制，是让训练结果这样的物理事实成为不可绕过的校验锚点——模型可以幻觉“学习率太小”，但训练跑完后的指标曲线不会配合它幻觉。&lt;/p&gt;
-&lt;h3&gt;5.2 上下文隔离与交叉验证&lt;/h3&gt;
-&lt;p&gt;子 Agent 探索时上下文相互隔离，或改用不同模型，从两条路径验证同一个假设，检测分歧。汇总时主 Agent 对照几份独立结果再做决策，天然带一层交叉验证。交叉验证并非每轮都做（成本太高），而是在主 Agent 置信度偏低、连续多轮指标同向恶化、或归因涉及方向性决策时触发；分歧结论同时保留并转入人工审查，而非简单投票取多数。&lt;/p&gt;
-&lt;h3&gt;5.3 二级人机校验 Skill 草稿机制&lt;/h3&gt;
-&lt;p&gt;系统在执行过程中会自动总结工具使用经验与踩坑处理方法，沉淀出可复用的 Skill 草稿，经过“系统初筛 + 人工审核”的两级校验后，正式写入系统工具集。一个真实例子：早期批次中训练平台参数服务器连接异常的处理经验被系统自动整理为 Skill 草稿，人工审核后反哺至工具集，此后系统自主应对数百次同类基础设施故障，全程无需人工介入。已入库的 Skill 也会在后续使用中通过审核机制持续自完善。这背后是一条反幻觉的晋升链：经验先作为带证据的低层级记录存在，满足复用规则并通过人工审核后才晋升为正式 Skill，未经外部验证的结论永远不进入知识库，只暂存在临时区。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/1b0054f60a1ddd0e636257b0dc597e6509fd467ea657810cf545f7d9ab6e0c05.png" alt="主 Agent 与系统记忆交互架构" /&gt;&lt;figcaption&gt;主 Agent 与系统记忆交互架构&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h3&gt;5.4 归因：自进化系统的“慢变量”&lt;/h3&gt;
-&lt;p&gt;Agent 的归因（“为什么这个方向有效”）仍是开放难题。我们的答案不是某个单点技术，而是三方面积累：知识库的积累让归因有业务依据，调研的积累让归因有论文依据，真实实验数据的积累让归因有证据依据。归因能力是慢变量——Harness 建设得好，它会随使用时长持续变好；这本身就是自进化系统设计的一部分。&lt;/p&gt;
-&lt;h3&gt;5.5 Harness 决定系统上限&lt;/h3&gt;
-&lt;p&gt;我们把套在通用 Agent 外、让它在生产流程中稳定行动的一组运行规则（状态文件、工具返回校验、失败恢复、经验库、硬约束、提示词）称为 Harness。外部也有同方向的实证：LangChain 的编码 Agent 全程使用同一个模型，仅调整 System Prompt、Tools、Middleware 三个 Harness 维度，在 Terminal Bench 2.0 的 89 个跨领域任务上得分从 52.8% 提升至 66.5%。同一个模型，换一套工作机制，差异达到 14 个百分点。我们的三次重构，本质上就是在与底层通用 Agent 解耦的前提下，打磨这套领域特定的 Harness，它决定系统是加速发现真理，还是加速传播错误。基座模型的能力红利人人可得，而 Harness 是差异化竞争力的所在。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/bf98e821585c7a6b3965765f7dc9a2c7534f627bb575e0a24b6855cb0769b15c.jpg" alt="Agent Harness 与能力层级：L2 状态记忆 → L3 自主调度 → L4 自主研究" /&gt;&lt;figcaption&gt;Agent Harness 与能力层级：L2 状态记忆 → L3 自主调度 → L4 自主研究&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h2&gt;6 与 Agent 基座解耦，享受 Agent 红利&lt;/h2&gt;
-&lt;p&gt;系统与底层 Agent 基座彻底解耦，核心设计是“无状态触发 + 有状态文件”：状态全部落在 JSON 文件里，每次触发都是全新会话。这个设计带来三重收益：随时可触发——不受会话生命周期限制，定时、手动、事件驱动任意唤起；零空转——Agent 不同步等待动辄数小时的训练，触发即工作、完成即退出，长周期任务中也能充分利用计算资源；基座自由——不依赖任何基座的会话记忆或专有能力，Agent 基座升级后，系统可无缝切换。&lt;/p&gt;
-&lt;p&gt;在前端交互层，我们尝试过 IM 机器人、内部 Agent 平台、自建沙箱等多种形态，框架设计与交互形态完全解耦——换个入口，系统照常运转。&lt;/p&gt;
-&lt;h2&gt;7 真实使用体验：从一句需求到自主迭代&lt;/h2&gt;
-&lt;p&gt;对使用者来说，开启一个新项目非常轻：&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;用户&lt;/strong&gt;：我要开始一个新项目，需要给你提供什么？&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;系统&lt;/strong&gt;：需要提供基础业务知识库（若有缺失，会询问补充）、需要优化的业务指标、报告归档的云端文档目录、迭代上限和阈值指标（主要用来防止无限制消耗资源），并给出一份可直接填写的需求模板。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;用户&lt;/strong&gt;：填写模板文档，把链接发给系统。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;系统&lt;/strong&gt;：启动自动迭代。中途用户可随时询问进度、打断；如果不打断，系统会在达成目标或达到上限时自行停止。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;项目启动后的典型体验是&lt;/strong&gt;：周五启动，周一回来发现系统已自主完成十余轮迭代，核心指标显著改善，期间零人工介入。这直接修正了我们对人机分工的初始设定（“AI 执行、人监督每一轮方向”）；实践后收敛出的分工边界是：人的价值集中在少数几个高杠杆节点上，而非分散在每一轮的执行监督中。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/14e33c3564a2622108b3b8d347f17e8f3b2d8ffbfa33f49e44246b14eefba85f.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h2&gt;8 效果、验证与边界&lt;/h2&gt;
-&lt;h3&gt;8.1 效果：效率增益来自架构本身&lt;/h3&gt;
-&lt;p&gt;在两个模型结构、优化目标、场景均不相同的建模项目上，系统给出了高度一致的答案：单任务完成耗时较人工基线分别减少约 85% 与 83%。两个项目唯一的共同点是同一套系统架构，这说明增益来自架构，而不是某个项目的特殊性。其中一个项目中，系统自主推导出的优化方案（不在任何参考论文中）已通过全部验证并推全上线，取得线上收益；另一个多目标项目中，全部 12 个预估目标均超过人工基线。&lt;/p&gt;
-&lt;h3&gt;8.2 与传统 AutoML 的差异&lt;/h3&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/497fdd362d6ebd6b8a0237e2e85fbaa91f56b7cb5ab4b648792b6e3e85d1b3a8.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;最关键的一点：工程界主流的 AutoML 默认“正确答案在预定义搜索空间内”。而在我们的实际案例中，正确答案恰恰不在初始空间内——系统需要先证伪并退出一个错误的问题框架，再从论文的数学结构中推导出新的候选方案。这是能力层级的差异（从“执行给定方向”到“自主生成假设”），而非搜索效率的差异。&lt;/p&gt;
-&lt;h3&gt;8.3 三层验证：自主方案上线和反哺经验&lt;/h3&gt;
-&lt;p&gt;验证覆盖三件事：离线指标、线上实验、可解释性检验。前两件决定上线和推全——离线指标达标后，用线上 A/B 实验结果的置信区间判断是否推全；第三件决定能不能进硬约束库——若 Agent 给不出合理的推导，即使指标好也不入库，避免错误经验污染知识库，无法判断是否可入库时转人工审核。&lt;/p&gt;
-&lt;h3&gt;8.4 适用边界与诚实的局限&lt;/h3&gt;
-&lt;p&gt;这套架构适用于同时满足三个条件的场景：有明确的可量化指标；单次实验成本可接受；实验结果可逆。它不适用于评价高度主观、搜索空间完全开放、或单次实验成本极高且不可逆的场景。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;基础设施依赖&lt;/strong&gt;：训练资源是最大的外部瓶颈，系统只能降低资源消耗，无法从根源消除资源紧张；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;经验迁移的幻觉风险&lt;/strong&gt;：涉及垂直业务领域的经验库跨项目复用，可能把局部经验错误泛化，当前靠人工审核卡点拦截；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;归因可解释性有限&lt;/strong&gt;：系统能推导出有效方案，但“为什么有效”的归因解释仍不够严谨，需人工交叉验证后才能进入硬约束库。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;下一步的方向：一是提升自进化稳定性 —— 自进化技术架构方向已确定，后续持续打磨状态机与流程稳定性；二是知识迁移中的幻觉问题 —— 如何稳定复用跨业务的经验，保证经验库干净稳定；三是探索更友好的交互与使用体验。&lt;/p&gt;
-&lt;h2&gt;9 结语：从 Karpathy 出发，走到更远的地方&lt;/h2&gt;
-&lt;p&gt;Karpathy 的 AutoResearch 是一个在单张 H100 上跑教学级 GPT 的实验原型。我们所做的，是把这套理念搬进企业云端的真实业务场景：在工程化过程中发现单线程 LOOP 的根本局限，用 CyclicGraph Engine 的图探索架构打破它；用状态机保障长周期运行的稳定性；用业务知识库和真实大闭环，让系统在垂直场景里越用越好用。&lt;/p&gt;
-&lt;p&gt;我们相信，Agent 自主研究的真正价值不在于“比人更快地搜索已有空间”，而在于“能够证伪错误的前提，并主动扩展搜索空间”。当系统能够从论文的数学结构中推导出人类未给定的方案，并在真实业务中验证有效时，它已经从“执行工具”走向了“研究伙伴”。这条路才刚刚开始。&lt;/p&gt;
-&lt;p&gt;最后回到方法论本身。三个月三次重构给我们的最大启发是：自主研究系统的核心工程量不在模型侧，而在 Harness 侧——状态机、硬约束、证据链、晋升门槛这些“不性感”的基础设施，才是决定系统可信度的分水岭。评估这套系统的正确方式也不是看它跑得多快，而是看它犯错之后能否被证据纠正、被约束拦住、被经验库记住。可复现、可审计、可回滚，是自主研究系统比效率更重要的底座。&lt;/p&gt;
-&lt;h2&gt;10 参考文献及补充说明&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;[1] Andrej Karpathy. &lt;a href="https://github.com/karpathy/autoresearch" target="_blank"&gt;AutoResearch&lt;/a&gt;. GitHub, 2025&lt;/li&gt;
-&lt;li&gt;[2] Ryan Lopopolo. &lt;a href="https://openai.com/index/harness-engineering/" target="_blank"&gt;Harness engineering: leveraging Codex in an agent-first world&lt;/a&gt;. OpenAI, 2026&lt;/li&gt;
-&lt;li&gt;[3] LangChain. &lt;a href="https://blog.langchain.com/the-anatomy-of-an-agent-harness/" target="_blank"&gt;The Anatomy of an Agent Harness&lt;/a&gt;. LangChain Blog&lt;/li&gt;
-&lt;li&gt;[4] 统计口径说明：本文统一以“一个训练任务”作为一次迭代的计数单位（并行方向分别计入），含因指标崩溃被证伪的探索性失败；人工基线按实际投入迭代的工作日折算；系统侧仅统计正常执行批次，基础设施故障导致的批次不计入分母。18 倍为图架构相对本系统自身 LOOP 架构的提升；85% 与 83% 为相对人工基线的单任务耗时减少，两者分母不同。&lt;/li&gt;
-&lt;/ul&gt;</content>
-    <source>
-      <title>美团技术团队</title>
-      <link rel="self" href="https://tech.meituan.com/feed"/>
-      <link rel="alternate" href="https://tech.meituan.com/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:0f874105-68fd-573a-97a9-f6163a47cc43</id>
     <title>如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界</title>
-    <updated>2026-12-04T16:46:41.407Z</updated>
+    <updated>2026-12-04T23:43:33.719Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.407Z</published>
+    <published>2026-12-04T23:43:33.719Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html"/>
     <category term="AI"/>
     <content type="html">&lt;blockquote&gt;
@@ -811,11 +777,11 @@ QPS
   <entry>
     <id>urn:uuid:208b4fc1-be14-5ba4-b182-311eef3005bc</id>
     <title>美团 LongCat-2.5 正式开源：从看见，到抵达</title>
-    <updated>2026-12-04T16:46:41.406Z</updated>
+    <updated>2026-12-04T23:43:33.719Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.406Z</published>
+    <published>2026-12-04T23:43:33.719Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团正式开源 LongCat-2.5，采用 MIT 协议，支持商用推理部署与二次训练，无需额外授权。&lt;/p&gt;
@@ -860,11 +826,11 @@ QPS
   <entry>
     <id>urn:uuid:d42a0d5d-e892-5c41-a86b-4a737e96c64a</id>
     <title>美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型</title>
-    <updated>2026-12-04T16:46:41.406Z</updated>
+    <updated>2026-12-04T23:43:33.719Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.406Z</published>
+    <published>2026-12-04T23:43:33.719Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团正式发布 &lt;strong&gt;LongCat-2.5&lt;/strong&gt;，这是一个面向长程智能体任务的原生多模态模型。模型总参数量为 &lt;strong&gt;1.6 万亿&lt;/strong&gt;，每个 token 激活约 &lt;strong&gt;480 亿&lt;/strong&gt;参数，在 LongCat-2.0 的基础上进一步强化了原生视觉理解与智能体编程能力。&lt;/p&gt;
@@ -958,11 +924,11 @@ QPS
   <entry>
     <id>urn:uuid:46633898-3ef5-540c-879c-336d230fbac6</id>
     <title>《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践</title>
-    <updated>2026-12-04T16:46:41.404Z</updated>
+    <updated>2026-12-04T23:43:33.718Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.404Z</published>
+    <published>2026-12-04T23:43:33.718Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;《Agent评测白皮书》系列关注如何将评测方法落到实际项目中。在系列第一篇《&lt;a href="https://tech.meituan.com/2026/09/10/Agent-Evaluation-White-Paper-01.html" target="_blank"&gt;Agent评测全览&lt;/a&gt;》中，我们介绍了评测体系的整体构成，以及评测体系与 Agent 相互促进的两条迭代闭环。&lt;/p&gt;
@@ -1138,11 +1104,11 @@ QPS
   <entry>
     <id>urn:uuid:7eaa0935-6a2f-5673-88e7-683e09a0e958</id>
     <title>EMNLP 2026 | 美团技术团队学术论文精选</title>
-    <updated>2026-12-04T16:46:41.403Z</updated>
+    <updated>2026-12-04T23:43:33.717Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.403Z</published>
+    <published>2026-12-04T23:43:33.717Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;EMNLP 2026 是国际计算语言学协会（Association for Computational Linguistics, ACL）举办的自然语言处理经验方法会议，是自然语言处理与计算语言学领域的国际顶级学术会议之一。&lt;/p&gt;
@@ -1260,11 +1226,11 @@ QPS
   <entry>
     <id>urn:uuid:556de742-95ca-5d02-91f9-cc1c6d44dbe0</id>
     <title>从模仿到自我纠错：Keeta客服模型的RSI实践</title>
-    <updated>2026-12-04T16:46:41.399Z</updated>
+    <updated>2026-12-04T23:43:33.713Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.399Z</published>
+    <published>2026-12-04T23:43:33.713Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。归因把工具和 SOP 的问题剔出去，只让模型学自己的错；修复按事发时的 SOP 构造，训练混合多个 SOP 版本，让模型照着输入里的规则办事；OPSD 的特权信息则是巡检的归因信息。五轮迭代后，31B 模型的 Bad Case 率下降到了线上强模型的一半以下，在线上满意度小幅超过线上强模型&lt;/p&gt;
@@ -1455,11 +1421,11 @@ QPS
   <entry>
     <id>urn:uuid:8da2d2f9-d306-5257-8d89-14540aa84ab4</id>
     <title>从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践</title>
-    <updated>2026-12-04T16:46:41.398Z</updated>
+    <updated>2026-12-04T23:43:33.712Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.398Z</published>
+    <published>2026-12-04T23:43:33.712Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。&lt;/p&gt;
@@ -1538,14 +1504,863 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:8043c8b4-8e9f-5635-95b6-4169b061878e</id>
+    <id>urn:uuid:acd0ad5c-21d0-5f08-870f-2573576c838a</id>
+    <title>[Claude] 正常一个护照可以过几个 Claude 的 KYC 认证比较靠谱儿</title>
+    <updated>2026-12-04T23:38:43.000Z</updated>
+    <author>
+      <name>qaz793</name>
+    </author>
+    <published>2026-12-04T23:38:43.000Z</published>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262328#reply0"/>
+    <category term="IT 科技"/>
+    <content type="html">
+	
+	</content>
+    <source>
+      <title>V2EX</title>
+      <link rel="self" href="https://www.v2ex.com/index.xml"/>
+      <link rel="alternate" href="https://www.v2ex.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:6bf78311-6e8c-5693-9dfe-38fcb1efc020</id>
+    <title>[Bitcoin] 一觉醒来，掉到 4.4+了。</title>
+    <updated>2026-12-04T23:17:51.000Z</updated>
+    <author>
+      <name>rongwenqi</name>
+    </author>
+    <published>2026-12-04T23:17:51.000Z</published>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262327#reply2"/>
+    <category term="IT 科技"/>
+    <content type="html">
+	&lt;p&gt;感觉还不是底。&lt;/p&gt;
+
+	</content>
+    <source>
+      <title>V2EX</title>
+      <link rel="self" href="https://www.v2ex.com/index.xml"/>
+      <link rel="alternate" href="https://www.v2ex.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:00306d82-c5a7-54af-9ff4-c5c696eae308</id>
+    <title>圍攻黃仁勳：聽證會上的小鹿斑比說服了誰？</title>
+    <updated>2026-12-04T23:00:00.000Z</updated>
+    <author>
+      <name>謝達文</name>
+    </author>
+    <published>2026-12-04T23:00:00.000Z</published>
+    <link rel="alternate" href="https://theinitium.com/20261205-international-jensen-huang-bambi-at-the-hearing/"/>
+    <category term="时政"/>
+    <content type="html">&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/5219c7e7379cbe390d4085a54b6094143ee76c946fdfe6561e29d8b6c28430b1.jpg" alt="圍攻黃仁勳：聽證會上的小鹿斑比說服了誰？" /&gt;&lt;p&gt;你覺得，黃仁勳最像什麼動物？幾個月前恐怕沒人想得到，有一個可能的答案居然是小鹿斑比（Bambi）。&lt;/p&gt;&lt;p&gt;這個比喻來自民主黨重量級參議員、下個月起將接任金融委員會主席的華倫（Elizabeth Warren），而該委員會的管轄範圍恰好包含出口管制政策。在12月3日上午、也就是黃仁勳前往金融委員會公開作證前，華倫接受財經媒體CNBC專訪，公開警告黃仁勳不要再冒充斑比，裝作天真無知，以推卸自身責任。換言之，她對黃仁勳的辯護策略已經有所「預判」：她表示，這幾年來我們都聽人稱讚黃仁勳「對自家公司無所不知，從零開始打造公司」，因而無可取代、&lt;a href="https://theinitium.com/20261125-international-jensen-huang-as-napoleon-bonaparte/"&gt;&lt;u&gt;必須復辟&lt;/u&gt;&lt;/a&gt;，但如今，「他來到國會山莊，卻開始模仿小鹿斑比」，簡直荒唐。&lt;/p&gt;&lt;p&gt;而華倫之所以這樣預判，也顯然受益於兩天前眾議院外交、中共問題兩委員會對黃仁勳的閉門詢問。畢竟，當日閉門會議後，共和黨籍的外交委員會主席Brian Mast就已公開&lt;a href="https://theinitium.com/20261204-whatsnew-jensen-huang-nvidia-congress-hearing/"&gt;&lt;u&gt;抱怨&lt;/u&gt;&lt;/a&gt;黃仁勳的自保策略，「我們一而再、再而三、三而四聽到的語彙是『我不記得了』，不然就是『我不知道』」，刻意迴避問題。Mast也宣稱，黃仁勳在會中還聲稱自己對決策細節一無所悉，把許多決策責任都推卸給下屬、特別是公司法務長泰特（Tim Teter）。&lt;/p&gt;&lt;p&gt;從Mast的不滿也能看出，就連共和黨議員也對黃仁勳這樣的「斑比策略」大為光火──即使特朗普力挺黃仁勳，也&lt;a href="https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html?ref=theinitium.com"&gt;&lt;u&gt;不足以&lt;/u&gt;&lt;/a&gt;讓同黨議員高抬貴手。&lt;/p&gt;</content>
+    <source>
+      <title>端传媒</title>
+      <link rel="self" href="https://theinitium.com/rss/"/>
+      <link rel="alternate" href="https://theinitium.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:39967f19-d70f-528a-8aa6-e95a1373f7c9</id>
+    <title>《80億分之1》：統計數據能講好一個人的一生嗎？</title>
+    <updated>2026-12-04T22:59:00.000Z</updated>
+    <author>
+      <name>端傳媒編輯部</name>
+    </author>
+    <published>2026-12-04T22:59:00.000Z</published>
+    <link rel="alternate" href="https://theinitium.com/20261205-culture-1-in-8-billion-who-writes-a-life/"/>
+    <category term="时政"/>
+    <content type="html">&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/7cfb4a988f572138b38f9afa774a6a161af11670620282c2532d0609d7b1a831.jpg" alt="《80億分之1》：統計數據能講好一個人的一生嗎？" /&gt;&lt;p&gt;Saadatu Umar。&lt;/p&gt;&lt;p&gt;Saadatu源自阿拉伯語Sa'adah（ سعادة)，意為幸福，在尼日利亞的豪薩語文化中，這個阿拉伯名經常會加上-tu的詞尾變體，而父名Umar則和長壽相關。這個名字裏，藏着再普通不過的美好祝願。&lt;/p&gt;&lt;p&gt;她出生在尼日利亞北部的卡諾，最貧困的階層，是家中最小的女兒。我還不認識她，就已經替她想好了未來：讀書，工作，攢錢，然後離開尼日利亞。&lt;/p&gt;&lt;p&gt;我如此篤定這條成功的道路，是因為我知道這是一局遊戲。&lt;/p&gt;&lt;p&gt;《80億分之1》，按照開發者的說法，是一款根據現實世界的統計數據生成個人命運的模擬人生遊戲。每局遊戲裏，玩家都會隨機獲得出生地，家庭，和經濟條件，然後試圖通過一次次選擇改變人生。&lt;/p&gt;</content>
+    <source>
+      <title>端传媒</title>
+      <link rel="self" href="https://theinitium.com/rss/"/>
+      <link rel="alternate" href="https://theinitium.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:064480c8-0949-5b27-9718-2de6b88463b0</id>
+    <title>特朗普出席台积电亚利桑那州工厂五期动工仪式，黄仁勋最终或不会现身</title>
+    <updated>2026-12-04T21:37:59.000Z</updated>
+    <author>
+      <name>阿曼亭</name>
+    </author>
+    <published>2026-12-04T21:37:59.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261204-%E7%89%B9%E6%9C%97%E6%99%AE%E5%87%BA%E5%B8%AD%E5%8F%B0%E7%A7%AF%E7%94%B5%E4%BA%9A%E5%88%A9%E6%A1%91%E9%82%A3%E5%B7%9E%E5%B7%A5%E5%8E%82%E4%BA%94%E6%9C%9F%E5%8A%A8%E5%B7%A5%E4%BB%AA%E5%BC%8F%EF%BC%8C%E9%BB%84%E4%BB%81%E5%8B%8B%E6%9C%80%E7%BB%88%E6%88%96%E4%B8%8D%E4%BC%9A%E7%8E%B0%E8%BA%AB"/>
+    <category term="时政"/>
+    <content type="html">美国总统特朗普在黄仁勋国会作证后，于12月4日星期五前往亚利桑那州凤凰城，出席台积电亚利桑那州工厂的奠基仪式。
+ 
+外界曾猜测特朗普和英伟达CEO黄仁勋或会在仪式上同台亮相，但黄仁勋最终可能不会出席活动。
+ 
+特朗普还表示，台积电“大概也会在德州设厂”。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c296e499-ac69-519d-aea3-9f1f66c0e889</id>
+    <title>特朗普：英伟达完全依赖黄仁勋</title>
+    <updated>2026-12-04T20:57:10.000Z</updated>
+    <author>
+      <name>法广</name>
+    </author>
+    <published>2026-12-04T20:57:10.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261204-%E7%89%B9%E6%9C%97%E6%99%AE-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%AE%8C%E5%85%A8%E4%BE%9D%E8%B5%96%E9%BB%84%E4%BB%81%E5%8B%8B"/>
+    <category term="时政"/>
+    <content type="html">周五，美国总统特朗普声称，他“没有看到黄仁勋有违法的现象”。此前一天，这位英伟达首席执行官在听证会上接受了来自民主党和共和党国会议员的严厉质询。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7e8511aa-413c-576b-a4dd-cda836d12b72</id>
+    <title>特朗普对前顾问博尔顿被定罪表示他是“人渣”</title>
+    <updated>2026-12-04T20:54:51.000Z</updated>
+    <author>
+      <name>法广</name>
+    </author>
+    <published>2026-12-04T20:54:51.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261204-%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E5%89%8D%E9%A1%BE%E9%97%AE%E5%8D%9A%E5%B0%94%E9%A1%BF%E8%A2%AB%E5%AE%9A%E7%BD%AA%E8%A1%A8%E7%A4%BA%E4%BB%96%E6%98%AF-%E4%BA%BA%E6%B8%A3"/>
+    <category term="时政"/>
+    <content type="html">美国法官判处前特朗普顾问约翰·博尔顿6个月监禁，因其非法保留机密记录。其实，博尔顿成为特朗普最恶毒的批评者之一。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8a380615-da1a-59b1-9c31-95b64952ee1a</id>
+    <title>胡德堡枪击案凶手将于周六被执行死刑</title>
+    <updated>2026-12-04T20:49:52.000Z</updated>
+    <author>
+      <name>法广</name>
+    </author>
+    <published>2026-12-04T20:49:52.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261204-%E8%83%A1%E5%BE%B7%E5%A0%A1%E6%9E%AA%E5%87%BB%E6%A1%88%E5%87%B6%E6%89%8B%E5%B0%86%E4%BA%8E%E5%91%A8%E5%85%AD%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91"/>
+    <category term="时政"/>
+    <content type="html">美国最高法院周五授权军方执行尼达尔·哈桑（Nidal Hasan）的死刑，定于周六执行。哈桑是2009年美军袭击事件的凶手，对他而言，这是最后的法律途径。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:02054516-40dc-5ec1-a586-d69b71286c51</id>
+    <title>美法官批准肯尼迪中心关闭翻修两年</title>
+    <updated>2026-12-04T20:43:43.000Z</updated>
+    <author>
+      <name>法广</name>
+    </author>
+    <published>2026-12-04T20:43:43.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261204-%E7%BE%8E%E6%B3%95%E5%AE%98%E6%89%B9%E5%87%86%E8%82%AF%E5%B0%BC%E8%BF%AA%E4%B8%AD%E5%BF%83%E5%85%B3%E9%97%AD%E7%BF%BB%E4%BF%AE%E4%B8%A4%E5%B9%B4"/>
+    <category term="时政"/>
+    <content type="html">美国一位法官周五批准位于华盛顿特区的肯尼迪中心（Kennedy Center）——一座重要的文化地标——关闭两年进行翻修。这对唐纳德·特朗普来说是一项法律上的胜利，他希望对这座建筑进行彻底的现代化改造，并将其更名为自己的名字。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:6aa4a4e3-0320-5b7b-9d69-9ef977f0c939</id>
+    <title>中国：从工业霸主到军事霸主</title>
+    <updated>2026-12-04T20:38:55.000Z</updated>
+    <author>
+      <name>法广</name>
+    </author>
+    <published>2026-12-04T20:38:55.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261204-%E4%B8%AD%E5%9B%BD-%E4%BB%8E%E5%B7%A5%E4%B8%9A%E9%9C%B8%E4%B8%BB%E5%88%B0%E5%86%9B%E4%BA%8B%E9%9C%B8%E4%B8%BB"/>
+    <category term="时政"/>
+    <content type="html">英国新闻周报《经济学人》警告称，美国及其欧洲和亚洲盟友必须尽快在工业和贸易领域联手对抗中国，因为中国在机器人和人工智能领域的突破对世界和平构成威胁。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:da8489ff-b068-501f-83bd-ecba0e5ae91c</id>
+    <title>乌正努力避免农产品出口“灾难性”下滑</title>
+    <updated>2026-12-04T20:32:45.000Z</updated>
+    <author>
+      <name>法广</name>
+    </author>
+    <published>2026-12-04T20:32:45.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261204-%E4%B9%8C%E6%AD%A3%E5%8A%AA%E5%8A%9B%E9%81%BF%E5%85%8D%E5%86%9C%E4%BA%A7%E5%93%81%E5%87%BA%E5%8F%A3-%E7%81%BE%E9%9A%BE%E6%80%A7-%E4%B8%8B%E6%BB%91"/>
+    <category term="时政"/>
+    <content type="html">乌克兰农业部长告诉法新社，由于俄罗斯加大了在黑海的袭击力度（俄罗斯的货物必须经过黑海），乌克兰正努力避免明年农产品出口出现“灾难性”下滑。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:cd3382ad-a3fc-5857-84f3-4d43cd7f458f</id>
+    <title>被判刑后   萨科齐首次发声喊冤</title>
+    <updated>2026-12-04T20:28:46.000Z</updated>
+    <author>
+      <name>法广</name>
+    </author>
+    <published>2026-12-04T20:28:46.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261204-%E8%A2%AB%E5%88%A4%E5%88%91%E5%90%8E-%E8%90%A8%E7%A7%91%E9%BD%90%E9%A6%96%E6%AC%A1%E5%8F%91%E5%A3%B0%E5%96%8A%E5%86%A4"/>
+    <category term="时政"/>
+    <content type="html">法国巴黎上诉法院11月30日就法国前总统萨科齐涉嫌非法接受竞选资助一案宣布二审判决，维持一审5年监禁的判决。萨科齐12月4日发声再次强调自己是无辜的。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4d40814e-43c7-564c-bb80-3d33c2538629</id>
+    <title>拉加德将出任世界经济论坛主席</title>
+    <updated>2026-12-04T20:25:27.000Z</updated>
+    <author>
+      <name>法广</name>
+    </author>
+    <published>2026-12-04T20:25:27.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261204-%E6%8B%89%E5%8A%A0%E5%BE%B7%E5%B0%86%E5%87%BA%E4%BB%BB%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E8%AE%BA%E5%9D%9B%E4%B8%BB%E5%B8%AD"/>
+    <category term="时政"/>
+    <content type="html">据法新社周五报道，法国前欧洲央行行长克里斯蒂娜·拉加德表示，她“深感荣幸”当选达沃斯世界经济论坛（WEF）主席。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8628be8b-d45b-5d6b-b020-d253ef9b0696</id>
+    <title>比特币自2024年8月以来首次跌破50,000美元</title>
+    <updated>2026-12-04T20:23:00.000Z</updated>
+    <author>
+      <name>法广</name>
+    </author>
+    <published>2026-12-04T20:23:00.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261204-%E6%AF%94%E7%89%B9%E5%B8%81%E8%87%AA2024%E5%B9%B48%E6%9C%88%E4%BB%A5%E6%9D%A5%E9%A6%96%E6%AC%A1%E8%B7%8C%E7%A0%B450-000%E7%BE%8E%E5%85%83"/>
+    <category term="时政"/>
+    <content type="html">周五，比特币跌破象征性的5万美元大关，再次遭受重创，这与人们对人工智能（AI）崛起背景下加密货币加密技术的担忧有关。前一天，美国当局在八家科技巨头的支持下，呼吁“迅速”升级数据加密系统，以应对人工智能的爆炸式发展。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d5d2ece5-191a-5a72-9d1e-3e6fce537673</id>
+    <title>[推广] 无审无甲模型上新！ 送试用福利！</title>
+    <updated>2026-12-04T20:12:05.000Z</updated>
+    <author>
+      <name>zwz258369</name>
+    </author>
+    <published>2026-12-04T20:12:05.000Z</published>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262326#reply0"/>
+    <category term="IT 科技"/>
+    <content type="html">
+	&lt;p&gt;无审，无甲&lt;br /&gt;
+满血 uncensored 模型和 abliterated 模型，heretic&lt;br /&gt;
+ds/glm/kimi 三家&lt;br /&gt;
+全场 0.07 倍率，免费试用&lt;br /&gt;
+应用范围非常广&lt;br /&gt;
+无护栏，0 拒答&lt;/p&gt;
+&lt;p&gt;✏️ 简单说明&lt;/p&gt;
+&lt;p&gt;稳定中转，接口兼容 OpenAI 格式，支持全部主流无甲无审大模型，可直接对接各类客户端。支持流式输出，TTFT 低延迟，适合日常开发、测试，安全研究、调试使用。评论区发 ID，发送更多测试福利。&lt;/p&gt;
+&lt;p&gt;🔗 访问链接&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://neuobi.com/"&gt;https://neuobi.com&lt;/a&gt;&lt;/p&gt;
+
+	</content>
+    <source>
+      <title>V2EX</title>
+      <link rel="self" href="https://www.v2ex.com/index.xml"/>
+      <link rel="alternate" href="https://www.v2ex.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:9538bef4-c115-5ec7-88ae-953de4a19367</id>
+    <title>【CDT关注】低音｜《刑事诉讼法》修订：收缩指定居所监视居住范围，惟国安案件仍适用</title>
+    <updated>2026-12-04T19:34:27.000Z</updated>
+    <author>
+      <name>unknown</name>
+    </author>
+    <published>2026-12-04T19:34:27.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734645.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734645.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/b36e3f35c17e2a7decefae7a13950212f8be3f55b72baa0b8ac608b40c30d569.jpg" alt="" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;《刑事诉讼法》修订：收缩指定居所监视居住范围，惟国安案件仍适用&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%BD%8E%E9%9F%B3" target="_blank"&gt;卫子辰&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.1&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://diyin.org/article/2026/12/china-criminal-procedure-law-residential-surveillance/" target="_blank"&gt;低音&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%8C%87%E5%AE%9A%E5%B1%85%E6%89%80%E7%9B%91%E8%A7%86%E5%B1%85%E4%BD%8F" target="_blank"&gt;指定居所监视居住&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;近日，独立媒体“低音”发表文章&lt;a href="https://diyin.org/article/2026/12/china-criminal-procedure-law-residential-surveillance/" target="_blank"&gt;《〈刑事诉讼法〉修订：收缩指定居所监视居住范围，惟国安案件仍适用》&lt;/a&gt;，梳理正在征求意见的刑诉法修正草案对指居制度的改动。2026年11月2日，草案提请全国人大常委会初次审议，11月6日起公开征求意见，12月5日截止。草案拟删去指居最常用的理由“无固定住处”。如获通过，寻衅滋事等普通刑事案件将不能再适用指居，但涉嫌危害国家安全犯罪和恐怖活动犯罪的案件仍可适用。&lt;/p&gt;
+&lt;p&gt;文章先回顾了指居在普通案件中酿成的后果。2022年，河北人暴钦瑞因涉嫌寻衅滋事被关进新乐一家宾馆，第十三天死亡，11名办案人员后来因刑讯逼供等罪名获刑。他在办案地本有房产，警方借用外地公安机关的手续，才使他成了“无固定住处”的人。2024年，北京人邢燕军在检察院不批准逮捕后被转为指居，同样死在指居房间内。文章认为，草案删去这一理由，是在2025年指居新规基础上更进一步的封堵。&lt;/p&gt;
+&lt;p&gt;全文围绕三个问题展开：人被带走后关在哪里，谁能见到他，他的意愿由谁确认。在2020年的端点星案中，陈玫、蔡伟以寻衅滋事罪名被指居54天，家属三周后才收到未写明地点的通知书，家属聘请的律师则被“自愿申请”的法援律师挤占名额，始终未能会见。文章指出，草案对这类普通案件作了实质修改：删去“无法通知”家属的例外，要求看守所保证律师在四十八小时内会见，家属委托的律师有权当面确认当事人意愿，法援律师的辩护在当事人另行委托后应立即终止。&lt;/p&gt;
+&lt;p&gt;但对国安案件，文章的判断是草案几乎未作改动。以李翘楚2020年因涉嫌煽动颠覆国家政权被指居124天的经历对照新条文，侦查期间律师会见仍须侦查机关许可，草案新增的义务又都落在看守所身上，被指居者并不在其中，隔离她的做法因此大多依然合法。文章还以化名当事人林舟以及余文生、许艳夫妇的案例说明，办案机关可以在关押中途更换或追加国安罪名，草案对此留有两处漏洞：会见许可逐一审批，可以只批准官派律师；而据称由当事人“本人委托”的律师不属于法援，占满名额后家属所请律师的地位并无规定。&lt;/p&gt;
+&lt;p&gt;文章最后指出，随着《国家安全法》《反间谍法》等一系列立法出台，可归入“国家安全”的行为不断增多，而以国安罪名办理的案件数据外界已难以获得。普通案件取消指居后，取而代之的可能是更多的逮捕羁押；过去常以普通罪名办理的政治案件是否会转回国安罪名，尚待观察。草案仍可能在审议前修改，但就现有文本而言，一个人被带走后的处境，仍取决于办案机关在文书上写下哪一个罪名。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;以下是文章内容节选：&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;
+2022 年 7 月 7 日凌晨，石家庄市高邑县人暴钦瑞和父亲暴继业、哥哥暴韶瑞等十人被警察从家中带走，关进新乐宾馆一楼的指居区。据澎湃新闻，暴钦瑞涉嫌的罪名是寻衅滋事；同被指居的十人中，九人遭受了不同程度的刑讯逼供。据《南方周末》，7 月 19 日晚，暴钦瑞被办案人员带走讯问，蒙着眼罩的暴继业起初尚能隔门隐约听见惨叫，随后便再无声响。次日凌晨，暴钦瑞在新乐市医院死亡，这是他被指居的第十三天。最高人民检察院司法鉴定中心认定，他“生前遭受长时间限制性体位、反复机械性损伤、电击损伤等，其下肢深静脉血栓形成并脱落，进而导致肺动脉血栓栓塞，引起急性呼吸循环功能衰竭”。2025 年 9 月，11 名办案人员以刑讯逼供罪、故意伤害罪一审被判刑，其中刑期最长的为十六年。暴钦瑞一案同案人后来被解除取保候审，警方文书载明的理由是“发现不应当追究刑事责任”。&lt;/p&gt;
+&lt;p&gt;暴钦瑞一案并非国安案件。按现行法律，如果要对他执行指居，唯一的理由是他在办案机关所在地“无固定住处”。然而，将暴钦瑞关进宾馆执行指居，利用的正是当时的法律漏洞。《南方周末》披露，暴钦瑞死后，办案人员涉嫌渎职犯罪一案经河北省人民检察院指定，由保定市人民检察院异地管辖。此案被告之一、新乐市公安局的一名办案人员在讯问笔录中称，石家庄市裕华区公安分局刑警大队副大队长告诉他，暴钦瑞案的主要犯罪嫌疑人在裕华区有房，“没法办理指居”，“想用新乐市公安局的手续”。财新指，暴钦瑞和哥哥暴韶瑞在裕华区都有房产。只要改由外地警方办案，有住处的人便成了“无固定住处”。&lt;/p&gt;
+&lt;p&gt;2025 年 7 月，最高人民检察院和公安部联合印发《关于依法规范指定居所监视居住适用和监督的规定》（下称“2025 年指居新规”），已禁止为指居而指定外地公安机关管辖。此次修正草案更进一步，拟直接删去这一理由。修改如获通过，无论犯罪嫌疑人有无住处，也无论由何地警方办案，普通刑事案件都不能再指居。
+&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;&lt;p&gt;
+中国《刑事诉讼法》规定的法律援助（下称“法援”），是国家为没有委托辩护人的犯罪嫌疑人、被告人指派律师的制度：请不起律师的，可以申请由国家指派；属于可能被判处无期徒刑、死刑等的，即使本人不申请，办案机关也必须通知法律援助机构为其指派律师。无论哪一种，前提都是当事人“没有委托辩护人”。&lt;/p&gt;
+&lt;p&gt;法援 在法条中 是当事人的一项权利，办案机关却常常反过来利用这一前提：家属所请的律师被挡在门外，当事人在与外界隔绝时“自愿”申请了法援，或者“本人委托”了一位家属从未听说过的律师。 每名犯罪嫌疑人最多可以委托两名辩护人，名额一旦占满，即使家属请了律师，律师也无法介入案件。维权人士将这类称为“官派律师”，法学学者刘仁文、陈琼雯在《南方周末》撰文，称这种做法为“占坑式辩护”。&lt;/p&gt;
+&lt;p&gt;近年来，相关规则陆续出台。2021 年施行的最高人民法院《关于适用〈中华人民共和国刑事诉讼法〉的解释》第五十一条规定，法律援助律师已为被告人提供辩护、家属又代为委托辩护人的，应当听取被告人的意见，“由其确定辩护人人选”。2022 年施行的《法律援助法》第二十七条规定，办案机关通知指派律师时，“不得限制或者损害犯罪嫌疑人、被告人委托辩护人的权利”。2025 年 6 月，最高人民法院、最高人民检察院（下称“两高”）又联合发布批复：无论法律援助律师是否已经会见，家属代为委托的辩护人“均有权会见”；当事人经会见选择家属所请律师的，应当终止法律援助。&lt;/p&gt;
+&lt;p&gt;但这些规定约束的是法院和检察院，约束不了既负责侦查、又管理看守所的公安机关；《法律援助法》约束公安机关，却只有一条原则性规定。
+&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;&lt;p&gt;
+以草案新条文对照李翘楚的这 124 天，只要冠以国安罪名，隔离她的那些做法大多仍然可以合法进行。&lt;/p&gt;
+&lt;p&gt;第一，人关在哪里。罪名是煽动颠覆国家政权，经上一级公安机关批准，指居就是合法的。2025 年指居新规要求指居场所设在一楼，不得设讯问室、不得配置审讯椅；二十四小时亮灯、长时间固定坐姿，按新规也难以认为符合要求。但新规规范的是指居场所内的条件，并不涉及谁能进入。&lt;/p&gt;
+&lt;p&gt;第二，谁会知道她被关押，谁能见到她。在国安案件中，通知家属是草案收紧得最多的一处。指居后、逮捕后，不能再以“无法通知”为由不作任何通知。但即使通知书确实在二十四小时内送达、父亲当场签字，也符合草案的要求：草案所说的“能够确认家属知悉”，要确认的只是家属知道人已被带走。她的家人被“通知”了，却仍然不知道她在哪里、为什么被关押、处境如何。 能够追问这些问题的律师，却无法会见她：侦查期间，辩护律师会见须经侦查机关许可，草案没有修改这一款；家属所请的律师新获得的会见权，从条文看也须先经过这一许可。 即使获准会见，被指居的人也不适用写明“四十八小时”的那一款。草案新增的几项义务，都由看守所承担，而被指居的人并不在看守所。草案还拟规定，辩护律师在侦查期间可以向侦查机关了解采取、变更强制措施和延长侦查羁押期限等情况；了解涉嫌罪名这一项，自 2012 年起就已写入法律。但律师所能了解的只是文书上的情况，仍然见不到当事人。&lt;/p&gt;
+&lt;p&gt;第三，她想要什么，由谁确认。能见到她的，只有关押她的人。她的“意愿”，外界只能从一封信中看到，而这封信是关押她的人让她亲笔写的。按照草案，在端点星案那样的普通案件里，当事人的意愿要由家人所请的律师当面问清；在国安案件的侦查阶段，这位律师未必能获准会见。 指居期间写下的声明、录制的电视认罪，性质与这封信相同。&lt;/p&gt;
+&lt;p&gt;法律还留有两条救济途径，在这里也都难以奏效。她可以申请变更强制措施，但在侦查阶段，作决定的正是关押她的机关，没有法院审查；检察院有权监督指居是否合法，但在这类案件中，是否合法几乎只取决于有无上一级公安机关的批准。
+&lt;/p&gt;&lt;/blockquote&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:126f6bef-14d3-58bf-99e7-9a4cfd57bd11</id>
+    <title>【CDT关注】水瓶纪元｜“指居”制造：一个乡土企业家的“宗族式涉黑”样本</title>
+    <updated>2026-12-04T19:09:51.000Z</updated>
+    <author>
+      <name>unknown</name>
+    </author>
+    <published>2026-12-04T19:09:51.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734643.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734643.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/a1ef0aed9cde528bd38d8d1e4a6e0041981925dd9c7553188c1cacae37eb4214.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;“指居”制造：一个乡土企业家的“宗族式涉黑”样本&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%B0%B4%E7%93%B6%E7%BA%AA%E5%85%83" target="_blank"&gt;立冬&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.11.28&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://aquarianhq.substack.com/p/guangxi-entrepreneur-clan-mafia-rsdl-case" target="_blank"&gt;水瓶纪元&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%8C%87%E5%AE%9A%E5%B1%85%E6%89%80%E7%9B%91%E8%A7%86%E5%B1%85%E4%BD%8F" target="_blank"&gt;指定居所监视居住&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%BA%BA%E7%89%A9%E9%A6%86" target="_blank"&gt;人物馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;近日，独立媒体“水瓶纪元”发表文章&lt;a href="https://aquarianhq.substack.com/p/guangxi-entrepreneur-clan-mafia-rsdl-case" target="_blank"&gt;《“指居”制造：一个乡土企业家的“宗族式涉黑”样本》&lt;/a&gt;，聚焦广西博白县朱广成等人涉黑案。&lt;/p&gt;
+&lt;p&gt;2022年6月3日，经广西公安厅指定管辖，百色市公安局“132专案组”跨市进入博白县大旺田，以涉嫌开设赌场罪带走近50名朱姓村民。案件移送起诉后，罪名升格为组织、领导、参加黑社会性质组织罪，地产商朱广成与村民朱玉生被指为“大旺田朱氏”宗族式黑社会性质组织的首要人物。2026年9月1日，三号被告人、肝移植患者朱辉在庭审期间病逝，终年44岁，此案再度引发公众对指定居所监视居住与刑讯逼供的关注。&lt;/p&gt;
+&lt;p&gt;文章用大量篇幅还原了涉案村民在百色精途酒店被“指居”两到四个月的经历。多名被告人当庭陈述，他们长期挨饿受冻、被剥夺睡眠并遭殴打，待遇好坏取决于口供是否令办案人员满意。朱茂春被带走一个多月后患上因严重营养不良引发的韦尼克脑病，住进重症监护室；朱法生出现脑萎缩和创伤后应激障碍，丧失劳动能力；朱辉自述被以断药相威胁，羁押期间查出癌细胞肺转移，确诊一年多后才获取保，已错过手术时机。据辩护律师统计，近十人在指居结束后因病送医。&lt;/p&gt;
+&lt;p&gt;在指控逻辑上，检方认为2012年前后的乡村赌场“孵化”了黑社会组织，赌场获利1000万余元又撬动了朱广成的房地产项目。文章通过采访合伙人、村民和律师提出多处疑点：朱广成与朱玉生分属不同生产队，生意上几无交集；所谓“组织行为”多源于与邻村的路权纠纷；赌场获利数额缺乏客观证据；有被告人的口供甚至援引了事发前已去世的亲人。辩方主张指控主要建立在指居期间的口供之上，但数百份笔录中仅11份进入排非调查，至今无侦查人员被追责。&lt;/p&gt;
+&lt;p&gt;报道同时勾勒出朱广成作为乡土企业家的发家轨迹：从养猪场、挖掘机、木片厂到接手力源公司开发楼盘，再到投资雷公岭森林公园。他依靠宗亲、乡情和“朋友关系”筹资用人，也用红包打点、托人“平事”的方式处理村民事务。这套在乡土社会行之有效的处世方式，如今被重新叙述为涉黑证据。文章还指出，《反有组织犯罪法》降低了涉案财产的追缴门槛，力源公司约8亿元资产被冻结，楼盘二期烂尾，案外投资人申请解封迟迟未获回应。&lt;/p&gt;
+&lt;p&gt;目前庭审已逾半年，进入公诉意见与辩论阶段。公诉人建议判处朱广成无期徒刑、朱玉生合并执行25年，辩护团队则坚持整体无罪辩护，仅认可开设赌场一项可作轻罪处理。法庭之外，数十个家庭承受着长期羁押带来的后果：有人离婚，有孩子辍学或患上抑郁，年迈父母外出打工筹医药费；朱辉的妻子拒绝火化遗体，仍在控告办案人员。这篇报道以一个宗族村落的遭遇，呈现了口供主导的涉黑指控如何形成，以及指居制度在其中扮演的角色。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;以下是文章内容节选：&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;
+2022年6月3日，百色“132专案组”在博白警方配合下，携枪涌入大旺田和邻近的县城街道。对数十户涉案村民家庭来说，这是兵荒马乱的一天。&lt;/p&gt;
+&lt;p&gt;朱其生的妻子李玉丽用“抄家”来形容警方的这次抓捕行动。她下楼开门后，持枪警察便冲了进来。她试图在楼梯口阻拦，告知楼上有三个未成年的孩子，能不能不要带枪上楼，但警察拨开她就冲了上去。三个孩子——12岁的大儿子、11岁的二女儿和6岁的小女儿全被吓哭。“警察从一楼搜到顶层五层，搜了很久，翻箱倒柜。保险柜也（被）端走了。”李玉丽回忆说。&lt;/p&gt;
+&lt;p&gt;朱其生被套上黑头套、押到一辆警车上坐着。令李玉丽感到离谱的是，警察在离开前找到她，称车上没油，让她给钱加油；过后又找她，称朱其生没吃饭，让她出钱。李玉丽拿了四千元现金给警察。&lt;/p&gt;
+&lt;p&gt;类似的一幕也在朱辉家上演。当百色市警察给朱辉戴上手铐时，他与黄丹丹的四个孩子也被吓哭。“像土匪一样，”黄丹丹说，一大堆人冲进他们家就搜，每个角落都搜查。黄丹丹当时想要打电话报警，但警察没收了她的手机，不许她和外界联系。&lt;/p&gt;
+&lt;p&gt;朱茂春的弟媳曾丽洁亦回忆，公安冲到朱茂春住的平房翻箱倒柜，连被褥都层层掀开。其新婚妻子因此受惊流产，之后离家。&lt;/p&gt;
+&lt;p&gt;对大旺田人来说，警方的这次行动极其迅猛。抓捕行动后几天，博白大街小巷就贴满了百色市公安局《关于征集朱广成等人犯罪团伙违法犯罪线索的通告》（下称《通告》）。其中称，以朱广成为首的犯罪团伙为获取非法利益，长期在广西博白县及周边实施开设赌场、寻衅滋事、敲诈勒索、聚众斗殴、故意伤害、高利放贷、非法讨债等违法犯罪活动。警方同时曝光了48名嫌疑人的照片、姓名和户籍地等信息。
+&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;&lt;p&gt;
+中国的“扫黑除恶专项斗争”始于2018年1月，“剑指基层治理乱象”，并在三年期满后转为常态化行动。大旺田村民经历的那场抓捕，则发生在《反有组织犯罪法》实施一个月后。在将“恶势力组织”与软暴力正式入法的同时，该法将涉案财产的追缴标准从“排除合理怀疑”降至“高度可能性”。不少法学者和辩护律师由此担忧，基层办案中不仅可能出现定性泛化，更可能因举证门槛降低导致“一案垮掉一家企业”，进而伤及家属与商业合伙人等案外人的合法财产权。&lt;/p&gt;
+&lt;p&gt;综观朱广成等人涉黑案的起诉书，检方在开设赌场与黑社会性质组织之间建立了因果关系。按照起诉书的说法，零散的乡间赌场扮演了两种功能：一是组织动员大旺田村民，二是孵化“黑社会”。2012年，朱广成和朱玉生等人共同开设赌场，由此“以朱广成、朱玉生为首的博白县‘大旺田朱氏’宗族式黑社会性质组织正式形成”。&lt;/p&gt;
+&lt;p&gt;在起诉书中，朱广成等人开设赌场的活动从2012年11月持续到2016年，地点包括酒店、木片厂、炮竹厂和木垌村曲田队百货大楼周边街巷。其中，朱辉负责赌场管理和安排，雇佣其他朱姓村民，负责抽水、管水钱、荷利、放风、接送赌客等工作，还默许村民放贷牟利，提供现金流。&lt;/p&gt;
+&lt;p&gt;“赌场共抽水获利1000万余元。”起诉书称，这笔资金是“大旺田朱氏”的重要经济来源。它推动由朱广成实际控制的力源公司顺利开发幸福里新城房地产项目，非法获取经济利益约2亿余元；推动朱玉生承包的广西运美运输集团有限公司围墙、填土工程项目顺利施工，从中获取经济利益。
+&lt;/p&gt;&lt;/blockquote&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:9804eca8-cb36-5641-accf-52134bb04887</id>
+    <title>[推广] Muse AI 账号购买：10 亿/310 亿 Token 成品号与 300 亿邀请助力 memai.vip</title>
+    <updated>2026-12-04T19:06:02.000Z</updated>
+    <author>
+      <name>Daniel996</name>
+    </author>
+    <published>2026-12-04T19:06:02.000Z</published>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262325#reply0"/>
+    <category term="IT 科技"/>
+    <content type="html">
+	&lt;p&gt;最近 Muse AI 风控比较严，自己注册容易卡验证，市面上的批量机器号也经常首登就封。这边做真人环境注册，目前已出千余单，质保期内非违规异常直接换新。&lt;/p&gt;
+&lt;h3&gt;在售规格（24h 自动发卡）批发价&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Muse 10 亿 Token 体验号：&lt;strong&gt;¥2&lt;/strong&gt;，仅保首登，适合临时尝鲜&lt;/li&gt;
+&lt;li&gt;Muse 10 亿 Token 稳定号：&lt;strong&gt;¥5&lt;/strong&gt;，质保 3 天&lt;/li&gt;
+&lt;li&gt;Muse 310 亿 Token 成品号：&lt;strong&gt;¥21&lt;/strong&gt;，质保 5 天&lt;/li&gt;
+&lt;li&gt;Muse 310 亿 Token VISA 过验号：&lt;strong&gt;¥40&lt;/strong&gt;，质保 30 天，适合长期主力用&lt;/li&gt;
+&lt;li&gt;Muse 300 亿 Token 邀请助力：&lt;strong&gt;¥20&lt;/strong&gt;，发邀请码 10 分钟极速处理&lt;/li&gt;
+&lt;li&gt;ChatGPT Plus 个人独享成品号：&lt;strong&gt;¥55.62&lt;/strong&gt;，质保 30 天&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;p&gt;全系均为&lt;strong&gt;独立独享账号、一号一卖&lt;/strong&gt;（不拼车不回收），站内自带在线客服，&lt;strong&gt;售后随时找得到人&lt;/strong&gt;。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2&gt;🛒👉 自助下单：&lt;a href="https://memai.vip/"&gt;https://memai.vip&lt;/a&gt;&lt;/h2&gt;
+
+	</content>
+    <source>
+      <title>V2EX</title>
+      <link rel="self" href="https://www.v2ex.com/index.xml"/>
+      <link rel="alternate" href="https://www.v2ex.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0b5ec067-1c69-585b-9d3c-570380592be9</id>
+    <title>美众院情报委员会要求黄仁勋9日出席其全体成员保密听证会</title>
+    <updated>2026-12-04T18:29:17.000Z</updated>
+    <author>
+      <name>弗林</name>
+    </author>
+    <published>2026-12-04T18:29:17.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261204-%E7%BE%8E%E4%BC%97%E9%99%A2%E6%83%85%E6%8A%A5%E5%A7%94%E5%91%98%E4%BC%9A%E8%A6%81%E6%B1%82%E9%BB%84%E4%BB%81%E5%8B%8B9%E6%97%A5%E6%8E%A5%E5%8F%97%E5%85%B6%E5%85%A8%E4%BD%93%E6%88%90%E5%91%98%E4%BF%9D%E5%AF%86%E5%90%AC%E8%AF%81"/>
+    <category term="时政"/>
+    <content type="html">据美国众议院情报委员会的一位共和党发言人透露，该委员会希望在下周由其全体成员向英伟达首席执行官黄仁勋进行质询，而非仅由委员会中的两位两党领导人出面。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:deea9dc8-a8a2-5171-92d0-f0e69f82b251</id>
+    <title>CBS调查：英伟达东南亚核心伙伴与中国官方及军方有关联</title>
+    <updated>2026-12-04T18:20:03.000Z</updated>
+    <author>
+      <name>娜塔莎</name>
+    </author>
+    <published>2026-12-04T18:20:03.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261204-cbs%E8%B0%83%E6%9F%A5-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E4%B8%9C%E5%8D%97%E4%BA%9A%E6%A0%B8%E5%BF%83%E4%BC%99%E4%BC%B4%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%AE%98%E6%96%B9%E5%8F%8A%E5%86%9B%E6%96%B9%E6%9C%89%E5%85%B3%E8%81%94"/>
+    <category term="时政"/>
+    <content type="html">根据美国CBS新闻调查，美国人工智能芯片龙头英伟达（NVIDIA）在东南亚一家自称“核心战略合作伙伴”的企业，被发现与中国官方及军方存在多项联系，引发外界对先进AI芯片流向中国的关注。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:294789fb-31cf-5ac1-a5f6-baa0c9725f89</id>
+    <title>OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘</title>
+    <updated>2026-12-04T18:11:03.000Z</updated>
+    <author>
+      <name>InfoQ 中文站</name>
+    </author>
+    <published>2026-12-04T18:11:03.000Z</published>
+    <link rel="alternate" href="https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&amp;utm_medium=article"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;div&gt;&lt;a href="https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&amp;amp;utm_medium=article"&gt;点击查看原文&amp;gt;&lt;/a&gt;&lt;/div&gt;</content>
+    <source>
+      <title>InfoQ 中文站</title>
+      <link rel="self" href="https://www.infoq.cn/feed.xml"/>
+      <link rel="alternate" href="https://www.infoq.cn"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ea84edbb-cd99-5e02-a208-c232f35e1f35</id>
+    <title>[macOS] Mac mini、PVE 和 Windows 三台主机，大家是怎么分配日常任务的？</title>
+    <updated>2026-12-04T18:02:53.000Z</updated>
+    <author>
+      <name>liandy358</name>
+    </author>
+    <published>2026-12-04T18:02:53.000Z</published>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262323#reply0"/>
+    <category term="IT 科技"/>
+    <content type="html">
+	&lt;p&gt;前几天发帖讨论了 Mac mini M4 16G 长期运行 Docker 和 AI Agent 遇到的卡顿问题，不少 V 友建议把主力机和服务器分开。&lt;/p&gt;
+&lt;p&gt;这两天重新整理了一下家里的三台主机，目前的分工思路是：&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Mac mini M4&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;日常办公及 AI Agent&lt;/li&gt;
+&lt;li&gt;Surge 和 macOS 专属自动化&lt;/li&gt;
+&lt;li&gt;作为远程运维入口&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;PVE 主机&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;软路由及网络相关服务&lt;/li&gt;
+&lt;li&gt;Linux 虚拟机和容器&lt;/li&gt;
+&lt;li&gt;需要长期运行的基础服务&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Windows 主机&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;WSL2 环境&lt;/li&gt;
+&lt;li&gt;Windows 专属工具&lt;/li&gt;
+&lt;li&gt;部分独立计算任务&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;平时主要通过 iPhone 和 iPad 远程操作，尽量减少对某一台主机的依赖。&lt;/p&gt;
+&lt;p&gt;目前已经开始按这个方向调整，准备稳定运行一段时间，再观察各台主机的资源占用和运行情况。&lt;/p&gt;
+&lt;p&gt;想了解一下大家有多台主机的情况下，是如何分配任务的？尤其是 AI Agent、Docker 和日常开发环境，有没有更合理的分工方式？&lt;/p&gt;
+
+	</content>
+    <source>
+      <title>V2EX</title>
+      <link rel="self" href="https://www.v2ex.com/index.xml"/>
+      <link rel="alternate" href="https://www.v2ex.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:9934f3e1-cc7e-5aa0-a985-19c79dcf6c18</id>
+    <title>[教育] 单张 5090 测本地模型：高考数学样卷满分，40 道奥赛能答对多少？</title>
+    <updated>2026-12-04T17:58:16.000Z</updated>
+    <author>
+      <name>weiweilin</name>
+    </author>
+    <published>2026-12-04T17:58:16.000Z</published>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262322#reply0"/>
+    <category term="IT 科技"/>
+    <content type="html">
+	&lt;p&gt;Qwen4 在我们抽出的高考数学样卷上拿了 100/100。换成 40 道奥赛校准题，同题复测是 Qwen4 33 道、Inkling 2 Mini 28 道、Qwen3.8 + MTP 26 道。&lt;/p&gt;
+&lt;p&gt;更早的时候我们还拿 200 道求解和 20 道证明测了 14 套配置。Gemma 4 在原始求解卷上 150/200，Inkling 138/200。证明步骤分的顺序变了，Inkling 66/80，Gemma 4 53/80。Qwen4 后来只做了校准卷。&lt;/p&gt;
+&lt;p&gt;有道证明题要求把 1 到 19 分成两组，一组的和等于另一组的积。Inkling 选了 1、2、7、12，积是 168，剩下的数加起来也是 168。另一份答卷在枚举时用完了额度。&lt;/p&gt;
+&lt;p&gt;完整数据：&lt;a href="https://juejin.cn/post/7715339407573729318"&gt;掘金图文&lt;/a&gt; ｜ &lt;a href="https://www.bilibili.com/video/BV16BkxzhEJ5/"&gt;B 站视频&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;大家测本地推理时，会单独复盘没交出最终答案的题吗？&lt;/p&gt;
+
+	</content>
+    <source>
+      <title>V2EX</title>
+      <link rel="self" href="https://www.v2ex.com/index.xml"/>
+      <link rel="alternate" href="https://www.v2ex.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8f4ded80-e944-5722-a187-d98748d5d517</id>
+    <title>中国据报10月曾测试用在轨卫星发射物体拦截地面发射导弹</title>
+    <updated>2026-12-04T17:51:20.000Z</updated>
+    <author>
+      <name>弗林</name>
+    </author>
+    <published>2026-12-04T17:51:20.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261204-%E4%B8%AD%E5%9B%BD%E6%8D%AE%E6%8A%A510%E6%9C%88%E6%9B%BE%E6%B5%8B%E8%AF%95%E7%94%A8%E5%9C%A8%E8%BD%A8%E5%8D%AB%E6%98%9F%E5%8F%91%E5%B0%84%E7%89%A9%E4%BD%93%E6%8B%A6%E6%88%AA%E5%9C%B0%E9%9D%A2%E5%8F%91%E5%B0%84%E5%AF%BC%E5%BC%B9"/>
+    <category term="时政"/>
+    <content type="html">据路透社援引三位熟悉该实验情况的人士报导称，中国于今年10月尝试利用一颗在轨卫星发射的武器，拦截一枚从地面发射的导弹。这是首次公开展示这一可能具有变革性的军事能力。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:306efad4-c0ff-58e7-921f-547f86d0e4ce</id>
+    <title>每日一语 2026.12.3</title>
+    <updated>2026-12-04T17:49:26.000Z</updated>
+    <author>
+      <name>unknown</name>
+    </author>
+    <published>2026-12-04T17:49:26.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734636.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/7366d5b0df393d677a86707053d90ee999f1c7ee530e76d58e0d71438f4fe315.png" alt="" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:dc8af457-0751-5f93-818f-b63cbf62af9e</id>
+    <title>美智库报告指中国2024年军备采购开支超越美国</title>
+    <updated>2026-12-04T17:49:03.000Z</updated>
+    <author>
+      <name>华盛顿特约记者 陈米亚</name>
+    </author>
+    <published>2026-12-04T17:49:03.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261204-%E7%BE%8E%E6%99%BA%E5%BA%93%E6%8A%A5%E5%91%8A%E6%8C%87%E4%B8%AD%E5%9B%BD2024%E5%B9%B4%E5%86%9B%E5%A4%87%E9%87%87%E8%B4%AD%E5%BC%80%E6%94%AF%E8%B6%85%E8%B6%8A%E7%BE%8E%E5%9B%BD"/>
+    <category term="时政"/>
+    <content type="html">美国华盛顿一家国防研究顾问机构最新报告指出，中国近年持续加快军事装备采购，2024年相关开支估计达1,580亿美元，比美国国防部高出约60亿美元，反映中国在新武器及军事系统的投资速度已超越美国。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4653e68d-0a29-5687-8a72-723de4b7f6ff</id>
+    <title>秩序与自由｜人没罪、钱有罪，一个江苏商人被湖南法院跨省划走的58.4万和3年维权死局</title>
+    <updated>2026-12-04T17:44:27.000Z</updated>
+    <author>
+      <name>unknown</name>
+    </author>
+    <published>2026-12-04T17:44:27.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734633.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734633.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/93f27d596d419e1cc0a25780fb81a46f96bc2460362a07999182c3bb1314cac1.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;秩序与自由｜人没罪、钱有罪，一个江苏商人被湖南法院跨省划走的58.4万和3年维权死局&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%A7%A9%E5%BA%8F%E4%B8%8E%E8%87%AA%E7%94%B1" target="_blank"&gt;作者&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.4&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/L0zttBoqBjmD5chA9BeqFw" target="_blank"&gt;微信公众号-秩序与自由&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%BF%9C%E6%B4%8B%E6%8D%95%E6%8D%9E" target="_blank"&gt;远洋捕捞&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;h2&gt;一、远洋捕捞变种：人没罪、钱有罪&lt;/h2&gt;
+&lt;p&gt;2024年5月12日，在江苏做外贸生意的J先生的银行卡，被千里之外的湖南安化县法院划走58.4万元，名义是没收“赌资”。&lt;/p&gt;
+&lt;p&gt;而J先生坚称自己从未参与过赌博，没犯过罪，没坐过牢，连安化县在哪都不知道，自己银行卡里的58.4万是2021年收到的外贸货款，合法收入，而且早已花掉，被安化法院划走的是2023年3月份朋友还他的借款，有微信记录为证。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/7ea1ac99c4f59c86269d25cf39f417d5077065f89b7abcdb11e0069088562240.png" alt="imgv" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/522895f7eeb220dc4042b5db282694e61654b06aeff9b62b35debb996c45d4a4.png" alt="imgv" /&gt;&lt;/p&gt;
+&lt;p&gt;J先生账户里的钱，怎么会被安化县法院没收呢？说起来有点黑色幽默，2024年3月21日，安化法院判了一起“开设赌场案”，被告人只有三个湖南人：毛某某、彭某1、彭某2。&lt;/p&gt;
+&lt;p&gt;这三人，J先生一个都不认识，八竿子打不着，开庭也没通知J先生参加。判决书讲到三人的犯罪行为，是说他们发展下线、参与“柚子联盟”网络赌博犯罪，这些事也与J先生毫无牵涉。&lt;/p&gt;
+&lt;p&gt;J先生的名字只出现在这份判决书最后面的《附表二》的第1125号——上面冷冰冰地写着他的名字、卡号，和赌资584064元，予以没收，上缴国库。&lt;/p&gt;
+&lt;p&gt;更魔幻的是判决书里的“账本”：三个开赌场的被告人，全部被判了缓刑，一天牢不用坐，每人罚金1万到4万块钱（三人合计6.5万元）；而判决书大笔一挥，把全国各地2367个“涉案”银行账户里的5889万元当成“赌资”统统没收。&lt;/p&gt;
+&lt;p&gt;判决书的神逻辑是，虽然J先生以及这2367个银行卡主没有犯罪，人虽然没罪，但是钱有罪，这些账户收到或者支付了“柚子联盟”网站会员的赌资，所以就要没收。&lt;/p&gt;
+&lt;p&gt;而这样的判决还不止一份，在安化法院另一份判决里，也赫然写着李某某等人1395个银行账户内3391万余元予以没收。&lt;/p&gt;
+&lt;p&gt;真罪犯罚几万块回家过年，三千七百多个没上过法庭的“局外人”却贡献了九千多万国库收入。这不是办案，这是一张撒向全国的捕捞网。&lt;/p&gt;
+&lt;p&gt;J先生申请安化财政局信息公开这些钱是否上缴国库、是否给安化公检法返还提成、资金用途是什么？但安化财政局拒绝公开，目前正在行政复议中。&lt;/p&gt;
+&lt;p&gt;J先生觉得很冤枉，他说他的外贸业务就是“义乌模式”，时常会遇到张三微信订货、李四账户付钱的情况，钱货两清就行，这些年生意不好做，自己是弱势一方，很难要求客户必须用自己的卡付钱。&lt;/p&gt;
+&lt;p&gt;J先生没有能力、也没有义务去核查付款账户的钱是哪里来的。而且，他2021年5月-7月，分30多笔收到这58.4万之后，自己陆陆续续用掉了。安化法院划走的，是2023年3月8日朋友归还他的100万借款（同时付了3万元利息）中的58.4万。&lt;/p&gt;
+&lt;p&gt;还有一个关键细节和一个逻辑矛盾，法院文书称，J先生的银行卡收到了赌博平台“充值类”银行卡转入的58.4万，但逻辑矛盾在于：如果“充值卡”打给赌博平台，就不会打给J先生的卡；如果打给J先生，就不会是给赌博平台的赌资，两者是互斥的。除非法院能证明，要么J先生就是赌客，他是从赌博平台提现；或者J先生的卡是帮助周转赌资。但是，判决书并没认定这样的事实、也没有进行说理。&lt;/p&gt;
+&lt;p&gt;另一个关键的细节是， 2021年5-7月份收到这58.4万之后，J先生用于自己生产生活，没有用作赌资周转。J先生提供了相关的流水和支付宝、微信支付记录，表明这些钱他或者是转给厂长用于生产，或者是日常消费、淘宝购物、归还信用卡，或者是转到余额宝吃一点利息等等。这证明，J先生既不是赌客、也没有帮忙周转赌资，他是清清白白的。&lt;/p&gt;
+&lt;p&gt;J先生称自己遇到了新型远洋捕捞！&lt;/p&gt;
+&lt;p&gt;所谓的远洋捕捞是指疫情之后的这几年，地方政府缺钱，土地财政吃紧，加上口袋罪众多，出现很多跨省抓人、定罪、捞钱。&lt;/p&gt;
+&lt;p&gt;但像J先生遇到的这种隔山打牛式的、动辄牵扯全国各地几千人、人没罪、钱有罪的案例，实属远洋捕捞的变种，虽然不搞人，但伤害面却更大，因为你不知道什么时候，哪个千里之外、你从没去过的县公安会冻结你的账户，县法院会划走你的存款。&lt;/p&gt;
+&lt;p&gt;J先生不甘心，走上了漫漫维权路，耗费大量时间和金钱，最终却走入死胡同。&lt;/p&gt;
+&lt;h2&gt;二、3年漫漫维权路，条条都是死胡同&lt;/h2&gt;
+&lt;p&gt;J先生2026年8月份通过律所电话找到我，说是豆包推荐了我，我也不知道豆包是个什么算法，听了他的讲述，既然有这个缘分，我决定接住这波流量，免费帮助他。&lt;/p&gt;
+&lt;p&gt;但看了他发来的众多材料之后，我发现，能做的，他都做了，我能帮他的，非常有限。&lt;/p&gt;
+&lt;p&gt;我只能帮他把经历写出来，并做法律上的思考。&lt;/p&gt;
+&lt;p&gt;我选择帮助J先生，也是因为，他是个很较真的人，他没有选择自认倒霉、没有选择忍气吞声，他对法律还有信仰，对自己的权利和财产安全充满追求，这让我一个法律工作者感到钦佩，也对自己的无力感到汗颜。&lt;/p&gt;
+&lt;p&gt;但，现实狠狠地教训了他。&lt;/p&gt;
+&lt;p&gt;像极了卡夫卡小说《审判》里不得“法律之门”而入的K先生，J先生从2023年3月17日账户被冻结，直到今日，3年半有余的时间里，一直在努力维权。&lt;/p&gt;
+&lt;p&gt;期间尝试了“沟通申辩”“执行异议”“申请再审”“国家赔偿”“投诉信访”“信息公开”，每一个环节又会上上下下多轮折腾，花费的金钱、精力，可能早已经超过被划走的58.4万。&lt;/p&gt;
+&lt;p&gt;但每一次都以失败告终，公检法始终不肯认错，不肯退钱。&lt;/p&gt;
+&lt;p&gt;在法院驳回申诉的文书上，J先生写出下面的文字，隔着屏幕，我都能感受到他的忿懑与无力：&lt;/p&gt;
+&lt;p&gt;“可以查询义乌模式，断案不能因为自己的想象，自己的孤陋寡闻而武断，你判的是别人的一生。”、“刑事案件的举证责任在公检法，不在本人呢。”、“高度盖然性不能用于刑事案件”；&lt;/p&gt;
+&lt;p&gt;“张*法官，你好。其实这个案子到了这一步，你也很难做。我在感情上表示理解但不支持。之前的刑事审判法官李某某已经有所影响。这个再审把你推出来也是把你放在火上烤，你我本无私怨，但是公权的傲慢，地方利益的考虑，政治因素的介入，让这个案子脱离了法律的框架。这个案子是个漩涡，把你我都卷进去！”&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/bab0fe0fb3c53a8b389540f23615f5762d892c74a10040f2a0d4f7230cb43ad6.png" alt="imgv" /&gt;&lt;/p&gt;
+&lt;p&gt;以下是我请AI整理的J先生的维权历程：&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/6152e98a77dd938cc629d24842909adc83a4d61160d3396dfe3c6ac2bd640266.jpg" alt="" /&gt;&lt;/p&gt;
+&lt;h2&gt;三、问题出在哪里？&lt;/h2&gt;
+&lt;p&gt;问题出在哪里？问题出在安化司法机关恶意曲解法律，倒置举证责任，扩大化适用法律授权。&lt;strong&gt;第一招，恶意曲解法律中的追赃条款。&lt;/strong&gt;《刑法》确实规定了追赃条款，但其明确规定为与犯罪分子直接相关的，包括犯罪分子违法所得的财物、以及供犯罪所用的本人财物。但不包括没收案外人的财产。&lt;/p&gt;
+&lt;p&gt;明文规定在《刑法》第六十四条：&lt;strong&gt;犯罪分子&lt;/strong&gt;违法所得的一切财物，应当予以追缴或者责令退赔；对被害人的合法财产，应当及时返还；违禁品和供犯罪所用的&lt;strong&gt;本人&lt;/strong&gt;财物，应当予以没收。没收的财物和罚金，一律上缴国库，不得挪用和自行处理。&lt;/p&gt;
+&lt;p&gt;但是安化法院所没收的，远远突破了“犯罪分子本人”的边界，没收的远远不只三名犯罪分子的违法所得，也不是犯罪分子供犯罪所用的本人财物，而是将像J先生这样的，全国各地3700多个“案外人”的财产给没收了，这显然是在恶意曲解刑法追赃条款。&lt;strong&gt;第二招，举证责任倒置给案外人。&lt;/strong&gt;刑事诉讼的基本原则是国家负责证明被告人有罪，被告人不负有自证无罪的义务。&lt;/p&gt;
+&lt;p&gt;人是如此，钱也理应如此！&lt;/p&gt;
+&lt;p&gt;但是，在J先生的案例上，安化的公检法就强行要求J先生自证资金清白和自己是善意取得。&lt;/p&gt;
+&lt;p&gt;实际，是对钱的“有罪推定”。&lt;/p&gt;
+&lt;p&gt;最早是安化公安冻结J先生的账户之后，通知他&lt;strong&gt;就账户资金的性质提交相关证据，否则就视为你认可公安机关查证的事实&lt;/strong&gt;，届时对账户资金依法处理。&lt;/p&gt;
+&lt;p&gt;后来法院驳回申诉的理由也是类似：&lt;strong&gt;申诉人提供的证据不能证明上述款项来源的合法性&lt;/strong&gt;，其交易行为也不符合一般商业惯例。&lt;strong&gt;不论申诉人是否参与网络赌博犯罪，上述款项均属于赌资，且赌资属于种类物，向申诉人追缴并无不当&lt;/strong&gt;。对以上申诉意见，本院不予采纳。&lt;/p&gt;
+&lt;p&gt;哪怕J先生已经做出了合理的解释，一是，2021年收到的钱，是他的外贸业务收入，但时间久远，已经钱货两清，加上中间手机坏了微信被清空，他没有保管当年的订发货记录，但他可以说清楚，自己从没参赌，他收到的钱，都是用于生产生活；二是，被法院划走的钱，已经不是原来的钱，而是2023年3月份朋友归还的借款。&lt;/p&gt;
+&lt;p&gt;但是，因为举证责任倒置给了J先生，无论你说多少，因为安化法院既是运动员又是裁判员，它都可以选择不信。&lt;/p&gt;
+&lt;p&gt;按照安化法院的逻辑，只要你一辈子做生意不小心收过一笔带“毒”的货款，你名下的所有银行卡就等于背上了终身债。哪怕你十年后发了工资、借了救命钱存进卡里，法院都能用一句“货币是种类物”直接划空。&lt;/p&gt;
+&lt;p&gt;赌博平台的后台数据在安化公检法手里，转账人的笔录在你们手里，连阅卷都不让J先生阅，却逼他去证明三年前34个陌生人的钱干不干净。说不出来，哪怕你花了，也得把后来朋友还你的借款填上，来还这笔三年前的“赌资”！&lt;/p&gt;
+&lt;p&gt;假如菜市场卖菜的大妈收了一张100块，三年后警察和法院说那个买菜的人是赌徒，大妈拿不出三年前卖哪棵白菜的合同，就得把她三年后卖另一堆黄瓜的100块当赌资没收。天底下哪有这种强盗逻辑？！&lt;strong&gt;第三招，扩大化适用网络赌博相关文件。&lt;/strong&gt;除了曲解刑法和举证责任倒置之外，安化公检法最有创意、也最危险的一跃，是对《关于办理网络赌博犯罪案件适用法律若干问题的意见》的扩大化适用。&lt;/p&gt;
+&lt;p&gt;该《意见》第三条规定，“对于开设赌场犯罪中用于接收、流转赌资的银行账户内的资金&lt;strong&gt;，犯罪嫌疑人、被告人不能说明合法来源的，可以认定为赌资&lt;/strong&gt;。”&lt;/p&gt;
+&lt;p&gt;这个意见，认定范围仅限于“犯罪嫌疑人、被告人”，不适用于像J先生这种“案外人”。&lt;/p&gt;
+&lt;p&gt;其实，这个意见已经扩大了违法所得或犯罪工具的认定范围，但最高院似乎也意识到了这一条款可能被滥用，所以专门在理解与适用中强调了仅限于“开设赌场者的资金账户”，不适用于“参赌者的资金账户”。&lt;/p&gt;
+&lt;p&gt;最高法对《网络赌博犯罪意见》的理解与适用强调：“实践中，开设赌场的行为人通常使用专门银行账户流转赌资，故《意见》又规定，对于开设赌场犯罪中用于接收、流转赌资的银行账户内的资金，&lt;strong&gt;犯罪嫌疑人、被告人不能说明合法来源的，可以认定为赌资&lt;/strong&gt;。需要注意的是，&lt;strong&gt;鉴于实践中很多参赌人员使用自己日常生活使用的资金账户进行投注，上述规定仅适用于开设赌场者的资金账户，并不适用于参赌者的资金账户&lt;/strong&gt;。”&lt;strong&gt;举重以明轻，仅适用于“犯罪嫌疑人、被告人”，而不适用于“参赌人员”，就更加不适用于J先生这种“未参赌”、且资金明显用于生产生活、清清白白的老百姓了&lt;/strong&gt;！&lt;/p&gt;
+&lt;p&gt;安化县公检法，就这么轻轻的三跃，跃过了刑法不牵连案外人的刚性框架、跃过了刑事诉讼由公诉方证明有罪的规则、也跃过了最高法最后的防冤机制，把国家打击犯罪、维护人民生命财产安全的授权，变成了远洋捕捞、趋利执法的通行证。&lt;/p&gt;
+&lt;p&gt;但法律的锋芒，本该指向真正的违法犯罪分子，而不是变成悬在千千万万普通经营者头顶的捕捞网。&lt;strong&gt;四、拨乱反正，当前刑诉法修改：建议加入“对财产的无罪推定”条款。&lt;/strong&gt;三年维权，J先生付出了多少艰辛、饱尝了多少失望，如鱼饮水，冷暖自知。&lt;/p&gt;
+&lt;p&gt;但我觉得，这绝不仅仅是J一个人的悲剧。&lt;/p&gt;
+&lt;p&gt;想一想，如果一个做正常买卖的生意人，收一笔货款都要承担“无限穿透审查”的义务；如果三年前客户找人代付的一笔钱，三年后就能让你的银行卡被千里之外的县城冻结划走；如果连法院自己都承认“存在明显错误”的判决，老百姓跑断腿走完所有程序都拿不回自己的血汗钱，那么，谁还敢放心收款？谁还敢安心做生意？经济怎么上去？就业怎么上去？&lt;/p&gt;
+&lt;p&gt;事实上，针对此类“涉赌关联账户”与跨省捕捞难题，近年来各地司法机关已有不少“拨乱反正”的纠错先例。&lt;/p&gt;
+&lt;p&gt;比如，在最高检2025年7月发布的《四川泸州江阳区：精准监督纠正违规“查扣冻”》案例中，检察机关明确指出：如果该银行卡是网赌平台“资金通道”账户，则应当被开设赌场的人员控制，并专门用于赌博。经查，赵某最后一次通过被冻结银行卡提现赌资的时间为2022年12月，自此以后，没有赌博网站资金流入该银行卡，且银行卡一直被赵某持有和实际控制使用，从未出租、出借供他人使用。2024年4月，该银行卡被冻结时，卡内资金来源分别为原余额和冻结日陆续收到的8笔转账。经查，该8笔转账均来自赵某公司经营和生活关系人汇款，资金来源合法。综上，江阳区检察院认为，卡内被冻结款项被证实均与赌博犯罪无关，公安机关冻结赵某的银行卡于法无据，应当依法予以解封。&lt;strong&gt;但这些纠错，至少目前，仍然没能推动安化法院纠错。&lt;/strong&gt;&lt;br /&gt;
+&lt;strong&gt;为了有效遏制远洋捕捞和趋利执法，需要有一个顶层设计：规定“对财产的无罪推定”原则。**&lt;/strong&gt;当前，正在征求意见的刑事诉讼法修正案中，已经加入了“禁止有罪推定”条款，需要在修正案中进一步细化为：“禁止对任何人、任何财产做有罪推定”。**&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;让我们共同期待良法与善治。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;附：J先生维权过程中的多份法律文书摘要，供专业人士研究&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;2024年4月28日，湖南安化县法院驳回执行异议：本院认为，《最高人民法院关于人民法院办理执行异议和复议案件若干问题的规定》第二十四条规定，“对案外人提出的排除执行异议，人民法院应当审查下列内容：.（二）该权利的合法性与真实性；……”。本案中，本院(2024)湘0923刑初34号刑事判决书已经发生法律效力，案涉银行账号内的584064元已被认定为赌资，显然不属于合法权利的范畴。对上述赌资的冻结行为，符合法律规定。对于异议人提出解除冻结的请求，本院不予支持。依照《中华人民共和国民事诉讼法》第二百三十八条，《最高人民法院关于人民法院办理执行异议和复议案件若干问题的规定》第十七条、第二十四条规定，裁定如下：驳回异议人J先生的异议请求。&lt;/p&gt;
+&lt;p&gt;2024年5月12日，在江苏做外贸生意的J先生的银行卡，被千里之外的湖南安化县法院划走58.4万元，名义是没收“赌资”。&lt;/p&gt;
+&lt;p&gt;2024年6月19日，湖南益阳中院作出执行异议复议裁定：本院认为，根据《最高人民法院关于人民法院关于刑事裁判涉财产部分执行的若干规定》第十四条第二款规定，人民法院审查案外人异议、复议，应当公开听证。根据已查明的事实，原审法院审查案件未启动听证程序，属程序违法，本案应发回该院重新审查。综上，依据《最高人民法院关于人民法院办理执行异议和复议案件若干问题的规定》第二十三条第一款第四项规定，裁定如下：一、撤销湖南省安化县人民法院(2024)湘0903执异38号执行裁定；二、本案发回湖南省安化县人民法院重新审查。&lt;/p&gt;
+&lt;p&gt;2024年7月8日，湖南安化县法院驳回执行异议：本院认为，《最高人民法院关于刑事裁判涉财产部分执行的若干规定》第十五条规定：“执行过程中，案外人或被害人认为刑事裁判中对涉案财物是否属于赃款赃物认定错误或者应予认定而未认定，向执行法院提出书面异议，可以通过裁定补正的，执行机构应当将异议材料移送刑事审判部门处理；无法通过裁定补正的，应当告知异议人通过审判监督程序处理。”本院(2024)湘0923刑初34号刑事判决书已经发生法律效力，系本案的执行依据，该判决书已认定异议人J先生在**银行6455账上资金584064元为赌资，并判决予以没收，上缴国库。故本院应依上述判决内容予以执行，J先生提出解除冻结其案涉银行账号资金并停止执行的异议请求，理由不足，本院不予支持。J先生如对本案的执行依据（即案涉刑事判决)有异议，可通过审判监督程序处理。依照《中华人民共和国民事诉讼法》第二百三十八条，《最高人民法院关于刑事裁判涉财产部分执行的若干规定》第十五条、《最高人民法院关于人民法院办理执行异议和复议案件若干问题的规定》第十七条、第二十四条规定，裁定如下：驳回异议人J先生的异议请求。&lt;/p&gt;
+&lt;p&gt;2024年11月15日，湖南安化县法院驳回J先生的申诉：申诉人提出涉案金额为J先生收到的货款，系善意取得，不应追缴，现在卡内资金为朋友归还的借款，属于合法收入。根据《最高人民法院、最高人民检察院关于办理赌博刑事案件具体应用法律若干问题的解释》第八条规定，赌博犯罪中用作赌注的款物、换取筹码的款物和通过赌博赢取的款物属于赌资；通过计算机网络实施赌博犯罪的，赌资数额可以按照在计算机网络上投注或者赢取的点数乘以每一点实际代表的金额认定；赌资应当依法予以追缴；赌博用具、赌博违法所得以及赌博犯罪分子所有的专门用于赌博的资金、交通工具、通讯工具等，应当依法予以没收。原审中，已有“柚子联盟”远勘后台数据、银行流水、司法检验报告等证据证明“柚子联盟”网站会员的赌资流向申诉人等2463个个人银行账户。其中流入申诉人银行卡资金34笔共计584064元，申诉人提供的证据不能证明上述款项来源的合法性，其交易行为也不符合一般商业惯例。不论申诉人是否参与网络赌博犯罪，上述款项均属于赌资，且赌资属于种类物，向申诉人追缴并无不当。对以上申诉意见，本院不予采纳。&lt;/p&gt;
+&lt;p&gt;2025年4月7日湖南省益阳市中级法院作出《驳回申诉通知书》：本院经审查认为，综合你所持有的中国邮政银行（尾号 6455）交易流水记录、“柚子联盟”远勘后台数据、司法检验报告以及相关转账人员的调查笔录等在案证据，原审判决认定你尾号6455银行卡内收到的来自赌博平台“充值类”账户转入的584064元为违法资金，认定事实清楚、证据充分，原审判决对该账户的相应资金予以没收符合法律规定。你申诉称案涉资金系货款转账或与他人之间民间借贷往来，属于你的合法收入，但你认可与上述资金的转账人员均不认识，且对上述转账收入无法提供合理的说明及相应的证据证实你的申诉主张，你申诉期间提交的证据不能推翻原审认定的事实和裁判结果，故你的申诉理由缺乏法律依据，本院不予支持。综上，你的申诉不符合《中华人民共和国刑事诉讼法》第二百五十三条规定的应当重新审判的情形，对你的申诉，本院依法予以驳回。望你服判息诉。&lt;/p&gt;
+&lt;p&gt;2025年5月7日湖南高院意见：根据《最高人民法院关于规范人民法院再审立案若干意见》第十五条之规定，对两级法院复查驳回申诉案件，一般不予受理。&lt;/p&gt;
+&lt;p&gt;2025年5月20日安化县法院以本院院长发现生效判决对涉案财物的处理可能有错误。经本院院长提交审判委员会讨论认为，原审判决对其他涉案财物的处理存在明显错误为由，决定再审。但写明“再审期间不停止原判决的执行”。&lt;/p&gt;
+&lt;p&gt;2025年9月22日，安化县法院驳回国家赔偿申请：本院认为，根据《中华人民共和国刑事诉讼法》第二百五十九条第二款第二项之规定：“下列判决和裁定是发生法律效力的判决和裁定：（一）已过法定期限没有上诉、抗诉的判决和裁定；…”，申请人J先生涉案银行账户中国邮政银行卡(6455)中扣划的584064元系依据本院作出的(2024)湘0923刑初34号生效判决，在此生效判决没有被改变之前，仍属于有法律效力的裁判文书，具有强制执行力，申请人J先生申请本院发还2024年5月12日扣划的584060元没有法律依据，本院不予支持。&lt;/p&gt;
+&lt;p&gt;2025年12月1日，益阳中院驳回国家赔偿申请：本案中，湖南省安化县人民法院于2024年3月21日作出(2024)湘0923刑初34号刑事判决书，该判决书认定安化县公安局冻结的包括J先生中国邮政银行账户在内的2367个案涉银行账户内的资金58893052.72元系用于网络赌博犯罪活动的赌资，并判决没收了该款项，其中涉及J先生的银行账户资金为584064元。J先生对上述判决不服，分别向湖南省安化县人民法院申请再审以及向本院提出申诉，均已被驳回。现上述刑事判决已发生法律效力，J先生基于该刑事判决没收其财产而申请赔偿实质仍系对该刑事判决不服，其应当依据法律规定的审判监督程序进行救济，在案涉的(2024)湘0923刑初34号刑事判决未被撤销前，其向湖南省安化县人民法院提出国家赔偿申请，要求发还被没收的584064元，并赔偿利息损失的请求无事实和法律依据，应予驳回。&lt;/p&gt;
+&lt;p&gt;2026年5月14日，湖南高院驳回国家赔偿申诉：本案中，安化县人民法院已作出(2024)湘0923刑初34号生效刑事判决，认定安化县公安局冻结的包括你中国邮政银行账户在内的2367个案涉账户内的资金系用于网络赌博犯罪活动的赌资，应当予以没收。其中涉及你的银行账户资金为584064元。你不服该刑事判决，分别向安化县人民法院以及益阳中院申请再审，均已被驳回。安化县人民法院扣划你584064元是依据生效刑事判决进行的，具有合法依据，故安化县人民法院的该执行行为并不违法，你申请赔偿，要求发还被没收的584064元无事实和法律依据，应予驳回。如你对刑事判决不服，应当依据审判监督程序进行救济。&lt;/p&gt;
+&lt;p&gt;2026年9月20日安化县财政局“安财依复〔2026〕1号”《政府信息公开申请答复书》：本机关于2026年9月2日收到你提交的政府信息公开申请，申请公开：1.湖南省安化县人民法院(2024)湘0923刑初34号《刑事判决书》项下没收的2367个银行开内‘赌资’人民币58893052.72元上缴国库的凭证、账号和资金清单等全部资料。2.湖南省安化县人民法院审理的‘牌友’、‘牛博’、‘柚子联盟’系列案件中没收案外人银行卡资金（包括但不限于安化县公安局冻结的陈涛、李冬冬等人1395个银行账户内资金人民币33912127.48元)上缴国库的凭证、账号和资金清单等全部资料。3.上述第1项和第2项资金全部或部分返还给安化县公安局、安化县检察院、安化县法院的全部凭证资料。4.上述第1项和第2项资金支出用途的全部凭证资料。经审查，答复如下：依据《中华人民共和国政府信息公开条例》第二条的规定，政府信息是指行政机关在履行行政管理职能过程中制作或者获取的信息。你申请的上述第1-4项信息，系人民法院、人民检察院、公安机关在办理刑事案件过程中形成的涉案财物处置、赃款上缴国库、资金划转凭证、账户清单等司法案卷材料，不属于《中华人民共和国政府信息公开条例》规定的政府信息。人民法院、人民检察院属于司法机关，司法机关办理刑事案件处置涉案财物，系行使刑事司法职能，不属于行政管理职能。因此，你申请获取的材料不属于《中华人民共和国政府信息公开条例》所指的政府信息，本机关无法按照政府信息公开程序予以提供。你若属于案件当事人或涉案财产权利人，可依法通过向相关司法机关申请阅卷、查询涉案财物执行材料、提出执行异议、申诉或控告等途径主张权利。如对本答复不服，可以在收到本答复之日起60日内向安化县人民政府申请行政复议，或者在6个月内向桃江县人民法院提起行政诉讼。&lt;/p&gt;
+&lt;h2&gt;另附：纠错类案和允许案外人出庭的类案&lt;/h2&gt;
+&lt;p&gt;1、最高检2025年7月发布的《四川泸州江阳区：精准监督纠正违规“查扣冻”》&lt;/p&gt;
+&lt;p&gt;2、山东邹平法院：让群众合法权益在改革中更加稳固&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4c6beaee-62c5-5c73-98db-4560c2114374</id>
+    <title>[吐槽] 京东云是真的一坨啊。。</title>
+    <updated>2026-12-04T17:34:26.000Z</updated>
+    <author>
+      <name>zhensjoke</name>
+    </author>
+    <published>2026-12-04T17:34:26.000Z</published>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262321#reply0"/>
+    <category term="IT 科技"/>
+    <content type="html">
+	&lt;p&gt;首先。轻量应用服务器是单线。白天都丢包 10%左右。。同样腾讯阿里的没这个问题。&lt;/p&gt;
+&lt;p&gt;2..员工业务水平太差。提交个工单问 irg 域名能否接入备案，因为当前新备案不支持 org，已备案 org 问能不能接入，结果答非所谓在那扯 &lt;a href="http://org.cn/"&gt;org.cn&lt;/a&gt;。根本不一回事好吧。。&lt;/p&gt;
+&lt;p&gt;3..app 一坨。连基础的轻量应用管理功能都没有。只有云主机的一些简单管理。app 的工单页面还有 labal 的标签显示，看工单信息全是售后工程师说的话(显示 bug)。&lt;/p&gt;
+&lt;p&gt;4..小程序版本更是一坨。&lt;/p&gt;
+&lt;p&gt;5..账号体系一坨。与京东自身账号是两套东西。又互相穿插。&lt;/p&gt;
+
+	</content>
+    <source>
+      <title>V2EX</title>
+      <link rel="self" href="https://www.v2ex.com/index.xml"/>
+      <link rel="alternate" href="https://www.v2ex.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d102c20c-8215-5a96-ba89-e627a2773189</id>
+    <title>数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案</title>
+    <updated>2026-12-04T17:21:24.000Z</updated>
+    <author>
+      <name>InfoQ 中文站</name>
+    </author>
+    <published>2026-12-04T17:21:24.000Z</published>
+    <link rel="alternate" href="https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&amp;utm_medium=article"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;div&gt;&lt;a href="https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&amp;amp;utm_medium=article"&gt;点击查看原文&amp;gt;&lt;/a&gt;&lt;/div&gt;</content>
+    <source>
+      <title>InfoQ 中文站</title>
+      <link rel="self" href="https://www.infoq.cn/feed.xml"/>
+      <link rel="alternate" href="https://www.infoq.cn"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:fd20c2c0-a3b3-51ec-83cf-ba69cd202f04</id>
+    <title>梅朵meiduo｜猪无所依：一个真实的故事</title>
+    <updated>2026-12-04T17:05:30.000Z</updated>
+    <author>
+      <name>unknown</name>
+    </author>
+    <published>2026-12-04T17:05:30.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734628.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734628.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/830dc107a1cbe61915584445d4ae718c3c00576579856b657b4a935d4f1e43f7.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;梅朵meiduo｜猪无所依：一个真实的故事&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%A2%85%E6%9C%B5meiduo" target="_blank"&gt;梅朵&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.11.30&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/q_15FnB2MSIEdytOygKYvw" target="_blank"&gt;微信公众号-梅朵meiduo&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%97%B6%E4%BB%A3%E7%9A%84%E4%B8%80%E7%B2%92%E6%B2%99" target="_blank"&gt;时代的一粒沙&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;题记：感谢“正面连接”的这篇报道，&lt;a href="https://chinadigitaltimes.net/chinese/734494.html"&gt;猪无所依&lt;/a&gt;，让我想起一对毕业于武汉大学、满怀激情和理想回乡创业的年轻夫妇：小张和他的妻子。认识他们快十年了，这十年间，看着他们从满怀激情到不断挣扎、妥协、受伤甚至身心俱损，说不出的感伤，他们真的很努力，非常有才华。然而，犹如黄河水，奔流到海、无声无息，惟愿他们安好。&lt;/p&gt;
+&lt;p&gt;写完文章，说不出慨叹，为那些年轻的、充满激情的、却又头破血流的年轻人。当前的互联网上到处在号召“微老经济”，说是渐渐进入退休年龄的七零后们是银发经济的主力军。愿我们逐渐老去的七零后们能多点悲悯和宽容，给年轻人一个喘息的机会。&lt;/p&gt;
+&lt;p&gt;引子：公众号“正面连接”用近 7000 字的长文，报道了发生在上蔡县一家养猪场的故事&lt;a href="https://chinadigitaltimes.net/chinese/734494.html"&gt;猪无所依&lt;/a&gt;。作者文笔实在太好，画面立体感如此强烈，读者仿佛走进了魔幻电影片场。&lt;/p&gt;
+&lt;p&gt;然而，这不是魔幻故事，不是电影，而是真实地发生在我的故乡的、我的同龄人的故事。这篇报道让我想到了一对毕业于武汉大学、满怀激情与梦想、试图发展高品质畜牧业的小张夫妇。&lt;/p&gt;
+&lt;h2&gt;1.初识小张夫妻&lt;/h2&gt;
+&lt;p&gt;那是 2017 年，还在做农村发展与乡村经济研究的我收到一封邮件，发信人详细地向我介绍了他个人的教育背景以及计划在青海藏区开展畜牧业的设想、计划和实施方案，诚挚地邀请我有机会去看看。&lt;/p&gt;
+&lt;p&gt;当时我一方面在读第二个博士学位，论文选题已定，另一方面手上有一个国家基金项目，有足够的经费让我调研农村畜牧业的发展。因此，收到邮件之后，我欣然前往。&lt;/p&gt;
+&lt;p&gt;与我同行的是美国的一对友人，他们想趁着暑假去中国了解藏区文化，由于去西藏颇费周折、青海藏区不受限，于是联系了这对夫妇，制定了方行程和方案，在2017 年八月份，我带着友人实地访谈了这对满怀希望和梦想的年轻夫妻。&lt;/p&gt;
+&lt;p&gt;一见面，我就与小张的妻子小颖一见如故。那是一位身材娇小、明媚阳光的湖北姑娘，暖、聪慧、明媚。她和丈夫小张相遇在武大校园，浪漫的校园爱情最终成了郎才女貌的佳话。&lt;/p&gt;
+&lt;p&gt;作为武汉大学新闻与传播专业的高材生，小张思维敏捷、文笔好、思想开放又充满理想和浪漫，学比较文学的小颖则温柔内敛、秀外慧中，夫妻育有一双精灵古怪的儿女，那真是人间最美的夫妻。&lt;/p&gt;
+&lt;p&gt;2016 年开始，小张准备利用自己媒体人的影响，回故乡发展高质量畜牧业，以青海黄河源区高原牧场为依托，向长三角地区提供高级牛羊肉。&lt;/p&gt;
+&lt;p&gt;他们的梦想、蓝图以及可操作性似乎都很强，长三角地区对高级牛羊肉的需求更是给他们提供了市场，一切似乎都是顺利成长。&lt;/p&gt;
+&lt;h2&gt;2.小夫妻的事业&lt;/h2&gt;
+&lt;p&gt;2017 年夏天我去访谈时，小夫妻的事业蒸蒸日上，两个孩子聪慧、漂亮，一匹骏马健硕油亮，黄河之水滔滔东流，地方花儿（青海花儿，一种流行于青海、甘肃、宁夏等地区的山歌）唱得山响。&lt;/p&gt;
+&lt;p&gt;青山绿水间，小张夫妇建设了冬季育肥牧场、栽种了几十亩果林，还在林间发展了家禽养殖业。他们用自己所学、眼界以及胆识，试图在高端畜牧家禽业领域占有一席之地。&lt;/p&gt;
+&lt;p&gt;小张又利用老家少数民族文化，重新装修了老宅，房前屋后种满了玫瑰、樱花、杏花，他在微信中写到，每年女儿生日都要种一棵樱桃树，等女儿长大成人，樱花成林，他要在樱花树下为女儿举行婚礼，爱女之心如此浪漫、美好，而我也跟他小小的女儿约定，如果有机会，我一定要参加她的婚礼，在漫天樱花中见证一个小女孩儿的成长。&lt;/p&gt;
+&lt;p&gt;小张一直跟我说，校友雷军是他的榜样，其他武大创业校友是前辈，小张相信，基于他本人媒体人的优势，树立品牌、开展营销、供给高端肉品，一切都会水到渠成。&lt;/p&gt;
+&lt;p&gt;到了2018 年，如小张所愿，他们创立了品牌，展开了大规模的线上销售，还在长三角地区开创了线下专卖店，一切似乎按计划发展。&lt;/p&gt;
+&lt;p&gt;黄河源区高山牧场、高端肉品直供，线下线上双赢，小张和妻子的事业轰轰烈烈地发展着，两个孩子用自己的天真、烂漫、聪慧以及精灵古怪，为他们拉来数不清的客户。&lt;/p&gt;
+&lt;p&gt;尽管萍水相逢，因为喜欢小颖，更爱她的一双儿女，我自己也尽力多多订购牛羊肉，以实际行动来支持这对年轻的夫妻。&lt;/p&gt;
+&lt;p&gt;只不过，作为曾经的农业经济和农村发展领域的研究者，尤其是做过美国蒙大拿州畜牧业发展调研之后，我内心深处有说不出的担忧。但我知道我的建议不中听，只能委婉地告诉小张的妻子，量力而行、不要过度扩张。&lt;/p&gt;
+&lt;h2&gt;3. 无言的结局&lt;/h2&gt;
+&lt;p&gt;然而，危机还是来了。&lt;/p&gt;
+&lt;p&gt;2018 年下半年开始，小颖私下跟我述说着他们面临的问题。表面上看，线下门店以及线上销售都红红火火，实际上却是每天亏损、入不敷出、资金链断裂，连给打包工人发工资的钱都周转不开。&lt;/p&gt;
+&lt;p&gt;看着小颖的憔悴和焦虑，尽管跟她没有深交，但我深深同情着这个美丽聪慧的楚地姑娘，用我自己仅有的资金帮她周转。&lt;/p&gt;
+&lt;p&gt;转眼2019 年冬天来临，凛冬本是牛羊肉销售旺季，然而情况非但没有好转反而更加糟糕。小颖无奈地跟我说着他们的碎梦、债务以及压力。&lt;/p&gt;
+&lt;p&gt;她含泪感谢我给他们的点滴帮助，尽管资金已经万分紧张，她还是全额归还了我的借款，用她的话说，我曾经那样信任他们，仅靠信任就借钱给她，她不能辜负我的信任。&lt;/p&gt;
+&lt;p&gt;山穷水尽的小颖依然有着读书人的清高和责任，再艰难，都要支付个人欠款；此时的小张为了继续经营，几乎每天跑各个部门，喝酒、陪笑、拉关系、找贷款、申请延缓贷款期限。。。。。。不到三十五岁，患上各种心脑血管疾病。&lt;/p&gt;
+&lt;p&gt;再后来，关于他们的消息越来越少，只知道小张卖了那匹作为公司吉祥物的枣红马，有偿为当地考生辅导报志愿，小颖开起课后辅导班来一点点还贷款……&lt;/p&gt;
+&lt;p&gt;回到“正面连接”的那篇报道，那是关于我故乡，河南驻马店新蔡县猪场的报道，王飞和他的妻子刘素敏算是我的同龄人，他们从1995 年开始养了 28 年猪，将猪场一点点扩大。&lt;/p&gt;
+&lt;p&gt;他们是幸运的，妻子刘素敏曾经登上过驻马店市巾帼创业榜，丈夫也曾经是地方农民创业明星，也许长三角地区的你吃过他家的猪肉。&lt;/p&gt;
+&lt;p&gt;然而，这一切在2023 年的时候戛然而止，二人以“涉嫌骗取100万元国家补贴”被逮捕，却在2024 年又因“事实不清，证据不足”被放回， 获得41 万元国家补偿，一个多么光明、充满温暖和爱心的结局！！&lt;/p&gt;
+&lt;p&gt;只是，他们经营了 28年的猪场，一千多头猪，在他们被捕之后因无人看管，饥渴、生病、大批死亡。。。。。。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;后记&lt;/strong&gt;：写完这篇小文，不知道说什么好。想到我的另一名在长三角地区工作的研究生，聪慧、踏实的小陈。硕士毕业后小陈从事金融领域的相关工作，兢兢业业、踏实努力，买房、购车、成家、生子，做着年轻人的梦、走着年轻人的路。&lt;/p&gt;
+&lt;p&gt;近年来，降薪、裁员席卷各个领域，金融行业不再是香饽饽，可是房贷、车贷却雷打不动，就算想卖房自救，却发现即使亏掉首付和几年的还款，依然不能出手……&lt;/p&gt;
+&lt;p&gt;写这篇小文期间，观摩了一场普通美国家庭畜牧业经营年度会议。这个家庭牧场已经传至第四代，家庭成员开枝散叶不断增加，牧场在经营者手中逐渐扩大。&lt;/p&gt;
+&lt;p&gt;牧场采取家庭内部股份制，不管儿子还是女儿都有相同的继承权，股权代际传递；家庭成员之间可以转让、买卖股权，也可以持有股权保持分红。&lt;/p&gt;
+&lt;p&gt;家庭成员按常规每年举行一次股东大会，审查全年牧场经营的支出、盈利等事项，协商来年的经营方向……&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/4fb2e5d4f556bd97cc954546d2f9e1d2c4eb9b1ba56f2008b60088ee2fca6a60.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;想起那些年轻人很揪心，不知道该配什么图。最后还是配上感恩节的创意火鸡吧，愿大家健康快乐每一天。（图片来自网络）&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c9d90653-fd3e-55a2-90f2-ba71928c259b</id>
+    <title>[Claude] 估计新模型要来了.</title>
+    <updated>2026-12-04T16:57:18.000Z</updated>
+    <author>
+      <name>huntai520</name>
+    </author>
+    <published>2026-12-04T16:57:18.000Z</published>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262320#reply0"/>
+    <category term="IT 科技"/>
+    <content type="html">
+	&lt;p&gt;这次是杀的片甲不留.在各种组织的号都覆灭了,杀的中转站都涨价了...还好有本地部署的 ds 撑着.早知道就该参加 google 的活动了...&lt;/p&gt;
+
+	</content>
+    <source>
+      <title>V2EX</title>
+      <link rel="self" href="https://www.v2ex.com/index.xml"/>
+      <link rel="alternate" href="https://www.v2ex.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d3639214-c1c3-5ac0-a27e-7236d3ee2efb</id>
+    <title>[分享创造] 做了一个可以和朋友一起填的圣诞倒数日历</title>
+    <updated>2026-12-04T16:51:03.000Z</updated>
+    <author>
+      <name>chatbase</name>
+    </author>
+    <published>2026-12-04T16:51:03.000Z</published>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262319#reply0"/>
+    <category term="IT 科技"/>
+    <content type="html">
+	&lt;p&gt;最近做了一个小网站：&lt;a href="https://www.diyadventcalendar.org/"&gt;DIY Advent Calendar&lt;/a&gt;。&lt;/p&gt;
+&lt;p&gt;玩法是先建一张 12 月的倒数日历，再把链接发给朋友。朋友挑一扇空门，选个贴纸，藏一句祝福或者一段回忆。到了对应的日期，你就可以打开那扇门读留言。&lt;/p&gt;
+&lt;p&gt;如果某一天还空着，也可以单独把那天的链接发给朋友。对方打开就能给那一天写留言，也可以换个日期。写完之后，朋友还可以建一张自己的日历，把邀请发回来。网站也有可打印的版本，想做纸质日历可以试试。&lt;/p&gt;
+&lt;p&gt;想听听大家的意见：如果收到朋友发来的链接，你会想先看看整张日历、自己挑一天，还是直接给朋友指定的那天写？如果在手机上试的时候有哪一步卡住了，也欢迎告诉我。&lt;/p&gt;
+
+	</content>
+    <source>
+      <title>V2EX</title>
+      <link rel="self" href="https://www.v2ex.com/index.xml"/>
+      <link rel="alternate" href="https://www.v2ex.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:20793b5e-adb3-5fa0-bf36-6586742e3e47</id>
+    <title>涉华关键材料使用禁令将至 五角大楼在紧急案例中会给承包商豁免</title>
+    <updated>2026-12-04T16:43:38.000Z</updated>
+    <author>
+      <name>弗林</name>
+    </author>
+    <published>2026-12-04T16:43:38.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261204-%E6%B6%89%E5%8D%8E%E5%85%B3%E9%94%AE%E6%9D%90%E6%96%99%E4%BD%BF%E7%94%A8%E7%A6%81%E4%BB%A4%E5%B0%86%E8%87%B3-%E4%BA%94%E8%A7%92%E5%A4%A7%E6%A5%BC%E5%B0%86%E5%9C%A8%E7%B4%A7%E6%80%A5%E6%83%85%E5%86%B5%E4%B8%8B%E7%BB%99%E4%BA%88%E6%89%BF%E5%8C%85%E5%95%86%E8%B1%81%E5%85%8D"/>
+    <category term="时政"/>
+    <content type="html">五角大楼正告知国防承包商，即使在白宫更严格的限制措施于2027年1月1日生效后，该部门仍将针对禁止使用中国关键材料的禁令提供豁免，这凸显了美军在开发替代供应来源方面面临的挑战。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:eb7738e0-b84b-5a05-acad-1de780b6600c</id>
     <title>[Apple] 多屏显示器下怎么让指定 App 固定显示在某个显示屏幕上</title>
     <updated>2026-12-04T16:25:37.000Z</updated>
     <author>
       <name>hackpro</name>
     </author>
     <published>2026-12-04T16:25:37.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262317#reply0"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262317#reply1"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;有两个非常恼人的问题最近一直困扰我&lt;br /&gt;
@@ -1756,14 +2571,14 @@ Edge Web Store：&lt;br /&gt;
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:4890a2d5-374f-5737-9071-cfa6d6dc0e67</id>
+    <id>urn:uuid:a49f8bac-1abe-5caa-ba93-9f88d3b7e677</id>
     <title>[问与答] 有推荐的随身 wifi 吗？</title>
     <updated>2026-12-04T15:39:31.000Z</updated>
     <author>
       <name>404NotF0und</name>
     </author>
     <published>2026-12-04T15:39:31.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262314#reply1"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262314#reply4"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;现在单位都有上网行为管理，想要用自己的 wifi，开热点又麻烦也费电，看看有没有推荐的随身 wifi，最好速度是快的&lt;/p&gt;
@@ -1776,14 +2591,14 @@ Edge Web Store：&lt;br /&gt;
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:b4e618c3-58b7-5e4b-9bab-fabf5d021414</id>
+    <id>urn:uuid:9b80da9d-8c59-5c43-ba98-153bf1391ce3</id>
     <title>[分享创造] 用豆包工作给 magpie 写了个 V2EX AI 插件</title>
     <updated>2026-12-04T15:32:44.000Z</updated>
     <author>
       <name>nativeBoy</name>
     </author>
     <published>2026-12-04T15:32:44.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262313#reply0"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262313#reply1"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;众所周知，部分 V2er 有 V2EX 的模型权限，有 1M 的额度，如果付费支持可以有 8M 的模型额度。&lt;/p&gt;
@@ -1826,14 +2641,14 @@ Edge Web Store：&lt;br /&gt;
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:d159d0f4-c054-55b1-913e-259492a49553</id>
+    <id>urn:uuid:3b7a8e28-cdde-5198-b425-6d3ec746e257</id>
     <title>[分享创造] 做了个在线人声分离工具，一首歌大概一分钟出人声和伴奏，求拍砖</title>
     <updated>2026-12-04T15:26:58.000Z</updated>
     <author>
       <name>Yangjay</name>
     </author>
     <published>2026-12-04T15:26:58.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262311#reply0"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262311#reply1"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;做了个在线人声分离工具 &lt;a href="https://duostem.app/"&gt;https://duostem.app&lt;/a&gt; ，传歌一分钟左右拿回人声和伴奏两条轨，&lt;br /&gt;
@@ -1865,26 +2680,6 @@ MP3/WAV/M4A/FLAC 和 MP4/MOV 都行，不注册每天能试 5 分钟。&lt;/p&gt
 &lt;p&gt;腾讯云国际 55 折 阿里云国际 65 折 华为云国际 65 折&lt;/p&gt;
 &lt;p&gt;AWS 全球节点 CDN 加速 1 折 Ai 模型低至 4 折 火山国际 7 折&lt;/p&gt;
 &lt;p&gt;TG 详聊：@Tiangua7&lt;/p&gt;
-
-	</content>
-    <source>
-      <title>V2EX</title>
-      <link rel="self" href="https://www.v2ex.com/index.xml"/>
-      <link rel="alternate" href="https://www.v2ex.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:335a90ce-fcc3-5816-ae3f-bd7255c9a7b8</id>
-    <title>[问与答] 为什么会出现“发布这个内容需要你已经注册满 95 天”</title>
-    <updated>2026-12-04T15:17:12.000Z</updated>
-    <author>
-      <name>charles8266</name>
-    </author>
-    <published>2026-12-04T15:17:12.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262309#reply0"/>
-    <category term="IT 科技"/>
-    <content type="html">
-	&lt;p&gt;发帖遇到发布这个内容需要你已经注册满 95 天，看到有人说是因为提到了一些敏感词，但是我感觉我好像也没有说什么特别的，就是分享自己做的网站。不知道具体是哪些比较敏感。&lt;/p&gt;
 
 	</content>
     <source>
@@ -1932,14 +2727,31 @@ MP3/WAV/M4A/FLAC 和 MP4/MOV 都行，不注册每天能试 5 分钟。&lt;/p&gt
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:f81ce57e-964f-5d9a-b2a9-18527b7eb05f</id>
+    <id>urn:uuid:9608b81f-e4da-551d-ba76-429c4545c07b</id>
+    <title>IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长</title>
+    <updated>2026-12-04T15:08:00.000Z</updated>
+    <author>
+      <name>雷锋网</name>
+    </author>
+    <published>2026-12-04T15:08:00.000Z</published>
+    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html"/>
+    <category term="AI"/>
+    <content type="html">&lt;p&gt;&lt;em&gt;中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/2e8f3b27bb0e1e2e8e85c572b4e57ac9bb1a2781936f59186cc7c743b349162d.jpg" /&gt;&lt;/p&gt;&lt;p&gt;2026年12月4日，深圳&lt;/p&gt;&lt;p&gt;全球领先的消费电子、家用电器及未来科技盛会——柏林国际电子消费品展览会（IFA Berlin）今日在深圳举行媒体沟通会，聚焦中国在推动全球消费科技创新中日益重要的作用。会上回顾了IFA 2026的主要成果与行业发展动态，并探讨了中国科技企业拓展国际市场的机遇。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/f9b598e33729dfe2fc7401709739e6ceb06aae9e4e4bb9675ac0d12dabbd9d79.jpg" /&gt;&lt;/p&gt;&lt;p&gt;发布会现场，亚洲数据集团与IFA续签战略协议，双方合作进一步深化。作为IFA在中国大陆及港澳地区的独家合作伙伴，集团将发挥资源整合与桥梁纽带作用，赋能中国企业出海和全球化品牌布局，推动中外消费科技产业双向交流。&lt;/p&gt;&lt;p&gt;今年9月，IFA 2026在柏林举行，共接待来自155个国家的24万名观众，以及来自51个国家的2000多家参展商。展会同期还吸引了5200多名记者、博主和内容创作者。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;IFA管理公司首席执行官Leif Lindner&lt;/strong&gt;分享了当前正在重塑消费科技行业的三大趋势：创新步伐持续加快、机器人与物理AI技术不断进步，以及互联技术生态加速发展。&lt;/p&gt;&lt;p&gt;Lindner表示：“越来越多的企业正从单一产品转向提供一体化体验。智能手机、家用电器、娱乐、出行与人工智能之间的联系日益紧密，产品与技术正朝着更加互联的方向发展。”&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/fcb4f5edb9f3dfd408a81bdaff4db58a4e538dab5ae963fb7802dafd06a1f10f.jpg" /&gt;&lt;/p&gt;&lt;p&gt;这些趋势在IFA 2026的展会现场得到了充分展现。智能家电与互联家居系统为照明控制、家庭安防和能源管理带来了新的解决方案；机器人产品则涵盖自主清洁、园艺等应用，以及旨在协助人们处理日常事务的人形机器人。与此同时，展会还展示了电动出行领域的最新进展，涉及电动自行车、电动汽车及自动驾驶技术等多个方向。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;中国科技及耐用消费品市场：通信与影像品类实现增长&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;IFA柏林展上呈现的创新成果，也反映出消费科技产业未来的发展方向。尼尔森IQ（NIQ）的统计数据显示，2026年前三季度，中国科技及耐用消费品市场销售额约2143亿美元，同比增长1.6%。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/1c70e446289fdb1abcff6856c8989b242fd608799c879121e12bc4ea1f62dea7.jpg" /&gt;&lt;/p&gt;&lt;p&gt;数据来源：NIQ&lt;/p&gt;&lt;p&gt;这一表现反映出中国消费市场正在逐步复苏。2026年第三季度，中国GDP同比增长4.5%，消费者信心也有所改善。然而，随着补贴力度减弱以及换新需求相对疲软，家用电器和消费电子市场仍面临一定压力。不同品类的市场表现有所分化：通信产品销售额的增长主要得益于价格上涨；在运动相机持续需求的带动下，摄影产品表现较为突出；大家电和消费电子品类则仍面临增长压力。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;中国品牌携AI、智慧生活与机器人成果亮相IFA 2026&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;在IFA 2026上，中国企业的创新成果覆盖智能家居、数字影像、电动出行与机器人等领域。海尔展示了其在AI产品、互联服务及机器人领域的最新进展；美的围绕日常生活需求呈现智能家居技术创新；TCL则展示了AI技术在显示与家庭娱乐领域的应用成果。&lt;/p&gt;&lt;p&gt;在智能家居场景之外，大疆呈现了全景影像领域的创新成果；安克凭借AI助听器荣获“Best of IFA”奖项；小鹏展示了物理AI在出行领域的应用探索。此外，机器人创新同样是展会关注的重点之一，宇树科技参与了IFA Next展区的展示。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/d23d74c4d75f1d86937f57d7b904ef1c7de737954226e6792b5237207a322231.jpg" /&gt;&lt;/p&gt;&lt;p&gt;Lindner表示：“中国企业正日益成为推动消费科技创新的重要力量，在技术研发、产品创新和国际品牌建设方面不断取得进展。IFA为中国企业提供了面向国际市场展示创新成果的重要平台，帮助企业与欧洲零售商及分销商建立联系，进一步提升其国际品牌影响力。”&lt;/p&gt;&lt;p&gt;&lt;strong&gt;IFA 2027，创新无界&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;IFA 2027将于2027年9月3日至7日在柏林举办，媒体日定在9月1日至2日。届时，IFA将推出全新平台IFA Frontier，首次整合IFA Next展区以及计算与游戏展区。&lt;/p&gt;&lt;p&gt;IFA Frontier将聚焦人工智能、计算技术、半导体、物理AI及机器人等领域，不再局限于成熟产品的展示，而是进一步关注推动下一代消费电子产品发展的核心技术。该平台将汇聚科技行业领军企业、初创公司、科研人员及投资者，并促进他们与国际品牌及零售商之间的交流与合作。&lt;/p&gt;&lt;p&gt;随着中国在全球消费科技发展中的作用日益凸显，IFA始终将与中国的合作视为双向交流的过程。未来，IFA将继续推动中国创新力量与全球科技产业之间的交流与合作，进一步加强彼此的联系。&lt;/p&gt;&lt;p&gt;雷峰网 雷峰网&lt;/p&gt;</content>
+    <source>
+      <title>雷锋网</title>
+      <link rel="self" href="https://www.leiphone.com/feed"/>
+      <link rel="alternate" href="https://www.leiphone.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:82d408d9-2b1b-5ae5-8ee5-c6d6af7c2792</id>
     <title>[分享创造] 失业后做了个 AI 网站，里面有我挺喜欢的「人生指南」</title>
     <updated>2026-12-04T15:06:37.000Z</updated>
     <author>
       <name>auAndroid</name>
     </author>
     <published>2026-12-04T15:06:37.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262307#reply0"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262307#reply5"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;中年失业，投了 10 多家，连个面试电话都无。超过 40 的大龄码农，心情像西伯利亚的寒潮一样冷。极冷。。&lt;/p&gt;
@@ -1983,14 +2795,14 @@ MP3/WAV/M4A/FLAC 和 MP4/MOV 都行，不注册每天能试 5 分钟。&lt;/p&gt
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:fc21dc37-7038-59df-8da4-28aee700fc57</id>
+    <id>urn:uuid:ae1df88e-d898-57d1-b5d3-f8947f4451e8</id>
     <title>[程序员] ai 编程这么牛了,感觉 ORM 可以不要了</title>
     <updated>2026-12-04T14:53:51.000Z</updated>
     <author>
       <name>dbit</name>
     </author>
     <published>2026-12-04T14:53:51.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262305#reply10"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262305#reply12"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;原生 sql 或 sqlbuilder 看起来更直观&lt;br /&gt;
@@ -2004,14 +2816,14 @@ MP3/WAV/M4A/FLAC 和 MP4/MOV 都行，不注册每天能试 5 分钟。&lt;/p&gt
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:0be24e00-8b51-5ee1-8777-a348665b6ee7</id>
+    <id>urn:uuid:d3eb72c7-a24f-5e8f-ae31-fb05c1dff776</id>
     <title>[程序员] Chrome 宣布 2027 年停止信任 P-256 CA 证书，大家怎么看？</title>
     <updated>2026-12-04T14:41:10.000Z</updated>
     <author>
       <name>xiaoeyv</name>
     </author>
     <published>2026-12-04T14:41:10.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262304#reply2"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262304#reply6"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;原文链接：&lt;a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/"&gt;https://blog.google/security/keeping-https-connections-safe-in-chrome/&lt;/a&gt;&lt;/p&gt;
@@ -2028,14 +2840,14 @@ MP3/WAV/M4A/FLAC 和 MP4/MOV 都行，不注册每天能试 5 分钟。&lt;/p&gt
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:37a79f6e-0c74-5d56-a1c6-a179a6391784</id>
+    <id>urn:uuid:a7fe5a06-13c5-5501-af15-683778dbb7ef</id>
     <title>[分享创造] 受够了动辄订阅费和满屏广告，自己写了个免费的纯离线轻断食 App，寻 iOS / watchOS 测试（反馈送 Watch 买断码）</title>
     <updated>2026-12-04T14:39:35.000Z</updated>
     <author>
       <name>hanfengzxh</name>
     </author>
     <published>2026-12-04T14:39:35.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262303#reply3"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262303#reply4"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;最早接触轻断食（Fasting），是 2023 年在油管刷到柏格医生的视频。作为易胖又爱吃甜食的人，运动、生酮我都试过，瘦过一阵子但坚持不下来，很快又反弹了。折腾几轮才明白，减肥最难的从来不是方法，而是坚持——越反人性的事越难坚持。轻断食门槛低得多，也确实是我坚持最久的一次，持续了一年多，中间还试过 24、48 甚至 72 小时的长断食，体重掉了十多公斤，精神和睡眠都明显好转。&lt;/p&gt;
@@ -2062,14 +2874,31 @@ MP3/WAV/M4A/FLAC 和 MP4/MOV 都行，不注册每天能试 5 分钟。&lt;/p&gt
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:be7fe88b-e8db-57db-a9de-d7d8a9689c3e</id>
+    <id>urn:uuid:50b6ae63-478b-59d2-a35e-ba6692583544</id>
+    <title>英伟达先进芯片如何流入中国？</title>
+    <updated>2026-12-04T14:36:28.000Z</updated>
+    <author>
+      <name>林兰</name>
+    </author>
+    <published>2026-12-04T14:36:28.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%85%88%E8%BF%9B%E8%8A%AF%E7%89%87%E5%A6%82%E4%BD%95%E6%B5%81%E5%85%A5%E4%B8%AD%E5%9B%BD"/>
+    <category term="时政"/>
+    <content type="html">中国何以在美国严格出口限制下，仍然能够获得英伟达尖端先进芯片？ 在英伟达首席执行官黄仁勋12月3日出席美国国会参议院听证会、就有关可能涉中国间谍婚外情及英伟达芯片走私丑闻面对质询之际，法新社梳理中美间在芯片领域的科技角力以及中国如何获取英伟达受限先进芯片的多种途径。在周四的参院听证会上，美国共和、民主两党议员罕见一致对黄仁勋展开严厉质询，要求他解释英伟达芯片是否被非法转运至中国，以及企业是否存在监管漏洞。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:29c21c0f-23df-50c8-a7c3-799fd4d61d2b</id>
     <title>[分享发现] 遇到 PixPin bug 截图必崩，交给 deepseek 一套连招直接带走</title>
     <updated>2026-12-04T14:33:51.000Z</updated>
     <author>
       <name>isquare</name>
     </author>
     <published>2026-12-04T14:33:51.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262302#reply1"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262302#reply2"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;出差在外，用 PixPin 截图，拉完选区松手，界面直接卡死，然后只能强杀。而且是必现的，之前在公司里用正常，我还尝试升级到最新版还是必现。&lt;/p&gt;
@@ -2511,14 +3340,14 @@ Use "douyin-open-cli [command] --help" for more information about a command.
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:b09e42d8-749c-50fe-89b3-c54d50c66717</id>
+    <id>urn:uuid:e13d55d6-2b2b-5f1c-ab94-3dbd10d60eb1</id>
     <title>[分享发现] 最近点外卖收到骑手回电，希望给个好评，但是每次都是同样的口音，同样的话术，说完就挂</title>
     <updated>2026-12-04T13:07:01.000Z</updated>
     <author>
       <name>windplume</name>
     </author>
     <published>2026-12-04T13:07:01.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262286#reply3"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262286#reply4"/>
     <category term="IT 科技"/>
     <content type="html">
 	
@@ -2610,14 +3439,14 @@ Use "douyin-open-cli [command] --help" for more information about a command.
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:f4f19c25-d7e3-5c6c-bbb4-013506fc35af</id>
+    <id>urn:uuid:3c0a25f8-2598-5cda-be50-a02cf5c899b9</id>
     <title>[分享创造] 感觉 2027 年 AI 游戏会火，所以提前做了个 3D 模型生成网站</title>
     <updated>2026-12-04T12:50:56.000Z</updated>
     <author>
       <name>haowen8098</name>
     </author>
     <published>2026-12-04T12:50:56.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262284#reply1"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262284#reply2"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;最近有个判断，感觉 2027 年 AI 游戏可能会迎来一波爆发。&lt;/p&gt;
@@ -2635,14 +3464,14 @@ Use "douyin-open-cli [command] --help" for more information about a command.
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:9fa69c18-885c-56b2-b5b9-92f12b7c248b</id>
+    <id>urn:uuid:b121ffea-1855-5958-be48-fb1cd827ec27</id>
     <title>[Go 编程语言] go 语言适合做游戏项目嘛、如何设计架构</title>
     <updated>2026-12-04T12:44:38.000Z</updated>
     <author>
       <name>tyit</name>
     </author>
     <published>2026-12-04T12:44:38.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262283#reply8"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262283#reply9"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;有用 go 语言做游戏的嘛、适合做游戏嘛、如何设计微服务架构&lt;/p&gt;
@@ -3029,14 +3858,14 @@ claude --resume       # 从列表里挑
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:18328e35-d047-5ce6-a29b-404b9a4cffe8</id>
+    <id>urn:uuid:656750b1-ceee-5787-bc96-c9ab559e68c0</id>
     <title>[程序员] 大佬们，你们用的是什么信用卡来订阅 AI 的？</title>
     <updated>2026-12-04T11:19:03.000Z</updated>
     <author>
       <name>tiRolin</name>
     </author>
     <published>2026-12-04T11:19:03.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262273#reply13"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1262273#reply15"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;我之前用的是民生的万事达卡，以前都可以正常订阅的，直到前几天我发现不能订阅了，只要订阅就报"您的银行卡被拒绝了。 请尝试其他支付方式或卡片。"&lt;/p&gt;
@@ -3326,75 +4155,6 @@ claude --resume       # 从列表里挑
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:9fb96875-4f57-55b5-9bd6-7e29a56859f1</id>
-    <title>[分享创造] os-optics v0.15.0 版本更新，智能体友好的开源光学设计软件，新增支持空间光调制器，2800+规模案例库</title>
-    <updated>2026-12-04T10:32:51.000Z</updated>
-    <author>
-      <name>klady12589</name>
-    </author>
-    <published>2026-12-04T10:32:51.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262264#reply0"/>
-    <category term="IT 科技"/>
-    <content type="html">
-	&lt;p&gt;OS Optics 版本更新｜2026 年 12 月 4 日&lt;/p&gt;
-&lt;p&gt;本次核心引擎更新至 os-optics 0.15.0，设计工具包更新至 os-optics-kit 0.6.0，镜头库更新至 os-optics-lens 0.2.0，并首次发布液晶仿真库 os-optics-lc 0.1.0。&lt;/p&gt;
-&lt;p&gt;• 新增空间光调制器（SLM）仿真。现在可以把 LCOS 相位调制器或 DMD 数字微镜器件放进完整光路，加载自己的图案，或生成涡旋、光栅和条纹，查看焦平面光斑、各衍射级次的功率，以及接收孔径能收集多少光。Kit 新增 5 个通用器件模板，光学目录新增 3 款仿真器件。&lt;br /&gt;
-• 新增 LCOS 液晶响应仿真。手头已有灰度－相位响应表，可以直接用引擎和 Kit 做光路仿真。想研究液晶材料、盒厚或驱动电压如何影响相位和偏振，则可以用新发布的 os-optics-lc 算出响应表，再放回同一条光路，观察它对成像或衍射的影响。&lt;br /&gt;
-• 新增两套可复现的 SLM 案例：一套用 LCOS 生成涡旋光束，核对焦环直径；另一套用 DMD 加载条纹，核对衍射方向和各级功率。Kit 可复现案例由 19 个增至 21 个。官网也新增了中英文案例专题、镜头处方图集和快速入门，方便用户和 Agent 按任务查找。&lt;br /&gt;
-• 镜头设计可以从现成处方起步。镜头库现收录 2,805 条参考处方、2,859 个配置，可按需求检索、比较，选出初始结构后直接仿真。&lt;br /&gt;
-• 新增导入器，支持批量导入自己的 .zmx、.len、.seq 顺序光学处方，按视场和波长查看 MTF，把一张图片通过镜头模拟成像，再对设计参数做带约束的局部优化。&lt;br /&gt;
-•  新增本地光机装配规划。使用自有机械件数据，可以为光学元件选择镜架、支杆和面包板孔位，检查安装接口与空间，预览装配效果，生成装配图、设计清单和采购清单。&lt;/p&gt;
-&lt;p&gt;怎么用：&lt;/p&gt;
-&lt;p&gt;在电脑上把官网 &lt;a href="https://opensci-optics.com/%E5%8F%91%E7%BB%99%E4%BD%A0%E7%9A%84"&gt;https://opensci-optics.com/发给你的&lt;/a&gt; Agent，然后告诉它你想做什么。&lt;/p&gt;
-&lt;p&gt;例如：&lt;br /&gt;
-“帮我从镜头库里找一个适合做 85 mm 人像镜头的初始处方。先和我确认画幅、光圈和视场要求，再比较候选方案，画出中心和边缘视场的 MTF。”&lt;/p&gt;
-&lt;p&gt;“帮我用 LCOS 空间光调制器生成涡旋光束。先和我确认波长、像素间距和透镜焦距，再模拟焦平面的光环，算出它的直径。”&lt;/p&gt;
-&lt;p&gt;欢迎分享您的设计和仿真结果。遇到问题或有功能建议，也欢迎到 GitHub Discussions 或 Issues 反馈。如果觉得好用，欢迎到主仓点个 Star 支持。&lt;/p&gt;
-&lt;p&gt;官网：&lt;a href="https://opensci-optics.com/"&gt;https://opensci-optics.com/&lt;/a&gt;&lt;br /&gt;
-主仓：&lt;a href="https://github.com/JunLin615/os-optics"&gt;https://github.com/JunLin615/os-optics&lt;/a&gt;&lt;br /&gt;
-Skill 仓：&lt;a href="https://github.com/JunLin615/os-optics-kit"&gt;https://github.com/JunLin615/os-optics-kit&lt;/a&gt;&lt;br /&gt;
-镜头库：&lt;a href="https://github.com/JunLin615/os-optics-lens"&gt;https://github.com/JunLin615/os-optics-lens&lt;/a&gt;&lt;br /&gt;
-液晶仿真库：&lt;a href="https://github.com/JunLin615/os-optics-lc"&gt;https://github.com/JunLin615/os-optics-lc&lt;/a&gt;&lt;/p&gt;
-
-	</content>
-    <source>
-      <title>V2EX</title>
-      <link rel="self" href="https://www.v2ex.com/index.xml"/>
-      <link rel="alternate" href="https://www.v2ex.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:debccd54-1330-5eba-a3f8-bbe1d91e9d6c</id>
-    <title>[推广] 海外 MAC MINI 出租，Claude Team 席位出售</title>
-    <updated>2026-12-04T10:26:17.000Z</updated>
-    <author>
-      <name>aravarav</name>
-    </author>
-    <published>2026-12-04T10:26:17.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262263#reply4"/>
-    <category term="IT 科技"/>
-    <content type="html">
-	&lt;p&gt;人在印尼雅加达工作了一段时间，手上有一些本地的电信运营商资源，就准备了一批 mac mini 用于出租。&lt;br /&gt;
-感谢各位支持。&lt;br /&gt;
-1.个人独享整台 MAC MINI 设备，不共享。&lt;br /&gt;
-2.有大量的家宽 IP 资源， 每台可配置 1 个静态 IP。&lt;br /&gt;
-3.认识一些本地印尼人，可以联系本地人来认证。包括提供本地手机号，支付等&lt;br /&gt;
-4.可提供 claude team, claude max 账号等。&lt;br /&gt;
-4.实测 claude, openai, gork，google gemini 都可正常使用。&lt;/p&gt;
-&lt;p&gt;为感谢 V 友支持，使用优惠码，赠送 UU 远程 SVIP 会员（买一赠一）。&lt;/p&gt;
-&lt;p&gt;使用 claude 手搓了一个网站，考虑不周的地方，请各位见谅。&lt;br /&gt;
-网址：&lt;a href="https://minord.cloud/"&gt;https://minord.cloud&lt;/a&gt;&lt;br /&gt;
-优惠码：v2ex_special&lt;br /&gt;
-联系客服人员领取优惠&lt;/p&gt;
-
-	</content>
-    <source>
-      <title>V2EX</title>
-      <link rel="self" href="https://www.v2ex.com/index.xml"/>
-      <link rel="alternate" href="https://www.v2ex.com/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:1160cbba-7b84-5ac6-a220-40039fd40199</id>
     <title>re:Invent 2026 世界开发者说 EP 03 | 海外技术专家看中国 AI：他们关注什么，又有哪些疑问？</title>
     <updated>2026-12-04T10:20:15.000Z</updated>
@@ -3412,26 +4172,6 @@ Skill 仓：&lt;a href="https://github.com/JunLin615/os-optics-kit"&gt;https://g
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:83ab060f-6440-5c77-b824-c277dd7f4ba6</id>
-    <title>[分享创造] 用 agy+github 纯云端发布了一个 AI 应用 本地一行代码都不用写 再也不用担心我的硬盘读写了</title>
-    <updated>2026-12-04T10:19:14.000Z</updated>
-    <author>
-      <name>zhuang0718</name>
-    </author>
-    <published>2026-12-04T10:19:14.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262262#reply0"/>
-    <category term="IT 科技"/>
-    <content type="html">
-	&lt;p&gt;全程就是纯云端：Gemini Neon 模型直接连着我的 GitHub 仓库。 最后 cf 托管部署发布正式应用。。。。&lt;/p&gt;
-
-	</content>
-    <source>
-      <title>V2EX</title>
-      <link rel="self" href="https://www.v2ex.com/index.xml"/>
-      <link rel="alternate" href="https://www.v2ex.com/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:f908c435-053c-5e28-add4-a2e8d8b4fd50</id>
     <title>巴黎第二届人工智能峰会Adopt AI  欧洲寄希望工业行业能迎头赶上</title>
     <updated>2026-12-04T10:19:09.000Z</updated>
@@ -3446,202 +4186,6 @@ Skill 仓：&lt;a href="https://github.com/JunLin615/os-optics-kit"&gt;https://g
       <title>法国国际广播电台 RFI 中文（待测试）</title>
       <link rel="self" href="https://cn.rfi.fr/general/rss"/>
       <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:0bd7846a-8d0a-5b81-bfab-ad99a84286fe</id>
-    <title>[Tesla] FSD 国内推送了</title>
-    <updated>2026-12-04T10:16:31.000Z</updated>
-    <author>
-      <name>hubaq</name>
-    </author>
-    <published>2026-12-04T10:16:31.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262260#reply12"/>
-    <category term="IT 科技"/>
-    <content type="html">
-	&lt;p&gt;车辆交付且购买特斯拉辅助驾驶套件后预计 2-6 周完成开通准备，实际时长可能因情况变化而延长。&lt;/p&gt;
-
-	</content>
-    <source>
-      <title>V2EX</title>
-      <link rel="self" href="https://www.v2ex.com/index.xml"/>
-      <link rel="alternate" href="https://www.v2ex.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:f6a91a10-8480-5ab4-81f6-48210f9dc261</id>
-    <title>[推广] [周末福利] 免费白嫖 claude-opus-5-5、gpt-6.2-sol、grok-4.7、deepseek-v4.1-flash（注册即送 5 刀试用额度）</title>
-    <updated>2026-12-04T10:12:15.000Z</updated>
-    <author>
-      <name>wxy3464</name>
-    </author>
-    <published>2026-12-04T10:12:15.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262259#reply1"/>
-    <category term="IT 科技"/>
-    <content type="html">
-	&lt;p&gt;各位 V 友好，Midalo 中转站 第五弹周末福利来啦。&lt;/p&gt;
-&lt;p&gt;无论是写代码、分析报错、总结资料，还是测试不同模型的回答效果，都可以先用试用额度跑一跑，看看是否符合自己的需求。&lt;/p&gt;
-&lt;h1&gt;不废话，直接上福利&lt;/h1&gt;
-&lt;p&gt;Midalo 站点注册地址：&lt;a href="https://midalo.ai/sign-up?aff=AG0W"&gt;https://midalo.ai/sign-up?aff=AG0W&lt;/a&gt;  一定要用这个地址注册，不然看不到注册 ID，防止后面领不到鸡蛋）&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;注册后在 QQ 群留下你的站内用户 ID 或用户名，群管理会手动发送 5 刀到钱包余额，发完会在楼内回复告知。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Midalo API 官方 QQ 群：1030748124 （进群备注好进群信息）&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Midalo 官方客服 QQ：3809674723 （添加备注来意）&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;微信联系方式：wjn168178 （B 端老板可加）&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;img alt="image" loading="lazy" src="https://yunxiansy.github.io/yunxian-feeds/media/d5a9d95ec170b8d175f51b67be5a9706e9fbb923d99fc921113569b2297c1615.png" /&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h1&gt;Midalo 站点支持模型&lt;/h1&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;Claude （满血爽吃）&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;GPT （大家选择最多）&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Gemini （稳定可以使用）&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;DeepSeek （价格低稳定好用，大家的最爱）&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Grok&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;GLM&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Kimi&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;h1&gt;Midalo 中转站能帮你做什么？&lt;/h1&gt;
-&lt;p&gt;💻 编程开发&lt;/p&gt;
-&lt;p&gt;接入 Claude Code、Cursor 等工具，辅助生成代码、分析报错、整理项目文档。需要更换模型时，可根据文档调整模型参数，减少多平台重复配置。&lt;/p&gt;
-&lt;p&gt;✍️ 学习与内容创作&lt;/p&gt;
-&lt;p&gt;用于总结长文、翻译资料、润色文案、生成脚本和整理笔记。不同任务可以尝试不同模型，找到适合自己的使用组合。&lt;/p&gt;
-&lt;p&gt;🎨 图片与视频生成&lt;/p&gt;
-&lt;p&gt;除文本模型外，Midalo 还提供图像及视频生成能力，适合制作配图、短视频素材和创意内容。&lt;/p&gt;
-&lt;p&gt;🔧 搭建个人 AI 工具&lt;/p&gt;
-&lt;p&gt;支持在 Cherry Studio 等客户端中配置接口，也可以将模型接入自己的应用、脚本或工作流，打造更符合个人需求的 AI 助手。&lt;/p&gt;
-&lt;p&gt;&lt;img alt="image" loading="lazy" src="https://yunxiansy.github.io/yunxian-feeds/media/f04ac51d5d89214198f53c0d44a039be526ca26c31176f8e06082dcef4feff85.png" /&gt;&lt;/p&gt;
-
-	</content>
-    <source>
-      <title>V2EX</title>
-      <link rel="self" href="https://www.v2ex.com/index.xml"/>
-      <link rel="alternate" href="https://www.v2ex.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:3763abfa-55ee-534b-92ca-5136d0290e07</id>
-    <title>[分享创造] Chrome 扩展「页译」-AI 网页翻译，提取、更正，支持网页登录和 API key 模式</title>
-    <updated>2026-12-04T10:09:50.000Z</updated>
-    <author>
-      <name>my51paper</name>
-    </author>
-    <published>2026-12-04T10:09:50.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262258#reply3"/>
-    <category term="IT 科技"/>
-    <content type="html">
-	&lt;h1&gt;页译 · AI 网页翻译 Chrome 扩展&lt;/h1&gt;
-&lt;p&gt;经常需要把外文网文章整理成中文？「页译」可以在浏览器里对照翻译，并把译文复制成可粘贴到 CMS 或 HTML 编辑器的干净 HTML。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;正文提取&lt;/strong&gt;：过滤网页里的分享栏、广告和推荐内容，保留标题、列表、表格和图片。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;对照翻译&lt;/strong&gt;：原文和译文左右并排，支持半屏预览。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;按意见重译&lt;/strong&gt;：提交术语、用词或排版意见后，AI 会重新翻译。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;模型可选&lt;/strong&gt;：支持 DeepSeek、ChatGPT、Gemini、Claude、豆包、Kimi 和兼容 API，也支持网页登录后回填 AI 回复。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;一键复制 HTML&lt;/strong&gt;：文末保留作者和原文链接，并附上经济管理文库链接。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://github.com/vcstock/yeyi-chrome-extension/releases/tag/v1.0.3"&gt;下载页译 v1.0.3&lt;/a&gt; · &lt;a href="https://github.com/vcstock/yeyi-chrome-extension/blob/main/docs/preview.png"&gt;查看演示截图&lt;/a&gt; · &lt;a href="https://github.com/vcstock/yeyi-chrome-extension"&gt;查看源码&lt;/a&gt;&lt;/p&gt;
-&lt;h2&gt;安装方法&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;下载发布页里的 ZIP 并解压。&lt;/li&gt;
-&lt;li&gt;在 Chrome 打开 &lt;code&gt;chrome://extensions&lt;/code&gt;，开启「开发者模式」。&lt;/li&gt;
-&lt;li&gt;点击「加载已解压的扩展程序」，选中包含 &lt;code&gt;manifest.json&lt;/code&gt; 的文件夹。&lt;/li&gt;
-&lt;li&gt;打开要翻译的网页，点击浏览器工具栏里的「页译」。&lt;/li&gt;
-&lt;/ol&gt;
-
-	</content>
-    <source>
-      <title>V2EX</title>
-      <link rel="self" href="https://www.v2ex.com/index.xml"/>
-      <link rel="alternate" href="https://www.v2ex.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:9fe4b086-1857-5415-9647-c50cd5a6e569</id>
-    <title>[推广] 阿里云企业账号|腾讯云实名账号-代开号代充值-账号免费开！</title>
-    <updated>2026-12-04T10:06:35.000Z</updated>
-    <author>
-      <name>xh2006000</name>
-    </author>
-    <published>2026-12-04T10:06:35.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262257#reply0"/>
-    <category term="IT 科技"/>
-    <content type="html">
-	&lt;p&gt;云杯网全球云总经销商，为您提供是一站式上云服务&lt;br /&gt;
-阿里云国际 &lt;a href="http://www.alibabacloud.com/"&gt;www.alibabacloud.com&lt;/a&gt;&lt;br /&gt;
-阿里巴巴集团云计算品牌，全球第三云计算提供商&lt;br /&gt;
-腾讯云国际 &lt;a href="http://www.tencentcloud.com/"&gt;www.tencentcloud.com&lt;/a&gt;&lt;br /&gt;
-腾讯集团云计算子品牌，亚洲最大云计算厂商之一&lt;br /&gt;
-Aws 亚马逊 &lt;a href="http://amazon.com/"&gt;amazon.com&lt;/a&gt;&lt;br /&gt;
-亚马逊公司云计算部门，全球最大云计算厂商&lt;br /&gt;
-┏ 阿里云｜腾讯云&lt;br /&gt;
-┃&lt;br /&gt;
-┃ └ 30U 起充值｜账户免费  1000U 低至 7 折&lt;br /&gt;
-┃&lt;br /&gt;
-┣ Aws（亚马逊云）｜谷歌云&lt;br /&gt;
-┃&lt;br /&gt;
-┃ └ 200U 起充值｜账户免费&lt;br /&gt;
-┃&lt;br /&gt;
-┣ 关于国际云&lt;br /&gt;
-┃&lt;br /&gt;
-┃ ├ 所有云账户免费&lt;br /&gt;
-┃ ├ 技术支持 365&lt;em&gt;24H&lt;br /&gt;
-┃ └ 接受 USDT 付款&lt;br /&gt;
-┃&lt;br /&gt;
-┣ TG 在线客服&lt;br /&gt;
-┃ @&lt;a href="https://www.v2ex.com/member/cloudcup"&gt;cloudcup&lt;/a&gt;&lt;br /&gt;
-┃ ├TG 自助开户充值机器人&lt;br /&gt;
-┃  @&lt;a href="https://www.v2ex.com/member/cloudcz_bot"&gt;cloudcz_bot&lt;/a&gt;&lt;br /&gt;
-┣ 多云管理平台 - 7&lt;/em&gt;24 自助开户充值=&lt;br /&gt;
-┗ &lt;a href="https://cloudcup.online/"&gt;https://cloudcup.online⁣&lt;/a&gt;&lt;/p&gt;
-
-	</content>
-    <source>
-      <title>V2EX</title>
-      <link rel="self" href="https://www.v2ex.com/index.xml"/>
-      <link rel="alternate" href="https://www.v2ex.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:982e3730-5d64-5a4e-b2cf-9bf1ec5ef4bf</id>
-    <title>[问与答] 美区 Apple Store 能帮啥支付方式？</title>
-    <updated>2026-12-04T10:06:10.000Z</updated>
-    <author>
-      <name>demis</name>
-    </author>
-    <published>2026-12-04T10:06:10.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1262256#reply0"/>
-    <category term="IT 科技"/>
-    <content type="html">
-	&lt;p&gt;好不容易搞了个美国手机号，然后注册了 PayPal，然后被封了。刚听了隔壁的老哥也是这样～～～所以还能绑什么支付方式？&lt;/p&gt;
-
-	</content>
-    <source>
-      <title>V2EX</title>
-      <link rel="self" href="https://www.v2ex.com/index.xml"/>
-      <link rel="alternate" href="https://www.v2ex.com/"/>
     </source>
   </entry>
   <entry>
@@ -4033,40 +4577,6 @@ https://shows.acast.com/initium-reports/20261204-international-jensen-huang-as-n
       <title>雷锋网</title>
       <link rel="self" href="https://www.leiphone.com/feed"/>
       <link rel="alternate" href="https://www.leiphone.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:75f02d38-b08e-59dc-80bc-03ab1dcbd1d6</id>
-    <title>日美财长会谈 高度警惕日元贬值将联合干预汇市</title>
-    <updated>2026-12-04T08:38:59.000Z</updated>
-    <author>
-      <name>东京特约记者 楚良一</name>
-    </author>
-    <published>2026-12-04T08:38:59.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261204-%E6%97%A5%E7%BE%8E%E8%B4%A2%E9%95%BF%E4%BC%9A%E8%B0%88-%E9%AB%98%E5%BA%A6%E8%AD%A6%E6%83%95%E6%97%A5%E5%85%83%E8%B4%AC%E5%80%BC%E5%B0%86%E8%81%94%E5%90%88%E5%B9%B2%E9%A2%84%E6%B1%87%E5%B8%82"/>
-    <category term="时政"/>
-    <content type="html">日本财务大臣片山皋月与美国财政部长贝森特于日本时间12月3日晚通过线上方式举行了会谈。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:e61d043d-7133-58c2-8018-ecc4d52e1294</id>
-    <title>涉跨境镇压在台日裔媒体人　香港施袭者遭重判入狱4年半</title>
-    <updated>2026-12-04T08:31:35.000Z</updated>
-    <author>
-      <name>香港特约记者 麦燕庭</name>
-    </author>
-    <published>2026-12-04T08:31:35.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261204-%E6%B6%89%E8%B7%A8%E5%A2%83%E9%95%87%E5%8E%8B%E5%9C%A8%E5%8F%B0%E6%97%A5%E8%A3%94%E5%AA%92%E4%BD%93%E4%BA%BA-%E9%A6%99%E6%B8%AF%E6%96%BD%E8%A2%AD%E8%80%85%E9%81%AD%E9%87%8D%E5%88%A4%E5%85%A5%E7%8B%B14%E5%B9%B4%E5%8D%8A"/>
-    <category term="时政"/>
-    <content type="html">经常评论中国及两岸政治议题的日裔资深媒体人兼印太战略智库执行长矢板明夫，今年7月在台中遭有黑帮背景的港人廖港发袭击，案件被台湾检方定性为「跨境镇压」。廖港发周四(3日)遭台中地方法院判囚4年半。矢板明夫认为，判决对受雇来台施袭者是一个警告，亦提高幕后主使者的犯罪成本，并期望各方能继续追查幕后黑手的身分。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
     </source>
   </entry>
   <entry>
@@ -4820,7 +5330,7 @@ https://shows.acast.com/initium-reports/20261204-international-jensen-huang-as-n
     <published>2026-12-04T05:39:07.000Z</published>
     <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734614.html"/>
     <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734614.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/f3c22675d4cc618142db1264e4434f3bc16be2bb8209fdddf981367ff6baba42.jpg" alt="" /&gt;&lt;/a&gt;&lt;div&gt;
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734614.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/f3c22675d4cc618142db1264e4434f3bc16be2bb8209fdddf981367ff6baba42.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
 &lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
 &lt;strong&gt;标题：&lt;/strong&gt;水瓶Aquarian｜东京马喰町站事件：室友回忆张雨轩“上课听不懂、变得越来越烦躁”&lt;br /&gt;
 &lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%B0%B4%E7%93%B6Aquarian" target="_blank"&gt;水瓶纪元&lt;/a&gt;&lt;br /&gt;
@@ -5529,23 +6039,6 @@ https://shows.acast.com/initium-reports/20261204-international-jensen-huang-as-n
       <title>纽约时报中文版（待测试）</title>
       <link rel="self" href="https://cn.nytimes.com/rss/"/>
       <link rel="alternate" href="https://cn.nytimes.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:6ddd4980-771d-5930-a23b-28a4baf2c6b3</id>
-    <title>在中国，人工智能“一人公司”正在迅速发展</title>
-    <updated>2026-12-04T00:34:15.000Z</updated>
-    <author>
-      <name>阿曼亭</name>
-    </author>
-    <published>2026-12-04T00:34:15.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261204-%E5%9C%A8%E4%B8%AD%E5%9B%BD%EF%BC%8C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD-%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8-%E6%AD%A3%E5%9C%A8%E8%BF%85%E9%80%9F%E5%8F%91%E5%B1%95"/>
-    <category term="时政"/>
-    <content type="html">法国世界报周四刊出文章，介绍在中国，有越来越多的城市开始押注依靠人工智能创业的“一人公司”。这些城市希望借此缓解大学毕业生的就业压力，避免年轻人陷入失业困境。但有人批评说，这是“披着外衣的高级版灵活就业”。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
     </source>
   </entry>
   <entry>
@@ -6318,23 +6811,6 @@ https://shows.acast.com/initium-reports/20261204-international-jensen-huang-as-n
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:c6e33d6e-945f-5c30-a49c-0c16ed2c0096</id>
-    <title>黄仁勋：英伟达芯片确实存在被走私出境，与黄乐多次发生性关系</title>
-    <updated>2026-12-03T22:43:12.000Z</updated>
-    <author>
-      <name>阿曼亭</name>
-    </author>
-    <published>2026-12-03T22:43:12.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261203-%E9%BB%84%E4%BB%81%E5%8B%8B-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E7%A1%AE%E5%AE%9E%E5%AD%98%E5%9C%A8%E8%A2%AB%E8%B5%B0%E7%A7%81%E5%87%BA%E5%A2%83%EF%BC%8C%E4%B8%8E%E9%BB%84%E4%B9%90%E5%A4%9A%E6%AC%A1%E5%8F%91%E7%94%9F%E6%80%A7%E5%85%B3%E7%B3%BB"/>
-    <category term="时政"/>
-    <content type="html">在周四英伟达首席执行官黄仁勋首次出席国会公开听证会时，以民主党参议员伊丽莎白·沃伦为首的美国国会议员，对黄仁勋进行了轮番质询。黄仁勋在参议院听证会上承认,英伟达公司的芯片确实存在被走私至海外的情况，但他并未明确提及中国。黄仁勋还告诉国会议员，他与黄乐发生过多次性关系。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:0a61bb8a-8572-5d51-ae3a-dcbc9ba036a0</id>
     <title>多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进</title>
     <updated>2026-12-03T21:47:44.000Z</updated>
@@ -6369,159 +6845,6 @@ https://shows.acast.com/initium-reports/20261204-international-jensen-huang-as-n
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:9da10330-bea2-5514-b6e8-9134795a266a</id>
-    <title>一名美国议员责怪黄仁勋“出卖”美国</title>
-    <updated>2026-12-03T21:25:13.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-03T21:25:13.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261203-%E4%B8%80%E5%90%8D%E7%BE%8E%E5%9B%BD%E8%AE%AE%E5%91%98%E8%B4%A3%E6%80%AA%E9%BB%84%E4%BB%81%E5%8B%8B-%E5%87%BA%E5%8D%96-%E7%BE%8E%E5%9B%BD"/>
-    <category term="时政"/>
-    <content type="html">周四，在英伟达首席执行官黄仁勋首次出席美国国会委员会公开听证会时，民主党参议员鲁本·加列戈（Ruben Gallego）指责黄仁勋为了无情追逐利润而背叛了美国。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:242d7236-41e1-5726-a2f2-5624ddd36fde</id>
-    <title>中国为何不正式承认平壤是一个拥有核武器的国家 ？</title>
-    <updated>2026-12-03T21:21:22.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-03T21:21:22.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261203-%E4%B8%AD%E5%9B%BD%E4%B8%BA%E4%BD%95%E4%B8%8D%E6%AD%A3%E5%BC%8F%E6%89%BF%E8%AE%A4%E5%B9%B3%E5%A3%A4%E6%98%AF%E4%B8%80%E4%B8%AA%E6%8B%A5%E6%9C%89%E6%A0%B8%E6%AD%A6%E5%99%A8%E7%9A%84%E5%9B%BD%E5%AE%B6"/>
-    <category term="时政"/>
-    <content type="html">随着金正恩结束对中国的访问，这两个亚洲国家合作的一个重要主题出现了：承认平壤是一个核国家。北京继续拒绝正式承认平壤是一个拥有核武器的国家。法国媒体CNews3日报道了其中的几个原因。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:8637a311-ecd6-5375-ac35-7cefad3f5bd0</id>
-    <title>比亚迪在法国南部选址考察</title>
-    <updated>2026-12-03T21:19:08.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-03T21:19:08.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261203-%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%9C%A8%E6%B3%95%E5%9B%BD%E5%8D%97%E9%83%A8%E9%80%89%E5%9D%80%E8%80%83%E5%AF%9F"/>
-    <category term="时政"/>
-    <content type="html">2026年12月3日，比亚迪（BYD）董事长兼总裁王传福率领约20人代表团抵达法国南部东比利牛斯省（Pyrénées-Orientales）的里沃萨尔特（Rivesaltes），实地考察了一块至少150公顷的土地，并就在此建设电池工厂展开磋商。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:420541e9-2162-5559-9322-851fedea9069</id>
-    <title>英首相延后决定“玫瑰银行”油田开发项目</title>
-    <updated>2026-12-03T21:17:18.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-03T21:17:18.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261203-%E8%8B%B1%E9%A6%96%E7%9B%B8%E5%BB%B6%E5%90%8E%E5%86%B3%E5%AE%9A-%E7%8E%AB%E7%91%B0%E9%93%B6%E8%A1%8C-%E6%B2%B9%E7%94%B0%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE"/>
-    <category term="时政"/>
-    <content type="html">英国首相安迪·伯纳姆（Andy Burnham）周四向公众保证，政府将“尽快”就北海'玫瑰银行'油田的开发做出决定。该项目在执政的工党内部引发了分歧。多家英国媒体报道称，尽管政府尚未正式设定时间表，但这项备受争议的项目的公告预计要到2027年才会发布，而最初预计会在圣诞节前发布。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:345e8c3b-b699-5d2d-94d6-6b62aedfdb64</id>
-    <title>泽利吉以阿尔及利亚名义申遗成功</title>
-    <updated>2026-12-03T21:14:05.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-03T21:14:05.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261203-%E6%B3%BD%E5%88%A9%E5%90%89%E4%BB%A5%E9%98%BF%E5%B0%94%E5%8F%8A%E5%88%A9%E4%BA%9A%E5%90%8D%E4%B9%89%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F"/>
-    <category term="时政"/>
-    <content type="html">12月3日，联合国教育、科学及文化组织（UNESCO）正式以阿尔及利亚名义将“泽利吉”（Zellidje）列入《人类非物质文化遗产代表作名录》。这一艺术形式是阿尔及利亚建筑身份中地道且不可或缺的基石。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:72bbea0a-81e3-55ed-934c-1d49d2537a4c</id>
-    <title>爱沙尼亚：必须立即采取行动阻止俄导弹侵入欧洲</title>
-    <updated>2026-12-03T20:43:01.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-03T20:43:01.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261203-%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A-%E5%BF%85%E9%A1%BB%E7%AB%8B%E5%8D%B3%E9%87%87%E5%8F%96%E8%A1%8C%E5%8A%A8%E9%98%BB%E6%AD%A2%E4%BF%84%E5%AF%BC%E5%BC%B9%E4%BE%B5%E5%85%A5%E6%AC%A7%E6%B4%B2"/>
-    <category term="时政"/>
-    <content type="html">爱沙尼亚内政部长伊戈尔·塔罗（Igor Taro）周四接受法新社采访时表示，爱沙尼亚敦促欧洲做好准备，警告称俄罗斯对欧洲领土发动袭击的风险日益增加。塔罗警告说：“我希望在导弹袭击发生之前，各方能够达成共识。我们不应该坐等自卫，坐等被击中。我们必须先发制人”。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:8f522a9c-8043-5c22-bda6-74a548d7c8e5</id>
-    <title>金正恩防弹列车照片凸显李雪主</title>
-    <updated>2026-12-03T20:40:55.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-03T20:40:55.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261203-%E9%87%91%E6%AD%A3%E6%81%A9%E9%98%B2%E5%BC%B9%E5%88%97%E8%BD%A6%E7%85%A7%E7%89%87%E5%87%B8%E6%98%BE%E6%9D%8E%E9%9B%AA%E4%B8%BB"/>
-    <category term="时政"/>
-    <content type="html">金正恩访华行程刚刚结束。与一年前不同的是，此次站到了聚光灯下的是夫人李雪主而非女儿金主爱。这被解读为金正恩此次是按照领导人携配偶出席的通常外交惯例，意在凸显与中国平等的"正常国家"面貌。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:3de07c69-21ed-5dcd-b3ba-9c883b0e504e</id>
-    <title>德国将向乌克兰提供新型防空系统</title>
-    <updated>2026-12-03T20:33:59.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-03T20:33:59.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261203-%E5%BE%B7%E5%9B%BD%E5%B0%86%E5%90%91%E4%B9%8C%E5%85%8B%E5%85%B0%E6%8F%90%E4%BE%9B%E6%96%B0%E5%9E%8B%E9%98%B2%E7%A9%BA%E7%B3%BB%E7%BB%9F"/>
-    <category term="时政"/>
-    <content type="html">德国国防部长鲍里斯·皮斯托里乌斯（Boris Pistorius）周四表示，德国将向乌克兰提供额外的 IRIS-T 防空系统，以应对俄罗斯近一段日益增加的空袭。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:24d16c07-6325-5ce8-9a59-51d544ab75ce</id>
-    <title>法国向法属圭亚那归还6具印第安人遗骸</title>
-    <updated>2026-12-03T20:30:47.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-03T20:30:47.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261203-%E6%B3%95%E5%9B%BD%E5%90%91%E6%B3%95%E5%B1%9E%E5%9C%AD%E4%BA%9A%E9%82%A3%E5%BD%92%E8%BF%986%E5%85%B7%E5%8D%B0%E7%AC%AC%E5%AE%89%E4%BA%BA%E9%81%97%E9%AA%B8"/>
-    <category term="时政"/>
-    <content type="html">12月3日，法国将国家自然历史博物馆保存的 6具原住民（卡利纳族）遗骸归还给法属圭亚那。法国总统马克龙3日在在爱丽舍宫接见圭亚那土著民族代表时说道：“我们今天面临的是法国历史上的黑暗部分”。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:7e362b4a-612f-5741-a309-1cdc2d19ea60</id>
     <title>Agent 能不能真正用到机器人上？杭擎智能探索总结</title>
     <updated>2026-12-03T18:34:15.000Z</updated>
@@ -6536,57 +6859,6 @@ https://shows.acast.com/initium-reports/20261204-international-jensen-huang-as-n
       <title>InfoQ 中文站</title>
       <link rel="self" href="https://www.infoq.cn/feed.xml"/>
       <link rel="alternate" href="https://www.infoq.cn"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:e53588cf-df91-58f4-a999-d4775a91290d</id>
-    <title>美商务部长被指常阻挠对英伟达芯片走私调查 以至手下将调查转交FBI</title>
-    <updated>2026-12-03T18:28:33.000Z</updated>
-    <author>
-      <name>弗林</name>
-    </author>
-    <published>2026-12-03T18:28:33.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261203-%E7%BE%8E%E5%95%86%E5%8A%A1%E9%83%A8%E9%95%BF%E8%A2%AB%E6%8C%87%E5%B8%B8%E9%98%BB%E6%8C%A0%E5%AF%B9%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E8%B5%B0%E7%A7%81%E7%9A%84%E8%B0%83%E6%9F%A5-%E4%BB%A5%E8%87%B3%E6%89%8B%E4%B8%8B%E5%B0%86%E8%B0%83%E6%9F%A5%E8%BD%AC%E4%BA%A4fbi"/>
-    <category term="时政"/>
-    <content type="html">据哥伦比亚广播公司（CBS）援引多位消息人士报导称，美国商务部调查人员在调查去年英伟达可疑芯片出口时，因受到卢特尼克（Howard Lutnick）部长等人的干预而感到极为沮丧，于是开始将调查转交联邦调查局（FBI）。涉及违反出口管制的调查，通常由美国商务部的人员负责。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:b0a0f0c7-b770-5145-8c61-b2eeae0d3701</id>
-    <title>莫斯科凭疑似通话纪录传召法英大使　巴黎伦敦斥“假文件”</title>
-    <updated>2026-12-03T18:10:08.000Z</updated>
-    <author>
-      <name>娜塔莎</name>
-    </author>
-    <published>2026-12-03T18:10:08.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261203-%E8%8E%AB%E6%96%AF%E7%A7%91%E5%87%AD%E7%96%91%E4%BC%BC%E9%80%9A%E8%AF%9D%E7%BA%AA%E5%BD%95%E4%BC%A0%E5%8F%AC%E6%B3%95%E8%8B%B1%E5%A4%A7%E4%BD%BF-%E5%B7%B4%E9%BB%8E%E4%BC%A6%E6%95%A6%E6%96%A5-%E5%81%87%E6%96%87%E4%BB%B6"/>
-    <category term="时政"/>
-    <content type="html">俄罗斯与法国、英国再爆外交争议。莫斯科传召法英驻俄大使，理由是一份据称涉及两国领导人讨论乌克兰战争的通话纪录；不过，巴黎和伦敦都坚称，这份文件是伪造。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:d1194dac-7e6a-5e6b-b203-59c58c6354eb</id>
-    <title>黄仁勋国会听证会遭连番质询　涉华芯片流向及私人关系成焦点</title>
-    <updated>2026-12-03T17:59:07.000Z</updated>
-    <author>
-      <name>华盛顿特约记者 陈米亚</name>
-    </author>
-    <published>2026-12-03T17:59:07.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261203-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%9B%BD%E4%BC%9A%E5%90%AC%E8%AF%81%E4%BC%9A%E9%81%AD%E8%BF%9E%E7%95%AA%E8%B4%A8%E8%AF%A2-%E6%B6%89%E5%8D%8E%E8%8A%AF%E7%89%87%E6%B5%81%E5%90%91%E5%8F%8A%E7%A7%81%E4%BA%BA%E5%85%B3%E7%B3%BB%E6%88%90%E7%84%A6%E7%82%B9"/>
-    <category term="时政"/>
-    <content type="html">美国芯片巨头英伟达（Nvidia）执行长黄仁勋周四出席国会听证会，遭两党参议员连番质询，焦点包括英伟达芯片涉嫌流入中国、公司出口管制及其与新加坡商界人士黄乐的私人关系。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
     </source>
   </entry>
   <entry>
@@ -7274,58 +7546,6 @@ https://shows.acast.com/initium-reports/20261204-international-jensen-huang-as-n
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:0fbc0498-5523-50b5-9add-911a42a7f85f</id>
-    <title>【CDT关注】中国人权｜AI时代，中国年轻人用创意反击中共极权</title>
-    <updated>2026-12-03T14:14:52.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-03T14:14:52.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734595.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734595.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/20401a481d2d05270021f8e6c89677a47123d05601128f978dbb435d3b8ceeb1.png" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;人权组织“中国人权”近日在X上&lt;a href="https://x.com/hrichina/status/2128336424139395366"&gt;推荐&lt;/a&gt;了四个中文网站：1.记录白纸运动时一代中学生记忆的“白纸记忆档案馆”。2.可以查询并评价本地全国人大代表的“全过程民主模拟器”。3.追踪中共干部人事变动与关系网络的“组织部广场”。4.让玩家扮演审查员的网页小游戏“真理部办公室 3D”。这四个项目均出自个人或小型团队之手，制作者借助现有的AI新技术，以较低的成本完成开发，并以网站、小游戏等形式呈现，方便普通用户浏览、查询、体验。它们分别涉及保存公共记忆、追问代议制度、梳理权力逻辑和揭示审查，在不同程度上指向中共的极权统治与言论审查。在AI时代，官方的监控与审查技术日益精密，但技术进步也降低了个人行动的门槛，个人和小团队得以用更低的成本整理、保存并重新传播被屏蔽的信息，这本身构成了对国家机器的一种“创意反抗”。据“中国人权”的统计，四个网站的首发推文合计曝光超过220万次。&lt;/p&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;四个网站：AI时代，中国年轻人用创意反击中共极权&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://x.com/hrichina/status/2128336424139395366" target="_blank"&gt;中国人权&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.3&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%99%BD%E7%BA%B8%E8%BF%90%E5%8A%A8" target="_blank"&gt;白纸运动&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%A8%E8%BF%87%E7%A8%8B%E4%BA%BA%E6%B0%91%E6%B0%91%E4%B8%BB" target="_blank"&gt;全过程人民民主&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%AE%98%E5%91%98%E4%BB%BB%E5%85%8D" target="_blank"&gt;官员任免&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%AE%A1%E6%9F%A5" target="_blank"&gt;审查&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;h3&gt;一、白纸记忆档案馆：记录白纸运动时的中学生&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;网址：&lt;/strong&gt;&lt;a href="https://whitepaper-memory-museum.vercel.app/" target="_blank"&gt;whitepaper-memory-museum.vercel.app&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://whitepaper-memory-museum.vercel.app/" target="_blank"&gt;白纸记忆档案馆&lt;/a&gt;由“中国人权”的一位实习生发起并完成。2022年白纸运动发生时，这位实习生还是一名高中生。&lt;/p&gt;
-&lt;p&gt;档案馆的记录对象是白纸运动发生时正在读初中、高中的人，内容包括他们如何得知这场运动、如何理解“白纸”，以及这段经历对其此后生活的影响。网站为中英双语，共收集1191份问卷和17份文字访谈，问卷填写时间为2025年11月27日至2026年1月25日。首页的“声音墙”收录了695条开放题回答，分为“对个人的影响”和“对中国未来的看法”两类，均保留原文、仅做去标识化处理，未经润色。访客可以按回答来源和主题筛选浏览。&lt;/p&gt;
-&lt;p&gt;网站还说明，这些回答均为个人讲述，不代表当年所有中学生的经历。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/2044f8eda6f94a190d9918c06dff150a715669be02feb994bdfc870206400ab1.png" alt="file" /&gt;&lt;/p&gt;
-&lt;h3&gt;二、全过程民主模拟器：查询并评价本地人大代表&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;网址：&lt;/strong&gt;&lt;a href="https://qgcmz.com/" target="_blank"&gt;qgcmz.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;“全过程人民民主”是中共近年提出的政治概念。2023年，杭州“全过程人民民主实践中心”推出VR体验“我来当代表，参加人代会”，曾被网民讥为“申纪兰模拟器”（详见CDT此前文章&lt;a href="https://chinadigitaltimes.net/chinese/702140.html"&gt;《【网络民议】遥遥领先！的确是“全过程虚拟民主”》&lt;/a&gt;）。全过程民主模拟器由推特博主“李老师不是你老师”团队发起。&lt;/p&gt;
-&lt;p&gt;在&lt;a href="https://qgcmz.com/" target="_blank"&gt;全过程民主模拟器&lt;/a&gt;上，用户可以按地区找到本地的全国人大代表，查看其履历及资料出处，再投下“能代表我”或“不能代表我”的一票。网站还附有社保与税务计算器，用于估算个人的社保缴纳额与退休后可领取的养老金。&lt;/p&gt;
-&lt;p&gt;网站首页设有倒计时，并写有“这一次，也没有你的一票”。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/68933be084a12cdc28d634dfec044e83825d3628b487b445fbedcd700129abc6.png" alt="file" /&gt;&lt;/p&gt;
-&lt;h3&gt;三、组织部广场：谁进门，谁出门&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;网址：&lt;/strong&gt;&lt;a href="https://ccporg.org/" target="_blank"&gt;ccporg.org&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;中国数字时代此前曾在&lt;a href="https://chinadigitaltimes.net/chinese/734162.html"&gt;《【CDT关注】组织部广场｜中共干部人事变动与关系网络》&lt;/a&gt;一文中介绍过这一项目。&lt;a href="https://ccporg.org/" target="_blank"&gt;组织部广场&lt;/a&gt;由独立研究者李厚辰（世界苦茶）开发并维护。网站以人民大会堂的三维场景为界面，把2026年以来中共干部的人事变动做成可浏览的数据：任职和任前公示记为“进门”，被查、处分和司法记为“出门”，每条记录附原任职务、履历与原文链接，并每日更新。&lt;/p&gt;
-&lt;p&gt;它与一般任免汇总的最大区别，在于把升迁者与落马者放进同一张共事关系网络，读者可以直接看到某位落马者的同事此后是升是降。截至2026年11月18日，网站首页统计“进门”1021人、“出门”202人。据“中国人权”介绍，不少网友将其作为工具收藏。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/9df53e78c0dfc26ec46fe0ae1136429d959950d27381c80c817ad1202f6302ab.png" alt="file" /&gt;&lt;/p&gt;
-&lt;h3&gt;四、真理部办公室 3D：在十份文件里找违禁字&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;网址：&lt;/strong&gt;&lt;a href="https://minitrue-topaz.vercel.app/" target="_blank"&gt;minitrue-topaz.vercel.app&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://minitrue-topaz.vercel.app/" target="_blank"&gt;真理部办公室 3D&lt;/a&gt;是一款致敬奥威尔《一九八四》的网页小游戏。玩家扮演“第四审查科”的审查员，逐份审阅十份文件：发现违禁词就点选并盖章销毁，内容无误则按“放行”。错删或漏放都会触发警报，忠诚度归零则会被移交“101室”。&lt;/p&gt;
-&lt;p&gt;游戏界面仿照官方公文，带有文号、红色印章与“审查员鉴定书”，还有“老大哥在看着你”的标语。页面注明，违禁词表由大语言模型随机生成，“若与现实重合纯属巧合”。玩家也可以投稿违禁句。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/05ca563795ed0cbf44075b395435bbe67a793458a5860c4ed9c6eb4bfd7f9306.png" alt="file" /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:cf84a6cb-12fc-5dfc-96fd-5878b4c1b056</id>
     <title>又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊</title>
     <updated>2026-12-03T14:05:35.000Z</updated>
@@ -7425,24 +7645,6 @@ https://shows.acast.com/initium-reports/20261204-international-jensen-huang-as-n
       <title>少数派</title>
       <link rel="self" href="https://sspai.com/feed"/>
       <link rel="alternate" href="https://sspai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:1128c377-a1a2-52fb-a6ca-4fe6d0f19f3b</id>
-    <title>每日一语 2026.12.2</title>
-    <updated>2026-12-03T12:02:51.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-03T12:02:51.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734589.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;p&gt;未经批准不得重生。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/dc7f8461bb4f8c2762afd38239be15213a45c2bab7aa16b078cf30a3f1311e6b.png" alt="file" /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
     </source>
   </entry>
   <entry>
@@ -7647,130 +7849,6 @@ https://shows.acast.com/initium-reports/20261204-international-jensen-huang-as-n
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:2163b65b-f7d9-5f2e-a257-70b0aa949c94</id>
-    <title>城市的地得｜那个“恶魔”是怎样养成的</title>
-    <updated>2026-12-03T11:39:09.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-03T11:39:09.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734581.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734581.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/9828ae67039436d465bf843339bc6198f5857d61c9b20b8d630af78209e99b23.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;城市的地得｜那个“恶魔”是怎样养成的&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%9F%8E%E5%B8%82%E7%9A%84%E5%9C%B0%E5%BE%97" target="_blank"&gt;张3丰&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.3&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/5xDDwpMQqnqQEF9IJvx6PQ" target="_blank"&gt;微信公众号-城市的地得&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%A4%BE%E4%BC%9A%E8%BE%BE%E5%B0%94%E6%96%87%E4%B8%BB%E4%B9%89" target="_blank"&gt;社会达尔文主义&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;一位20岁的中国男留学生在日本地铁把一名女生推下，导致女生死亡。这起恶性事件的影响比很多人预料的大很多。&lt;/p&gt;
-&lt;p&gt;昨天，有不少日本人聚集在中国驻日大使馆前抗议，可见日本社会的情绪。&lt;/p&gt;
-&lt;p&gt;一位在日本的朋友告诉我，他儿子在读小学，不久前同学还邀请他去家里玩儿，事件发生后却通知他“以后不做朋友了”。&lt;/p&gt;
-&lt;p&gt;这就是普通人的情绪。你很难说服他“这是个案”，“个体不能代表群体”。&lt;/p&gt;
-&lt;p&gt;我看到不少中国自媒体的文章，都有正确的认知。谴责这位暴徒，反省国人的行为，甚至有人“代表自己的朋友”向日本女生家人道歉。&lt;/p&gt;
-&lt;p&gt;很可惜，这样的人在国内是少数。大部分人都是本能地辩解，甚至有人怪日本地铁为啥没有装防护设施。&lt;/p&gt;
-&lt;p&gt;比较理性的人，会称男生为“恶魔”。甚至有人认为“有些孩子生来就是坏”，这种简单的思维，实际上是让自己心安——“他”是恶魔，“我们”（社会）就没有问题，不需要反思了。&lt;/p&gt;
-&lt;p&gt;到现在为止，能看到的信息并不够，也没看到有中国的机构媒体，试图去采访男生的成长环境。但是，这个男生非常坦白，他已经讲述的内容，已经足够震撼人心，让我不得不做进一步思考。&lt;/p&gt;
-&lt;p&gt;他刚去日本一个月。在这一个月内，妈妈已经去看了他两次，近第二次就待了一周。案发时，他妈妈才回国三天。&lt;/p&gt;
-&lt;p&gt;他让妈妈来日本看他，母亲拒绝，他先是威胁“想死”，母亲说“随便”。他供述，如果自己杀了人，就会被抓，妈妈就会来日本了。&lt;/p&gt;
-&lt;p&gt;他选择推下那个女生，是因为她比较矮小，自己能够确保成功。他知道推下后女生必死，这正是他要追求的。&lt;/p&gt;
-&lt;p&gt;我认为这简单的事实足以反映出我们的教育中存在的问题。这个男生心中有三个观念，实际上具备相当的普遍性：&lt;/p&gt;
-&lt;p&gt;第一，“弱小的人是该死的”。在社会上对妇女儿童犯罪的人，并不鲜见。过去几年我们也看到多起针对小学生犯罪的。他们要“报复社会”的时候，专门向比自己弱的人下手。&lt;/p&gt;
-&lt;p&gt;在教育上，我们这个社会流行灌输“落后就要挨打”“弱肉强食”，实际上是让普通人产生“我是强者”的幻觉。&lt;/p&gt;
-&lt;p&gt;第二，“为了自己的利益可以牺牲他人”。最近看了几篇关于大学生举报同学的案例，根源就是这种生物达尔文主义。&lt;/p&gt;
-&lt;p&gt;第三，不懂生命和死亡到底意味着什么。这在青少年中相当普遍。很多自杀的中学生，目的都是为了引起父母的关注，“我要是死了你们肯定会后悔，会反思，会爱我”，他们不知道“死亡”意味着什么，以为就像去上学一样，自己还会回来。&lt;/p&gt;
-&lt;p&gt;这家人是不是特别“恨日本”？目前为止我们还没有看到这方面的信息。目前以前曾带他去日本旅游，他应该是喜欢日本。而且花巨资送他去日本学习，可能恰恰是知道日本社会是更好的、更容易生存，因为这个男生在国内已经足够糟糕了。&lt;/p&gt;
-&lt;p&gt;但是我也在很大程度上相信，“恨日本”是很普遍的“底层情绪”。我接触不少去日本旅游的，他们感到舒适，但是一旦评论日本其他事物，“恨”仍然近乎是本能。这是漫长时间的塑造，要克服起来并不容易。&lt;/p&gt;
-&lt;p&gt;这无法得出这个男生专门在日本作案的结论。但是作为一个人的底层观念，“恨”，“自私”，“牺牲他人”，“欺凌弱者”，“对生命的漠视”……这些因素结合起来，足以让一个人变成恶魔。&lt;/p&gt;
-&lt;p&gt;谴责他很容易。我甚至也不想谴责他的妈妈，那是一个失败但痛苦的母亲。但是，要反思他的成长环境又太难了。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:93d983fa-d200-5217-bca4-08c3debcd8c0</id>
-    <title>抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片；华为给鸿蒙6万员工加薪；曝2027年家电、数码国补将取消，淘宝、京东等平台客服回应</title>
-    <updated>2026-12-03T10:55:00.000Z</updated>
-    <author>
-      <name>雷锋网</name>
-    </author>
-    <published>2026-12-03T10:55:00.000Z</published>
-    <link rel="alternate" href="https://www.leiphone.com/category/zaobao/H7YrHIpu2DioWTLG.html"/>
-    <category term="AI"/>
-    <content type="html">&lt;section&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;span&gt;&lt;strong&gt;要闻提示&lt;/strong&gt;&lt;/span&gt;&lt;/section&gt;&lt;section&gt;&lt;br /&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;1.跟我们接触毫无意义！马斯克：外星人不来地球，可能嫌弃人类太原始&lt;/p&gt;&lt;p&gt;2.抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片，预算至少近千亿元&lt;/p&gt;&lt;p&gt;3.华为给鸿蒙6万员工加工资&lt;/p&gt;&lt;p&gt;4.曝2027年家电、数码国补将取消，淘宝、京东、拼多多等平台客服回应：暂未接到相关通知&lt;/p&gt;&lt;p&gt;5.腾讯要求员工使用自研模型混元？知情人士回应&lt;/p&gt;&lt;p&gt;6.字节剪映系换帅，支颖出任负责人，张楠卸任&lt;/p&gt;&lt;p&gt;7.豆瓣回应实名传闻：实名制要求没有变化，原则上仅需手机号认证&lt;/p&gt;&lt;p&gt;8.大清洗开始！传黄仁勋逼退代理CEO克雷斯：限期清空办公室、交还公务车&lt;/p&gt;&lt;p&gt;&lt;span&gt;&lt;strong&gt;今日头条&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;跟我们接触毫无意义！马斯克：外星人不来地球，可能嫌弃人类太原始&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月1日消息，美国太空探索技术公司（SpaceX）首席执行官马斯克当天接受采访时再次谈及外星人话题，引发关注。采访中，他表示自己没有看到外星人存在的证据，并称外星人不来地球，也许是因为人类对他们来说“太原始了”。&lt;/p&gt;&lt;p&gt;马斯克在采访中表示，许多人都问过他外星人是否存在的问题，他也曾问过自己公司团队的人，“你听说过或者看到过外星人存在的证据吗？”对此，他得到的回答是“没人看到过任何外星人存在的证据”。&lt;/p&gt;&lt;p&gt;“所以我心想，唔……也许是他们行事极其隐秘，又或者，（跟我们接触）根本毫无意义。也许是我们太原始了，以至于他们不来我们这里。”马斯克继续称，“又或许，他们在经过我们太阳系时，不经意瞥了我们几眼——就像我们乘船在海上航行，经过一座住着黑猩猩的岛屿时，会不经意看上那么几眼一样。你可能会说，‘哦，岛上有几只黑猩猩啊。’（但）跟他们（人类）交流毫无意义。毕竟你根本没法儿跟黑猩猩沟通。”（钱江晚报）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/547fe05a37e88e5fc55de09cd24b1a1ccad22731cce2f53b07fa7342f309ea57.png" /&gt;&lt;/section&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;span&gt;&lt;strong&gt;国内资讯&lt;/strong&gt;&lt;/span&gt;&lt;/section&gt;&lt;section&gt;&lt;br /&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片，预算至少近千亿元&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，据消息人士称，腾讯、阿里巴巴和字节跳动在美政府限制后将英伟达预算转向国内芯片。外媒报道称，据四位知情人士透露，随着美国收紧芯片出口限制，腾讯控股、阿里巴巴-W和字节跳动正在将其2027年预算中用于英伟达芯片和计算服务的一部分转向国内替代。&lt;/p&gt;&lt;p&gt;消息人士称，腾讯正考虑将多达一半的英伟达芯片及相关硬件租赁和采购预算转向国内供应商。如果完全无法获得英伟达芯片，大部分支出将转向本地。消息人士还称，腾讯原计划明年在英伟达芯片上的支出至少为300亿元人民币。阿里巴巴方面计划用于英伟达芯片及相关硬件的海外支出则超过腾讯，该公司也在将部分预算转向国内芯片。此外，字节跳动也在进行类似的转变。&lt;/p&gt;&lt;p&gt;消息人士称，这些公司尚未决定如何重新分配支出，因为他们正在等待华盛顿将如何严格执行新规则的明确信息。按照行业人士的估算，上述三家大厂如果真的转投国产芯片，那么资本开支加起来至少有千亿元规模。（财闻）&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;华为给鸿蒙6万员工加工资&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，据媒体获悉，华为授予“鸿蒙生态团队”集体大功连。共61987名员工、9356名研发OD人员获得“鸿蒙生态团队”集体大功连嘉奖，对于61987名获得大功连奖励的成员工资升一等；对于9356名研发OD人员发放两个月工资作为特别服务激励。&lt;/p&gt;&lt;p&gt;华为常务董事、产品投资评审委员会主任、终端BG董事长余承东在表彰大会上表示：截止到2026年12月2日，鸿蒙生态物联网设备规模突破14.8亿，搭载HarmonyOS 5/6/7的手机、平板和电脑设备数量突破1.03亿，可获取的应用和元服务超46万，注册开发者逾1200万。（科创板日报）&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;曝2027年家电、数码国补将取消，淘宝、京东、拼多多等平台客服回应：暂未接到相关通知&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，近日，网传“2027年电脑数码国补取消”的消息，在短视频、社交平台热传。传言称，家电、数码消费品以旧换新补贴将于2026年底结束，2027年不再设有该类补贴，国补方向将调整为税收优惠、贷款贴息、服务补贴以及匹配地方产业的区域补贴。不少博主借机渲染 “补贴末班车”氛围，催促消费者抓紧下单。&lt;/p&gt;&lt;p&gt;需要强调的是，目前尚未查到有关部门发布文件确认这一消息。12月1日，媒体向淘宝、京东、拼多多等主流电商平台，以及数码产品官方旗舰店客服求证，得到的答复均为：暂未接到相关通知。&lt;/p&gt;&lt;p&gt;据悉，这类制造补贴焦虑的传言并非首次出现。早在今年10月，不少家电经销商账号就发布内容，宣称“家电国补即将停止”“额度即将耗尽”，还传出“10月15日国补全面下线”的说法，诱导消费者赶紧下单。当时，就有媒体核实，该消息并不属实，家电、数码以旧换新补贴截止时间按政策惯例为2026年12月31日，2027年国家消费品补贴政策、后续调整方案暂未出炉。（极目新闻）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/afe42d280fac3573c47ef76cf87c98b96c73b806f11c73d4c78c1ec8f759e331.jpg" /&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;腾讯要求员工使用自研模型混元？知情人士回应&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月1日消息，据了解，腾讯近期开始要求部分员工使用腾讯自研模型混元，腾讯非技术岗12月起外部模型额度降至10%。另有市场消息称，2027年起腾讯要求全体员工默认使用混元。&lt;/p&gt;&lt;p&gt;接近腾讯的知情人士透露，这是公司内部AI生产资源配置的进一步优化。随着混元模型能力大幅提升，同样的投入可以支持员工用AI完成更多工作和任务，公司鼓励员工在工作中用好AI提升效率。不过，腾讯并未要求T族（技术岗）员工统一在2027年1月开始以混元模型为主。&lt;/p&gt;&lt;p&gt;今年11月，腾讯发布新一代大语言模型Hy4，并称该模型是目前最强的开源模型之一。（第一财经）&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;字节剪映系换帅，支颖出任负责人，张楠卸任&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，据媒体报道，近期剪映系完成组织调整，包括剪映、CapCut、即梦、Dreamina、醒图在内的剪映系业务整体交由TikTok产品与运营负责人支颖负责，Seedance模型负责人曾妍接管即梦的模型技术。原剪映业务负责人张楠正式转为内部顾问，参与公司文化和管理工作。&lt;/p&gt;&lt;p&gt;支颖是TikTok核心高管之一。她于2016年加入字节跳动，早期在抖音曾直接向张楠汇报，历任抖音市场总经理、运营负责人及副总裁。2023年2月，转岗负责TikTok产品后，支颖曾负责TikTok体系内的产品、直播、短剧、生活服务、运营及用户增长等核心职能。&lt;/p&gt;&lt;p&gt;张楠是字节跳动早期核心高管，2013年创立图片社区“图吧”，被收购后加入字节，先后参与孵化抖音、火山、剪映等产品；2020年起，张楠历任字节跳动中国区CEO和抖音集团CEO，2024年2月卸任转为负责剪映与CapCut，并于同年5月推出即梦。（智能涌现）&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;京东宣布将加班餐时间提前至18:00，立即生效&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月1日，京东公布了一项重要调整，将员工晚上的加班餐时间，从18:50，提前到18:00，立即生效。本次调整毫无前兆，目前已知涉及北京、成都的多个职场，对应大群里都有行政在通知。&lt;/p&gt;&lt;p&gt;报道称，对此调整，内部员工基本是以开心为主，毕竟可以早吃饭了；开心之外伴随的是吃惊，因为事发突然而且猜测不到背景。至于本次调整的原因，公司并未给出说明。（大厂日爆）&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;魅族手机复活？魅族回应：入网产品非传统手机&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，工信部网站显示魅族一款设备完成入网，市场传出魅族手机“复活”的说法。从魅族方面获悉，该设备并非传统手机，而是魅族端侧AI设备—AI小方块，目前处于系统端测试阶段，预计很快要上市。（蓝鲸新闻）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/80a926cd337ec7d3aa67ebf557bf7f417932e053b8cbc086d73cd1e3641f4a28.png" /&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;豆瓣回应实名传闻：实名制要求没有变化，原则上仅需手机号认证&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，有市场消息传出，豆瓣将新增后台实名，一证最多捆绑3个账号。其后，“曝豆瓣要实名了”等话题登上热搜。&lt;/p&gt;&lt;p&gt;对此传闻，豆瓣发布公告称，自实名制相关法律规定实施以来，豆瓣始终严格依法执行相关要求。原则上，我们仅需用户进行基于中国大陆手机号码的实名制认证，在用户为豆瓣小组组长等特殊情形中，才需要用户进行基于法定有效身份证件的实名制认证。目前豆瓣账号实名制要求没有变化。（新浪科技）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/88eb4422ccc37d94f53422a77d937f09f82c7de7117a2504835a1259416b4d1a.png" /&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;小鹏机器人 IRON 不使用激光雷达，采取纯视觉方案&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12 月 2 日消息，据媒体从多位知情人士处获悉，小鹏机器人 IRON 不使用激光雷达，与小鹏自动驾驶一样使用纯视觉方案。&lt;/p&gt;&lt;p&gt;一位知情人士透露，小鹏机器人起初利用深度相机代替激光雷达进行越障，但从下半年开始，就已经卸掉深度相机，彻底转向纯视觉方案。他表示，小鹏机器人之所以卸掉激光雷达甚至深度相机，原因之一是普通摄像机的成本更低。&lt;/p&gt;&lt;p&gt;此前报道，在 11 月 25 日的「Origin 原点」2026 小鹏科技日活动中，小鹏集团董事长、CEO 何小鹏宣布，小鹏高阶通用人形机器人 IRON 将于 2027 年第一季度开始实习，将作为导购率先进入小鹏国内的门店实习。目前，小鹏 IRON 正在进入上市准备的最后阶段，计划 2027 年 1 月进入硬件量产，2027 年第二季度正式对外发布。（21汽车、IT之家）&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;17岁员工被连续排14天晚班？爷爷不泡茶：系加盟店与员工的劳动纠纷，等待劳动部门进一步反馈&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，近日，有网友在社交平台发帖反映，自己是一名17岁的未成年人，此前入职爷爷不泡茶荆州中学店时，她被排定连续14天上晚班。她同时发布的门店排班表截图显示，11月9日至22日的两周内，其班次均为晚班，工作时间为15：00-24：00。&lt;/p&gt;&lt;p&gt;该网友还表示，门店告知首日算试工没有工资，整月试用期无休息日。她还称，面试时对方曾承诺两天内告知结果。入职第11天，她却被门店以“不合适”为由辞退。&lt;/p&gt;&lt;p&gt;对于上述情况，爷爷不泡茶向媒体表示：“这是我们荆州一家加盟门店与员工之间的劳动纠纷。员工上班期间的工资已经发放，双方在试用薪资的核算上有一些不同意见。我们接到反馈后也跟加盟商做了沟通，加盟商是愿意协商解决的。此前社区和当地劳动部门的专员也都到店了解过情况，后续员工也没有再与门店沟通。我们也在持续关注这个事情，等待劳动部门的进一步反馈。”&lt;/p&gt;&lt;p&gt;公开信息显示，“爷爷不泡茶”是2018年创立于湖北武汉的新茶饮品牌。目前，爷爷不泡茶在全国拥有3000+家门店，遍布全国31个省级行政区。（新浪科技）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/a2a164322c83a3bb3dc48b786cc47196739457eb99b8e8a47c320b266641fbb7.jpg" /&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;比亚迪：获时速120公里L3测试牌照&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日，比亚迪汽车发文称，获时速120公里L3测试牌照，多辆L3自动驾驶车型已投入实测。（财联社）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/6436d13a8507f3bc9f90570b6510000ac7661011b4e4ae21398433399956782f.png" /&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;未来动力连续完成三轮融资，双臂操作机器人年内出货近千台&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，AI 科技评论获悉，物理AI操作技术系统公司 VLAI Robotics 未来动力已于近期连续完成天使轮、天使+轮和天使++轮融资。三轮融资的参投方包括南山战新投、MIZUHO LEAGUER瑞穗力合美元基金、瓯石资本、福田引导基金、奇绩创坛共同参投，老股东奇绩创坛持续追加投资。此前，奇绩创坛创始人陆奇曾独家投资其种子轮。&lt;/p&gt;&lt;p&gt;据了解，本轮募集资金将主要用于产能扩建与下一代产品研发，进一步巩固公司在物理AI操作技术系统的领先优势，加速全场景商业化落地。&lt;/p&gt;&lt;p&gt;未来动力成立于 2025 年，公司从机器人上半身操作切入，目前已推出 X1 双臂机器人，以及 L1、K1 两款轮式双臂机器人。据公司披露，机器人产品上线约半年已经获得了数百家企业订单，累计出货近千台。接下来，未来动力还计划推出新一代双臂机器人 X2，以及按 Token 用量收费的机器人操作接口 Dexmo API。&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;阿里许晓斌：目前阿里部分团队九成以上的代码已由 AI 生成&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，在阿里云“码上2027”AI Coding嘉年华上，阿里控股研发基础设施负责人许晓斌披露，Agent已经成为阿里巴巴研发基础设施的主要使用者，阿里部分团队AI生成代码占比达到90%以上。&lt;/p&gt;&lt;p&gt;据他透露，过去半年，阿里基础设施相关场景代码提交次数、CI运行次数均提升3倍，研发链路CLI的日活开发者覆盖率从0提升至70%。（新浪科技）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/72925d496bd9196bc923fea7ef7b7249d1f35f2820a4a242d76592769195b4e7.jpg" /&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;东风日产回应启辰销售公司将注销：正常经营管理举措，启辰品牌本身不注销&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12 月 2 日消息，据媒体报道，就东风启辰汽车销售有限公司被曝进入注销流程，东风日产方面回应称，此次注销是东风启辰业务整合、优化组织架构的正常经营管理举措，启辰品牌本身不注销，将持续开展经营。&lt;/p&gt;&lt;p&gt;东风日产方面表示，目前，东风启辰已纳入东风日产管理体系，其售后服务、车辆质保等消费者权益均由东风日产体系全面承接保障，不受任何影响。&lt;/p&gt;&lt;p&gt;经查询公开资料获悉，启辰最初是东风日产在 2010 年 9 月推出的合资自主品牌，2017 年 2 月成立独立的东风启辰汽车公司，但 2020 年 12 月又重新纳入东风日产管理体系。（蓝鲸新闻）&lt;/p&gt;&lt;section&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;span&gt;&lt;strong&gt;国际资讯&lt;/strong&gt;&lt;/span&gt;&lt;/section&gt;&lt;section&gt;&lt;br /&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;大清洗开始！传黄仁勋逼退代理CEO克雷斯：限期清空办公室、交还公务车&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，据报道，英伟达内部管理层正面临新一轮调整。随着CEO黄仁勋结束短暂离职、重新掌舵公司，英伟达不仅计划强化出口管制合规体系，还开始评估董事会改组事宜。与此同时，曾在黄仁勋离职期间代理CEO的财务长科莱特·克雷斯，也传出可能被迫离职的消息。&lt;/p&gt;&lt;p&gt;据知情人士透露，英伟达董事会正在评估扩大规模或更换部分成员，以回应外界对公司治理和监督机制的质疑。目前董事会尚未启动正式调整程序，但多名成员已经任职超过30年，包括现任董事会主席哈维·琼斯。外界认为，董事会缺乏具有大型科技企业实际管理经验的高管，可能影响其对公司管理层的独立监督能力。&lt;/p&gt;&lt;p&gt;黄仁勋此前于11月12日辞去CEO职务，克雷斯在其离职期间代理CEO。11月23日，黄仁勋又重新回到CEO职位，前后仅相隔11天。这场人事风波也让董事会的决策过程受到关注。&lt;/p&gt;&lt;p&gt;更引人关注的是，克雷斯据称曾明确反对黄仁勋复职。黄仁勋重新掌权后，传出要求她在12月9日前清空办公室，并归还公务车、门禁卡等公司财物。不过，目前这一消息尚未得到英伟达官方或其他独立消息来源证实，克雷斯是否离职仍不明确。（快科技）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/90327f9de6578a1af45ed4594fcf62b2ec87d401230cfce1203238b23ec2bfef.png" /&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;股神巴菲特去世！比尔·盖茨、库克等多位科技大佬发文悼念&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;当地时间 12 月 1 日，伯克希尔·哈撒韦公司前董事长兼首席执行官沃伦·巴菲特去世，享年 96 岁。微软联合创始人比尔·盖茨、苹果前 CEO 蒂姆·库克、苹果现任 CEO 约翰·特努斯等多位科技界大佬纷纷在社交平台发文悼念巴菲特。&lt;/p&gt;&lt;p&gt;比尔·盖茨写道：“沃伦的离世令我心碎，他是我生命中最重要的人之一，既是我珍视的挚友和导师，也像父亲一样。”盖茨表示，巴菲特对成功的定义很简单：你爱的人是否也爱你？按照这个标准，巴菲特的一生无疑非常成功，自己将无比怀念他。&lt;/p&gt;&lt;p&gt;苹果前 CEO 库克则晒出两人在苹果总部的昔日合影，称赞巴菲特独一无二，拥有非凡的智慧，为人善良正直。库克表示，当别人不看好苹果时，巴菲特却选择相信苹果，自己将深深怀念他。&lt;/p&gt;&lt;p&gt;苹果现任 CEO 特努斯也发文表示，巴菲特是大家都希望成为的那种领导者，他善于思考、为人善良、始终保持好奇心，并坚持做正确的事，世界各地无数人都会怀念他。（快科技）&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;AMD警告：内存供应紧张可能持续至2030年&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12 月 2 日消息，AMD首席技术官Mark Papermaster在瑞银全球科技与人工智能大会上表示，目前行业处于内存供应受限环境，部分内存供应商预计短缺可能持续至2030年。内存供应不足可能限制服务器市场增长。&lt;/p&gt;&lt;p&gt;不过，AMD表示，公司2027年的业务增长预测已获得内存、基板及先进封装等供应保障。公司预计2027年服务器业务收入有望翻倍，数据中心AI GPU业务增速将更快。（科创板日报）&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;亚马逊发布开放权重 AI 模型 Ergo，宣称比 Kimi K3.1 Pro 更快更便宜&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12 月 2 日消息，亚马逊当地时间周二发布了全新开放权重 AI 模型 Ergo，宣称这是一种专为现实工作设计的能动推理模型。亚马逊设计 Ergo 的目的是进行企业智能体和软件开发工作，同时也是其目前最快、成本最低的模型之一，并且已开放权重。&lt;/p&gt;&lt;p&gt;Ergo 在常见的智能体基准测试上表现优异，如 DeepSWE、AutomationBench-AA 和 Terminal-Bench Science 0.1。在亚马逊报告的七个编程基准中，它在美国开放权重模型中排名第一，在亚马逊比较的所有开放权重模型中位居第一或第二。&lt;/p&gt;&lt;p&gt;亚马逊还在其自身各业务领域的实际任务中测试了 Ergo，涵盖零售到芯片设计等多个领域，Ergo 的表现优于亚马逊测试过的所有开放权重模型，以及 GPT-5.5 和 Opus 4.8。&lt;/p&gt;&lt;p&gt;亚马逊还宣称 Ergo 更快捷、更便宜。在 AI SWE 工作中，Ergo 平均每次工作时间为 14.3 分钟，每项任务成本为 1.41 美元（约合 9.4 元人民币），比 Kimi K3.1 Pro 快 50%、成本约低 10%。（IT之家）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/9fa7282f69ec95a385b57646c4490aebdacfe419c22b017b4cfb6781805f796a.png" /&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;贴着墨西哥造、实为中国产！宝马X7车顶行李架瞒报6年被抓包，认罚1.7亿元&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，据报道，宝马近日同意支付2372万美元（约合人民币1.68亿元），以解决美国司法部针对其宝马X7车顶行李架进口申报问题提出的指控。美国司法部称，2017年4月至2023年12月期间，宝马将部分X7专用车顶行李架申报为墨西哥原产，但实际上供应商在中国生产。宝马明知这些产品来自中国，却仍以墨西哥作为原产地申报，借此规避美国相关进口关税。&lt;/p&gt;&lt;p&gt;除了原产地申报问题，美国司法部还指控宝马明知车顶行李架含有中国铝挤压型材，却没有申报相关反倾销税和反补贴税，进一步规避了应缴税款。此次和解涉及宝马在美国的三家企业，分别为宝马北美公司、宝马美国制造公司和宝马综合服务公司。美国司法部认为，相关行为违反了美国《虚假申报法》，导致美国政府损失了本应征收的关税收入。&lt;/p&gt;&lt;p&gt;宝马方面回应称，公司一直致力于遵守合法进口规定，并已全面配合美国有关部门调查，支付了所需关税，未来还将继续改进进口业务流程。值得注意的是，美国司法部特别提到，宝马主动披露了相关问题，并支付了其认定应补缴的税款，这一因素也被纳入最终和解金额的考量。不过，此次2372万美元属于解决相关指控的和解金额，并不意味着法院已经认定宝马存在违法责任。（快科技）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/54b0f6cfb8f3f2a4331964d5b1a28876829e01a39a6036b80fd5cb2039e700ce.png" /&gt;&lt;/section&gt;&lt;p&gt;&lt;/p&gt;</content>
-    <source>
-      <title>雷锋网</title>
-      <link rel="self" href="https://www.leiphone.com/feed"/>
-      <link rel="alternate" href="https://www.leiphone.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:84574f6a-c082-575a-b3fa-4ef0efe26b27</id>
-    <title>星评书馆｜为什么越来越多劳动者开始“告洋状”？</title>
-    <updated>2026-12-03T10:00:09.000Z</updated>
-    <author>
-      <name>不忘初心</name>
-    </author>
-    <published>2026-12-03T10:00:09.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734575.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734575.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/59aca2602dabc2a089a7bf7553fc29fbf0dc372ed7c9e89e4b8f2379b280cc08.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;为什么越来越多劳动者开始“告洋状”？&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%98%9F%E8%AF%84%E4%B9%A6%E9%A6%86" target="_blank"&gt;羟基事件&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.11.30&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://archive.is/xQd8l" target="_blank"&gt;微信公众号“星评书馆”&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%8A%B3%E5%B7%A5%E6%9D%83%E7%9B%8A" target="_blank"&gt;劳工权益&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;&lt;strong&gt;26&lt;/strong&gt;年8月，有中国工人开始把加班、劳动保障等问题向欧盟相关机构和海外渠道投诉；9月，上百名应届毕业生通过向跨国汽车企业客户投诉，推动企业调查和地方介入。&lt;/p&gt;
-&lt;p&gt;过去，工人遇到欠薪、违法解除合同、加班费纠纷，通常是找老板、找劳动部门、找仲裁。&lt;/p&gt;
-&lt;p&gt;现在，一些人开始换一种更有效的方式，选择把材料发给外企总部、海外客户、外国监管机构，甚至直接向跨国公司的供应链管理部门投诉。&lt;/p&gt;
-&lt;p&gt;网上有人把这种行为称为“告洋状”。&lt;/p&gt;
-&lt;p&gt;听起来很刺耳。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;为什么越来越多劳动者，开始把维护自己利益的希望寄托在海外机构和跨国企业身上？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;以前，一家企业发生劳动纠纷，员工面对的是公司内部的人事部门、管理层，以及当地劳动仲裁机构。&lt;/p&gt;
-&lt;p&gt;但今天不同，一家工厂生产中国产品，可能依赖欧洲客户订单；一家供应商可能是国内上市公司，却接受大型跨国企业的供应链审核；一家企业可能在国内经营，但正在申请海外上市。&lt;/p&gt;
-&lt;p&gt;这意味着企业害怕的有时不是一次劳动仲裁，而是海外客户取消订单、供应商资格被重新评估、合规审查出现问题、上市进程受到影响。&lt;/p&gt;
-&lt;p&gt;当员工发现自己的投诉送到客户那里，可能更容易引起重视，维权方式自然就发生了变化。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;为什么有些投诉，国内解决很慢，海外反而反应很快？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;劳动仲裁解决的是法律争议，需要证据、程序、法律依据。司法保护劳动者权益，但也仅限于补偿劳动者所受到的损失，对企业来讲，在耍无赖之前一般都已经用各种劳动合同为自己筑起来一道保护墙，一旦出现纠纷它只需要委托一个律师出场，输了无非就是赔偿少量金钱，但对于劳动者来说，会浪费大量的精力和时间。&lt;/p&gt;
-&lt;p&gt;而跨国企业的海外业务，面对的是另一套风险体系：供应链合规审查、企业社会责任、品牌声誉、投资者压力以及所在国监管要求。&lt;/p&gt;
-&lt;p&gt;对于一家国际品牌而言，如果供应商出现严重劳动争议，哪怕问题发生在中国，也能影响品牌形象和国际商业信誉。&lt;/p&gt;
-&lt;p&gt;于是员工找到了一个更在意风险的利益相关方。对于企业来讲，一旦出现跨国投诉，马上就会进入调查流程，这种投诉的损失是立竿见影的。在马上就出现利益损失的前提下，倒逼企业要快速解决问题。&lt;/p&gt;
-&lt;p&gt;过去，一些企业面对劳动纠纷，成本只有赔偿金、仲裁费用，以及少量处理成本，这些都是事先就可以计算的成本。而且成本不高。&lt;/p&gt;
-&lt;p&gt;现在这种劳动纠纷的成本正在发生变化。&lt;/p&gt;
-&lt;p&gt;尤其那些高度依赖国际订单、跨国供应链和海外市场的企业，劳动合规已经不再是人力资源部门内部的事情。如果企业存在不规范用工，除了国内法律制裁，还面临海外客户订单风险、品牌风险、融资风险和上市审核风险。&lt;/p&gt;
-&lt;p&gt;企业以前只计算“解约赔偿多少钱”。现在还须计算“如果被客户知道，会产生什么后果”&lt;/p&gt;
-&lt;p&gt;这也是全球化贸易带来的约束。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;劳动者维权的方式，正在从确定单一的劳动关系，转向依靠更复杂的国际商业体系。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;应该反思的，是某些企业的吃相&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;如果一家企业法务合规，劳动关系规范、薪酬透明、合同清晰、解除程序合法，员工拿着真实证据投诉，企业完全可以依法回应。&lt;/p&gt;
-&lt;p&gt;最怕的是某些企业习惯于把劳动者当成成本，把管理当成命令，把沟通当成施压，把劳动合同当成随时可以耍无赖的工具。&lt;/p&gt;
-&lt;p&gt;就像很多企业为了规避劳动仲裁赔偿的风险，使用外包员工为自己服务，用空壳公司隔离员工的劳动关系，马克思当年想破头也想不到，资本家和为他服务的劳动者之间，可以没有劳动关系。&lt;/p&gt;
-&lt;p&gt;企业真正需要的，不是研究如何阻止员工投诉，而是建立一套经得起法律、客户和市场检验的劳动管理制度。&lt;/p&gt;
-&lt;p&gt;因为在贸易全球化的背景下，经营环境已经变了。&lt;/p&gt;
-&lt;p&gt;在全球化商业体系中，信誉本身就是成本，合规本身就是竞争力。&lt;/p&gt;
-&lt;p&gt;“告洋状”这三个字，听起来像是一种情绪化表达。&lt;/p&gt;
-&lt;p&gt;背后真正的变化，是中国劳动者正在重新认识自己的权利，也重新认识了企业的利益链条。&lt;/p&gt;
-&lt;p&gt;他们发现，企业不仅有老板，还有客户。当内部管理投诉无门的时候，大家就会寻求外部合规体系的力量。&lt;/p&gt;
-&lt;p&gt;当劳动者已经理解这些权责关系，企业就必须重新理解劳动关系。&lt;/p&gt;
-&lt;p&gt;一个企业真正的强大，不是员工不敢投诉，而是员工即使投诉，企业也经得起调查。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:5b8d62ab-e27a-55fb-8912-0ad90fffa6c6</id>
     <title>拼多多「免费送货入村」满一年 乡村市场投入初见成效</title>
     <updated>2026-12-03T09:58:58.000Z</updated>
@@ -7930,46 +8008,6 @@ https://shows.acast.com/initium-reports/20261204-international-jensen-huang-as-n
       <title>BBC 中文（待测试）</title>
       <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
       <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:741dffa8-e0e5-54d0-affc-b930adc8d827</id>
-    <title>电商纯牛马｜外国同事正常领工资下班，我们的工人却被歧视性欠薪</title>
-    <updated>2026-12-03T09:00:49.000Z</updated>
-    <author>
-      <name>不忘初心</name>
-    </author>
-    <published>2026-12-03T09:00:49.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734577.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734577.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/49919429b37405f3ce1fea7de7c281fed20cb58b58df8f7c4b083f2748cc689d.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;外国同事正常领工资下班，我们的工人却被歧视性欠薪&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%94%B5%E5%95%86%E7%BA%AF%E7%89%9B%E9%A9%AC" target="_blank"&gt;电商纯牛马&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.11.28&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://archive.is/izYTJ" target="_blank"&gt;微信公众号“电商纯牛马”&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%8A%B3%E5%B7%A5%E6%9D%83%E7%9B%8A" target="_blank"&gt;劳工权益&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;同一座工地，两种发工资的节奏。柬籍员工每个月按时足额拿到钱，中方工人却被拖欠好几个月，找负责人谈了一次又一次，得到的只有推诿。这不是哪个小包工头临时起意，而是一份交到商务部境外商务投诉平台的实名投诉里写得很清楚的事：中方员工和当地员工，被用了两套标准。&lt;/p&gt;
-&lt;p&gt;投诉人是江苏某集团派到柬埔寨的工人，在柬埔寨教育部高等教育改善项目（HEIP）干活。他被拖欠的2024年到2025年工资，一共270,795.3元。按董事会决议和承诺书，江苏某集团、集团关联的某建设公司，以及负责人，应该一起承担还钱责任。工程已经结束、现场也清场了，可从2025年3月起，他多次找分公司负责人协商，对方总用各种理由往后拖；找总公司和国内有关部门反映，也一直没有得到有效解决。&lt;/p&gt;
-&lt;p&gt;真正让“歧视”两个字从感觉变成能指出来的事实，是钱的走向。投诉人引述柬单网2026年3月4日的报道和工友说法：柬埔寨劳工部已经把当地员工的工资结清了；柬埔寨教育部拨给项目的38万美元，在支付当地员工20多万美元之后还有剩余，但这笔剩下的钱没有拿去补中方工人的欠薪。与此同时，分公司负责人申请的后续42万美元，教育部已经同意拨付。投诉还反映，涉嫌和其非婚同居女友、外甥女会计串通，伪造工资表，把工资专项资金套出去、转走。&lt;/p&gt;
-&lt;p&gt;如果只看柬埔寨那边放出来的消息，事情又是另一个样子。柬埔寨劳工与职业培训部2026年3月3日发通告，说江苏某集团的劳资纠纷“已经全部妥善解决”。柬单网报道说，279名工人已经在劳工部办公地点领到了全部工资和补偿款，“工人普遍表示满意和感谢”。这些工人被拖欠工资三个月，2月中旬提出申诉，劳工部两周内就把事情促成了。一名受访工人说，申诉后两周就拿到结果，“非常高兴”。Khmer Times的报道也一样：279名工人当场领钱，劳工部发言人说“在部长关注下，建筑工人的诉求已经得到解决”。&lt;/p&gt;
-&lt;p&gt;两边消息摆在一起，一个问题就绕不过去：劳工部说“全部解决”的那279名工人，和还在商务部平台上追27万多元欠薪的中方投诉人，是不是同一批人？&lt;/p&gt;
-&lt;p&gt;从投诉人的说法看，很可能不是。他写的是“柬劳工部已结清当地员工工资”，不是“所有员工”。柬埔寨劳工部管事的起点，是工人向它正式申诉。那些直接向劳工部递材料的在柬雇员，劳动关系比较清楚地落在柬埔寨境内，劳工部管起来最直接、也最快。两周解决279人的欠薪，说明柬方不是不愿意管、也不是动作慢——它只是管不到另一群人。&lt;/p&gt;
-&lt;p&gt;中方外派工人的用工关系，套在“国内总公司—境外分公司—项目”好几层里面。合同可能是跟境外分公司签的，工资可能从境外账户发，也可能由国内主体汇出去，但真正拿主意、控制钱的人在境内。柬埔寨劳工部就算想管，一碰到责任主体在境外、钱也在境外，手就伸不过去了。劳工部能很快解决的，是“向它申诉、关系又落在它管辖范围内”的工人；而那些工资结算牵扯到中国境内总公司的中方外派人员，就卡在两边都够不着的地方，被“剩下”了。&lt;/p&gt;
-&lt;p&gt;这种“剩下”不是头一回。星宇股份在塞尔维亚的工厂也曝出过类似问题，只是换了个样子：本地员工按当地劳动法，朝九晚五准点下班；外派支援的中方员工一天干大约10个小时，本地员工下班后生产任务没完成，还要中方员工加班补上。工时上被区别对待，和工资上被区别对待，表现不一样，道理却相通：中方工人被放在了当地劳动法保护不到的位置，同时又很难马上让国内的劳动监察来管。本地员工受了委屈，有当地劳工部门可以直接找；外派的中方工人面对的，是一个责任绕来绕去、跨境扯不清的迷宫。&lt;/p&gt;
-&lt;p&gt;国内法院不是没看到这个问题。最高人民法院2024年发布过一批涉欠薪典型案例，其中一起是11名工人追讨劳动报酬。情况很像：工人跟海外项目发包人签了劳务合同，跟实际用人的公司没签劳动合同，出了事，实际用人单位不认账。法院没有只盯着合同上写的是谁，而是看实际是谁招人、谁管理、谁发钱，最后认定这11名工人和那家金属公司就是用工关系，判公司把欠的工资补上。这个案子说得很明白：海外用工不能拿“合同签在境外”“劳动关系不在国内”当挡箭牌，把中国工人晾在没人管的地方。&lt;/p&gt;
-&lt;p&gt;但判例给的是路，不是自动到账的钱。回到柬埔寨这起投诉，商务部平台给出的正式答复是：建议联系中国对外承包工程商会外派劳务人员投诉中心（电话010-84242557），或者咨询贸法通热线。这条渠道能做行业协调，可以在企业层面施加压力，但它没有行政处罚权，也代替不了法院判决和执行。投诉人自己在诉求里已经把可能听到的推托话先堵上了，明确说“不接受‘正在协商、境外无管辖权、起诉仲裁、无回款、未结算、无力支付’等借口”。这句话写得这么具体，恰恰说明这些说法在类似纠纷里反复出现过。&lt;/p&gt;
-&lt;p&gt;领事保护的规定，其实说得很实在：领事馆能帮你向当地有关部门核实情况，催他们依法处理，告诉你有哪些维权渠道、该找谁。但领事馆不能替当地法院断案，也不能直接命令老板掏钱发工资。当纠纷的责任主体和钱都在境内时，领事渠道更多是敦促、协调，而不是裁决、执行。&lt;/p&gt;
-&lt;p&gt;柬籍同事按月领薪，中方工人被长期拖欠；柬方劳工部结清本地员工后，专项拨款有结余却没流向中方欠薪；279人的“全部解决”和另一个27万余元的追索同时存在——这些事放在一起，指向一个必须正视的问题：在境外中资项目上，“当地劳工部门已经介入”并不自动等于“中方工人的欠薪也有人管”。东道国的劳动执法有它的边界，国内的劳动监察和司法救济又有启动门槛和跨境执行难题，中方外派工人恰好站在两条保护线的交叉空白处。&lt;/p&gt;
-&lt;p&gt;对还在或准备去海外中资项目干活的人来说，这起投诉里最该记住的，不是那个27万元的数字，而是投诉人手里“已经齐备”的证据清单：派遣函、考勤表、工资单、工作证明、柬埔寨签证。合同上的用人单位是谁、工资由哪个主体发、考勤和工资记录自己有没有留完整副本——这三件事决定了出了纠纷之后，你能不能在国内找到一个能告、而且告赢了能执行到钱的责任主体。如果合同签在境外分公司名下，工资经境外账户流转，国内母公司只在幕后控制，追索难度会陡然上升。出发之前把这三件事弄清楚，比到了之后指望“总有人会管”，要可靠得多。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
     </source>
   </entry>
   <entry>
@@ -10552,40 +10590,6 @@ https://shows.acast.com/initium-reports/20261204-international-jensen-huang-as-n
       <title>爱范儿</title>
       <link rel="self" href="https://www.ifanr.com/feed"/>
       <link rel="alternate" href="https://www.ifanr.com?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:c633cbf8-3c74-5528-a45b-93d92a0299f5</id>
-    <title>學會閉嘴，學會等待：中國年輕人愛上觀鳥</title>
-    <updated>2026-12-01T23:00:00.000Z</updated>
-    <author>
-      <name>白駒</name>
-    </author>
-    <published>2026-12-01T23:00:00.000Z</published>
-    <link rel="alternate" href="https://theinitium.com/20261202-mainland-young-chinese-fall-in-love-with-birdwatching/"/>
-    <category term="时政"/>
-    <content type="html">&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/0f32b51ce14f42c31214364fe71f864797e42491a9568ecc22d738eb332d3b7e.jpg" alt="學會閉嘴，學會等待：中國年輕人愛上觀鳥" /&gt;&lt;p&gt;清晨，當一團黑影伴隨着尖銳的鳥叫聲掠過，守約幾乎同時脫口而出：那是黑領椋鳥。&lt;/p&gt;&lt;p&gt;「黑領椋鳥的聲音有金屬質感，」守約解釋道，剛才的聲音不只是一聲「鳥叫聲」。守約20歲，黑領椋鳥是她最喜歡的鳥類。在守約的形容裏，這種鳥像暴躁的呆子，總是在草地上蹦來蹦去，對着同伴發出電音般的怒吼。守約好奇為什麼鳥能發出這樣奇特的聲音。&lt;/p&gt;&lt;p&gt;這個20歲的大學生穿着工裝褲，耳廓上掛着數枚耳釘，下唇帶着前一天剛穿的唇釘。她掏出相機，露出纖長的半透明美甲。我們走在廣州一個公園的步道上，在一起觀鳥的一個半小時裏，守約總能在屋檐上的黑影、樹葉的顫動中率先看到鳥，她提醒我注意湖心的水紋，那可能是鸊鷉鑽進水裏捕魚的痕跡。&lt;/p&gt;&lt;p&gt;守約喜歡看動漫、打遊戲，兩年前她迷上觀鳥。這些愛好迅速融合，她的網名是「黑領椋鳥激推bot」。「激推」出自二次元愛好者對偶像或角色的推崇用語，意指「強烈推薦」。在小紅書和B站等社媒上，有大量和守約一樣迷上觀鳥的年輕人，他們給喜歡的鳥類起暱稱，自制繪畫、貼紙和掛件。&lt;/p&gt;&lt;p&gt;不同於帶着專業相機去野外的傳統觀鳥者形象，許多年輕人推崇低成本的觀鳥方法：他們使用便攜望眼鏡，或僅僅用肉眼在城市觀鳥。2025年小紅書的《觀鳥趨勢報告》稱，觀鳥這一小眾愛好正在年輕群體中快速普及，小紅書上近一年「觀鳥」相關筆記發布量超過了過去十年的總和。有調查顯示，自2018年到2023年，中國觀鳥人數從14萬人增長到34萬人，佔全國人口約為2.42%，其中人數最多的年齡層是24歲到33歲。與之相比，美國的觀鳥者平均年齡為49歲。這意味着在中國，觀鳥並非傳統的「老頭樂」。&lt;/p&gt;&lt;p&gt;互聯網上沉迷觀鳥的年輕人自稱為「鳥人」。鳥活潑可愛、「不用學習和上班，是生命本來的樣子」、比「囚禁在地面的自己更自由」——在小紅書上，中國的年輕網民們如此形容對鳥的喜愛。&lt;/p&gt;&lt;p&gt;一條高贊評論寫道，「有時我醒來都不知道自己身在何方。大城市的一切都千篇一律，吃的連鎖店一樣、高樓大廈和公寓樓一樣，馬路和騎車一樣，除了能看到的鳥......它們的身姿告訴我，我身在何時何方」。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/91c709ce52c1b28a18f8ae6a09710cea76165fb61072eab9baa1fc8c278b05d1.jpg" alt="學會閉嘴，學會等待：中國年輕人愛上觀鳥" loading="lazy" width="2000" height="1325" srcset="https://yunxiansy.github.io/yunxian-feeds/media/d2b30fe59ebd750a607663615dfac37926a7ef00731f856b867c4a60b667e273.jpg 600w, https://yunxiansy.github.io/yunxian-feeds/media/b9914a8f5417b1e5781936076f13ecfeb1bbbf3219577da7e5a1a5a14b06d260.jpg 1000w, https://yunxiansy.github.io/yunxian-feeds/media/77bbd86f06ab4541632f15aabb39f7e09e226ab7a58b21aaf9870af8565c1ed5.jpg 1600w, https://yunxiansy.github.io/yunxian-feeds/media/cabf5a639e88aafc2988b6221894c53fe97bf5ca52a357a1b9d3f82cad6e9c59.jpg 2400w" /&gt;&lt;figcaption&gt;&lt;span&gt;2024年11月10日，觀鳥年輕人正在香港一處魚塘觀察鳥類。攝：Peter Parks/AFP via Getty Images&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;</content>
-    <source>
-      <title>端传媒</title>
-      <link rel="self" href="https://theinitium.com/rss/"/>
-      <link rel="alternate" href="https://theinitium.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:8119e12e-000d-5768-81ae-e6520b848c45</id>
-    <title>寧可無共識，不要倒退的共識：史上最長氣候大會為何破局？</title>
-    <updated>2026-12-01T22:59:00.000Z</updated>
-    <author>
-      <name>Matthieu ZHANG</name>
-    </author>
-    <published>2026-12-01T22:59:00.000Z</published>
-    <link rel="alternate" href="https://theinitium.com/20261202-international-cop31-failure-explainer/"/>
-    <category term="时政"/>
-    <content type="html">&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/116452eda4629ae196a3e423435502406902580760212c91f46e8251b6c29a30.jpg" alt="寧可無共識，不要倒退的共識：史上最長氣候大會為何破局？" /&gt;&lt;p&gt;11月22日，星期日，距離第31屆聯合國氣候變化大會（COP31）原定的閉幕時間已經過去近兩天。土耳其南部海濱城市安塔利亞（Antalya）的會展中心裏，不少展台已經開始撤展，走廊裡的人比一週前少了一大半。就在這樣一座喧囂逐漸褪去的會展中心裡，參加 COP31 的與會各國代表召開了最後一次全體會議，試圖在最後關頭達成共識。&lt;/p&gt;&lt;p&gt;但最終，土耳其環境部長、大會主席穆拉特・庫魯姆（Murat Kurum）不得不在主席臺上承認：「看來有些締約方反對這份文本」，最終由於缺乏共識，相關「決定未獲通過」。由土耳其與澳洲聯合起草、被寄望為本屆大會核心成果的「安塔利亞公約」（Antalya Pact）就此擱淺。這份文件在氣候談判的術語裡叫作「封面決定」（&lt;a href="https://www.iisd.org/articles/deep-dive/climate-negotiations-glossary?ref=theinitium.com"&gt;cover decision&lt;/a&gt;），指的是氣候大會的總體性政治決定，用來宣示大會的整體方向和優先事項。儘管它不具備法律約束力，各項技術性決定也不以它為前提，但封面決定可以向全世界釋放一個清晰的政治信號。然而，這個共同的政治信號沒能如願發出。&lt;/p&gt;&lt;p&gt;在聯合國氣候談判的歷史上，大會未能通過統領全局的政治成果文件，並非沒有先例。其中最著名的例子是2009年的哥本哈根 COP15。當年大會在發達國家與發展中國家尖銳對立、談判程序備受爭議的混亂中收場。大會未能以共識通過《哥本哈根協議》，最終只能「注意到」這份不具法律約束力的文件。&lt;/p&gt;&lt;p&gt;此後十七年，「哥本哈根重演」一直是氣候談判代表最不願聽到的說法。如今，COP31 未能成為2009年以來首次沒有總體政治成果文件的聯合國氣候大會——哥本哈根的幽靈，回到了談判現場。&lt;/p&gt;</content>
-    <source>
-      <title>端传媒</title>
-      <link rel="self" href="https://theinitium.com/rss/"/>
-      <link rel="alternate" href="https://theinitium.com/"/>
     </source>
   </entry>
   <entry>

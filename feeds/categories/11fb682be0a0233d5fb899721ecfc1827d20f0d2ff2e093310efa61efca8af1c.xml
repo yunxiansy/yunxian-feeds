@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:9072992f-d3c2-5f93-b26d-7ae3c308b386</id>
   <title>AI — Feeds</title>
-  <updated>2026-12-04T16:46:41.414Z</updated>
+  <updated>2026-12-04T23:43:33.724Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -13,11 +13,11 @@
   <entry>
     <id>urn:uuid:6f8eed6c-751e-5012-b68c-368f7e4b4ff5</id>
     <title>MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践</title>
-    <updated>2026-12-04T16:46:41.414Z</updated>
+    <updated>2026-12-04T23:43:33.724Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.414Z</published>
+    <published>2026-12-04T23:43:33.724Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html"/>
     <category term="AI"/>
     <content type="html">&lt;blockquote&gt;
@@ -177,13 +177,142 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:bc2337d6-e6f5-5306-b1d5-4bc14ddd4567</id>
-    <title>SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化</title>
-    <updated>2026-12-04T16:46:41.409Z</updated>
+    <id>urn:uuid:64ff4492-b697-5bbb-ad9f-48b69293e53c</id>
+    <title>从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路</title>
+    <updated>2026-12-04T23:43:33.720Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.409Z</published>
+    <published>2026-12-04T23:43:33.720Z</published>
+    <link rel="alternate" href="https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html"/>
+    <category term="AI"/>
+    <content type="html">&lt;p&gt;算法工程师的一天是“改代码—提交训练—等待—看日志—决定下一步”，过程中还经常被打断。我们团队从 Karpathy 的 AutoResearch 出发，经过三次架构重构，搭建出一套可在企业云端训练平台使用的算法研究自进化系统：系统从单线程 LOOP 探索升级为 CyclicGraph Engine 图探索架构，用状态机保证长周期运行的稳定性，并通过“业务知识库 + 真实大闭环 + 经验自动沉淀”实现系统自进化、越用越好用。&lt;/p&gt;
+&lt;p&gt;在结构、目标与场景均不相同的两个业务建模项目中，单任务完成耗时较人工基线分别减少约 85% 与 83%，其中一个算法模型已将系统自主推导的方案推全上线，并取得线上收益；另一个多目标项目中，系统产出的方案在全部 12 个预估目标上同时超过人工基线。两个项目唯一的共同点是同一套系统架构，说明增益来自架构本身。本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。&lt;/p&gt;
+&lt;h2&gt;1 背景：算法工程师的时间都去哪了？&lt;/h2&gt;
+&lt;p&gt;一个算法工程师的典型工作流是：修改代码、推送代码、提交训练、等待、查看日志提取指标、与上一轮对比、决定下一步。等待的间隙，工程师会切换到其他任务，但切换有成本，时间利用不充分；如果训练在凌晨完成，还要等到第二天继续。一天下来，大约完成 2~3 次实质性迭代。真正需要判断力的环节，反而被切换和等待挤压得所剩无几。&lt;/p&gt;
+&lt;p&gt;2025 年底，Andrej Karpathy 开源了 &lt;a href="https://github.com/karpathy/autoresearch" target="_blank"&gt;AutoResearch&lt;/a&gt;：一个在单张 H100 上训练 5000 万参数教学级 GPT 的实验原型。仓库只有三个文件：program.md 用自然语言描述研究规则，train.py 是 Agent 唯一可自主修改的训练代码，prepare.py 负责评估。正是这个极简组合，让 LLM 驱动的研究在夜间和周末自动运行。约两天内，系统运行约 700 次实验，产出约 20 个针对 val_bpb 的正向提交。这套循环背后有一个刻意的信任设计：负责评估的 prepare.py 被冻结为不可修改文件，Agent 只能改训练代码而不能改评估函数，从机制上杜绝了“篡改裁判”的可能；而 keep/reset 的 Git 棘轮机制让每一步改进都可审计、可回滚。&lt;/p&gt;
+&lt;p&gt;这让我们看到了“让 Agent 自主迭代”的可能性。但把它搬进企业场景后，三个问题很快暴露：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;可信度问题&lt;/strong&gt;：规则全部以自然语言 Prompt 声明，模型幻觉会导致执行不完全可信；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;运行环境差异&lt;/strong&gt;：本地单机与企业云端训练平台差异巨大，Agent 需要异步执行，评价指标要体现业务差异性；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;LOOP 架构的根本局限&lt;/strong&gt;：keep/reset 本质是可回滚的单线程串行 LOOP，效果改善就 commit、退化就 reset，同一时刻只能维护一条时间线。多数 AutoResearch 实践者（包括最初的我们）都沿用了这套单线程思路。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ea83dd72845088fba07c6745e33de0032a717ded29ebac45878d149d830bef0a.png" alt="Karpathy AutoResearch 的 LOOP 机制：keep/reset 单线程串行循环" /&gt;&lt;figcaption&gt;Karpathy AutoResearch 的 LOOP 机制：keep/reset 单线程串行循环&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;本文要讲的，是我们如何在三个月内经历三次架构重构，最终跳出 LOOP 架构，从“跑起来”走到“能自动化、自进化”：V1 回答“能不能跑”，V2 回答“能不能稳定地跑”，V3 回答“能不能跑得又快又准”。&lt;/p&gt;
+&lt;h2&gt;2 设计理念：我们想造一个什么样的系统？&lt;/h2&gt;
+&lt;p&gt;在展开架构细节之前，先说清楚我们的五条设计理念，后面所有取舍都由此推导：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;高效、高性价比&lt;/strong&gt;。Agent 的夜间与周末算力是“闲置产能”，系统要能把人的注意力从执行中解放出来，只保留在高价值判断上。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;与底层 Agent 基座解耦&lt;/strong&gt;。Agent 基座能力在快速进步，模型每几个月就有性价比更优的选择。系统不应该绑死在任何一家基座上，而是通过良好的 Harness 设计“搭便车”——基座升级，系统免费受益。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;系统自进化，越用越好用&lt;/strong&gt;。经验、工具、Skill 不应该每次从零开始，而应在使用中自动总结、经人工校验后沉淀回系统。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;用真实的大闭环获取优质数据&lt;/strong&gt;。离线指标提升只是中间站，方案上线后的真实反馈回流知识库，才是垂直场景里最稀缺的数据。系统在使用中不断积累业务知识，形成自进化的飞轮。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;可信优先&lt;/strong&gt;。无人值守的长周期循环里，一次错误会成为下一轮决策的输入，逐轮放大。凡是能用代码表达的约束，一律不放在 prompt 里。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2&gt;3 三次架构演进：从 LOOP 到 CyclicGraph Engine&lt;/h2&gt;
+&lt;p&gt;三个版本不是提前规划的路线图，而是被真实问题驱动的演进。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/a0f9b10b56eb0519a6e4fc493dacdf9a72317d97f454164382c181018090c392.png" alt="AutoResearch 架构演进：V1 LOOP → V2 状态机 → V3 图探索（Spawn-Converge）" /&gt;&lt;figcaption&gt;AutoResearch 架构演进：V1 LOOP → V2 状态机 → V3 图探索（Spawn-Converge）&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3&gt;3.1 V1 把 LOOP 搬上企业云端&lt;/h3&gt;
+&lt;p&gt;定时任务 + Shell 脚本周期性触发，单个 Agent 串行完成检查、提取、分析、改代码的全链路，报告归档到云端协作文档。V1 实现了企业云端的 AutoResearch，但上下文爆炸、状态同步不及时等问题造成了低效。&lt;/p&gt;
+&lt;h3&gt;3.2 V2 异步循环与显式状态机&lt;/h3&gt;
+&lt;p&gt;每次触发创建全新会话，状态持久化在 JSON 状态文件中，解决了长会话带来的上下文爆炸问题。架构拆分为 Monitor 与 Iterator 两个角色，依靠状态文件的 phase 字段互斥路由，同一时刻只有一个角色工作。状态文件只保留决策所需的最小信息，目标是把探索结果压缩为可复用的决策依据；这是针对 ML 迭代场景的定制设计，与通用图编排框架的“全量状态”思路不同。另一个关键决策是“无状态触发 + 有状态文件”：Agent 不同步等待训练（训练动辄数小时，长会话等待既浪费上下文也不可靠），而是靠定时触发的新会话在下一次唤起时从状态文件恢复现场，这为 V3 的异步并行打下了地基。&lt;/p&gt;
+&lt;h3&gt;3.3 V3 CyclicGraph Engine 图探索架构&lt;/h3&gt;
+&lt;p&gt;V3 打破了 V1、V2 沿用的单线程 LOOP 限制，核心机制是 Spawn-Converge：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Spawn&lt;/strong&gt;：决策层的主 Agent 把一个大问题拆成 3~4 个互斥的差异化假设（例如“特征不足”与“结构不足”），派发给执行层；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;执行&lt;/strong&gt;：子 Agent 通过上下文隔离并行地各自修改代码、提交训练，互不知情，因而不会被彼此的中间结论带偏；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Converge&lt;/strong&gt;：训练完成后，主 Agent 汇总对比几份独立结果、提炼洞察，并决策下一轮方向组合。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ab4af005ac204247c20ae7e2bc1e211f14d230c130c09b28edc2f0d84fc0d120.png" alt="AutoResearch V3 全景架构：论文雷达 + CyclicGraph Engine 图探索" /&gt;&lt;figcaption&gt;AutoResearch V3 全景架构：论文雷达 + CyclicGraph Engine 图探索&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;需要强调的是，这与“多开几个实验同时跑”有本质区别。并行只是手段，配套的是三步闭环：主 Agent 先拆互斥假设，子 Agent 各自独立验证，主 Agent 最后收拢对比做决策。如果只并行、不收拢，就退化成了多开实验。&lt;/p&gt;
+&lt;p&gt;调度层面，系统自 V2 起逐步演进为&lt;strong&gt;状态机驱动&lt;/strong&gt;：异步触发 + 状态恢复，Agent 不同步等待训练，而是依靠状态机在下次触发时查询结果。这是对“训练需要数小时”这一物理约束的合理架构回应，也显著提升了系统稳定性与流程灵活度。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/2e037ae1c90b0ee3645d98b093a3ecadeeb197a4509d4e8f2d231c972e702756.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3&gt;3.4 图架构带来的探索效率跃升&lt;/h3&gt;
+&lt;p&gt;图架构的效率收益可以直接量化。在同一个建模项目上：LOOP 架构下 10 次迭代耗时 3 天（0.14 次/小时）且未取得突破；切换为图架构后，12 次迭代仅耗时 4.7 小时（2.55 次/小时）并达成目标，迭代速度相差 18 倍（完整效果见第 8 节）。&lt;/p&gt;
+&lt;p&gt;差异并非来自单次训练变快，而是来自四点：正交并行把每轮的信息获取量提升约 3 倍；“汇总—分发”的组织形式提高了单位时间内的有效决策数；边界探针快速确定参数的上下界；单变量控制避免了因变量混淆产生的无效迭代。&lt;/p&gt;
+&lt;h2&gt;4 垂直耦合：把 AutoResearch 长在业务场景里&lt;/h2&gt;
+&lt;p&gt;通用 Agent 不懂你的业务。让系统真正可用的关键，是把它垂直耦合到具体业务场景，而这靠的是&lt;strong&gt;业务知识库 + 真实大闭环&lt;/strong&gt;。&lt;/p&gt;
+&lt;h3&gt;4.1 业务知识库 系统的“入职培训”&lt;/h3&gt;
+&lt;p&gt;初始化一个新项目时，系统会要求提供基础业务知识库（建模目标、样本口径、历史结论、约束边界），并结合自动化的初始调研构建方向池，保证知识库的起点是干净的。&lt;/p&gt;
+&lt;h3&gt;4.2 渐进式调研机制&lt;/h3&gt;
+&lt;p&gt;系统的调研方式分三层：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;初始化调研&lt;/strong&gt;：项目启动时建立方向池，对调研来源做筛选；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;渐进式调研&lt;/strong&gt;：研究过程中按需补充，而不是一次性塞满上下文；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;强制调研&lt;/strong&gt;：当指标边际提升缓慢、连续多轮在同一方案内打转时，触发逃逸机制，强制切换维度并重新调研——避免系统在局部最优里空转烧资源。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;4.3 真实大闭环 自进化飞轮的燃料&lt;/h3&gt;
+&lt;p&gt;离线指标提升只是中间站。方案上线后的真实反馈（线上实验结论、业务口径的指标变化）会回流进知识库，成为系统在垂直场景内最稀缺的优质数据。离线指标升降是明确的、可机器判读的；线上闭环数据则校准“离线好”与“线上好”之间的偏差。在系统使用过程中，通过知识、经验与工具的持续积累与回流，实现系统在垂直场景的自进化。&lt;/p&gt;
+&lt;h2&gt;5 可信度设计：无人值守时，凭什么相信系统？&lt;/h2&gt;
+&lt;p&gt;长周期自动循环中，Agent 的不可靠行为分为两类，成因和治理手段完全不同：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;认知层幻觉&lt;/strong&gt;：输出在语言上自洽、在事实上错误，例如把训练波动归因为某个并不存在的因素，或把参数填成不存在的取值。它不会报错，只会悄悄把后续决策引向错误方向。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;执行层偏差&lt;/strong&gt;：工具调用失败、返回结果与预期不符，例如平台接口超时、任务 ID 过期、日志字段缺失导致指标解析为空。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;治理原则是一句话：&lt;strong&gt;凡是能用代码表达的约束，一律不放在 Prompt 里&lt;/strong&gt;。Prompt 里写“不要重复已证伪方向”并不足够，Agent 仍可能认为“这次情况不同”；但已证伪方向一旦写入状态文件的硬约束列表，下一轮就会在代码逻辑层面被直接跳过。针对执行层偏差，系统在三个环节设防：关键状态以状态文件为唯一事实源，易过期字段（如任务 ID）每轮强制重新读取，禁止复用上下文旧值；所有平台调用封装为幂等化工具，返回值做结构化校验，字段缺失或格式异常即判定失败，而非带着空值继续执行；区分代码故障与基础设施故障，前者计入证伪记录并触发方案调整，后者自动重试且不占用轮次预算。&lt;/p&gt;
+&lt;h3&gt;5.1 原始证据优先：指标与 diff 都要“原件”&lt;/h3&gt;
+&lt;p&gt;系统保留每一轮探索的原始指标提升和原始代码 diff。Agent 的分析可能有幻觉，但指标数据和代码修改本身是确定真实的。任何一轮的结论都可以回溯到证据链，而不是回溯到某段叙述。这一点来自我们对幻觉复合效应的观察：循环里错误结论一旦被喂入下一轮上下文，就会在错误前提上叠加错误推理，步步错但步步“看起来合理”；唯一的反制，是让训练结果这样的物理事实成为不可绕过的校验锚点——模型可以幻觉“学习率太小”，但训练跑完后的指标曲线不会配合它幻觉。&lt;/p&gt;
+&lt;h3&gt;5.2 上下文隔离与交叉验证&lt;/h3&gt;
+&lt;p&gt;子 Agent 探索时上下文相互隔离，或改用不同模型，从两条路径验证同一个假设，检测分歧。汇总时主 Agent 对照几份独立结果再做决策，天然带一层交叉验证。交叉验证并非每轮都做（成本太高），而是在主 Agent 置信度偏低、连续多轮指标同向恶化、或归因涉及方向性决策时触发；分歧结论同时保留并转入人工审查，而非简单投票取多数。&lt;/p&gt;
+&lt;h3&gt;5.3 二级人机校验 Skill 草稿机制&lt;/h3&gt;
+&lt;p&gt;系统在执行过程中会自动总结工具使用经验与踩坑处理方法，沉淀出可复用的 Skill 草稿，经过“系统初筛 + 人工审核”的两级校验后，正式写入系统工具集。一个真实例子：早期批次中训练平台参数服务器连接异常的处理经验被系统自动整理为 Skill 草稿，人工审核后反哺至工具集，此后系统自主应对数百次同类基础设施故障，全程无需人工介入。已入库的 Skill 也会在后续使用中通过审核机制持续自完善。这背后是一条反幻觉的晋升链：经验先作为带证据的低层级记录存在，满足复用规则并通过人工审核后才晋升为正式 Skill，未经外部验证的结论永远不进入知识库，只暂存在临时区。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/1b0054f60a1ddd0e636257b0dc597e6509fd467ea657810cf545f7d9ab6e0c05.png" alt="主 Agent 与系统记忆交互架构" /&gt;&lt;figcaption&gt;主 Agent 与系统记忆交互架构&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3&gt;5.4 归因：自进化系统的“慢变量”&lt;/h3&gt;
+&lt;p&gt;Agent 的归因（“为什么这个方向有效”）仍是开放难题。我们的答案不是某个单点技术，而是三方面积累：知识库的积累让归因有业务依据，调研的积累让归因有论文依据，真实实验数据的积累让归因有证据依据。归因能力是慢变量——Harness 建设得好，它会随使用时长持续变好；这本身就是自进化系统设计的一部分。&lt;/p&gt;
+&lt;h3&gt;5.5 Harness 决定系统上限&lt;/h3&gt;
+&lt;p&gt;我们把套在通用 Agent 外、让它在生产流程中稳定行动的一组运行规则（状态文件、工具返回校验、失败恢复、经验库、硬约束、提示词）称为 Harness。外部也有同方向的实证：LangChain 的编码 Agent 全程使用同一个模型，仅调整 System Prompt、Tools、Middleware 三个 Harness 维度，在 Terminal Bench 2.0 的 89 个跨领域任务上得分从 52.8% 提升至 66.5%。同一个模型，换一套工作机制，差异达到 14 个百分点。我们的三次重构，本质上就是在与底层通用 Agent 解耦的前提下，打磨这套领域特定的 Harness，它决定系统是加速发现真理，还是加速传播错误。基座模型的能力红利人人可得，而 Harness 是差异化竞争力的所在。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/bf98e821585c7a6b3965765f7dc9a2c7534f627bb575e0a24b6855cb0769b15c.jpg" alt="Agent Harness 与能力层级：L2 状态记忆 → L3 自主调度 → L4 自主研究" /&gt;&lt;figcaption&gt;Agent Harness 与能力层级：L2 状态记忆 → L3 自主调度 → L4 自主研究&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h2&gt;6 与 Agent 基座解耦，享受 Agent 红利&lt;/h2&gt;
+&lt;p&gt;系统与底层 Agent 基座彻底解耦，核心设计是“无状态触发 + 有状态文件”：状态全部落在 JSON 文件里，每次触发都是全新会话。这个设计带来三重收益：随时可触发——不受会话生命周期限制，定时、手动、事件驱动任意唤起；零空转——Agent 不同步等待动辄数小时的训练，触发即工作、完成即退出，长周期任务中也能充分利用计算资源；基座自由——不依赖任何基座的会话记忆或专有能力，Agent 基座升级后，系统可无缝切换。&lt;/p&gt;
+&lt;p&gt;在前端交互层，我们尝试过 IM 机器人、内部 Agent 平台、自建沙箱等多种形态，框架设计与交互形态完全解耦——换个入口，系统照常运转。&lt;/p&gt;
+&lt;h2&gt;7 真实使用体验：从一句需求到自主迭代&lt;/h2&gt;
+&lt;p&gt;对使用者来说，开启一个新项目非常轻：&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;用户&lt;/strong&gt;：我要开始一个新项目，需要给你提供什么？&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;系统&lt;/strong&gt;：需要提供基础业务知识库（若有缺失，会询问补充）、需要优化的业务指标、报告归档的云端文档目录、迭代上限和阈值指标（主要用来防止无限制消耗资源），并给出一份可直接填写的需求模板。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;用户&lt;/strong&gt;：填写模板文档，把链接发给系统。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;系统&lt;/strong&gt;：启动自动迭代。中途用户可随时询问进度、打断；如果不打断，系统会在达成目标或达到上限时自行停止。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;项目启动后的典型体验是&lt;/strong&gt;：周五启动，周一回来发现系统已自主完成十余轮迭代，核心指标显著改善，期间零人工介入。这直接修正了我们对人机分工的初始设定（“AI 执行、人监督每一轮方向”）；实践后收敛出的分工边界是：人的价值集中在少数几个高杠杆节点上，而非分散在每一轮的执行监督中。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/14e33c3564a2622108b3b8d347f17e8f3b2d8ffbfa33f49e44246b14eefba85f.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h2&gt;8 效果、验证与边界&lt;/h2&gt;
+&lt;h3&gt;8.1 效果：效率增益来自架构本身&lt;/h3&gt;
+&lt;p&gt;在两个模型结构、优化目标、场景均不相同的建模项目上，系统给出了高度一致的答案：单任务完成耗时较人工基线分别减少约 85% 与 83%。两个项目唯一的共同点是同一套系统架构，这说明增益来自架构，而不是某个项目的特殊性。其中一个项目中，系统自主推导出的优化方案（不在任何参考论文中）已通过全部验证并推全上线，取得线上收益；另一个多目标项目中，全部 12 个预估目标均超过人工基线。&lt;/p&gt;
+&lt;h3&gt;8.2 与传统 AutoML 的差异&lt;/h3&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/497fdd362d6ebd6b8a0237e2e85fbaa91f56b7cb5ab4b648792b6e3e85d1b3a8.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;最关键的一点：工程界主流的 AutoML 默认“正确答案在预定义搜索空间内”。而在我们的实际案例中，正确答案恰恰不在初始空间内——系统需要先证伪并退出一个错误的问题框架，再从论文的数学结构中推导出新的候选方案。这是能力层级的差异（从“执行给定方向”到“自主生成假设”），而非搜索效率的差异。&lt;/p&gt;
+&lt;h3&gt;8.3 三层验证：自主方案上线和反哺经验&lt;/h3&gt;
+&lt;p&gt;验证覆盖三件事：离线指标、线上实验、可解释性检验。前两件决定上线和推全——离线指标达标后，用线上 A/B 实验结果的置信区间判断是否推全；第三件决定能不能进硬约束库——若 Agent 给不出合理的推导，即使指标好也不入库，避免错误经验污染知识库，无法判断是否可入库时转人工审核。&lt;/p&gt;
+&lt;h3&gt;8.4 适用边界与诚实的局限&lt;/h3&gt;
+&lt;p&gt;这套架构适用于同时满足三个条件的场景：有明确的可量化指标；单次实验成本可接受；实验结果可逆。它不适用于评价高度主观、搜索空间完全开放、或单次实验成本极高且不可逆的场景。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;基础设施依赖&lt;/strong&gt;：训练资源是最大的外部瓶颈，系统只能降低资源消耗，无法从根源消除资源紧张；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;经验迁移的幻觉风险&lt;/strong&gt;：涉及垂直业务领域的经验库跨项目复用，可能把局部经验错误泛化，当前靠人工审核卡点拦截；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;归因可解释性有限&lt;/strong&gt;：系统能推导出有效方案，但“为什么有效”的归因解释仍不够严谨，需人工交叉验证后才能进入硬约束库。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;下一步的方向：一是提升自进化稳定性 —— 自进化技术架构方向已确定，后续持续打磨状态机与流程稳定性；二是知识迁移中的幻觉问题 —— 如何稳定复用跨业务的经验，保证经验库干净稳定；三是探索更友好的交互与使用体验。&lt;/p&gt;
+&lt;h2&gt;9 结语：从 Karpathy 出发，走到更远的地方&lt;/h2&gt;
+&lt;p&gt;Karpathy 的 AutoResearch 是一个在单张 H100 上跑教学级 GPT 的实验原型。我们所做的，是把这套理念搬进企业云端的真实业务场景：在工程化过程中发现单线程 LOOP 的根本局限，用 CyclicGraph Engine 的图探索架构打破它；用状态机保障长周期运行的稳定性；用业务知识库和真实大闭环，让系统在垂直场景里越用越好用。&lt;/p&gt;
+&lt;p&gt;我们相信，Agent 自主研究的真正价值不在于“比人更快地搜索已有空间”，而在于“能够证伪错误的前提，并主动扩展搜索空间”。当系统能够从论文的数学结构中推导出人类未给定的方案，并在真实业务中验证有效时，它已经从“执行工具”走向了“研究伙伴”。这条路才刚刚开始。&lt;/p&gt;
+&lt;p&gt;最后回到方法论本身。三个月三次重构给我们的最大启发是：自主研究系统的核心工程量不在模型侧，而在 Harness 侧——状态机、硬约束、证据链、晋升门槛这些“不性感”的基础设施，才是决定系统可信度的分水岭。评估这套系统的正确方式也不是看它跑得多快，而是看它犯错之后能否被证据纠正、被约束拦住、被经验库记住。可复现、可审计、可回滚，是自主研究系统比效率更重要的底座。&lt;/p&gt;
+&lt;h2&gt;10 参考文献及补充说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;[1] Andrej Karpathy. &lt;a href="https://github.com/karpathy/autoresearch" target="_blank"&gt;AutoResearch&lt;/a&gt;. GitHub, 2025&lt;/li&gt;
+&lt;li&gt;[2] Ryan Lopopolo. &lt;a href="https://openai.com/index/harness-engineering/" target="_blank"&gt;Harness engineering: leveraging Codex in an agent-first world&lt;/a&gt;. OpenAI, 2026&lt;/li&gt;
+&lt;li&gt;[3] LangChain. &lt;a href="https://blog.langchain.com/the-anatomy-of-an-agent-harness/" target="_blank"&gt;The Anatomy of an Agent Harness&lt;/a&gt;. LangChain Blog&lt;/li&gt;
+&lt;li&gt;[4] 统计口径说明：本文统一以“一个训练任务”作为一次迭代的计数单位（并行方向分别计入），含因指标崩溃被证伪的探索性失败；人工基线按实际投入迭代的工作日折算；系统侧仅统计正常执行批次，基础设施故障导致的批次不计入分母。18 倍为图架构相对本系统自身 LOOP 架构的提升；85% 与 83% 为相对人工基线的单任务耗时减少，两者分母不同。&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <source>
+      <title>美团技术团队</title>
+      <link rel="self" href="https://tech.meituan.com/feed"/>
+      <link rel="alternate" href="https://tech.meituan.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:bc2337d6-e6f5-5306-b1d5-4bc14ddd4567</id>
+    <title>SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化</title>
+    <updated>2026-12-04T23:43:33.720Z</updated>
+    <author>
+      <name>美团技术团队</name>
+    </author>
+    <published>2026-12-04T23:43:33.720Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;blockquote&gt;
@@ -535,142 +664,13 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:64ff4492-b697-5bbb-ad9f-48b69293e53c</id>
-    <title>从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路</title>
-    <updated>2026-12-04T16:46:41.408Z</updated>
-    <author>
-      <name>美团技术团队</name>
-    </author>
-    <published>2026-12-04T16:46:41.408Z</published>
-    <link rel="alternate" href="https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html"/>
-    <category term="AI"/>
-    <content type="html">&lt;p&gt;算法工程师的一天是“改代码—提交训练—等待—看日志—决定下一步”，过程中还经常被打断。我们团队从 Karpathy 的 AutoResearch 出发，经过三次架构重构，搭建出一套可在企业云端训练平台使用的算法研究自进化系统：系统从单线程 LOOP 探索升级为 CyclicGraph Engine 图探索架构，用状态机保证长周期运行的稳定性，并通过“业务知识库 + 真实大闭环 + 经验自动沉淀”实现系统自进化、越用越好用。&lt;/p&gt;
-&lt;p&gt;在结构、目标与场景均不相同的两个业务建模项目中，单任务完成耗时较人工基线分别减少约 85% 与 83%，其中一个算法模型已将系统自主推导的方案推全上线，并取得线上收益；另一个多目标项目中，系统产出的方案在全部 12 个预估目标上同时超过人工基线。两个项目唯一的共同点是同一套系统架构，说明增益来自架构本身。本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。&lt;/p&gt;
-&lt;h2&gt;1 背景：算法工程师的时间都去哪了？&lt;/h2&gt;
-&lt;p&gt;一个算法工程师的典型工作流是：修改代码、推送代码、提交训练、等待、查看日志提取指标、与上一轮对比、决定下一步。等待的间隙，工程师会切换到其他任务，但切换有成本，时间利用不充分；如果训练在凌晨完成，还要等到第二天继续。一天下来，大约完成 2~3 次实质性迭代。真正需要判断力的环节，反而被切换和等待挤压得所剩无几。&lt;/p&gt;
-&lt;p&gt;2025 年底，Andrej Karpathy 开源了 &lt;a href="https://github.com/karpathy/autoresearch" target="_blank"&gt;AutoResearch&lt;/a&gt;：一个在单张 H100 上训练 5000 万参数教学级 GPT 的实验原型。仓库只有三个文件：program.md 用自然语言描述研究规则，train.py 是 Agent 唯一可自主修改的训练代码，prepare.py 负责评估。正是这个极简组合，让 LLM 驱动的研究在夜间和周末自动运行。约两天内，系统运行约 700 次实验，产出约 20 个针对 val_bpb 的正向提交。这套循环背后有一个刻意的信任设计：负责评估的 prepare.py 被冻结为不可修改文件，Agent 只能改训练代码而不能改评估函数，从机制上杜绝了“篡改裁判”的可能；而 keep/reset 的 Git 棘轮机制让每一步改进都可审计、可回滚。&lt;/p&gt;
-&lt;p&gt;这让我们看到了“让 Agent 自主迭代”的可能性。但把它搬进企业场景后，三个问题很快暴露：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;可信度问题&lt;/strong&gt;：规则全部以自然语言 Prompt 声明，模型幻觉会导致执行不完全可信；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;运行环境差异&lt;/strong&gt;：本地单机与企业云端训练平台差异巨大，Agent 需要异步执行，评价指标要体现业务差异性；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;LOOP 架构的根本局限&lt;/strong&gt;：keep/reset 本质是可回滚的单线程串行 LOOP，效果改善就 commit、退化就 reset，同一时刻只能维护一条时间线。多数 AutoResearch 实践者（包括最初的我们）都沿用了这套单线程思路。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ea83dd72845088fba07c6745e33de0032a717ded29ebac45878d149d830bef0a.png" alt="Karpathy AutoResearch 的 LOOP 机制：keep/reset 单线程串行循环" /&gt;&lt;figcaption&gt;Karpathy AutoResearch 的 LOOP 机制：keep/reset 单线程串行循环&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;本文要讲的，是我们如何在三个月内经历三次架构重构，最终跳出 LOOP 架构，从“跑起来”走到“能自动化、自进化”：V1 回答“能不能跑”，V2 回答“能不能稳定地跑”，V3 回答“能不能跑得又快又准”。&lt;/p&gt;
-&lt;h2&gt;2 设计理念：我们想造一个什么样的系统？&lt;/h2&gt;
-&lt;p&gt;在展开架构细节之前，先说清楚我们的五条设计理念，后面所有取舍都由此推导：&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;高效、高性价比&lt;/strong&gt;。Agent 的夜间与周末算力是“闲置产能”，系统要能把人的注意力从执行中解放出来，只保留在高价值判断上。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;与底层 Agent 基座解耦&lt;/strong&gt;。Agent 基座能力在快速进步，模型每几个月就有性价比更优的选择。系统不应该绑死在任何一家基座上，而是通过良好的 Harness 设计“搭便车”——基座升级，系统免费受益。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;系统自进化，越用越好用&lt;/strong&gt;。经验、工具、Skill 不应该每次从零开始，而应在使用中自动总结、经人工校验后沉淀回系统。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;用真实的大闭环获取优质数据&lt;/strong&gt;。离线指标提升只是中间站，方案上线后的真实反馈回流知识库，才是垂直场景里最稀缺的数据。系统在使用中不断积累业务知识，形成自进化的飞轮。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;可信优先&lt;/strong&gt;。无人值守的长周期循环里，一次错误会成为下一轮决策的输入，逐轮放大。凡是能用代码表达的约束，一律不放在 prompt 里。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2&gt;3 三次架构演进：从 LOOP 到 CyclicGraph Engine&lt;/h2&gt;
-&lt;p&gt;三个版本不是提前规划的路线图，而是被真实问题驱动的演进。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/a0f9b10b56eb0519a6e4fc493dacdf9a72317d97f454164382c181018090c392.png" alt="AutoResearch 架构演进：V1 LOOP → V2 状态机 → V3 图探索（Spawn-Converge）" /&gt;&lt;figcaption&gt;AutoResearch 架构演进：V1 LOOP → V2 状态机 → V3 图探索（Spawn-Converge）&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h3&gt;3.1 V1 把 LOOP 搬上企业云端&lt;/h3&gt;
-&lt;p&gt;定时任务 + Shell 脚本周期性触发，单个 Agent 串行完成检查、提取、分析、改代码的全链路，报告归档到云端协作文档。V1 实现了企业云端的 AutoResearch，但上下文爆炸、状态同步不及时等问题造成了低效。&lt;/p&gt;
-&lt;h3&gt;3.2 V2 异步循环与显式状态机&lt;/h3&gt;
-&lt;p&gt;每次触发创建全新会话，状态持久化在 JSON 状态文件中，解决了长会话带来的上下文爆炸问题。架构拆分为 Monitor 与 Iterator 两个角色，依靠状态文件的 phase 字段互斥路由，同一时刻只有一个角色工作。状态文件只保留决策所需的最小信息，目标是把探索结果压缩为可复用的决策依据；这是针对 ML 迭代场景的定制设计，与通用图编排框架的“全量状态”思路不同。另一个关键决策是“无状态触发 + 有状态文件”：Agent 不同步等待训练（训练动辄数小时，长会话等待既浪费上下文也不可靠），而是靠定时触发的新会话在下一次唤起时从状态文件恢复现场，这为 V3 的异步并行打下了地基。&lt;/p&gt;
-&lt;h3&gt;3.3 V3 CyclicGraph Engine 图探索架构&lt;/h3&gt;
-&lt;p&gt;V3 打破了 V1、V2 沿用的单线程 LOOP 限制，核心机制是 Spawn-Converge：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Spawn&lt;/strong&gt;：决策层的主 Agent 把一个大问题拆成 3~4 个互斥的差异化假设（例如“特征不足”与“结构不足”），派发给执行层；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;执行&lt;/strong&gt;：子 Agent 通过上下文隔离并行地各自修改代码、提交训练，互不知情，因而不会被彼此的中间结论带偏；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Converge&lt;/strong&gt;：训练完成后，主 Agent 汇总对比几份独立结果、提炼洞察，并决策下一轮方向组合。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ab4af005ac204247c20ae7e2bc1e211f14d230c130c09b28edc2f0d84fc0d120.png" alt="AutoResearch V3 全景架构：论文雷达 + CyclicGraph Engine 图探索" /&gt;&lt;figcaption&gt;AutoResearch V3 全景架构：论文雷达 + CyclicGraph Engine 图探索&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;需要强调的是，这与“多开几个实验同时跑”有本质区别。并行只是手段，配套的是三步闭环：主 Agent 先拆互斥假设，子 Agent 各自独立验证，主 Agent 最后收拢对比做决策。如果只并行、不收拢，就退化成了多开实验。&lt;/p&gt;
-&lt;p&gt;调度层面，系统自 V2 起逐步演进为&lt;strong&gt;状态机驱动&lt;/strong&gt;：异步触发 + 状态恢复，Agent 不同步等待训练，而是依靠状态机在下次触发时查询结果。这是对“训练需要数小时”这一物理约束的合理架构回应，也显著提升了系统稳定性与流程灵活度。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/2e037ae1c90b0ee3645d98b093a3ecadeeb197a4509d4e8f2d231c972e702756.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h3&gt;3.4 图架构带来的探索效率跃升&lt;/h3&gt;
-&lt;p&gt;图架构的效率收益可以直接量化。在同一个建模项目上：LOOP 架构下 10 次迭代耗时 3 天（0.14 次/小时）且未取得突破；切换为图架构后，12 次迭代仅耗时 4.7 小时（2.55 次/小时）并达成目标，迭代速度相差 18 倍（完整效果见第 8 节）。&lt;/p&gt;
-&lt;p&gt;差异并非来自单次训练变快，而是来自四点：正交并行把每轮的信息获取量提升约 3 倍；“汇总—分发”的组织形式提高了单位时间内的有效决策数；边界探针快速确定参数的上下界；单变量控制避免了因变量混淆产生的无效迭代。&lt;/p&gt;
-&lt;h2&gt;4 垂直耦合：把 AutoResearch 长在业务场景里&lt;/h2&gt;
-&lt;p&gt;通用 Agent 不懂你的业务。让系统真正可用的关键，是把它垂直耦合到具体业务场景，而这靠的是&lt;strong&gt;业务知识库 + 真实大闭环&lt;/strong&gt;。&lt;/p&gt;
-&lt;h3&gt;4.1 业务知识库 系统的“入职培训”&lt;/h3&gt;
-&lt;p&gt;初始化一个新项目时，系统会要求提供基础业务知识库（建模目标、样本口径、历史结论、约束边界），并结合自动化的初始调研构建方向池，保证知识库的起点是干净的。&lt;/p&gt;
-&lt;h3&gt;4.2 渐进式调研机制&lt;/h3&gt;
-&lt;p&gt;系统的调研方式分三层：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;初始化调研&lt;/strong&gt;：项目启动时建立方向池，对调研来源做筛选；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;渐进式调研&lt;/strong&gt;：研究过程中按需补充，而不是一次性塞满上下文；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;强制调研&lt;/strong&gt;：当指标边际提升缓慢、连续多轮在同一方案内打转时，触发逃逸机制，强制切换维度并重新调研——避免系统在局部最优里空转烧资源。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;4.3 真实大闭环 自进化飞轮的燃料&lt;/h3&gt;
-&lt;p&gt;离线指标提升只是中间站。方案上线后的真实反馈（线上实验结论、业务口径的指标变化）会回流进知识库，成为系统在垂直场景内最稀缺的优质数据。离线指标升降是明确的、可机器判读的；线上闭环数据则校准“离线好”与“线上好”之间的偏差。在系统使用过程中，通过知识、经验与工具的持续积累与回流，实现系统在垂直场景的自进化。&lt;/p&gt;
-&lt;h2&gt;5 可信度设计：无人值守时，凭什么相信系统？&lt;/h2&gt;
-&lt;p&gt;长周期自动循环中，Agent 的不可靠行为分为两类，成因和治理手段完全不同：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;认知层幻觉&lt;/strong&gt;：输出在语言上自洽、在事实上错误，例如把训练波动归因为某个并不存在的因素，或把参数填成不存在的取值。它不会报错，只会悄悄把后续决策引向错误方向。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;执行层偏差&lt;/strong&gt;：工具调用失败、返回结果与预期不符，例如平台接口超时、任务 ID 过期、日志字段缺失导致指标解析为空。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;治理原则是一句话：&lt;strong&gt;凡是能用代码表达的约束，一律不放在 Prompt 里&lt;/strong&gt;。Prompt 里写“不要重复已证伪方向”并不足够，Agent 仍可能认为“这次情况不同”；但已证伪方向一旦写入状态文件的硬约束列表，下一轮就会在代码逻辑层面被直接跳过。针对执行层偏差，系统在三个环节设防：关键状态以状态文件为唯一事实源，易过期字段（如任务 ID）每轮强制重新读取，禁止复用上下文旧值；所有平台调用封装为幂等化工具，返回值做结构化校验，字段缺失或格式异常即判定失败，而非带着空值继续执行；区分代码故障与基础设施故障，前者计入证伪记录并触发方案调整，后者自动重试且不占用轮次预算。&lt;/p&gt;
-&lt;h3&gt;5.1 原始证据优先：指标与 diff 都要“原件”&lt;/h3&gt;
-&lt;p&gt;系统保留每一轮探索的原始指标提升和原始代码 diff。Agent 的分析可能有幻觉，但指标数据和代码修改本身是确定真实的。任何一轮的结论都可以回溯到证据链，而不是回溯到某段叙述。这一点来自我们对幻觉复合效应的观察：循环里错误结论一旦被喂入下一轮上下文，就会在错误前提上叠加错误推理，步步错但步步“看起来合理”；唯一的反制，是让训练结果这样的物理事实成为不可绕过的校验锚点——模型可以幻觉“学习率太小”，但训练跑完后的指标曲线不会配合它幻觉。&lt;/p&gt;
-&lt;h3&gt;5.2 上下文隔离与交叉验证&lt;/h3&gt;
-&lt;p&gt;子 Agent 探索时上下文相互隔离，或改用不同模型，从两条路径验证同一个假设，检测分歧。汇总时主 Agent 对照几份独立结果再做决策，天然带一层交叉验证。交叉验证并非每轮都做（成本太高），而是在主 Agent 置信度偏低、连续多轮指标同向恶化、或归因涉及方向性决策时触发；分歧结论同时保留并转入人工审查，而非简单投票取多数。&lt;/p&gt;
-&lt;h3&gt;5.3 二级人机校验 Skill 草稿机制&lt;/h3&gt;
-&lt;p&gt;系统在执行过程中会自动总结工具使用经验与踩坑处理方法，沉淀出可复用的 Skill 草稿，经过“系统初筛 + 人工审核”的两级校验后，正式写入系统工具集。一个真实例子：早期批次中训练平台参数服务器连接异常的处理经验被系统自动整理为 Skill 草稿，人工审核后反哺至工具集，此后系统自主应对数百次同类基础设施故障，全程无需人工介入。已入库的 Skill 也会在后续使用中通过审核机制持续自完善。这背后是一条反幻觉的晋升链：经验先作为带证据的低层级记录存在，满足复用规则并通过人工审核后才晋升为正式 Skill，未经外部验证的结论永远不进入知识库，只暂存在临时区。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/1b0054f60a1ddd0e636257b0dc597e6509fd467ea657810cf545f7d9ab6e0c05.png" alt="主 Agent 与系统记忆交互架构" /&gt;&lt;figcaption&gt;主 Agent 与系统记忆交互架构&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h3&gt;5.4 归因：自进化系统的“慢变量”&lt;/h3&gt;
-&lt;p&gt;Agent 的归因（“为什么这个方向有效”）仍是开放难题。我们的答案不是某个单点技术，而是三方面积累：知识库的积累让归因有业务依据，调研的积累让归因有论文依据，真实实验数据的积累让归因有证据依据。归因能力是慢变量——Harness 建设得好，它会随使用时长持续变好；这本身就是自进化系统设计的一部分。&lt;/p&gt;
-&lt;h3&gt;5.5 Harness 决定系统上限&lt;/h3&gt;
-&lt;p&gt;我们把套在通用 Agent 外、让它在生产流程中稳定行动的一组运行规则（状态文件、工具返回校验、失败恢复、经验库、硬约束、提示词）称为 Harness。外部也有同方向的实证：LangChain 的编码 Agent 全程使用同一个模型，仅调整 System Prompt、Tools、Middleware 三个 Harness 维度，在 Terminal Bench 2.0 的 89 个跨领域任务上得分从 52.8% 提升至 66.5%。同一个模型，换一套工作机制，差异达到 14 个百分点。我们的三次重构，本质上就是在与底层通用 Agent 解耦的前提下，打磨这套领域特定的 Harness，它决定系统是加速发现真理，还是加速传播错误。基座模型的能力红利人人可得，而 Harness 是差异化竞争力的所在。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/bf98e821585c7a6b3965765f7dc9a2c7534f627bb575e0a24b6855cb0769b15c.jpg" alt="Agent Harness 与能力层级：L2 状态记忆 → L3 自主调度 → L4 自主研究" /&gt;&lt;figcaption&gt;Agent Harness 与能力层级：L2 状态记忆 → L3 自主调度 → L4 自主研究&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h2&gt;6 与 Agent 基座解耦，享受 Agent 红利&lt;/h2&gt;
-&lt;p&gt;系统与底层 Agent 基座彻底解耦，核心设计是“无状态触发 + 有状态文件”：状态全部落在 JSON 文件里，每次触发都是全新会话。这个设计带来三重收益：随时可触发——不受会话生命周期限制，定时、手动、事件驱动任意唤起；零空转——Agent 不同步等待动辄数小时的训练，触发即工作、完成即退出，长周期任务中也能充分利用计算资源；基座自由——不依赖任何基座的会话记忆或专有能力，Agent 基座升级后，系统可无缝切换。&lt;/p&gt;
-&lt;p&gt;在前端交互层，我们尝试过 IM 机器人、内部 Agent 平台、自建沙箱等多种形态，框架设计与交互形态完全解耦——换个入口，系统照常运转。&lt;/p&gt;
-&lt;h2&gt;7 真实使用体验：从一句需求到自主迭代&lt;/h2&gt;
-&lt;p&gt;对使用者来说，开启一个新项目非常轻：&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;用户&lt;/strong&gt;：我要开始一个新项目，需要给你提供什么？&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;系统&lt;/strong&gt;：需要提供基础业务知识库（若有缺失，会询问补充）、需要优化的业务指标、报告归档的云端文档目录、迭代上限和阈值指标（主要用来防止无限制消耗资源），并给出一份可直接填写的需求模板。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;用户&lt;/strong&gt;：填写模板文档，把链接发给系统。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;系统&lt;/strong&gt;：启动自动迭代。中途用户可随时询问进度、打断；如果不打断，系统会在达成目标或达到上限时自行停止。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;项目启动后的典型体验是&lt;/strong&gt;：周五启动，周一回来发现系统已自主完成十余轮迭代，核心指标显著改善，期间零人工介入。这直接修正了我们对人机分工的初始设定（“AI 执行、人监督每一轮方向”）；实践后收敛出的分工边界是：人的价值集中在少数几个高杠杆节点上，而非分散在每一轮的执行监督中。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/14e33c3564a2622108b3b8d347f17e8f3b2d8ffbfa33f49e44246b14eefba85f.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h2&gt;8 效果、验证与边界&lt;/h2&gt;
-&lt;h3&gt;8.1 效果：效率增益来自架构本身&lt;/h3&gt;
-&lt;p&gt;在两个模型结构、优化目标、场景均不相同的建模项目上，系统给出了高度一致的答案：单任务完成耗时较人工基线分别减少约 85% 与 83%。两个项目唯一的共同点是同一套系统架构，这说明增益来自架构，而不是某个项目的特殊性。其中一个项目中，系统自主推导出的优化方案（不在任何参考论文中）已通过全部验证并推全上线，取得线上收益；另一个多目标项目中，全部 12 个预估目标均超过人工基线。&lt;/p&gt;
-&lt;h3&gt;8.2 与传统 AutoML 的差异&lt;/h3&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/497fdd362d6ebd6b8a0237e2e85fbaa91f56b7cb5ab4b648792b6e3e85d1b3a8.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;最关键的一点：工程界主流的 AutoML 默认“正确答案在预定义搜索空间内”。而在我们的实际案例中，正确答案恰恰不在初始空间内——系统需要先证伪并退出一个错误的问题框架，再从论文的数学结构中推导出新的候选方案。这是能力层级的差异（从“执行给定方向”到“自主生成假设”），而非搜索效率的差异。&lt;/p&gt;
-&lt;h3&gt;8.3 三层验证：自主方案上线和反哺经验&lt;/h3&gt;
-&lt;p&gt;验证覆盖三件事：离线指标、线上实验、可解释性检验。前两件决定上线和推全——离线指标达标后，用线上 A/B 实验结果的置信区间判断是否推全；第三件决定能不能进硬约束库——若 Agent 给不出合理的推导，即使指标好也不入库，避免错误经验污染知识库，无法判断是否可入库时转人工审核。&lt;/p&gt;
-&lt;h3&gt;8.4 适用边界与诚实的局限&lt;/h3&gt;
-&lt;p&gt;这套架构适用于同时满足三个条件的场景：有明确的可量化指标；单次实验成本可接受；实验结果可逆。它不适用于评价高度主观、搜索空间完全开放、或单次实验成本极高且不可逆的场景。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;基础设施依赖&lt;/strong&gt;：训练资源是最大的外部瓶颈，系统只能降低资源消耗，无法从根源消除资源紧张；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;经验迁移的幻觉风险&lt;/strong&gt;：涉及垂直业务领域的经验库跨项目复用，可能把局部经验错误泛化，当前靠人工审核卡点拦截；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;归因可解释性有限&lt;/strong&gt;：系统能推导出有效方案，但“为什么有效”的归因解释仍不够严谨，需人工交叉验证后才能进入硬约束库。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;下一步的方向：一是提升自进化稳定性 —— 自进化技术架构方向已确定，后续持续打磨状态机与流程稳定性；二是知识迁移中的幻觉问题 —— 如何稳定复用跨业务的经验，保证经验库干净稳定；三是探索更友好的交互与使用体验。&lt;/p&gt;
-&lt;h2&gt;9 结语：从 Karpathy 出发，走到更远的地方&lt;/h2&gt;
-&lt;p&gt;Karpathy 的 AutoResearch 是一个在单张 H100 上跑教学级 GPT 的实验原型。我们所做的，是把这套理念搬进企业云端的真实业务场景：在工程化过程中发现单线程 LOOP 的根本局限，用 CyclicGraph Engine 的图探索架构打破它；用状态机保障长周期运行的稳定性；用业务知识库和真实大闭环，让系统在垂直场景里越用越好用。&lt;/p&gt;
-&lt;p&gt;我们相信，Agent 自主研究的真正价值不在于“比人更快地搜索已有空间”，而在于“能够证伪错误的前提，并主动扩展搜索空间”。当系统能够从论文的数学结构中推导出人类未给定的方案，并在真实业务中验证有效时，它已经从“执行工具”走向了“研究伙伴”。这条路才刚刚开始。&lt;/p&gt;
-&lt;p&gt;最后回到方法论本身。三个月三次重构给我们的最大启发是：自主研究系统的核心工程量不在模型侧，而在 Harness 侧——状态机、硬约束、证据链、晋升门槛这些“不性感”的基础设施，才是决定系统可信度的分水岭。评估这套系统的正确方式也不是看它跑得多快，而是看它犯错之后能否被证据纠正、被约束拦住、被经验库记住。可复现、可审计、可回滚，是自主研究系统比效率更重要的底座。&lt;/p&gt;
-&lt;h2&gt;10 参考文献及补充说明&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;[1] Andrej Karpathy. &lt;a href="https://github.com/karpathy/autoresearch" target="_blank"&gt;AutoResearch&lt;/a&gt;. GitHub, 2025&lt;/li&gt;
-&lt;li&gt;[2] Ryan Lopopolo. &lt;a href="https://openai.com/index/harness-engineering/" target="_blank"&gt;Harness engineering: leveraging Codex in an agent-first world&lt;/a&gt;. OpenAI, 2026&lt;/li&gt;
-&lt;li&gt;[3] LangChain. &lt;a href="https://blog.langchain.com/the-anatomy-of-an-agent-harness/" target="_blank"&gt;The Anatomy of an Agent Harness&lt;/a&gt;. LangChain Blog&lt;/li&gt;
-&lt;li&gt;[4] 统计口径说明：本文统一以“一个训练任务”作为一次迭代的计数单位（并行方向分别计入），含因指标崩溃被证伪的探索性失败；人工基线按实际投入迭代的工作日折算；系统侧仅统计正常执行批次，基础设施故障导致的批次不计入分母。18 倍为图架构相对本系统自身 LOOP 架构的提升；85% 与 83% 为相对人工基线的单任务耗时减少，两者分母不同。&lt;/li&gt;
-&lt;/ul&gt;</content>
-    <source>
-      <title>美团技术团队</title>
-      <link rel="self" href="https://tech.meituan.com/feed"/>
-      <link rel="alternate" href="https://tech.meituan.com/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:0f874105-68fd-573a-97a9-f6163a47cc43</id>
     <title>如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界</title>
-    <updated>2026-12-04T16:46:41.407Z</updated>
+    <updated>2026-12-04T23:43:33.719Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.407Z</published>
+    <published>2026-12-04T23:43:33.719Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html"/>
     <category term="AI"/>
     <content type="html">&lt;blockquote&gt;
@@ -777,11 +777,11 @@ QPS
   <entry>
     <id>urn:uuid:208b4fc1-be14-5ba4-b182-311eef3005bc</id>
     <title>美团 LongCat-2.5 正式开源：从看见，到抵达</title>
-    <updated>2026-12-04T16:46:41.406Z</updated>
+    <updated>2026-12-04T23:43:33.719Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.406Z</published>
+    <published>2026-12-04T23:43:33.719Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团正式开源 LongCat-2.5，采用 MIT 协议，支持商用推理部署与二次训练，无需额外授权。&lt;/p&gt;
@@ -826,11 +826,11 @@ QPS
   <entry>
     <id>urn:uuid:d42a0d5d-e892-5c41-a86b-4a737e96c64a</id>
     <title>美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型</title>
-    <updated>2026-12-04T16:46:41.406Z</updated>
+    <updated>2026-12-04T23:43:33.719Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.406Z</published>
+    <published>2026-12-04T23:43:33.719Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团正式发布 &lt;strong&gt;LongCat-2.5&lt;/strong&gt;，这是一个面向长程智能体任务的原生多模态模型。模型总参数量为 &lt;strong&gt;1.6 万亿&lt;/strong&gt;，每个 token 激活约 &lt;strong&gt;480 亿&lt;/strong&gt;参数，在 LongCat-2.0 的基础上进一步强化了原生视觉理解与智能体编程能力。&lt;/p&gt;
@@ -924,11 +924,11 @@ QPS
   <entry>
     <id>urn:uuid:46633898-3ef5-540c-879c-336d230fbac6</id>
     <title>《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践</title>
-    <updated>2026-12-04T16:46:41.404Z</updated>
+    <updated>2026-12-04T23:43:33.718Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.404Z</published>
+    <published>2026-12-04T23:43:33.718Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;《Agent评测白皮书》系列关注如何将评测方法落到实际项目中。在系列第一篇《&lt;a href="https://tech.meituan.com/2026/09/10/Agent-Evaluation-White-Paper-01.html" target="_blank"&gt;Agent评测全览&lt;/a&gt;》中，我们介绍了评测体系的整体构成，以及评测体系与 Agent 相互促进的两条迭代闭环。&lt;/p&gt;
@@ -1104,11 +1104,11 @@ QPS
   <entry>
     <id>urn:uuid:7eaa0935-6a2f-5673-88e7-683e09a0e958</id>
     <title>EMNLP 2026 | 美团技术团队学术论文精选</title>
-    <updated>2026-12-04T16:46:41.403Z</updated>
+    <updated>2026-12-04T23:43:33.717Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.403Z</published>
+    <published>2026-12-04T23:43:33.717Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;EMNLP 2026 是国际计算语言学协会（Association for Computational Linguistics, ACL）举办的自然语言处理经验方法会议，是自然语言处理与计算语言学领域的国际顶级学术会议之一。&lt;/p&gt;
@@ -1226,11 +1226,11 @@ QPS
   <entry>
     <id>urn:uuid:556de742-95ca-5d02-91f9-cc1c6d44dbe0</id>
     <title>从模仿到自我纠错：Keeta客服模型的RSI实践</title>
-    <updated>2026-12-04T16:46:41.399Z</updated>
+    <updated>2026-12-04T23:43:33.713Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.399Z</published>
+    <published>2026-12-04T23:43:33.713Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。归因把工具和 SOP 的问题剔出去，只让模型学自己的错；修复按事发时的 SOP 构造，训练混合多个 SOP 版本，让模型照着输入里的规则办事；OPSD 的特权信息则是巡检的归因信息。五轮迭代后，31B 模型的 Bad Case 率下降到了线上强模型的一半以下，在线上满意度小幅超过线上强模型&lt;/p&gt;
@@ -1421,11 +1421,11 @@ QPS
   <entry>
     <id>urn:uuid:8da2d2f9-d306-5257-8d89-14540aa84ab4</id>
     <title>从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践</title>
-    <updated>2026-12-04T16:46:41.398Z</updated>
+    <updated>2026-12-04T23:43:33.712Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-04T16:46:41.398Z</published>
+    <published>2026-12-04T23:43:33.712Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。&lt;/p&gt;
@@ -1501,6 +1501,23 @@ QPS
       <title>美团技术团队</title>
       <link rel="self" href="https://tech.meituan.com/feed"/>
       <link rel="alternate" href="https://tech.meituan.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:9608b81f-e4da-551d-ba76-429c4545c07b</id>
+    <title>IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长</title>
+    <updated>2026-12-04T15:08:00.000Z</updated>
+    <author>
+      <name>雷锋网</name>
+    </author>
+    <published>2026-12-04T15:08:00.000Z</published>
+    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html"/>
+    <category term="AI"/>
+    <content type="html">&lt;p&gt;&lt;em&gt;中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/2e8f3b27bb0e1e2e8e85c572b4e57ac9bb1a2781936f59186cc7c743b349162d.jpg" /&gt;&lt;/p&gt;&lt;p&gt;2026年12月4日，深圳&lt;/p&gt;&lt;p&gt;全球领先的消费电子、家用电器及未来科技盛会——柏林国际电子消费品展览会（IFA Berlin）今日在深圳举行媒体沟通会，聚焦中国在推动全球消费科技创新中日益重要的作用。会上回顾了IFA 2026的主要成果与行业发展动态，并探讨了中国科技企业拓展国际市场的机遇。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/f9b598e33729dfe2fc7401709739e6ceb06aae9e4e4bb9675ac0d12dabbd9d79.jpg" /&gt;&lt;/p&gt;&lt;p&gt;发布会现场，亚洲数据集团与IFA续签战略协议，双方合作进一步深化。作为IFA在中国大陆及港澳地区的独家合作伙伴，集团将发挥资源整合与桥梁纽带作用，赋能中国企业出海和全球化品牌布局，推动中外消费科技产业双向交流。&lt;/p&gt;&lt;p&gt;今年9月，IFA 2026在柏林举行，共接待来自155个国家的24万名观众，以及来自51个国家的2000多家参展商。展会同期还吸引了5200多名记者、博主和内容创作者。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;IFA管理公司首席执行官Leif Lindner&lt;/strong&gt;分享了当前正在重塑消费科技行业的三大趋势：创新步伐持续加快、机器人与物理AI技术不断进步，以及互联技术生态加速发展。&lt;/p&gt;&lt;p&gt;Lindner表示：“越来越多的企业正从单一产品转向提供一体化体验。智能手机、家用电器、娱乐、出行与人工智能之间的联系日益紧密，产品与技术正朝着更加互联的方向发展。”&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/fcb4f5edb9f3dfd408a81bdaff4db58a4e538dab5ae963fb7802dafd06a1f10f.jpg" /&gt;&lt;/p&gt;&lt;p&gt;这些趋势在IFA 2026的展会现场得到了充分展现。智能家电与互联家居系统为照明控制、家庭安防和能源管理带来了新的解决方案；机器人产品则涵盖自主清洁、园艺等应用，以及旨在协助人们处理日常事务的人形机器人。与此同时，展会还展示了电动出行领域的最新进展，涉及电动自行车、电动汽车及自动驾驶技术等多个方向。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;中国科技及耐用消费品市场：通信与影像品类实现增长&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;IFA柏林展上呈现的创新成果，也反映出消费科技产业未来的发展方向。尼尔森IQ（NIQ）的统计数据显示，2026年前三季度，中国科技及耐用消费品市场销售额约2143亿美元，同比增长1.6%。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/1c70e446289fdb1abcff6856c8989b242fd608799c879121e12bc4ea1f62dea7.jpg" /&gt;&lt;/p&gt;&lt;p&gt;数据来源：NIQ&lt;/p&gt;&lt;p&gt;这一表现反映出中国消费市场正在逐步复苏。2026年第三季度，中国GDP同比增长4.5%，消费者信心也有所改善。然而，随着补贴力度减弱以及换新需求相对疲软，家用电器和消费电子市场仍面临一定压力。不同品类的市场表现有所分化：通信产品销售额的增长主要得益于价格上涨；在运动相机持续需求的带动下，摄影产品表现较为突出；大家电和消费电子品类则仍面临增长压力。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;中国品牌携AI、智慧生活与机器人成果亮相IFA 2026&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;在IFA 2026上，中国企业的创新成果覆盖智能家居、数字影像、电动出行与机器人等领域。海尔展示了其在AI产品、互联服务及机器人领域的最新进展；美的围绕日常生活需求呈现智能家居技术创新；TCL则展示了AI技术在显示与家庭娱乐领域的应用成果。&lt;/p&gt;&lt;p&gt;在智能家居场景之外，大疆呈现了全景影像领域的创新成果；安克凭借AI助听器荣获“Best of IFA”奖项；小鹏展示了物理AI在出行领域的应用探索。此外，机器人创新同样是展会关注的重点之一，宇树科技参与了IFA Next展区的展示。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/d23d74c4d75f1d86937f57d7b904ef1c7de737954226e6792b5237207a322231.jpg" /&gt;&lt;/p&gt;&lt;p&gt;Lindner表示：“中国企业正日益成为推动消费科技创新的重要力量，在技术研发、产品创新和国际品牌建设方面不断取得进展。IFA为中国企业提供了面向国际市场展示创新成果的重要平台，帮助企业与欧洲零售商及分销商建立联系，进一步提升其国际品牌影响力。”&lt;/p&gt;&lt;p&gt;&lt;strong&gt;IFA 2027，创新无界&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;IFA 2027将于2027年9月3日至7日在柏林举办，媒体日定在9月1日至2日。届时，IFA将推出全新平台IFA Frontier，首次整合IFA Next展区以及计算与游戏展区。&lt;/p&gt;&lt;p&gt;IFA Frontier将聚焦人工智能、计算技术、半导体、物理AI及机器人等领域，不再局限于成熟产品的展示，而是进一步关注推动下一代消费电子产品发展的核心技术。该平台将汇聚科技行业领军企业、初创公司、科研人员及投资者，并促进他们与国际品牌及零售商之间的交流与合作。&lt;/p&gt;&lt;p&gt;随着中国在全球消费科技发展中的作用日益凸显，IFA始终将与中国的合作视为双向交流的过程。未来，IFA将继续推动中国创新力量与全球科技产业之间的交流与合作，进一步加强彼此的联系。&lt;/p&gt;&lt;p&gt;雷峰网 雷峰网&lt;/p&gt;</content>
+    <source>
+      <title>雷锋网</title>
+      <link rel="self" href="https://www.leiphone.com/feed"/>
+      <link rel="alternate" href="https://www.leiphone.com"/>
     </source>
   </entry>
   <entry>
@@ -1994,23 +2011,6 @@ QPS
       <title>量子位</title>
       <link rel="self" href="https://www.qbitai.com/feed"/>
       <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:93d983fa-d200-5217-bca4-08c3debcd8c0</id>
-    <title>抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片；华为给鸿蒙6万员工加薪；曝2027年家电、数码国补将取消，淘宝、京东等平台客服回应</title>
-    <updated>2026-12-03T10:55:00.000Z</updated>
-    <author>
-      <name>雷锋网</name>
-    </author>
-    <published>2026-12-03T10:55:00.000Z</published>
-    <link rel="alternate" href="https://www.leiphone.com/category/zaobao/H7YrHIpu2DioWTLG.html"/>
-    <category term="AI"/>
-    <content type="html">&lt;section&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;span&gt;&lt;strong&gt;要闻提示&lt;/strong&gt;&lt;/span&gt;&lt;/section&gt;&lt;section&gt;&lt;br /&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;1.跟我们接触毫无意义！马斯克：外星人不来地球，可能嫌弃人类太原始&lt;/p&gt;&lt;p&gt;2.抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片，预算至少近千亿元&lt;/p&gt;&lt;p&gt;3.华为给鸿蒙6万员工加工资&lt;/p&gt;&lt;p&gt;4.曝2027年家电、数码国补将取消，淘宝、京东、拼多多等平台客服回应：暂未接到相关通知&lt;/p&gt;&lt;p&gt;5.腾讯要求员工使用自研模型混元？知情人士回应&lt;/p&gt;&lt;p&gt;6.字节剪映系换帅，支颖出任负责人，张楠卸任&lt;/p&gt;&lt;p&gt;7.豆瓣回应实名传闻：实名制要求没有变化，原则上仅需手机号认证&lt;/p&gt;&lt;p&gt;8.大清洗开始！传黄仁勋逼退代理CEO克雷斯：限期清空办公室、交还公务车&lt;/p&gt;&lt;p&gt;&lt;span&gt;&lt;strong&gt;今日头条&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;跟我们接触毫无意义！马斯克：外星人不来地球，可能嫌弃人类太原始&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月1日消息，美国太空探索技术公司（SpaceX）首席执行官马斯克当天接受采访时再次谈及外星人话题，引发关注。采访中，他表示自己没有看到外星人存在的证据，并称外星人不来地球，也许是因为人类对他们来说“太原始了”。&lt;/p&gt;&lt;p&gt;马斯克在采访中表示，许多人都问过他外星人是否存在的问题，他也曾问过自己公司团队的人，“你听说过或者看到过外星人存在的证据吗？”对此，他得到的回答是“没人看到过任何外星人存在的证据”。&lt;/p&gt;&lt;p&gt;“所以我心想，唔……也许是他们行事极其隐秘，又或者，（跟我们接触）根本毫无意义。也许是我们太原始了，以至于他们不来我们这里。”马斯克继续称，“又或许，他们在经过我们太阳系时，不经意瞥了我们几眼——就像我们乘船在海上航行，经过一座住着黑猩猩的岛屿时，会不经意看上那么几眼一样。你可能会说，‘哦，岛上有几只黑猩猩啊。’（但）跟他们（人类）交流毫无意义。毕竟你根本没法儿跟黑猩猩沟通。”（钱江晚报）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/547fe05a37e88e5fc55de09cd24b1a1ccad22731cce2f53b07fa7342f309ea57.png" /&gt;&lt;/section&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;span&gt;&lt;strong&gt;国内资讯&lt;/strong&gt;&lt;/span&gt;&lt;/section&gt;&lt;section&gt;&lt;br /&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片，预算至少近千亿元&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，据消息人士称，腾讯、阿里巴巴和字节跳动在美政府限制后将英伟达预算转向国内芯片。外媒报道称，据四位知情人士透露，随着美国收紧芯片出口限制，腾讯控股、阿里巴巴-W和字节跳动正在将其2027年预算中用于英伟达芯片和计算服务的一部分转向国内替代。&lt;/p&gt;&lt;p&gt;消息人士称，腾讯正考虑将多达一半的英伟达芯片及相关硬件租赁和采购预算转向国内供应商。如果完全无法获得英伟达芯片，大部分支出将转向本地。消息人士还称，腾讯原计划明年在英伟达芯片上的支出至少为300亿元人民币。阿里巴巴方面计划用于英伟达芯片及相关硬件的海外支出则超过腾讯，该公司也在将部分预算转向国内芯片。此外，字节跳动也在进行类似的转变。&lt;/p&gt;&lt;p&gt;消息人士称，这些公司尚未决定如何重新分配支出，因为他们正在等待华盛顿将如何严格执行新规则的明确信息。按照行业人士的估算，上述三家大厂如果真的转投国产芯片，那么资本开支加起来至少有千亿元规模。（财闻）&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;华为给鸿蒙6万员工加工资&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，据媒体获悉，华为授予“鸿蒙生态团队”集体大功连。共61987名员工、9356名研发OD人员获得“鸿蒙生态团队”集体大功连嘉奖，对于61987名获得大功连奖励的成员工资升一等；对于9356名研发OD人员发放两个月工资作为特别服务激励。&lt;/p&gt;&lt;p&gt;华为常务董事、产品投资评审委员会主任、终端BG董事长余承东在表彰大会上表示：截止到2026年12月2日，鸿蒙生态物联网设备规模突破14.8亿，搭载HarmonyOS 5/6/7的手机、平板和电脑设备数量突破1.03亿，可获取的应用和元服务超46万，注册开发者逾1200万。（科创板日报）&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;曝2027年家电、数码国补将取消，淘宝、京东、拼多多等平台客服回应：暂未接到相关通知&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，近日，网传“2027年电脑数码国补取消”的消息，在短视频、社交平台热传。传言称，家电、数码消费品以旧换新补贴将于2026年底结束，2027年不再设有该类补贴，国补方向将调整为税收优惠、贷款贴息、服务补贴以及匹配地方产业的区域补贴。不少博主借机渲染 “补贴末班车”氛围，催促消费者抓紧下单。&lt;/p&gt;&lt;p&gt;需要强调的是，目前尚未查到有关部门发布文件确认这一消息。12月1日，媒体向淘宝、京东、拼多多等主流电商平台，以及数码产品官方旗舰店客服求证，得到的答复均为：暂未接到相关通知。&lt;/p&gt;&lt;p&gt;据悉，这类制造补贴焦虑的传言并非首次出现。早在今年10月，不少家电经销商账号就发布内容，宣称“家电国补即将停止”“额度即将耗尽”，还传出“10月15日国补全面下线”的说法，诱导消费者赶紧下单。当时，就有媒体核实，该消息并不属实，家电、数码以旧换新补贴截止时间按政策惯例为2026年12月31日，2027年国家消费品补贴政策、后续调整方案暂未出炉。（极目新闻）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/afe42d280fac3573c47ef76cf87c98b96c73b806f11c73d4c78c1ec8f759e331.jpg" /&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;腾讯要求员工使用自研模型混元？知情人士回应&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月1日消息，据了解，腾讯近期开始要求部分员工使用腾讯自研模型混元，腾讯非技术岗12月起外部模型额度降至10%。另有市场消息称，2027年起腾讯要求全体员工默认使用混元。&lt;/p&gt;&lt;p&gt;接近腾讯的知情人士透露，这是公司内部AI生产资源配置的进一步优化。随着混元模型能力大幅提升，同样的投入可以支持员工用AI完成更多工作和任务，公司鼓励员工在工作中用好AI提升效率。不过，腾讯并未要求T族（技术岗）员工统一在2027年1月开始以混元模型为主。&lt;/p&gt;&lt;p&gt;今年11月，腾讯发布新一代大语言模型Hy4，并称该模型是目前最强的开源模型之一。（第一财经）&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;字节剪映系换帅，支颖出任负责人，张楠卸任&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，据媒体报道，近期剪映系完成组织调整，包括剪映、CapCut、即梦、Dreamina、醒图在内的剪映系业务整体交由TikTok产品与运营负责人支颖负责，Seedance模型负责人曾妍接管即梦的模型技术。原剪映业务负责人张楠正式转为内部顾问，参与公司文化和管理工作。&lt;/p&gt;&lt;p&gt;支颖是TikTok核心高管之一。她于2016年加入字节跳动，早期在抖音曾直接向张楠汇报，历任抖音市场总经理、运营负责人及副总裁。2023年2月，转岗负责TikTok产品后，支颖曾负责TikTok体系内的产品、直播、短剧、生活服务、运营及用户增长等核心职能。&lt;/p&gt;&lt;p&gt;张楠是字节跳动早期核心高管，2013年创立图片社区“图吧”，被收购后加入字节，先后参与孵化抖音、火山、剪映等产品；2020年起，张楠历任字节跳动中国区CEO和抖音集团CEO，2024年2月卸任转为负责剪映与CapCut，并于同年5月推出即梦。（智能涌现）&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;京东宣布将加班餐时间提前至18:00，立即生效&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月1日，京东公布了一项重要调整，将员工晚上的加班餐时间，从18:50，提前到18:00，立即生效。本次调整毫无前兆，目前已知涉及北京、成都的多个职场，对应大群里都有行政在通知。&lt;/p&gt;&lt;p&gt;报道称，对此调整，内部员工基本是以开心为主，毕竟可以早吃饭了；开心之外伴随的是吃惊，因为事发突然而且猜测不到背景。至于本次调整的原因，公司并未给出说明。（大厂日爆）&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;魅族手机复活？魅族回应：入网产品非传统手机&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，工信部网站显示魅族一款设备完成入网，市场传出魅族手机“复活”的说法。从魅族方面获悉，该设备并非传统手机，而是魅族端侧AI设备—AI小方块，目前处于系统端测试阶段，预计很快要上市。（蓝鲸新闻）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/80a926cd337ec7d3aa67ebf557bf7f417932e053b8cbc086d73cd1e3641f4a28.png" /&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;豆瓣回应实名传闻：实名制要求没有变化，原则上仅需手机号认证&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，有市场消息传出，豆瓣将新增后台实名，一证最多捆绑3个账号。其后，“曝豆瓣要实名了”等话题登上热搜。&lt;/p&gt;&lt;p&gt;对此传闻，豆瓣发布公告称，自实名制相关法律规定实施以来，豆瓣始终严格依法执行相关要求。原则上，我们仅需用户进行基于中国大陆手机号码的实名制认证，在用户为豆瓣小组组长等特殊情形中，才需要用户进行基于法定有效身份证件的实名制认证。目前豆瓣账号实名制要求没有变化。（新浪科技）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/88eb4422ccc37d94f53422a77d937f09f82c7de7117a2504835a1259416b4d1a.png" /&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;小鹏机器人 IRON 不使用激光雷达，采取纯视觉方案&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12 月 2 日消息，据媒体从多位知情人士处获悉，小鹏机器人 IRON 不使用激光雷达，与小鹏自动驾驶一样使用纯视觉方案。&lt;/p&gt;&lt;p&gt;一位知情人士透露，小鹏机器人起初利用深度相机代替激光雷达进行越障，但从下半年开始，就已经卸掉深度相机，彻底转向纯视觉方案。他表示，小鹏机器人之所以卸掉激光雷达甚至深度相机，原因之一是普通摄像机的成本更低。&lt;/p&gt;&lt;p&gt;此前报道，在 11 月 25 日的「Origin 原点」2026 小鹏科技日活动中，小鹏集团董事长、CEO 何小鹏宣布，小鹏高阶通用人形机器人 IRON 将于 2027 年第一季度开始实习，将作为导购率先进入小鹏国内的门店实习。目前，小鹏 IRON 正在进入上市准备的最后阶段，计划 2027 年 1 月进入硬件量产，2027 年第二季度正式对外发布。（21汽车、IT之家）&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;17岁员工被连续排14天晚班？爷爷不泡茶：系加盟店与员工的劳动纠纷，等待劳动部门进一步反馈&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，近日，有网友在社交平台发帖反映，自己是一名17岁的未成年人，此前入职爷爷不泡茶荆州中学店时，她被排定连续14天上晚班。她同时发布的门店排班表截图显示，11月9日至22日的两周内，其班次均为晚班，工作时间为15：00-24：00。&lt;/p&gt;&lt;p&gt;该网友还表示，门店告知首日算试工没有工资，整月试用期无休息日。她还称，面试时对方曾承诺两天内告知结果。入职第11天，她却被门店以“不合适”为由辞退。&lt;/p&gt;&lt;p&gt;对于上述情况，爷爷不泡茶向媒体表示：“这是我们荆州一家加盟门店与员工之间的劳动纠纷。员工上班期间的工资已经发放，双方在试用薪资的核算上有一些不同意见。我们接到反馈后也跟加盟商做了沟通，加盟商是愿意协商解决的。此前社区和当地劳动部门的专员也都到店了解过情况，后续员工也没有再与门店沟通。我们也在持续关注这个事情，等待劳动部门的进一步反馈。”&lt;/p&gt;&lt;p&gt;公开信息显示，“爷爷不泡茶”是2018年创立于湖北武汉的新茶饮品牌。目前，爷爷不泡茶在全国拥有3000+家门店，遍布全国31个省级行政区。（新浪科技）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/a2a164322c83a3bb3dc48b786cc47196739457eb99b8e8a47c320b266641fbb7.jpg" /&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;比亚迪：获时速120公里L3测试牌照&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日，比亚迪汽车发文称，获时速120公里L3测试牌照，多辆L3自动驾驶车型已投入实测。（财联社）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/6436d13a8507f3bc9f90570b6510000ac7661011b4e4ae21398433399956782f.png" /&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;未来动力连续完成三轮融资，双臂操作机器人年内出货近千台&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，AI 科技评论获悉，物理AI操作技术系统公司 VLAI Robotics 未来动力已于近期连续完成天使轮、天使+轮和天使++轮融资。三轮融资的参投方包括南山战新投、MIZUHO LEAGUER瑞穗力合美元基金、瓯石资本、福田引导基金、奇绩创坛共同参投，老股东奇绩创坛持续追加投资。此前，奇绩创坛创始人陆奇曾独家投资其种子轮。&lt;/p&gt;&lt;p&gt;据了解，本轮募集资金将主要用于产能扩建与下一代产品研发，进一步巩固公司在物理AI操作技术系统的领先优势，加速全场景商业化落地。&lt;/p&gt;&lt;p&gt;未来动力成立于 2025 年，公司从机器人上半身操作切入，目前已推出 X1 双臂机器人，以及 L1、K1 两款轮式双臂机器人。据公司披露，机器人产品上线约半年已经获得了数百家企业订单，累计出货近千台。接下来，未来动力还计划推出新一代双臂机器人 X2，以及按 Token 用量收费的机器人操作接口 Dexmo API。&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;阿里许晓斌：目前阿里部分团队九成以上的代码已由 AI 生成&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，在阿里云“码上2027”AI Coding嘉年华上，阿里控股研发基础设施负责人许晓斌披露，Agent已经成为阿里巴巴研发基础设施的主要使用者，阿里部分团队AI生成代码占比达到90%以上。&lt;/p&gt;&lt;p&gt;据他透露，过去半年，阿里基础设施相关场景代码提交次数、CI运行次数均提升3倍，研发链路CLI的日活开发者覆盖率从0提升至70%。（新浪科技）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/72925d496bd9196bc923fea7ef7b7249d1f35f2820a4a242d76592769195b4e7.jpg" /&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;东风日产回应启辰销售公司将注销：正常经营管理举措，启辰品牌本身不注销&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12 月 2 日消息，据媒体报道，就东风启辰汽车销售有限公司被曝进入注销流程，东风日产方面回应称，此次注销是东风启辰业务整合、优化组织架构的正常经营管理举措，启辰品牌本身不注销，将持续开展经营。&lt;/p&gt;&lt;p&gt;东风日产方面表示，目前，东风启辰已纳入东风日产管理体系，其售后服务、车辆质保等消费者权益均由东风日产体系全面承接保障，不受任何影响。&lt;/p&gt;&lt;p&gt;经查询公开资料获悉，启辰最初是东风日产在 2010 年 9 月推出的合资自主品牌，2017 年 2 月成立独立的东风启辰汽车公司，但 2020 年 12 月又重新纳入东风日产管理体系。（蓝鲸新闻）&lt;/p&gt;&lt;section&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;span&gt;&lt;strong&gt;国际资讯&lt;/strong&gt;&lt;/span&gt;&lt;/section&gt;&lt;section&gt;&lt;br /&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;大清洗开始！传黄仁勋逼退代理CEO克雷斯：限期清空办公室、交还公务车&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，据报道，英伟达内部管理层正面临新一轮调整。随着CEO黄仁勋结束短暂离职、重新掌舵公司，英伟达不仅计划强化出口管制合规体系，还开始评估董事会改组事宜。与此同时，曾在黄仁勋离职期间代理CEO的财务长科莱特·克雷斯，也传出可能被迫离职的消息。&lt;/p&gt;&lt;p&gt;据知情人士透露，英伟达董事会正在评估扩大规模或更换部分成员，以回应外界对公司治理和监督机制的质疑。目前董事会尚未启动正式调整程序，但多名成员已经任职超过30年，包括现任董事会主席哈维·琼斯。外界认为，董事会缺乏具有大型科技企业实际管理经验的高管，可能影响其对公司管理层的独立监督能力。&lt;/p&gt;&lt;p&gt;黄仁勋此前于11月12日辞去CEO职务，克雷斯在其离职期间代理CEO。11月23日，黄仁勋又重新回到CEO职位，前后仅相隔11天。这场人事风波也让董事会的决策过程受到关注。&lt;/p&gt;&lt;p&gt;更引人关注的是，克雷斯据称曾明确反对黄仁勋复职。黄仁勋重新掌权后，传出要求她在12月9日前清空办公室，并归还公务车、门禁卡等公司财物。不过，目前这一消息尚未得到英伟达官方或其他独立消息来源证实，克雷斯是否离职仍不明确。（快科技）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/90327f9de6578a1af45ed4594fcf62b2ec87d401230cfce1203238b23ec2bfef.png" /&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;股神巴菲特去世！比尔·盖茨、库克等多位科技大佬发文悼念&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;当地时间 12 月 1 日，伯克希尔·哈撒韦公司前董事长兼首席执行官沃伦·巴菲特去世，享年 96 岁。微软联合创始人比尔·盖茨、苹果前 CEO 蒂姆·库克、苹果现任 CEO 约翰·特努斯等多位科技界大佬纷纷在社交平台发文悼念巴菲特。&lt;/p&gt;&lt;p&gt;比尔·盖茨写道：“沃伦的离世令我心碎，他是我生命中最重要的人之一，既是我珍视的挚友和导师，也像父亲一样。”盖茨表示，巴菲特对成功的定义很简单：你爱的人是否也爱你？按照这个标准，巴菲特的一生无疑非常成功，自己将无比怀念他。&lt;/p&gt;&lt;p&gt;苹果前 CEO 库克则晒出两人在苹果总部的昔日合影，称赞巴菲特独一无二，拥有非凡的智慧，为人善良正直。库克表示，当别人不看好苹果时，巴菲特却选择相信苹果，自己将深深怀念他。&lt;/p&gt;&lt;p&gt;苹果现任 CEO 特努斯也发文表示，巴菲特是大家都希望成为的那种领导者，他善于思考、为人善良、始终保持好奇心，并坚持做正确的事，世界各地无数人都会怀念他。（快科技）&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;AMD警告：内存供应紧张可能持续至2030年&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12 月 2 日消息，AMD首席技术官Mark Papermaster在瑞银全球科技与人工智能大会上表示，目前行业处于内存供应受限环境，部分内存供应商预计短缺可能持续至2030年。内存供应不足可能限制服务器市场增长。&lt;/p&gt;&lt;p&gt;不过，AMD表示，公司2027年的业务增长预测已获得内存、基板及先进封装等供应保障。公司预计2027年服务器业务收入有望翻倍，数据中心AI GPU业务增速将更快。（科创板日报）&lt;/p&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;亚马逊发布开放权重 AI 模型 Ergo，宣称比 Kimi K3.1 Pro 更快更便宜&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12 月 2 日消息，亚马逊当地时间周二发布了全新开放权重 AI 模型 Ergo，宣称这是一种专为现实工作设计的能动推理模型。亚马逊设计 Ergo 的目的是进行企业智能体和软件开发工作，同时也是其目前最快、成本最低的模型之一，并且已开放权重。&lt;/p&gt;&lt;p&gt;Ergo 在常见的智能体基准测试上表现优异，如 DeepSWE、AutomationBench-AA 和 Terminal-Bench Science 0.1。在亚马逊报告的七个编程基准中，它在美国开放权重模型中排名第一，在亚马逊比较的所有开放权重模型中位居第一或第二。&lt;/p&gt;&lt;p&gt;亚马逊还在其自身各业务领域的实际任务中测试了 Ergo，涵盖零售到芯片设计等多个领域，Ergo 的表现优于亚马逊测试过的所有开放权重模型，以及 GPT-5.5 和 Opus 4.8。&lt;/p&gt;&lt;p&gt;亚马逊还宣称 Ergo 更快捷、更便宜。在 AI SWE 工作中，Ergo 平均每次工作时间为 14.3 分钟，每项任务成本为 1.41 美元（约合 9.4 元人民币），比 Kimi K3.1 Pro 快 50%、成本约低 10%。（IT之家）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/9fa7282f69ec95a385b57646c4490aebdacfe419c22b017b4cfb6781805f796a.png" /&gt;&lt;/section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;section&gt;&lt;p&gt;&lt;strong&gt;贴着墨西哥造、实为中国产！宝马X7车顶行李架瞒报6年被抓包，认罚1.7亿元&lt;/strong&gt;&lt;/p&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;/section&gt;&lt;p&gt;12月2日消息，据报道，宝马近日同意支付2372万美元（约合人民币1.68亿元），以解决美国司法部针对其宝马X7车顶行李架进口申报问题提出的指控。美国司法部称，2017年4月至2023年12月期间，宝马将部分X7专用车顶行李架申报为墨西哥原产，但实际上供应商在中国生产。宝马明知这些产品来自中国，却仍以墨西哥作为原产地申报，借此规避美国相关进口关税。&lt;/p&gt;&lt;p&gt;除了原产地申报问题，美国司法部还指控宝马明知车顶行李架含有中国铝挤压型材，却没有申报相关反倾销税和反补贴税，进一步规避了应缴税款。此次和解涉及宝马在美国的三家企业，分别为宝马北美公司、宝马美国制造公司和宝马综合服务公司。美国司法部认为，相关行为违反了美国《虚假申报法》，导致美国政府损失了本应征收的关税收入。&lt;/p&gt;&lt;p&gt;宝马方面回应称，公司一直致力于遵守合法进口规定，并已全面配合美国有关部门调查，支付了所需关税，未来还将继续改进进口业务流程。值得注意的是，美国司法部特别提到，宝马主动披露了相关问题，并支付了其认定应补缴的税款，这一因素也被纳入最终和解金额的考量。不过，此次2372万美元属于解决相关指控的和解金额，并不意味着法院已经认定宝马存在违法责任。（快科技）&lt;/p&gt;&lt;section&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/54b0f6cfb8f3f2a4331964d5b1a28876829e01a39a6036b80fd5cb2039e700ce.png" /&gt;&lt;/section&gt;&lt;p&gt;&lt;/p&gt;</content>
-    <source>
-      <title>雷锋网</title>
-      <link rel="self" href="https://www.leiphone.com/feed"/>
-      <link rel="alternate" href="https://www.leiphone.com"/>
     </source>
   </entry>
 </feed>
