@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:9072992f-d3c2-5f93-b26d-7ae3c308b386</id>
   <title>AI — Feeds</title>
-  <updated>2026-12-05T16:15:02.399Z</updated>
+  <updated>2026-12-05T23:02:30.163Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -13,11 +13,11 @@
   <entry>
     <id>urn:uuid:6f8eed6c-751e-5012-b68c-368f7e4b4ff5</id>
     <title>MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践</title>
-    <updated>2026-12-05T16:15:02.399Z</updated>
+    <updated>2026-12-05T23:02:30.163Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-05T16:15:02.399Z</published>
+    <published>2026-12-05T23:02:30.163Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html"/>
     <category term="AI"/>
     <content type="html">&lt;blockquote&gt;
@@ -179,11 +179,11 @@
   <entry>
     <id>urn:uuid:0f874105-68fd-573a-97a9-f6163a47cc43</id>
     <title>如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界</title>
-    <updated>2026-12-05T16:15:02.396Z</updated>
+    <updated>2026-12-05T23:02:30.159Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-05T16:15:02.396Z</published>
+    <published>2026-12-05T23:02:30.159Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html"/>
     <category term="AI"/>
     <content type="html">&lt;blockquote&gt;
@@ -290,11 +290,11 @@
   <entry>
     <id>urn:uuid:64ff4492-b697-5bbb-ad9f-48b69293e53c</id>
     <title>从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路</title>
-    <updated>2026-12-05T16:15:02.396Z</updated>
+    <updated>2026-12-05T23:02:30.159Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-05T16:15:02.396Z</published>
+    <published>2026-12-05T23:02:30.159Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;算法工程师的一天是“改代码—提交训练—等待—看日志—决定下一步”，过程中还经常被打断。我们团队从 Karpathy 的 AutoResearch 出发，经过三次架构重构，搭建出一套可在企业云端训练平台使用的算法研究自进化系统：系统从单线程 LOOP 探索升级为 CyclicGraph Engine 图探索架构，用状态机保证长周期运行的稳定性，并通过“业务知识库 + 真实大闭环 + 经验自动沉淀”实现系统自进化、越用越好用。&lt;/p&gt;
@@ -419,11 +419,11 @@
   <entry>
     <id>urn:uuid:bc2337d6-e6f5-5306-b1d5-4bc14ddd4567</id>
     <title>SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化</title>
-    <updated>2026-12-05T16:15:02.396Z</updated>
+    <updated>2026-12-05T23:02:30.159Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-05T16:15:02.396Z</published>
+    <published>2026-12-05T23:02:30.159Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;blockquote&gt;
@@ -777,11 +777,11 @@ QPS
   <entry>
     <id>urn:uuid:208b4fc1-be14-5ba4-b182-311eef3005bc</id>
     <title>美团 LongCat-2.5 正式开源：从看见，到抵达</title>
-    <updated>2026-12-05T16:15:02.395Z</updated>
+    <updated>2026-12-05T23:02:30.158Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-05T16:15:02.395Z</published>
+    <published>2026-12-05T23:02:30.158Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团正式开源 LongCat-2.5，采用 MIT 协议，支持商用推理部署与二次训练，无需额外授权。&lt;/p&gt;
@@ -826,11 +826,11 @@ QPS
   <entry>
     <id>urn:uuid:d42a0d5d-e892-5c41-a86b-4a737e96c64a</id>
     <title>美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型</title>
-    <updated>2026-12-05T16:15:02.395Z</updated>
+    <updated>2026-12-05T23:02:30.158Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-05T16:15:02.395Z</published>
+    <published>2026-12-05T23:02:30.158Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团正式发布 &lt;strong&gt;LongCat-2.5&lt;/strong&gt;，这是一个面向长程智能体任务的原生多模态模型。模型总参数量为 &lt;strong&gt;1.6 万亿&lt;/strong&gt;，每个 token 激活约 &lt;strong&gt;480 亿&lt;/strong&gt;参数，在 LongCat-2.0 的基础上进一步强化了原生视觉理解与智能体编程能力。&lt;/p&gt;
@@ -924,11 +924,11 @@ QPS
   <entry>
     <id>urn:uuid:46633898-3ef5-540c-879c-336d230fbac6</id>
     <title>《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践</title>
-    <updated>2026-12-05T16:15:02.394Z</updated>
+    <updated>2026-12-05T23:02:30.157Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-05T16:15:02.394Z</published>
+    <published>2026-12-05T23:02:30.157Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;《Agent评测白皮书》系列关注如何将评测方法落到实际项目中。在系列第一篇《&lt;a href="https://tech.meituan.com/2026/09/10/Agent-Evaluation-White-Paper-01.html" target="_blank"&gt;Agent评测全览&lt;/a&gt;》中，我们介绍了评测体系的整体构成，以及评测体系与 Agent 相互促进的两条迭代闭环。&lt;/p&gt;
@@ -1104,11 +1104,11 @@ QPS
   <entry>
     <id>urn:uuid:7eaa0935-6a2f-5673-88e7-683e09a0e958</id>
     <title>EMNLP 2026 | 美团技术团队学术论文精选</title>
-    <updated>2026-12-05T16:15:02.394Z</updated>
+    <updated>2026-12-05T23:02:30.157Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-05T16:15:02.394Z</published>
+    <published>2026-12-05T23:02:30.157Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;EMNLP 2026 是国际计算语言学协会（Association for Computational Linguistics, ACL）举办的自然语言处理经验方法会议，是自然语言处理与计算语言学领域的国际顶级学术会议之一。&lt;/p&gt;
@@ -1226,11 +1226,11 @@ QPS
   <entry>
     <id>urn:uuid:556de742-95ca-5d02-91f9-cc1c6d44dbe0</id>
     <title>从模仿到自我纠错：Keeta客服模型的RSI实践</title>
-    <updated>2026-12-05T16:15:02.391Z</updated>
+    <updated>2026-12-05T23:02:30.153Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-05T16:15:02.391Z</published>
+    <published>2026-12-05T23:02:30.153Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。归因把工具和 SOP 的问题剔出去，只让模型学自己的错；修复按事发时的 SOP 构造，训练混合多个 SOP 版本，让模型照着输入里的规则办事；OPSD 的特权信息则是巡检的归因信息。五轮迭代后，31B 模型的 Bad Case 率下降到了线上强模型的一半以下，在线上满意度小幅超过线上强模型&lt;/p&gt;
@@ -1421,11 +1421,11 @@ QPS
   <entry>
     <id>urn:uuid:8da2d2f9-d306-5257-8d89-14540aa84ab4</id>
     <title>从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践</title>
-    <updated>2026-12-05T16:15:02.390Z</updated>
+    <updated>2026-12-05T23:02:30.152Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-05T16:15:02.390Z</published>
+    <published>2026-12-05T23:02:30.152Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。&lt;/p&gt;

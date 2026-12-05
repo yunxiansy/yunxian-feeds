@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:57a556ca-6e33-5fdf-9728-6129eac03c87</id>
   <title>时政 — Feeds</title>
-  <updated>2026-12-05T15:28:43.000Z</updated>
+  <updated>2026-12-05T22:59:00.000Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -10,6 +10,548 @@
   <link rel="self" type="application/atom+xml" href="https://yunxiansy.github.io/yunxian-feeds/feeds/categories/5c53a726a56e46cf3a165c137a444d9fc47f36284611ba740500b7dd906bcc8f.xml"/>
   <link rel="alternate" type="text/html" href="https://yunxiansy.github.io/yunxian-feeds/"/>
   <subtitle>Distinct stored items belonging to 时政</subtitle>
+  <entry>
+    <id>urn:uuid:ff66717d-8fed-5ff7-b9cf-a64be28275eb</id>
+    <title>夜場日記：搖擺、穿梭、逃離，於兩個世界之間</title>
+    <updated>2026-12-05T22:59:00.000Z</updated>
+    <author>
+      <name>端傳媒編輯部</name>
+    </author>
+    <published>2026-12-05T22:59:00.000Z</published>
+    <link rel="alternate" href="https://theinitium.com/20261206-mainland-a-nightlife-worker-diary-chapter-three/"/>
+    <category term="时政"/>
+    <content type="html">&lt;div&gt;&lt;div&gt;編按：幾年前，作者曲奇前往中緬邊境的一座小鎮旅行，她在當地一家KTV工作，而後寫下三篇文章記錄夜場故事。&lt;br /&gt;&lt;br /&gt;第一篇&lt;a href="https://theinitium.com/20260926-mainland-a-nightlife-worker-diary-chapter-one/"&gt;《夜場日記：華燈起，樂聲響，歌舞昇平》&lt;/a&gt;以「音樂」為線索，展現夜場中的消費方式和觀念。第二篇&lt;a href="https://theinitium.com/20261011-mainland-a-nightlife-worker-diary-chapter-two/"&gt;《夜場日記：一場遊戲一場夢》&lt;/a&gt;以「遊戲」為模型，揭示夜場中的消費者、服務者和公司之間的權力關係。本篇對比夜場內、外兩個環境，看見夜場如何嵌入更大的社會環境中，人在夜場中又會如何重新認識自己？&lt;/div&gt;&lt;/div&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/426173b8d6b7d8c733f8c6484b5dc0dfbc25616172d14f7841cd8f8eb33cf8eb.jpg" alt="夜場日記：搖擺、穿梭、逃離，於兩個世界之間" /&gt;&lt;p&gt;來到公司那一年，我接近30歲。被稱為「大姐」的銷售副總監和我同歲，被稱為「老大」的董事長比我小一歲。&lt;/p&gt;&lt;p&gt;公司由一百多位員工組成，分為銷售部、營銷部、禮賓部等多個部門。許多員工只有十八九歲，營銷總監22歲。&lt;/p&gt;&lt;p&gt;在W鎮，十八九歲結婚生子是常態。同事們在背後吐槽大姐的時候會說，「她再不結婚就嫁不出去了。」對我，則會當面說我是「剩女」。&lt;/p&gt;</content>
+    <source>
+      <title>端传媒</title>
+      <link rel="self" href="https://theinitium.com/rss/"/>
+      <link rel="alternate" href="https://theinitium.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:55a5be9a-b260-5bd9-b11f-eb2fd174692c</id>
+    <title>胡德堡基地枪击案罪犯哈桑已于12月5日被执行死刑</title>
+    <updated>2026-12-05T20:53:41.000Z</updated>
+    <author>
+      <name>法广</name>
+    </author>
+    <published>2026-12-05T20:53:41.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E8%83%A1%E5%BE%B7%E5%A0%A1%E5%9F%BA%E5%9C%B0%E6%9E%AA%E5%87%BB%E6%A1%88%E7%BD%AA%E7%8A%AF%E5%93%88%E6%A1%91%E5%B7%B2%E4%BA%8E12%E6%9C%885%E6%97%A5%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91"/>
+    <category term="时政"/>
+    <content type="html">周六，尼达尔·哈桑（Nidal Hasan）被执行死刑，他因2009年在德克萨斯州胡德堡枪杀13人而被定罪。这是美军65年来首次处决士兵。此前，这位前军事精神病学家向美国最高法院提出的上诉被驳回。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:947e1118-2227-507a-bcaf-1b2717bca18f</id>
+    <title>特朗普：不赴美设厂企业恐面临300%的关税</title>
+    <updated>2026-12-05T20:49:08.000Z</updated>
+    <author>
+      <name>法广</name>
+    </author>
+    <published>2026-12-05T20:49:08.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E7%89%B9%E6%9C%97%E6%99%AE-%E4%B8%8D%E8%B5%B4%E7%BE%8E%E8%AE%BE%E5%8E%82%E4%BC%81%E4%B8%9A%E6%81%90%E9%9D%A2%E4%B8%B4300-%E7%9A%84%E5%85%B3%E7%A8%8E"/>
+    <category term="时政"/>
+    <content type="html">美国总统特朗普威胁称，将对未在美国建厂却向美国销售产品的外国公司征收高达300%的关税。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b9f715f0-23df-5b99-904c-b567722a7dca</id>
+    <title>巴基斯坦向澳大利亚和南非表示哀悼</title>
+    <updated>2026-12-05T20:46:55.000Z</updated>
+    <author>
+      <name>法广</name>
+    </author>
+    <published>2026-12-05T20:46:55.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261205-%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%90%91%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%92%8C%E5%8D%97%E9%9D%9E%E8%A1%A8%E7%A4%BA%E5%93%80%E6%82%BC"/>
+    <category term="时政"/>
+    <content type="html">巴基斯坦总理夏巴兹·谢里夫周六就该国西南部一处矿场发生的袭击和劫持事件向澳大利亚和南非表示慰问，该事件造成三名外国公民死亡，一名澳大利亚人；两名南非人。巴基斯坦俾路支省一个采矿项目场地12月5日遭受恐怖袭击，造成最少5人死亡、14人受伤，包括外国人在内约20名人质被胁持。分离主义组织“俾路支解放阵线”（BLF）承认责任。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f4263c1e-f3db-50dc-9f00-3dd9bbc88fec</id>
+    <title>莱昂·马尔尚在四项比赛中均打破世界纪录</title>
+    <updated>2026-12-05T20:43:56.000Z</updated>
+    <author>
+      <name>法广</name>
+    </author>
+    <published>2026-12-05T20:43:56.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261205-%E8%8E%B1%E6%98%82%C2%B7%E9%A9%AC%E5%B0%94%E5%B0%9A%E5%9C%A8%E5%9B%9B%E9%A1%B9%E6%AF%94%E8%B5%9B%E4%B8%AD%E5%9D%87%E6%89%93%E7%A0%B4%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95"/>
+    <category term="时政"/>
+    <content type="html">12月5日，首次挑战短池世锦赛的巴黎奥运会四金得主马尔尚在男子400米混合泳决赛中，以3分52秒23的成绩，超过四秒半的优势强势夺冠，甚至将日本好手松下知之两个月前刚创造的世界纪录提升超过两秒。这是马尔尚在本届赛事获得的第五枚金牌，以及创造的第四项世界纪录。此前他包办了50米、100米和200米三项蝶泳金牌，200米混合泳金牌已是他的囊中物。他的另外三项世界纪录来自200米蝶泳、200米混合泳和200米自由泳。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:282a03a2-ebcc-5f03-bb9e-c1b9a6e0a08b</id>
+    <title>中国国际航空航天博览会即将开幕</title>
+    <updated>2026-12-05T20:41:23.000Z</updated>
+    <author>
+      <name>法广</name>
+    </author>
+    <published>2026-12-05T20:41:23.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261205-%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%8D%9A%E8%A7%88%E4%BC%9A%E5%8D%B3%E5%B0%86%E5%BC%80%E5%B9%95"/>
+    <category term="时政"/>
+    <content type="html">在第十六届中国国际航空航天博览会（定于2026年12月7日至13日在广东珠海举行）的前期演练与现场亮相中，陆军航空兵机降突击队骑乘的轻型折叠电动越野摩托意外走红，被称为本届航展的“最萌座驾”。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:373fb208-eea6-5c3f-b979-5a66d4bf2f4f</id>
+    <title>枪杀美医保巨头总裁枪手请求法官不要重判他</title>
+    <updated>2026-12-05T20:36:43.000Z</updated>
+    <author>
+      <name>法广</name>
+    </author>
+    <published>2026-12-05T20:36:43.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E6%9E%AA%E6%9D%80%E7%BE%8E%E5%8C%BB%E4%BF%9D%E5%B7%A8%E5%A4%B4%E6%80%BB%E8%A3%81%E6%9E%AA%E6%89%8B%E8%AF%B7%E6%B1%82%E6%B3%95%E5%AE%98%E4%B8%8D%E8%A6%81%E9%87%8D%E5%88%A4%E4%BB%96"/>
+    <category term="时政"/>
+    <content type="html">枪杀美国联合健康保险（UnitedHealthcare）公司总裁汤普森的28岁男子曼吉奥内（Luigi Mangione），在认罪后请求法官判他不超过25年监禁。他也向死者家属道歉，并表示外界不应将他视为英雄。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:9584a933-f4b0-58b5-8a93-323bfbb355a4</id>
+    <title>每日一语 2026.12.5</title>
+    <updated>2026-12-05T20:10:03.000Z</updated>
+    <author>
+      <name>坦克后视镜</name>
+    </author>
+    <published>2026-12-05T20:10:03.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734684.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/7258745ef9a2f21cdaaa5d239aa98dfe5bb58c19ae8451115ca2fd9ecdef0295.png" alt="img" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2c1c8fef-ce49-5efc-873a-186d57a5ff2a</id>
+    <title>调查：中国与西欧几乎并列非洲青年海外首选</title>
+    <updated>2026-12-05T19:07:04.000Z</updated>
+    <author>
+      <name>娜塔莎</name>
+    </author>
+    <published>2026-12-05T19:07:04.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261205-%E8%B0%83%E6%9F%A5-%E4%B8%AD%E5%9B%BD%E4%B8%8E%E8%A5%BF%E6%AC%A7%E5%87%A0%E4%B9%8E%E5%B9%B6%E5%88%97%E9%9D%9E%E6%B4%B2%E9%9D%92%E5%B9%B4%E6%B5%B7%E5%A4%96%E9%A6%96%E9%80%89"/>
+    <category term="时政"/>
+    <content type="html">根据美国顾问公司PSB Insights本周公布的一项调查，中国几乎已经与西欧并列，成为非洲年轻人出国求学和就业最向往的目的地之一。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b1477570-9563-5318-88ec-06f1a56109e3</id>
+    <title>德国外长瓦德富尔访问巴基斯坦和中国</title>
+    <updated>2026-12-05T18:59:42.000Z</updated>
+    <author>
+      <name>柏林特约记者 丹兰</name>
+    </author>
+    <published>2026-12-05T18:59:42.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261205-%E5%BE%B7%E5%9B%BD%E5%A4%96%E9%95%BF%E7%93%A6%E5%BE%B7%E5%AF%8C%E5%B0%94%E8%AE%BF%E9%97%AE%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%92%8C%E4%B8%AD%E5%9B%BD"/>
+    <category term="时政"/>
+    <content type="html">据德国广播电台报道：德国外长约翰·瓦德富尔（Johann Wadephul）周六启程前往巴基斯坦和中国进行访问。行前，他呼吁巴基斯坦和中国利用两国与俄罗斯保持的良好关系，推动结束乌克兰战争。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:85a6de18-a535-555b-ae3c-16f565fd3685</id>
+    <title>声道｜汽车行业到了危险时刻</title>
+    <updated>2026-12-05T18:40:19.000Z</updated>
+    <author>
+      <name>坦克后视镜</name>
+    </author>
+    <published>2026-12-05T18:40:19.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734679.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734679.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/4620a2b847762205c5877527801deb0f3441f837b03954cff0fd590542a36f9f.jpg" alt="" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;声道｜汽车行业到了危险时刻&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%A3%B0%E9%81%93" target="_blank"&gt;熊志&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.4&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/_6DHAwHKq9xOXgpPtGm13g" target="_blank"&gt;微信公众号-声道&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E" target="_blank"&gt;中国经济&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;汽车行业到了危险时刻。&lt;/p&gt;
+&lt;p&gt;最近看到一组数据，让人后背发凉：到2026年9月末，汽车制造业应收账款逼近3万亿元大关。&lt;/p&gt;
+&lt;p&gt;3万亿什么概念？相当于广西全省一年的GDP。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/5591ce6cd859539b5288f9d4f51ca2e33a84edc7eeb506fc4780f14dcd15c718.png" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;这笔钱，是车企拖欠着本该付给上游供应商的血汗钱，是一笔从整车厂一路传导到二级、三级配套商的连环债，一旦连环债暴雷，后果不堪设想。&lt;/p&gt;
+&lt;p&gt;很多人可能不懂，这3万亿的天量欠账，到底是怎么来的。&lt;/p&gt;
+&lt;p&gt;简单来说，就是车企向供应商下单，采购电池、座椅、芯片等汽车零部件。供应商交货了，车造出来了，可能都已经卖出去了，但本该打给供应商的钱，车企却一直拖着不给。&lt;/p&gt;
+&lt;p&gt;这个拖欠付款的时间，行业里有个专门的词，叫“账期”。&lt;/p&gt;
+&lt;p&gt;现在车企的“账期”，已经长到什么程度了呢？&lt;/p&gt;
+&lt;p&gt;乘联会数据显示，到9月末，汽车制造业周转天数高悬在100天（同比增加11天）。而对比历史数据，2020年汽车行业的应收账款周转天数为66天。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/c2512ffd1baf430557b448055949d142f2f22fee0d4b3b516c5bf5e272badc83.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;也就是说，车期付款账期，越拖越久了。供应商交货之后，平均至少垫资三个多月，才能拿到回款。&lt;/p&gt;
+&lt;p&gt;这还只是账面数字。如果算上拖延验收、以商业承兑汇票抵账等手段，部分供应商的实际回款周期，可能要超过200天。&lt;/p&gt;
+&lt;p&gt;车企为什么宁愿得罪上游合作伙伴，也要拖着货款不给？核心就两个字：缺钱。&lt;/p&gt;
+&lt;p&gt;这两年，汽车行业增长放缓，车企为了提升销量，疯狂打价格战，导致利润不断压缩。数据显示，2026年前三季度，整个汽车行业利润总额才2675亿元，同比直接下滑接近23%，销售利润率只剩3.3%。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/8ef707168522d64b880621e4896c091047ce2e417288a33a5effe394b53d8674.png" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;可以算一笔很直观的账——一辆售价20万的车，按3.3%的销售利润率算，车企只能赚6600块，可能连覆盖研发费用的成本都不够。&lt;/p&gt;
+&lt;p&gt;于是，被利润拖垮的车企，为了降本增效，就开始把经营压力向上游的供应商转移，具体手段之一，就是拉长账期。&lt;/p&gt;
+&lt;p&gt;现在的车企账上本就没有多少现金，晚一个月结账，手里就多了一个月的流动资金，相当于从供应商那里，获得了一笔无息贷款。&lt;/p&gt;
+&lt;p&gt;而在汽车产业链中，中上游的零部件供应商，面对下游强势的品牌车企，也缺少话语权，为了保住长期订单，只能被动接受。&lt;/p&gt;
+&lt;p&gt;所以我们会发现，欠账规模最大的，恰恰是那些销量最猛的头部企业：&lt;/p&gt;
+&lt;p&gt;统计显示，比亚迪、上汽、吉利等十家主流车企，应付账款与票据合计接近万亿，仅比亚迪和上汽两家就占了将近5000亿。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/e1b4df8a7caeda7fe819b5a0fbe95ef84a500a85c5385721eb81369cf2030790.png" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;长城汽车董事长魏建军，之前说过一句狠话——汽车业的“恒大”已经存在，只是还没有爆。当时很多人觉得是危言耸听，但放到今天来看，这更像是提前发出的风险警示。&lt;/p&gt;
+&lt;p&gt;因为现在整个行业的风向变了。&lt;/p&gt;
+&lt;p&gt;中汽协近期预测，今年国内乘用车销量，大概率要跌破1900万辆，比去年的2400多万辆，整整少了约500万辆——相当于一年跌去整个印度汽车市场的规模。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/d4a046a96eb814f100b53fdc0525eccef3133494ee0e29e3047bb6bd06000cc3.png" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;市场上行期，车企销量持续增长，每个月都有卖车的现金回笼，上个月欠供应商的钱，这个月可以靠销售回款还上。&lt;/p&gt;
+&lt;p&gt;如今，车不好卖了，车企的新车回款下滑。钱收不上来，只能继续往下拖二级、三级的小配套商，债务链条层层传导，风险直接被成倍放大。&lt;/p&gt;
+&lt;p&gt;供应商拿不到钱，有的只能借钱发工资、采购原材料，而一旦车企暴雷，手里的应收账款会瞬间变成坏账。&lt;/p&gt;
+&lt;p&gt;哪吒汽车就是典型的例子。&lt;/p&gt;
+&lt;p&gt;重整草案显示：普通债权中每家80万元以内的部分，清偿率仅约12%。也就是说，80万元的货款，最后可能只能拿回9.6万。这背后，可能是工人失业，是无数家庭的生活负担加剧。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/2436172921bc5ff6aeb7ddee90c61eb84142ce7eeb765aaa307a3926b954e6ba.png" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;更值得警惕的是，哪吒汽车出事时，行业总量还在增长。如今，汽车产业进入存量阶段，一旦下游车企暴雷，供应商连更换客户，从头再来的退路都没有了。&lt;/p&gt;
+&lt;p&gt;好在官方已经动手了。&lt;/p&gt;
+&lt;p&gt;11月16日，中汽协在工信部授权下，对17家重点车企的账期进行调研评估，并随机抽查供应商，目的就是确保车企的付款周期，压缩到60天的红线内。&lt;/p&gt;
+&lt;p&gt;这释放的信号十分明确：大大小小的车企，不能再靠压榨供应商来续命了。&lt;/p&gt;
+&lt;p&gt;汽车产业的供应链，是一个一荣俱荣、一损俱损的生态，供应商被拖死，对车企也没有好处。车企把车造好，供应商按时拿到货款，把利润投入到研发环节，才能形成良性循环。&lt;/p&gt;
+&lt;p&gt;3万亿的欠账，100天的平均账期……&lt;/p&gt;
+&lt;p&gt;这颗雪球，不能再滚下去了。越滚越大，越滚越危险。一旦暴雷，从整车厂到零部件商，从工厂到工人，没有谁能置身事外。&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:aa608b62-31b7-51cc-a53e-6132360fda56</id>
+    <title>中国高速公路隧道火灾致26人死亡</title>
+    <updated>2026-12-05T18:38:23.000Z</updated>
+    <author>
+      <name>法广</name>
+    </author>
+    <published>2026-12-05T18:38:23.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261205-%E4%B8%AD%E5%9B%BD%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E8%87%B426%E4%BA%BA%E6%AD%BB%E4%BA%A1"/>
+    <category term="时政"/>
+    <content type="html">在中国福建省，一辆高速公路隧道发生火灾，造成26人死亡。事故原因是，一辆重型半挂货车在隧道内行驶时轮胎起火，距离隧道出口约600米。货车司机立刻将车头与挂车分离，并驾驶车头先行逃离，将燃烧的挂车留在隧道内。目前该名货车司机已被警方控制。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f62ec412-9f91-50d3-9f24-19756bfd4277</id>
+    <title>黄仁勋国会宣誓作证逾260次称“不记得”或“不知道”</title>
+    <updated>2026-12-05T18:22:16.000Z</updated>
+    <author>
+      <name>华盛顿特约记者 陈米亚</name>
+    </author>
+    <published>2026-12-05T18:22:16.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%9B%BD%E4%BC%9A%E5%AE%A3%E8%AA%93%E4%BD%9C%E8%AF%81%E9%80%BE260%E6%AC%A1%E7%A7%B0-%E4%B8%8D%E8%AE%B0%E5%BE%97-%E6%88%96-%E4%B8%8D%E7%9F%A5%E9%81%93"/>
+    <category term="时政"/>
+    <content type="html">根据美国众议院公布的黃仁勳聽證會逐字稿，黄仁勋在长达数小时的問詢中，多次表示“不记得”或“不知道”。美国国会议员对此提出质疑，认为他作为全球领先芯片企业的负责人，却对涉及公司业务及美国国家安全的重要事项缺乏了解，并要求国会进一步加强对华芯片出口管制。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:00ac17be-580b-54a9-91be-63fca85f7709</id>
+    <title>山中木白｜媒体又报道了美国的水深火热，三分之一的成年人都看不起病了</title>
+    <updated>2026-12-05T18:20:16.000Z</updated>
+    <author>
+      <name>坦克后视镜</name>
+    </author>
+    <published>2026-12-05T18:20:16.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734677.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734677.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/8d51371237b65bac9fe97f01e2b07dcba701a554a5606f9959285ebac70f7725.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/177f353c84b840f66f656f4a282b0b29c405dcd02c9fb4fe59b38353274a9552.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;山中木白｜媒体又报道了美国的水深火热，三分之一的成年人都看不起病了&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%B1%B1%E4%B8%AD%E6%9C%A8%E7%99%BD" target="_blank"&gt;山中木白&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.4&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/-C7QAuWUJ76_xcLSu7V9Dg" target="_blank"&gt;微信公众号-山中木白&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%AA%92%E4%BD%93" target="_blank"&gt;媒体&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;闪电新闻，报道了一则关于美国的新闻，大意是，当下的美国，三分之一成年人放弃必要治疗，近一半人掏空储蓄付医药费！&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/120e3ae40b99b2adf0c7f22a66696e0570c006663ea86b6e56aebc5dce32695d.jpg" alt="imgv" /&gt;&lt;/p&gt;
+&lt;p&gt;先说几点：&lt;/p&gt;
+&lt;p&gt;一则是评论区；&lt;/p&gt;
+&lt;p&gt;相比于年初斩杀线的火爆，现在的这类新闻，好像很多人已经脱敏了。翻看评论区，也并不是这些人并不再相信新闻的真假，而是因为这则关于美国的医疗报道，却击中了诸多国内民众的心。有一则评论说，我不是美国人，是中国人，就是普通感冒，到医院输液也需要四五百。&lt;/p&gt;
+&lt;p&gt;再说白了，即便美国三分之一的人看不起病了，但当你水深火热的时候，是没有精力去看身边同样水深火热的人，也所以，这类新闻已经失去了基础的意义。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/bd350d49a05941f0bd72b69d6614e1ff000cabbc39088295924a879c286885d3.jpg" alt="imgv" /&gt;&lt;/p&gt;
+&lt;p&gt;二是，&lt;/p&gt;
+&lt;p&gt;一直以来说烂了的概念，媒体需要更多的关注身边的事物，我已经很久很久没有在新闻上看到医院走廊的镜头了，小的时候我其实有那么一次是想要学医的，其原因就是那个时候跟着家人看焦点访谈，一对苦命的夫妻带着孩子到大城市看病，但医疗费连零头都不够，那个记者从各种角度，全方位报道了这样一个因为孩子患病整个家庭陷入困境的事实。&lt;/p&gt;
+&lt;p&gt;那个画面，那个时候让我内里很忧伤，心里想着的是以后要学医，要拥有能帮助到这些不幸者的医学能力。&lt;/p&gt;
+&lt;p&gt;尽管后来思维转变，但那个瞬间是留在心底的，也所以，看见没有，真实的新闻报道是能引发人的慈悲心，是能促进一个人思考社会的。&lt;/p&gt;
+&lt;p&gt;而这就是真实带来的善，更多个体信息传达后带给一个社会的正向。&lt;/p&gt;
+&lt;p&gt;但不知从什么时候开始，网上也好，电视也罢，已经鲜少有新闻能触及到人的心灵了。&lt;/p&gt;
+&lt;p&gt;三是，&lt;/p&gt;
+&lt;p&gt;当下的新闻报道，更多的像是某种工具，有人问，国外的水深火热传达到人们的视线里，起到的作用是什么？&lt;/p&gt;
+&lt;p&gt;这需要用别的新闻来佐证，像下面这个，现在闲鱼上卖个人闲置品也要交税了！官方的说辞是，属于财产转让所得需缴纳个税。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/e33898d0fc13bf0a13637558b24fa73f6f16387bcd594bb401eb9f2acb819fe9.jpg" alt="imgv" /&gt;&lt;/p&gt;
+&lt;p&gt;如是之，当你问询一句这难道不是二次交税的时候，便会有人呵斥一句，你就知足吧，美国人看病都看不起了，你要感恩啊！&lt;/p&gt;
+&lt;p&gt;这样的逻辑无处不在，几年前我曾写过一个饿死在出租屋的女生，因为这个苦命的女生，一个良知的账号消失，一群陕西IP的网评员对我围攻了十几个小时，现在留有印象最深的，便是其中一位所说的，作者要知足，要知道我们的父辈连吃饱都难，这个女生只是极端的个例。&lt;/p&gt;
+&lt;p&gt;作者觉得社会那么苦，大可以润出去啥的。&lt;/p&gt;
+&lt;p&gt;我的回复是，你的父辈或许挨饿，我还年轻，我的父辈赶上了改开，赶上了很好的机遇，而现在我守护着的是那段时期优秀的父辈们给你我打好的地基，不至于被人毁掉。&lt;/p&gt;
+&lt;p&gt;人需要的是向前看，而非是与过往的苦难相类比。&lt;/p&gt;
+&lt;p&gt;很多人并不知道今天是一个法律的节日，而这个法律的要以就是人与人的平等。&lt;/p&gt;
+&lt;p&gt;谢谢！&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:252444f8-fc58-5688-8955-6ddeb41e7d50</id>
+    <title>兽楼处｜兽爷：被预支的春天</title>
+    <updated>2026-12-05T18:00:24.000Z</updated>
+    <author>
+      <name>坦克后视镜</name>
+    </author>
+    <published>2026-12-05T18:00:24.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734675.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734675.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/f430a3691af70c5f6be77ca5858d511d9b620fd940503cec09b706a9fa3de27d.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ec49ee5ebf86d91b197d57d9aaf6bddc0a14d7db4cc0bd4671d412fc552c2769.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;兽楼处｜兽爷丨被预支的春天&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%BD%E6%A5%BC%E5%A4%84" target="_blank"&gt;你兽爷&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.2&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/cOhV4NXotjfUrSdhpclcOQ" target="_blank"&gt;微信公众号-兽楼处&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E" target="_blank"&gt;中国经济&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;“双十一”那天，武汉洪山野芷湖，一家服装店开业了。店铺很朴素，定位是品牌特惠仓。&lt;/p&gt;
+&lt;p&gt;没有装修，只有仓储货架。一批批冲锋衣和卫裤，明码标价。这家服装门店原本是一家4S店，野芷湖也是武汉老牌的4S店集群带。&lt;/p&gt;
+&lt;p&gt;4S店变服装店，已经成了一门热门的生意。有人专门在全国各地收集停业4S店，无缝衔接改成服装大卖场。展厅大，层高够，停车位现成。&lt;/p&gt;
+&lt;p&gt;不只服装，全国各地闲置的4S店，都在集体去汽车化。&lt;/p&gt;
+&lt;p&gt;在宁波，改成了夜宵城和烧烤店；上海闵行的一家宝马店，原来的客户休息区改成了24h健身房；老牌汽车经销商永达汽车的门店里，同时卖起了启元机器人。&lt;/p&gt;
+&lt;p&gt;4S店还叫4S店，只是四个S换成：&lt;/p&gt;
+&lt;p&gt;卖衣服，卖烧烤，卖健身卡，卖机器人。&lt;/p&gt;
+&lt;p&gt;整个十月，社会消费品零售总额是4.6万亿，同比增长0.4%。去年同月，这个数字还是2.9%。&lt;/p&gt;
+&lt;p&gt;消费品类里跌得多的，恰恰都是这几年享受国补的商品。&lt;/p&gt;
+&lt;p&gt;比如汽车。如果不是汽车的拖累，十月的零售额其实增长了2.5%。&lt;/p&gt;
+&lt;p&gt;2026年，汽车的“金九银十”，也没有了。9月，乘用车零售同比约下跌28%，10月继续下跌27%。&lt;/p&gt;
+&lt;p&gt;过去三年，以旧换新累计投入了7000亿人民币。而汽车正是国补里单笔最重、财政资金消耗最大、撬动销售额最高的品类。&lt;/p&gt;
+&lt;p&gt;补贴开启的头两年，汽车就累计补贴了1800万辆。到了补贴的第三年：&lt;/p&gt;
+&lt;p&gt;地主家也没有余粮了。&lt;/p&gt;
+&lt;p&gt;野村的研究报告，把这种趋势称为：&lt;/p&gt;
+&lt;p&gt;补贴透支后的回落效应。&lt;/p&gt;
+&lt;p&gt;长安汽车内部测算过，前期提前释放约400万辆车的需求，透支周期一年半左右。&lt;/p&gt;
+&lt;p&gt;透支的还有家电和数码。在补贴的头两年，补贴家电将近2亿台。到了2026年，家电几乎全品类转负：&lt;/p&gt;
+&lt;p&gt;是2020年以来第一次。&lt;/p&gt;
+&lt;p&gt;发消费券、以旧换新，本质不是创造需求，而是把需求往前挪。但池底的窟窿，其实并没有补。&lt;/p&gt;
+&lt;p&gt;1&lt;/p&gt;
+&lt;p&gt;国补执行不到一年，不少城市的补贴额度相继告急，有的暂停，有的限量。按规定，中央与地方总体按9:1共担，有的地方只能另拿出额外资金硬撑。&lt;/p&gt;
+&lt;p&gt;钱花得这么快，都花到哪儿去了？&lt;/p&gt;
+&lt;p&gt;一边是额度见底，一边是漏损浮出水面。两条线在2025年的夏天交汇。湖南披露，汽车置换、农机报废更新等领域，将近一亿元补贴被骗取或违规使用。&lt;/p&gt;
+&lt;p&gt;还有一条更隐蔽的链条。有关部门监测，国补灰产分工明确：&lt;/p&gt;
+&lt;p&gt;有人刷资格，有人代下单，有人转卖货物，商户虚构订单。&lt;/p&gt;
+&lt;p&gt;数码产品补贴15%、单件最高500元，意味着售价3300多元以上的手机、平板，就能拿满补贴。&lt;/p&gt;
+&lt;p&gt;黄牛盯上的，正是这一档。他们拉大学生代下单，每台只给几十到一百元的佣金，转手一台，却另有几百元的差价。&lt;/p&gt;
+&lt;p&gt;大学生赚佣金，黄牛赚差价，商家冲销量。人人都分到了一杯羹。唯独政策真正想要的那份新增需求，没有出现。&lt;/p&gt;
+&lt;p&gt;至于汽车，门道更深。补贴最高2万元，足够让一些人动心思。2026年9月，一桩横跨多地的0公里二手车骗局爆雷。&lt;/p&gt;
+&lt;p&gt;在河南，有人从秦皇岛花13.5万元全款提走一台比亚迪汉，比本地4S店便宜近2万元。销售人员承诺，只要原车主的以旧换新补贴落地，就办理过户，合同写明的最晚期限是2027年6月。&lt;/p&gt;
+&lt;p&gt;车是提走了，产权却迟迟没有来。后来骗局败露，原来涉事公司一边找人背下车贷，一边把同一台车对外转卖。又拿以旧换新补贴当说辞，拖延过户。&lt;/p&gt;
+&lt;p&gt;在灰色地带里，补贴资格可以明码标价、转手流通。于是去年有些地方的国补，成了一场财政买单的狂欢。&lt;/p&gt;
+&lt;p&gt;去年，汽车、家电、数码的补贴申领一路狂飙。到5月底，全国已消耗国补超过1500亿元。叠加618、端午等节点，上半年预计消耗2100亿元，已经占3000亿元资金池的七成。&lt;/p&gt;
+&lt;p&gt;国补额度，就这么成了稀缺品。&lt;/p&gt;
+&lt;p&gt;南京想用国补的人得先登记、排队，等商家在平台上抢到额度，再通知付款，大约要等两周；广州卖场每天11点开抢；天津卖场开抢不到1分钟就抢光；到了郑州，市商务局干脆发出公告，暂停申领：&lt;/p&gt;
+&lt;p&gt;先是不用抢，后来要整点抢，再后来抢不到。&lt;/p&gt;
+&lt;p&gt;2025年，社零总额干成了一件大事。首次突破50万亿元，增长3.7%。其中国补带动了超过2.6万亿元销售。按照官方的说法，一块钱国补发下去，撬动了7.8元的消费。&lt;/p&gt;
+&lt;p&gt;这是一条由政策强行拉升的陡峭曲线。曲线越陡，下坡就越急。&lt;/p&gt;
+&lt;p&gt;到了2026年，全国统一的国补新规落地。家电补贴从12类缩水到6类。补贴比例也从20%降到15%。&lt;/p&gt;
+&lt;p&gt;空调从最多补3件，改为每人每类限补1件。单件补贴的封顶，从2000元降到1500元。&lt;/p&gt;
+&lt;p&gt;算一算，如果在2026年买高价位空调，消费者到手要多掏500多元。&lt;/p&gt;
+&lt;p&gt;国补一缩水，价格锚点就变了。&lt;/p&gt;
+&lt;p&gt;2026年上半年，家电零售额同比下降近10%；到了二季度，跌幅还在扩大，达到12%。前三季度，社零只有37万亿元，同比增长跌到了1.1%。&lt;/p&gt;
+&lt;p&gt;转折点出现在2026年5月。社零同比下降0.6%，是2022年12月以来首次转负。&lt;/p&gt;
+&lt;p&gt;家电最先交出底牌。奥维云网估算，空调全渠道零售额下降超过10%。再往后看，8月空调内销排产同比下降24%。&lt;/p&gt;
+&lt;p&gt;券商给的解释很有意思。补贴退坡、前置促销把需求消耗了一轮，去年的基数又太高了。翻译成大白话是：&lt;/p&gt;
+&lt;p&gt;去年吃得太饱，今年吃不下了。&lt;/p&gt;
+&lt;p&gt;汽车的塌方，也才刚刚开始。&lt;/p&gt;
+&lt;p&gt;中国汽车流通协会乘联分会负责人崔东树前不久称，预计2026年中国乘用车零售1850万辆，比2025年减少524万辆，降幅22%。&lt;/p&gt;
+&lt;p&gt;就连一路高歌的新能源汽车，销量也开始往下走了。&lt;/p&gt;
+&lt;p&gt;2&lt;/p&gt;
+&lt;p&gt;国补看起来是一场全民大促。但实际上，能真正坐上牌桌的玩家，基本只有头部企业。&lt;/p&gt;
+&lt;p&gt;国补是有商户准入过滤机制的。政策明确要求，参与主体必须是拥有增值税一般纳税人资格的独立法人。&lt;/p&gt;
+&lt;p&gt;于是，消费需求向头部渠道集中。在众多企业里：&lt;/p&gt;
+&lt;p&gt;小米是反应最快的。&lt;/p&gt;
+&lt;p&gt;在2025年，国补扩展至手机、平板后，全国16000家小米之家，有八成门店成功入围，接住了这波流量。&lt;/p&gt;
+&lt;p&gt;小米手机一季度在国内出货量达1330万台，市场份额升至19%，时隔十年重回第一。顺带着大家电收入也同比翻了一倍多。&lt;/p&gt;
+&lt;p&gt;董明珠当年嘲讽，消费者买小米不过图个便宜。但国补来了，格力也便宜了。国补于是也成了格力最高效的营销手段。&lt;/p&gt;
+&lt;p&gt;在国补刚开始的2024年，格力财报上的销售费用同比直接减少了34%，四舍五入相当于立省数十亿的营销支出。&lt;/p&gt;
+&lt;p&gt;联想和TCL则主动出钱，放大国补杠杆。一台原价6999的小新Pro14GT，政府补贴其实只有封顶500元，但联想自己拿出了教育等各类特惠，直接把产品打到了5000档。&lt;/p&gt;
+&lt;p&gt;如果叠加上以旧换新等各种综合让利，联想把自己的产品补贴做到了最高4000元。&lt;/p&gt;
+&lt;p&gt;TCL知道中高端大屏机型不好卖，他们就在国补1500元的基础上再补800元，借机打开国内中高端市场。&lt;/p&gt;
+&lt;p&gt;但国补的刺激终有期限。到了今年年第二季度，国补额度告急，一些业务又打回了原形。比如小米，Q2整个IoT业务收入甚至同比下降超过19%。&lt;/p&gt;
+&lt;p&gt;3&lt;/p&gt;
+&lt;p&gt;学者罗弥测算过一组数据，在2025年国补带动的消费里，其中2001元到6000元价位的商品，占比超过了80%。&lt;/p&gt;
+&lt;p&gt;这背后的算术很简单。&lt;/p&gt;
+&lt;p&gt;一台2499元的一级能效空调，补15%能省375元，但前提是你得先掏出2124元现金。&lt;/p&gt;
+&lt;p&gt;一辆15万的新能源车，报废更新补2万，但前提是你原本就具备13万的购车实力。&lt;/p&gt;
+&lt;p&gt;对于月入过万的城市中产，省下几百上千元，或许是他们置换的临门一脚。&lt;/p&gt;
+&lt;p&gt;但对于月入三千，手头没多少积蓄的低收入群体来说，即使底价到了2000档，依旧是一道无法逾越的高墙。这意味着：&lt;/p&gt;
+&lt;p&gt;很多农村居民，被挡在了外面。&lt;/p&gt;
+&lt;p&gt;罗弥也指出，农村和低收入群体面临旧家电无法核验、线下网点不足、数字鸿沟等问题，参与度相对较低。&lt;/p&gt;
+&lt;p&gt;近九成的补贴砸向了汽车、家电、数码这些耐用品。但实际上，普通人超过六成的开销，分明都在餐饮、医疗、教育和房租上。&lt;/p&gt;
+&lt;p&gt;有车有房有家电的人，换了一茬又一茬，把几轮补贴拿了个遍。而租着房子、骑着电动车的人，国补和他很少有交集。&lt;/p&gt;
+&lt;p&gt;国补有点像健身房年卡：最需要锻炼的人舍不得办，办卡的人本来家里就有跑步机。&lt;/p&gt;
+&lt;p&gt;《世界经济》2026年第9期有篇论文，基于2009—2011年上一轮家电以旧换新的数据，把价格补贴拆解到了家庭消费行为里。&lt;/p&gt;
+&lt;p&gt;几位作者发现，消费拉动高度集中于中高收入、高学历的年轻家庭；对低收入和老年家庭的拉动微乎其微。&lt;/p&gt;
+&lt;p&gt;十几年过去，同样的剧本又演了一遍。&lt;/p&gt;
+&lt;p&gt;用财政的钱去补贴耐用品，本质上就是把中产阶级未来两年的消费需求提前释放了出来。&lt;/p&gt;
+&lt;p&gt;所谓国补，表面看是一场雨露均沾的促销盛宴。&lt;/p&gt;
+&lt;p&gt;但当烟花散尽，算盘落定，人们才看清这场游戏的底牌。它用全社会筹集的财政资金，给不缺补贴的人打了折，给不需要宣传的巨头省了钱。&lt;/p&gt;
+&lt;p&gt;至于骑电动车、租房子的人，这场烟花，他们只听了个响。&lt;/p&gt;
+&lt;p&gt;武汉野芷湖那家4S店，现在卖冲锋衣。衣服挂在原来停展车的地方。&lt;/p&gt;
+&lt;p&gt;入冬了，店里的人在等顾客，店外的人在等下一场烟花。&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8fbe4b23-4f8b-5e58-af43-c223160c33b7</id>
+    <title>欧委会将推出限制含关键原材料废金属出口等措施 减少对华依赖</title>
+    <updated>2026-12-05T17:54:17.000Z</updated>
+    <author>
+      <name>弗林</name>
+    </author>
+    <published>2026-12-05T17:54:17.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261205-%E6%AC%A7%E7%9B%9F%E5%B0%86%E6%8E%A8%E5%87%BA%E9%99%90%E5%88%B6%E5%90%AB%E5%85%B3%E9%94%AE%E5%8E%9F%E6%9D%90%E6%96%99%E5%BA%9F%E9%87%91%E5%B1%9E%E5%87%BA%E5%8F%A3%E7%AD%89%E6%8E%AA%E6%96%BD-%E5%87%8F%E5%B0%91%E5%AF%B9%E5%8D%8E%E4%BE%9D%E8%B5%96"/>
+    <category term="时政"/>
+    <content type="html">欧洲工业在关键原材料方面高度依赖中国。如今，欧盟希望利用自身的废弃物来减少依赖。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5f8bbc07-35bd-5f0d-bdbd-524f6e1f78da</id>
+    <title>竹不倒｜脸都不要了，这种新闻也能拿来感动全网？</title>
+    <updated>2026-12-05T17:29:19.000Z</updated>
+    <author>
+      <name>坦克后视镜</name>
+    </author>
+    <published>2026-12-05T17:29:19.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734673.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734673.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/fd02637b56839a22881ba0bd21f2c0250deca7adf64837cafc66bfe4d6de05b2.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;真笑死我了，刚看了一篇报道，叫《“刘重八”退了三次货，为何我们回回都上当》。一个别人连名字都懒得改的剧本，一堆我们的媒体还在那里认认真真写观后感，实在忍不住不笑。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/f906393a8abab9dee9f170530e293da4b66b7136345776022c83a6e9a4478579.png" alt="img" /&gt;&lt;/p&gt;
+&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;脸都不要了，这种新闻也能拿来感动全网？&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%AB%B9%E4%B8%8D%E5%80%92" target="_blank"&gt;有竹不倒&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.4&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/hJBVnPJ50Ipkv7TdzbtRjw" target="_blank"&gt;微信公众号-竹不倒&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%AA%92%E4%BD%93%E6%8A%A5%E9%81%93" target="_blank"&gt;媒体报道&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;昨天早些时候，我也看到了这个“爷爷手写退货申请书”的新闻，一大堆媒体都在转发，想不看到不敢动一下都难。“老一辈的精神”、“时代稀缺的郑重与体面”。。。&lt;/p&gt;
+&lt;p&gt;然后今天开始，随着网友的曝光，媒体们又纷纷开始转发起了自己打自己脸的内容，总之就是翻车的内容：昨天那条新闻是摆拍，是假新闻。&lt;/p&gt;
+&lt;p&gt;好家伙，假新闻你们当真新闻发？假新闻你们不核实？那你们媒体和自媒体还有什么区别。甚至还不如自媒体，因为自媒体往往都是一手爆料，媒体才是二手的。&lt;/p&gt;
+&lt;p&gt;这个“爷爷手写满满一张纸的退货申请书”的事情，在去年就有大量类似的视频，并且模板都是一样的。写信的老人都是76岁，文案的结构也都完全一样，包括强调衣服只试穿了几分钟，自己爱干净，没有留下异味，以及结尾处的“本人文化有限，请多谅解”等等，这些都是一模一样的，甚至连他们的名字都是一样的，全都是76岁的“刘重八”。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ba1206c7953c0c5777bce34159dff4f983c46c29dae87db17dfc62aba636600b.png" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;别人都没装了呀，媒体还非要信，这怪谁？或者说，这还要怎样？非要把刘重八改成“朱重八”，才认得出来是段子？&lt;/p&gt;
+&lt;p&gt;更有意思的是，新京报居然指责起了“这是社交平台审核不严谨”，给我彻底整无语了。这能怪到社交平台头上吗？甚至你都不能完全把责任推到摆拍的网友头上。别人是摆拍，但别人没装啊。&lt;/p&gt;
+&lt;p&gt;就像电视上放一档综艺节目，你自己偏要凑上去，把它当新闻节目来播报，你怪谁？还不是只能怪你自己，实在是太没有内容了，也太需要这种正能量感动了。因此，见到什么都想搬，都想转，都想抄。&lt;/p&gt;
+&lt;p&gt;别人搭个草台班子，你自己非要穿上西装去给别人主持开幕式。&lt;/p&gt;
+&lt;p&gt;这次这条，已经是非常好辨别的假内容了。别人连名字都没改，内容也没改，把前几年的模板直接拿过来照着用。连这都会有一大堆媒体争着相信，真别再往其他人头上推了，保留最后的一丝丝体面吧。&lt;/p&gt;
+&lt;p&gt;虽然说有一些法律专家指出，这种视频可能构成欺诈或虚假广告，但前提是这种摆拍的善意剧本被用来引流带货或者收打赏，而不是说别人随便拍个段子就违法了。事实上，现在网上那些短视频，10个里面9个都是段子，难道这些东西全都违法？那岂不是人们随便开个玩笑，就成造谣了？&lt;/p&gt;
+&lt;p&gt;这甚至不是最近的第一次。前几天，安庆现代版六尺巷的事情，还有上海女老师徒手捏住钻进裤子里的老鼠，并且坚持上完了整节课的事情，媒体们不都翻车了吗？&lt;/p&gt;
+&lt;p&gt;有时候也挺佩服他们的精神，简直是越挫越勇，翻再多车也止不住他们那股往前冲的劲。没办法，他们需要这种批发的感动，以此来表明自己的立场和态度。当然，更重要的是，媒体也需要流量，而他们又开始不再采访，不再履行媒体的职责。&lt;/p&gt;
+&lt;p&gt;不是这样么，现在有多少新闻，记者不需要出门，编辑不需要核实，批量生产，配上个感动的音乐即可。甚至，一大堆新闻视频连配乐都是一样的了。&lt;/p&gt;
+&lt;p&gt;好熟悉的感觉是不是？我跟你们说，这就是一家餐馆的厨子，从来不做菜，专门从别人那里买来半成品，再给顾客端上桌，有时候就出问题。。。能不熟悉吗？这特么不就是预制菜的配方。&lt;/p&gt;
+&lt;p&gt;奥斯卡·王尔德曾经讽刺过这种行为：伪善是恶习对美德的致敬。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/531a37dffdd53d755aede90e62c8d519f067c11f086d52692df144fc257d5fa6.webp" alt="imgv" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/c96ab93aca76ca37d8689af6becbb08a69879ca59c329eeb8a0f10c4a0aed61f.png" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;当然，我也不是说平台一点责任都没有。但责任不是在于平台没替媒体做好审核，而是现在大多数社交平台都变了，他们的算法虽然没有泪腺，却更偏向于催泪和正能量，这同样是真相跑不过情绪的根本原因之一。&lt;/p&gt;
+&lt;p&gt;可关于这一点没什么人在意，也没什么人愿意说。反正出了事之后，大家也只会把矛头对准那些发布视频的博主，因为那样比较安全。&lt;/p&gt;
+&lt;p&gt;可我说句难听点的话，如果一个社交平台，它本身就更需要这种高互动、高情绪、高渲染的正能量内容，那么它一定会不断地制造这样的博主出来。而媒体也同样，因为这类内容最有市场，那么他们为了能在平台上分发到流量，一旦看到类似的内容就会先转了再说，从而放弃了“核实”这一新闻的生命线。&lt;/p&gt;
+&lt;p&gt;所以，这类内容，也可以说是平台的推荐机制和媒体的懒惰、无底线，共同铺出来的路、铺出来的红毯。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/a4ac9b78297c1e855ee0a5e16fa1cb640ef5360613a6440bf882452fb326e69c.png" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;看到网上有很多网友在这次事件再次翻车后感到很愤怒，可我个人觉得还好，因为这次实在太假，我压根就是半点都没相信。&lt;/p&gt;
+&lt;p&gt;而那些愤怒的人，可能是又一次察觉到自己被当成了情绪韭菜吧。说难听点就是，他们没想到台上的人只是在“演一个好人”，并且把台下的他们当成了傻瓜。这让他们觉得自己受到了侮辱。&lt;/p&gt;
+&lt;p&gt;唉，就这样吧，剧本是去年的，名字是去年的，台词也是去年的。唯一让人没想到的是，到了今年，居然还有媒体愿意重新演一遍。想到了《新闻与自由》的一句话，当下挺稀缺的：&lt;strong&gt;新闻业没有比讲出真相、揭穿恶行更高的准则。&lt;/strong&gt;&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b658a321-8ed6-5333-9ddd-e2646c947128</id>
+    <title>巴政府称俾路支省采矿项目遇袭事件已致8人死亡，包括3名外籍人士</title>
+    <updated>2026-12-05T17:25:17.000Z</updated>
+    <author>
+      <name>弗林</name>
+    </author>
+    <published>2026-12-05T17:25:17.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261205-%E5%B7%B4%E6%94%BF%E5%BA%9C%E7%A7%B0%E4%BF%BE%E8%B7%AF%E6%94%AF%E7%9C%81%E9%87%87%E7%9F%BF%E9%A1%B9%E7%9B%AE%E9%81%87%E8%A2%AD%E4%BA%8B%E4%BB%B6%E5%B7%B2%E8%87%B48%E4%BA%BA%E6%AD%BB%E4%BA%A1%EF%BC%8C%E5%8C%85%E6%8B%AC3%E5%90%8D%E5%A4%96%E7%B1%8D%E4%BA%BA%E5%A3%AB"/>
+    <category term="时政"/>
+    <content type="html">据当局介绍，巴基斯坦西南部发生了分离主义武装分子袭击事件，目标是巴里克矿业公司旗下的巨型雷科迪克（Reko Diq）铜金矿项目。袭击造成已知5人死亡，另有数十人被扣为人质，其中包括一些外籍人士。最新消息指，巴基斯坦政府周六表示，袭击造成3名外籍人士和5名巴基斯坦人丧生。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:3944719d-a742-5459-b714-3c9bef4c34b0</id>
+    <title>德前副总理称访华期间酒店床边发现20年前的未公开合影</title>
+    <updated>2026-12-05T16:25:16.000Z</updated>
+    <author>
+      <name>弗林</name>
+    </author>
+    <published>2026-12-05T16:25:16.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261205-%E5%BE%B7%E5%89%8D%E5%89%AF%E6%80%BB%E7%90%86%E7%A7%B0%E8%AE%BF%E5%8D%8E%E6%9C%9F%E9%97%B4%E9%85%92%E5%BA%97%E5%BA%8A%E8%BE%B9%E5%8F%91%E7%8E%B020%E5%B9%B4%E5%89%8D%E7%9A%84%E6%9C%AA%E5%85%AC%E5%BC%80%E5%90%88%E5%BD%B1"/>
+    <category term="时政"/>
+    <content type="html">曾担任德国副总理兼经济和气候保护部部长的前绿党政治家哈贝克（Robert Habeck）在一档周六上线的博客节目中讲述了他在任期间的两件亲身经历。哈贝克在访谈中披露了俄罗斯对乌克兰发动全面入侵前当时的德国红绿灯执政联盟的内部讨论。他回顾了来自美方的警告、德国情报部门对即将到来的入侵的处理，以及围绕武器交付的争议。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
   <entry>
     <id>urn:uuid:ba83f408-d78a-53dc-b9fd-f3e5e2a457df</id>
     <title>英伟达重查在台受管制产品部分出货是否符合美国法规</title>
@@ -37,7 +579,7 @@
     <published>2026-12-05T14:39:04.000Z</published>
     <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734669.html"/>
     <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734669.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/207e859b5d44151009c590eafb8e9a8620f5cc7730db1faf30ad557464cab68c.jpg" alt="" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/b73862cac3fa97c876d64fa9bd2f0b41fc0d8aa1ae841ee89593b4c0bfdf6803.jpg" alt="image" /&gt;&lt;/p&gt;
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734669.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/207e859b5d44151009c590eafb8e9a8620f5cc7730db1faf30ad557464cab68c.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/b73862cac3fa97c876d64fa9bd2f0b41fc0d8aa1ae841ee89593b4c0bfdf6803.jpg" alt="image" /&gt;&lt;/p&gt;
 &lt;p&gt;日本右翼议员河合悠祐借机高喊“反移民”的现场外，抗议者举牌表示“与国籍无关”（图源：“假装在东京”）&lt;/p&gt;
 &lt;p&gt;中国留学生张雨轩在东京推人致死后，还说出“只要是女性，谁都可以”，罪恶之深，人神共愤，太多人都觉得他简直“丢尽了中国人的脸”，希望他被判处死刑，别再回来了。然而，在一片谴责声浪中，也有不和谐的声音。&lt;/p&gt;
 &lt;p&gt;在相关报道的评论区底下，不时能看到有人欢呼“干得漂亮”，有人说“支持张雨轩为南京30万同胞报仇”，甚至不乏有人称赞他是“抗日英雄”，“希望日本放下仇恨释放民族英雄”，还有人问：“怎么没人想救英雄吗？”&lt;/p&gt;
@@ -132,119 +674,6 @@
       <title>法国国际广播电台 RFI 中文（待测试）</title>
       <link rel="self" href="https://cn.rfi.fr/general/rss"/>
       <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:c995cc7e-667b-5bd9-83bd-ab7d4d13b700</id>
-    <title>【异闻观止】万圣书园｜《国家为什么会成功》新书分享会</title>
-    <updated>2026-12-05T11:08:48.000Z</updated>
-    <author>
-      <name>세종대왕</name>
-    </author>
-    <published>2026-12-05T11:08:48.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734661.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734661.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/f1b370a22200b4a98aa8600b1a9b51d4875ce758146f0bd340b7b52a70cb7e98.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;strong&gt;CDT编者按：&lt;/strong&gt;12月5日下午，北京万圣书园举办《国家为什么会成功：政府禀赋与经济兴衰》新书分享会，作者方绍伟与北京大学经济学院教授周建波对谈，万圣书园创办人刘苏里主持。&lt;/p&gt;
-&lt;p&gt;万圣书园在小红书发布的活动预告带有“#国家为什么会失败”话题标签，截至当天上午收到171条评论，点赞最多的一条是“再给我看这些，发这个帖子的博主手机就爆炸”。不少网友表示，看到书名时“差点以为”是另一本书；也有网友留言称“万圣现在也搞这种东西吗”。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/8453c0b761eb8b88cfc9a946f49b7e4480936f260d18bec321531f746dd11108.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;据豆瓣图书介绍，该书由上海三联书店于2026年10月出版，定价138元，收入“here此间学人”系列，“直接对标并颠覆”2024年诺贝尔经济学奖得主阿西莫格鲁与罗宾逊合著的《国家为什么会失败》，核心论断是“包容制度决定不了经济发展，政府禀赋决定了经济发展”，并称将“结束中国人在重大社科问题上从未贡献重大实证理论的历史”。&lt;/p&gt;
-&lt;p&gt;对照两书目录，方书的结构与它要“颠覆”的对象高度相似。方书第一章以“布里丹之驴”和“三堆干草”逐一驳斥自然、社会、经济三类因素论，《国家为什么会失败》第二章“无效的理论”驳斥的是地理、文化和无知三种假说；两书都把英国视为现代增长的起点，《失败》第七章“转折点”写光荣革命，方书则用第四至第六章三章篇幅讨论“英国有限政府的形成”和“限政商数论”。按好评书评的概括，所谓“政府禀赋”即“有能、有限、有序、有为”，其中“有限”指权力受到约束，与阿西莫格鲁所说的包容性政治制度并无根本区别。阿西莫格鲁与罗宾逊在2019年的《狭窄的走廊》中已用“被束缚的利维坦”讨论国家能力，方书第二章的标题是“利维坦的诞生”。两书真正的分歧在中国：《失败》第五章以苏联为例，论证攫取性制度下的增长终将停滞，作者认为中国也不例外；方书第九章题为“当代中国崛起之谜”。书末附录的标题是“经济发展的‘国家能力解释’存在循环论证吗？”&lt;/p&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;【异闻观止】万圣书园｜《国家为什么会成功》新书分享会&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%B8%AD%E5%9B%BD%E6%95%B0%E5%AD%97%E6%97%B6%E4%BB%A3" target="_blank"&gt;中国数字时代&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.5&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%BC%82%E9%97%BB%E8%A7%82%E6%AD%A2" target="_blank"&gt;异闻观止&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;中国数字时代此前曾报道，《国家为什么会失败》湖南科学技术出版社2015年中译本对涉华内容作了大量删改，作者关于中国增长不可持续、关于中共媒体与网络管控的论述均被删除或改写；2014年，《中国社会科学报》曾刊文称该书是“制度决定论”的“荒谬的翻版”，《人民日报》等官媒予以转载。2024年诺奖公布后，张维为、文一、司马南等人也相继撰文或发视频批评获奖者。如今，回应之作在大陆公开出版，并在书店开分享会，而被回应的那本书谈中国的部分，在中文版里已经看不到了。&lt;/p&gt;
-&lt;p&gt;方绍伟1986年毕业于国际关系学院英美文学专业，1989年获北京大学经济学硕士，1994年赴美，作者简介称其曾就职于中国社科院美国所和芝加哥“制度经济研究中心”。据2011年爱思想网刊发的王占阳文章，方绍伟本人曾说明，该中心并非芝加哥大学的研究机构，他也不是芝加哥大学的教授。方绍伟长期在共识网、爱思想、FT中文网等平台撰文，与秦晖、甘阳、张维迎、张五常等学者论战，被同行称作“方冷酷”。&lt;/p&gt;
-&lt;p&gt;2012年，他在批评秦晖的文章中主张一种“弱意义”的“制度决定论”；同年他撰文批评《环球时报》所刊《中国早已进入民主国家的范畴》，认为限制连任是宪政的标志，指该报刊登此文是在贬低国人的智商。2014年，他在《中国模式为什么没有崩溃？》一文中系统提出“冷酷实证”方法论，主张不带感情色彩和政治立场观察中国。2016年，他在澎湃新闻撰文批评阿西莫格鲁“先射箭后画靶”。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/a949b5bce97d6792d7d98a97a91309077442e6bcf31351278e93af358fd467e2.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;他也曾提出“中国模式”本质上是一种“新共和制”，列出的第一个特征是“首脑限任化”。2018年修宪取消国家主席任期限制。2023年8月，中国数字时代存档的一段署名方绍伟的文字称，由于“非限任问题”，中国已从“集权宽松市场经济”变成“集权高压市场经济”，对市场扩张和资本扩张的双重打压，导致了“制度信用”和“资本信心”的双重崩溃，症结在于“直奔南墙的崇祯情结”。三年后，“制度信用”成为新书的核心概念之一，从公开目录看，全书止于“当代中国崛起之谜”和“范式革命”。&lt;/p&gt;
-&lt;p&gt;新书在豆瓣的评分同样引人注目。截至12月5日上午，该书豆瓣评分7.4，49人评价，其中五星占77.6%，一星占18.4%，三星、四星均为零。25篇书评中，至少有13篇好评或未评级书评出自11个用户编号在2.97亿至2.98亿之间的账号；作为参照，在该书下发表差评的一位用户2024年1月加入豆瓣，编号为2.77亿。其中，用户“吕行”与“豆友297571162”编号仅差266，两人10月16日的力荐书评发布时间相隔82秒；“豆友298010471”在34分钟内连发两篇力荐书评；一位用户在书评中自称“一直在国外，还没有拿到书”，但已从访谈中感到深受启发。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/7e4a385108a9714606504dd0baba96d29d38376ca6c5963e5b1247d3f86e81a7.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;11月7日下午约两个半小时内，该书页面集中出现了至少7条好评、书评和论坛帖。丛书策划人“徐柯做书”也在豆瓣发表短评，称其为“理解最近五十年中国经济崛起的范式革命般的杰作”。另有好评书评称，该书预售期间“据传有拥趸一个人预订了上千册”；还有一篇力荐书评提议推出“企业为什么会成功”“家庭为什么会成功”乃至“微信群为什么会成功”系列。&lt;/p&gt;
-&lt;p&gt;批评者则集中于书中的循环论证。一位豆瓣用户指出，附录在回应循环论证质疑时，把“因果关系是否存在”当作“因果论证是否成立”，并称耿曙教授也曾质疑此点；另一位用户的书评标题是《与其写本破书雇人刷好评，还不如只等坐收稿费》。&lt;/p&gt;
-&lt;p&gt;相关阅读：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/712251.html"&gt;【CDT关注】“今年的诺贝尔经济学奖，十年前就让中共不高兴了”&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/718555.html"&gt;【CDT关注】中国民主季刊｜长平：国家为什么会失败？中译本删改部分就是最佳答案&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/712314.html"&gt;【404维修站】Economics Goethe｜阿西莫格鲁演讲：国家为何失败？（译文删减的中国部分已补全）&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/703693.html"&gt;冷杉RECORD｜在万圣，寻找书店活下去的理由&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;附：豆瓣图书“内容简介”及目录&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;方绍伟先生的这本范式革命般的杰作，《国家为什么会成功：政府禀赋与经济兴衰》，是“徐柯做书”的上海三联书店“here此间学人”系列第21本书&lt;/p&gt;
-&lt;p&gt;作者方绍伟先生集旅美30年研究政治经济学的功力，提出新理论，强调国家政权是最重要的生产要素和经济增长要素，并将国家经济兴衰的自然因素论、社会因素论和经济因素论整合成一种“新统一增长论”——以政府禀赋和制度文化为核心的“要素推移叠加增长论”（这是一个“范式革命”的新概念）。&lt;/p&gt;
-&lt;p&gt;本书直接对标诺奖经济学家阿西莫格鲁的《国家为什么会失败》，认为：&lt;/p&gt;
-&lt;p&gt;包容制度决定不了经济发展，政府禀赋决定了经济发展&lt;/p&gt;
-&lt;p&gt;本书的理论能够统一解释以下这些：&lt;br /&gt;
-处在马尔萨斯陷阱中的古今非洲，&lt;br /&gt;
-1800年前后英国工业革命的爆发，&lt;br /&gt;
-1900年前后美国经济的赶超，&lt;br /&gt;
-近代中国经济转型的大困境，&lt;br /&gt;
-2000年前后中国经济的崛起。&lt;/p&gt;
-&lt;p&gt;这部杰作有五大特点：&lt;br /&gt;
-1直接对标并颠覆诺奖得主阿西莫格鲁的《国家为什么会失败》；&lt;br /&gt;
-2用“冷酷实证方法论”超越“西方—中国”的价值立场和意识形态冲动；&lt;br /&gt;
-3以“政府禀赋—制度文化”的强立论支撑强驳论；&lt;br /&gt;
-4用“要素推移叠加原理”彻底解决影响国家兴衰各大因素的关系难题；&lt;br /&gt;
-5以“新统一增长论”结束中国人在重大社科问题上从未贡献重大实证理论的历史&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;目录&lt;/li&gt;
-&lt;li&gt;序言&lt;/li&gt;
-&lt;li&gt;第一章“布里丹之驴”与经济学家的 “三堆干草”&lt;/li&gt;
-&lt;li&gt;第二章利维坦的诞生:国家的四大起因、四大功能及对经济的决定&lt;/li&gt;
-&lt;li&gt;第三章深陷两种“马尔萨斯陷阱”之中的古代世界和当代非洲&lt;/li&gt;
-&lt;li&gt;第四章制度文化与权力博弈:英国有限政府的形成&lt;/li&gt;
-&lt;li&gt;第五章“限政商数论”:有限政府为何会如此出现?&lt;/li&gt;
-&lt;li&gt;第六章为什么英国率先起飞———政府禀赋的逻辑&lt;/li&gt;
-&lt;li&gt;第七章近代中国的转型困境———制度文化的命运&lt;/li&gt;
-&lt;li&gt;第八章美国霸权的“政府禀赋秘密”&lt;/li&gt;
-&lt;li&gt;第九章当代中国崛起之谜&lt;/li&gt;
-&lt;li&gt;第十章结论:一个 “范式革命”的新概念——— “要素推移叠加”&lt;/li&gt;
-&lt;li&gt;附录经济发展的“国家能力解释”存在循环论证吗?&lt;/li&gt;
-&lt;li&gt;参考书目&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;以下为中国数字时代编辑摘自小红书、豆瓣网友评论：&lt;br /&gt;
-&lt;/strong&gt;&lt;br /&gt;
-Justin：再给我看这些，发这个帖子的博主手机就爆炸&lt;/p&gt;
-&lt;p&gt;DIMOO：我怎么记得我看到的是另一本&lt;/p&gt;
-&lt;p&gt;锡塔尔琴：笑死我了，人家诺贝尔奖的名字正好相反&lt;/p&gt;
-&lt;p&gt;Royyyy.：阿东莫咕噜的大作吗？&lt;/p&gt;
-&lt;p&gt;宇宙大将军：《美国反对美国》&lt;/p&gt;
-&lt;p&gt;小红薯621F329F：预定27年諾貝爾經濟學獎&lt;/p&gt;
-&lt;p&gt;大丫头和臭葱：期待拿下诺贝尔经济学奖打脸！&lt;/p&gt;
-&lt;p&gt;罗利塔：国产大师，洋奖没用&lt;/p&gt;
-&lt;p&gt;老谁家那小谁：大儒辨经系列&lt;/p&gt;
-&lt;p&gt;桂林马：赞歌好啊，赞歌得唱啊&lt;/p&gt;
-&lt;p&gt;清风中的刀光：也是为了混口饭吃。&lt;/p&gt;
-&lt;p&gt;Jess&amp;amp;mon：哪怕不用这个名字也行啊&lt;/p&gt;
-&lt;p&gt;：我差点以为……，如果真是那本我肯定飞北京&lt;/p&gt;
-&lt;p&gt;lounge.：万圣现在也搞这种东西吗&lt;/p&gt;
-&lt;p&gt;wang xueran：这还是我熟悉的那个万圣么&lt;/p&gt;
-&lt;p&gt;momo：遇到这些专家之前简直是在乱串，很难绷得住&lt;/p&gt;
-&lt;p&gt;Mooorbid：不送鸡蛋吗？&lt;/p&gt;
-&lt;p&gt;幻想家李昂：他们为什么会搞笑&lt;/p&gt;
-&lt;p&gt;马基雅利维坦：这题目&lt;/p&gt;
-&lt;p&gt;傅瑞登：评论区大胆！&lt;/p&gt;
-&lt;p&gt;怀疑论者：难绷&lt;/p&gt;
-&lt;p&gt;sturmvögel：作者：我才是奶龙！我才是奶龙！&lt;/p&gt;
-&lt;p&gt;萨迪奥：没想到社科也有神棍，搞一个宏大框架在里面来回编故事。创立社科神学？属实难绷了。&lt;/p&gt;
-&lt;p&gt;女媭小弟：政府质量之类的研究太多了，有没有新意另当别论。论证有循环论证的缺陷，最后附录算是给循环论证进行答辩吧（可能意识到问题？），不能消除读者的疑问。另外不论编辑、粉丝和作者如何解释，这类书很容易从因果解释滑向政治肯定，好在解释力不强，阿西莫格鲁也有类似的问题。&lt;/p&gt;
-&lt;p&gt;akm19841226：中国的治道从来都从属于政道。所有关于中国治理的书都跑偏了。&lt;/p&gt;
-&lt;p&gt;岁不年：恬不知耻&lt;/p&gt;
-&lt;p&gt;张定：这是方绍伟老师在《持续执政的逻辑》之后对于国家理论和制度文化组合论的又一奠基之作。基于政府禀赋和能力的要素推移叠加增长理论，是华人学者有史以来最具原创性的重大理论突破。&lt;/p&gt;
-&lt;p&gt;高正波：此书就会对你的上述认知发起挑战，它所提供的方法论、思维模式、现实世界的逻辑真相，可能会使你的大脑宕机或者颠覆你的认知。&lt;/p&gt;
-&lt;p&gt;Frank：充分理解给低分者的无脑程度，因为你只有进入理论比较才能懂这本书的好。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
     </source>
   </entry>
   <entry>
@@ -350,298 +779,6 @@ Justin：再给我看这些，发这个帖子的博主手机就爆炸&lt;/p&gt;
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:22e77a95-db2b-5dc3-8438-5dac4c27d339</id>
-    <title>每日一语 2026.12.4</title>
-    <updated>2026-12-05T02:12:46.000Z</updated>
-    <author>
-      <name>指南针成精</name>
-    </author>
-    <published>2026-12-05T02:12:46.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734658.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;p&gt;&lt;a href="https://chinadigitaltimes.net/chinese/734373.html"&gt;【404文库】褚朝新的｜让人对这个世界彻底绝望的判决&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/d4a1bca11f35a3fc0178f08614d862838423d92e59af6f51aa85c0421737d148.png" alt="" /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:9e0da9cc-4a03-5946-8b6d-0a7cbb3e3d76</id>
-    <title>象脚的花瓶｜媒体的悖论：女性受害新闻标题中的性别叙事与公共问责</title>
-    <updated>2026-12-05T01:50:26.000Z</updated>
-    <author>
-      <name>指南针成精</name>
-    </author>
-    <published>2026-12-05T01:50:26.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734655.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734655.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/5242e147423b85b7db69269130cb0cc7bfc1b53f7458b27407549b632cbe2eda.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/1a46291ce426c2d3862b6804b43ea7f1062be798a21ce5bdb2d4c4092e6821aa.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;近日，一则新闻引爆网络：&lt;/p&gt;
-&lt;p&gt;11月30日18时40分，日本东京JR马喰町站发生恶性事件。一名20岁中国男子将19岁女大学生推下站台，女子被进站列车撞击当场身亡。男子被警方当场逮捕，涉嫌杀人罪。&lt;/p&gt;
-&lt;p&gt;随后，我在新浪微博看到了这样的热搜词条：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/0164909cee80288b485e2a8f9294f91ec7bb0a6504b26a095c753b7620ea2abf.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/8d93f1ac7862b7c8dce12e94b2564fd2e57741808020ca02a2fe868a50ff9d9c.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;媒体的悖论：女性受害新闻标题中的性别叙事与公共问责。&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%B1%A1%E8%84%9A%E8%8A%B1%E7%93%B6" target="_blank"&gt;象脚花瓶&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.4&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/BQtOU6sHympyR5my7ZLV8w" target="_blank"&gt;微信公众号-象脚的花瓶&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%A5%B3%E6%80%A7%E6%9D%83%E5%88%A9" target="_blank"&gt;女性权利&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;离谱。&lt;/p&gt;
-&lt;p&gt;关于第一个词条：这件事发生在日本，推人的是中国男性，标题却像是日本人做的。&lt;/p&gt;
-&lt;p&gt;第二个词条更可笑：一个国家怎么突然会主动推人了？&lt;/p&gt;
-&lt;p&gt;“推人”是一个及物动作，有施事和受事，它没有完成新闻标题应当完成的归责功能。把“日本”前置，则把个体施害行为化为国别的猎奇景观。&lt;/p&gt;
-&lt;p&gt;这些标题既不符合语言规范，也毫无新闻伦理，为了博眼球完全放弃职业操守。&lt;/p&gt;
-&lt;p&gt;今天这篇文章就来讨论国内媒体在报道男性对女性施暴的新闻时，标题的写法问题。&lt;/p&gt;
-&lt;p&gt;我在之前的文章中，提到过中国媒体的新闻伦理问题。&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzY5NjIyMTUxMg==&amp;amp;mid=2247484757&amp;amp;idx=1&amp;amp;sn=01d9727a58fe7f5b8fde670e32d858c1&amp;amp;scene=21#wechat_redirect" target="_blank"&gt;把恐惧变成力量：“女性受害”的精神暴力及其反制路径。&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;国内媒体在报道女性受害新闻时，经常把受害者放在主语位置，使用被动句式，比如“女子被迷歼”这样的标题，要么不直接写施暴者，用一种魔幻现实主义的手法陈述事实，比如“SUV撞人事件”（汽车成精了），男性罪犯美美隐身。&lt;/p&gt;
-&lt;p&gt;有读者反驳，说国内新闻学受西方影响太深……ta有许多关于这方面的观点，有一些我比较认同，有一些我不认同。&lt;/p&gt;
-&lt;p&gt;这个讨论很有价值。&lt;/p&gt;
-&lt;p&gt;因为评论比较长，我把它们都截图出来（排序不分先后），集中阐述一下我的看法。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/689e8194711dd854f8e49b48249d774f94a3545a1aebe70a557cea2dec5f6ce6.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/7d9acfc9efa9ad4856f86cc1638bf02e0ec21b18dd7679f38151da20b7d6909a.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/615248c4220c709934cf5ed436317a0f7d84f6206775145223ee2d357667fe96.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/0758d132f437cb32bd03a48e0e59520d636bef529d39a535840c59afd2f73d56.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/f5f967d45a5ee343cbd2fda998e482db5d3654a74cbd5622c0c9654b6cd85591.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/97700f08a766405ea9960b30ac41c81723033616dec7025323d5f20edec4f8fa.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/1110a76b5d012948d41b05bf00faafaade4c003af2515f5ba4c827c0e493af81.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/412cfe6b8247edb8f974969b5e356d334988b74fd6a6b2adf83cbc961fb95f40.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;这篇文章主要就不认同的部分进行反驳。&lt;/p&gt;
-&lt;p&gt;（只是基于观点，我对读者个人没有任何意见）&lt;/p&gt;
-&lt;p&gt;欢迎大家热烈讨论。&lt;/p&gt;
-&lt;p&gt;西方新闻学在中国新闻教育中确实留下过历史印记，但它远不足以解释这个具体而顽固的句式偏好。这些问题，需要回到中国本土的性别文化结构、市场化条件下的受众感情，以及新闻生产自身的惯习中去寻找。&lt;/p&gt;
-&lt;p&gt;中国现代新闻事业在发展过程中，吸收了西方的报刊制度、新闻采编理念、消息写作规范和新闻专业主义思想。这是历史事实。&lt;/p&gt;
-&lt;p&gt;不过时间已经过去一百年，国外早已风云变幻，而国内媒体仍然固守这套模式不放，还把责任归咎于它们，实在有失偏颇。&lt;/p&gt;
-&lt;p&gt;下面这篇论文对报道女性被杀案件时被动语态的使用率做了统计：塞尔维亚媒体的被动语态使用率36.9%，高于美国媒体的26.1%。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/6d098a06a141613c538e7314e1046d5680e08b167b6739e8998d850fd6b69fcb.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;（它没有统计中国，但也足以说明这不是西方的问题。）&lt;/p&gt;
-&lt;p&gt;西方新闻界长期存在女权主义媒体批评，研究新闻报道将女性物化、淡化施暴者责任、通过语言制造受害者形象的问题。&lt;/p&gt;
-&lt;p&gt;被动语态在犯罪报道中前景化受害者、背景化或抹除施害者，是跨语言、跨媒介体制不断出现的现象，不是某国新闻学的专利。如果被动句真是西方新闻学“教”的，无法解释为什么受影响程度不同的媒体会呈现相反的使用强度。&lt;/p&gt;
-&lt;p&gt;另外，中国新闻学自身也经历了持续的本土反思。&lt;/p&gt;
-&lt;p&gt;早在21世纪初，学界就开始批判“西方理论+中国经验”式的研究路径，主张摆脱对西方框架的不求甚解。把当下中国媒体性别化的句式习惯，追溯到一个已经被调适的外来影响上，过于跳跃。&lt;/p&gt;
-&lt;p&gt;中国媒体中的性别标识新闻集中于犯罪、情感与伦理等私人化、负面化议题，公共政策类新闻则大量使用“学生”“员工”等去性别化的群体词汇。女性在新闻标题中出现，首先是作为一个受害的性别化身体被看见的。&lt;/p&gt;
-&lt;p&gt;2025年，发表在国际期刊《Journalism Studies》上的一项研究，题为 “I Know It is a Stereotype, but People Love to See It”: Chinese Journalists’ Perceptions of Sexual Violence Victims。&lt;/p&gt;
-&lt;p&gt;（《我知道这是一种刻板印象，但人们就是爱看：中国记者对性暴力受害者的认知》）&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ae05fe01319e52cba003a9d7b111ed3a971b5753317e9c18e1b6d86089d59bc1.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;研究者 Siyu Chen 对来自官方媒体、商业媒体和独立新闻领域的22名中国记者进行了半结构化访谈，考察他们如何选择和呈现性暴力案件中的女性受害者。&lt;/p&gt;
-&lt;p&gt;研究发现了一个非常重要的现象：记者在判断一名女性受害者是否具有新闻价值时，会将“理想受害者”的特征与“有新闻价值的受害者”混为一谈。&lt;/p&gt;
-&lt;p&gt;什么是理想受害者？&lt;/p&gt;
-&lt;p&gt;按照归纳出来的记者认知，这类女性需要符合以下特征：被动、脆弱、无辜、胆怯，在性道德上符合传统社会对贞洁的期待。&lt;/p&gt;
-&lt;p&gt;一些受访记者承认，他们会有意识地突出女性的脆弱和无助，以获得更多关注和公众同情。&lt;/p&gt;
-&lt;p&gt;这就很有意思了。&lt;/p&gt;
-&lt;p&gt;我们原本以为媒体报道女性受害者，是为了揭露暴力、谴责犯罪、推动社会正义。但在实际的新闻生产过程中，女性的痛苦却经过包装和加工成为可供消费的新闻资源。&lt;/p&gt;
-&lt;p&gt;一个女性是否值得被报道，取决于她能否符合社会想象中的受害者形象。&lt;/p&gt;
-&lt;p&gt;如果她曾有过复杂的感情经历，穿着不符合传统道德期待，或者在遭遇侵害后表现得不够悲伤、顺从，她就会失去很大一部分公众同情。&lt;/p&gt;
-&lt;p&gt;（比如：江歌母亲江秋莲、要求工伤赔偿的崔丽丽女士）&lt;/p&gt;
-&lt;p&gt;这何尝不是一种针对女性的受害者主体性剥夺？&lt;/p&gt;
-&lt;p&gt;而对男性罪犯，媒体则宽容得多，犯罪原因会追溯到他的母亲、妻子、女儿……社会对他不公，世界欠了他。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/b8bb39365bdf93ff989fe87ff92b14806858c7f7045ec11b8dbfca160d2e7e22.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;女性在遭受暴力之前，必须先满足社会对好女人的要求；遭受暴力之后，还必须按照社会对一个完美受害者的想象来表达自己的痛苦。&lt;/p&gt;
-&lt;p&gt;表面上，媒体在替女性争取同情，实际上却在训练公众的认知：只有足够无辜、脆弱、无助的女性，才值得被保护。&lt;/p&gt;
-&lt;p&gt;这显然不是一种平等的叙事方式。&lt;/p&gt;
-&lt;p&gt;如果我们只从传统文化解释这个现象，也是不够的。&lt;/p&gt;
-&lt;p&gt;中国媒体同时受到商业利益、政治管理和传统社会观念的影响。&lt;/p&gt;
-&lt;h2&gt;一、商业媒体需要流量。&lt;/h2&gt;
-&lt;p&gt;女性遭遇迷歼、跟踪、杀害，带有强烈的情绪冲击力。如果标题再突出女性的年龄、外貌、职业、婚育状况、体受到的伤害，更有吸睛效果。&lt;/p&gt;
-&lt;p&gt;在媒体市场化程度加深的背景下，即便是官媒也不能完全无视读者的兴趣与新闻价值判断，记者因此会越来越强调受害者的“理想”特质。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/96c2c3bef13292a953c4c455b8c451eed55cfc842501cf78dab45c7bee499a7c.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/798fc0ff3598cc77d991133f5d8a11df4d7340f7c82d095221cf2a94c07d59c6.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/68529fc816d86a1e033fccc56fb4ab2c0a28e2ec461990481cff1ad194b7a7cf.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;这则新闻似乎有造谣嫌疑&lt;/p&gt;
-&lt;p&gt;（来源网络，存疑）&lt;/p&gt;
-&lt;p&gt;把施害者的责任推入背景，把女性的身体与脆弱推到台前，刚好构成高情绪唤起、低认知成本、吸引点击的结构。&lt;/p&gt;
-&lt;p&gt;媒体不断强调受害女性有多么年轻漂亮、令人惋惜，却不愿意花同样的篇幅讨论施暴者形成暴力行为的原因、相关机构是否履职、受害者曾经是否寻求帮助，新闻的公共价值逐渐让位于情绪消费。&lt;/p&gt;
-&lt;p&gt;这种报道方式会把女性受害者强化为社会中可怜的角色，同时使女性被还事件琐碎化，并忽视其中的结构性问题。&lt;/p&gt;
-&lt;p&gt;如果景观能够带来注意力，而注意力折算为市场生存空间，句式就沦为了一种生产性的叙事工具。&lt;/p&gt;
-&lt;h2&gt;二、新闻审查会影响媒体对暴力事件的解释方式。&lt;/h2&gt;
-&lt;p&gt;2023年发表在《Journalism Practice》上的研究 Chinese Journalists’ Tactics for Reporting on Sexual Violence Against Women，通过对22名中国记者的访谈，研究他们在报道女性性暴力事件时面临的困难。&lt;/p&gt;
-&lt;p&gt;研究指出，在中国媒体环境中，性暴力被视为负面、敏感的社会议题。记者需要面对内容审查和舆论管理等压力。&lt;/p&gt;
-&lt;p&gt;为了让报道能够发表，一些记者采取了引用官方消息、突出普法教育意义、借助社交媒体扩大传播等策略。&lt;/p&gt;
-&lt;p&gt;造成的问题是：过度依赖官方叙事，会削弱受害者自身的声音，把报道局限于法律知识和个案处理。公众难以看见新闻呈现出暴力背后的长期社会机制。&lt;/p&gt;
-&lt;p&gt;2025年发表在《Feminist Media Studies》上的一项关于中国官方媒体性别暴力报道的研究Structural-violence framing, de-gendering discourse, and muted misogyny，也发现了这个值得关注的现象：官方媒体在报道针对女性的暴力时，倾向于淡化性别因素，将具有结构性特征的性别暴力去性别化处理。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/d4876db4c85c30f9b5f3aa3300d9aa4ef88e2df0158ccd4c1dde20edcd493a47.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;研究者把这个习惯概括为“被压低的厌女话语”（muted misogyny）和“去性别化话语”（de-gendering discourse）。&lt;/p&gt;
-&lt;p&gt;通过特定的叙事方式，把暴力归类于个别犯罪、家庭纠纷或一般性的社会治安问题，以此回避对性别权力结构的讨论。&lt;/p&gt;
-&lt;h2&gt;三、传统父权文化的社会心理基础。&lt;/h2&gt;
-&lt;p&gt;在中国传统社会，女性是需要被保护、管理和约束的。&lt;/p&gt;
-&lt;p&gt;女性安全是自身需要注意的事情，女性贞洁是需要维护的财产，遭受侵害后，公众首先想到的可能是她是否去过不该去的地方、结识不该结识的人、做出什么不符合传统规范的选择。&lt;/p&gt;
-&lt;p&gt;于是，女性便成为故事中最容易被识别、讨论和审视的对象。&lt;/p&gt;
-&lt;p&gt;新闻学的专业规范没有要求媒体必须把女性受害者放在标题中，也没有要求记者通过突出女性的脆弱和无助来获得新闻价值。&lt;/p&gt;
-&lt;p&gt;事实上，西方女权主义新闻研究早就对这种报道方式提出了批评。&lt;/p&gt;
-&lt;p&gt;女权主义媒体研究者长期批评新闻机构将性别暴力处理为孤立的个人犯罪，而没有放在性别权力关系中理解。&lt;/p&gt;
-&lt;p&gt;这里有一个最直接的证据：中国媒体的被动语态问题，已经有专门的实证研究。&lt;/p&gt;
-&lt;p&gt;2026年7月，一项发表在《Discourse &amp;amp; Society》的研究，题为 Sentence voice preferences and sentiment patterns in gendered Weibo headlines on violent events: A data-driven critical discourse analysis，专门研究了2021年至2024年微博暴力事件热搜标题中的性别化语言。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/40e3a0560b19c3b8a8795bc0e157dab6378e82b85f18aa8d4fd27282992edf83.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;研究者使用批判性话语分析框架，结合文本和情感分析，考察不同性别在暴力事件标题中的语言呈现。&lt;/p&gt;
-&lt;p&gt;研究发现：当男性是施暴者、女性是受害者时，标题呈现出持续使用被动语态的倾向。&lt;/p&gt;
-&lt;p&gt;它至少说明，我观察到的现象不是出于个人感受的幻觉，是被西方从业者通过语言数据检验的事实。&lt;/p&gt;
-&lt;p&gt;也就是说，西方新闻传统存在不同的思想流派和自我修正机制。他们有专门针对媒体新闻报道中的性别化倾向进行研究。&lt;/p&gt;
-&lt;p&gt;而国内似乎有种“随你怎么说，我反正不改”的死猪不怕开水烫式倔强。&lt;/p&gt;
-&lt;p&gt;这里还有一个相当重要的反向问题：如果这种报道方式确实是从西方引进的，那么中国媒体为什么选择性地吸收不好的表达习惯，却没有同样充分地吸收其中关于保护受害者隐私、避免二次伤害、追究公共权力责任、调查社会结构性问题的要求？本土媒体为什么形成了这种“去其精华、取其糟粕”的选择？&lt;/p&gt;
-&lt;p&gt;在讨论中，这位读者发表了一些关于新闻标题的专业性看法，认为这是一种业内惯例，性别偏见不是主因。&lt;/p&gt;
-&lt;p&gt;这些论点把称谓的审慎改换成了句法的隐身。&lt;/p&gt;
-&lt;p&gt;新闻规范确实要求在法院判决前使用“犯罪嫌疑人”“涉嫌”等保留性称谓，避免有罪推定，这是对程序正义的尊重。&lt;/p&gt;
-&lt;p&gt;不过，“不能称罪犯”与“不能在标题中出现施害者”是两种不同的命题。&lt;/p&gt;
-&lt;p&gt;标题可以写成“某男涉嫌性侵被调查”或“男子因涉嫌跟踪被拘”，既保留了“涉嫌”的审慎，又把施害行为的主体放回了它本该在的位置。&lt;/p&gt;
-&lt;p&gt;法律上的谨慎，应当约束所有事实表述，不应成为男性施暴行为在新闻中隐身的理由。&lt;/p&gt;
-&lt;p&gt;以及，为什么在讨论如何避免二次伤害时，我们总是先想到不要让公众误解嫌疑人，却很少想到不要让受害者及其家属一次次被迫回到伤害现场？&lt;/p&gt;
-&lt;p&gt;“罪犯前置会让人关注罪犯而非案件”。&lt;/p&gt;
-&lt;p&gt;这个说法混淆了三个不同的概念：犯罪者、犯罪行为和案件。&lt;/p&gt;
-&lt;p&gt;案件不是脱离行为主体的抽象事件。尤其是涉及性侵、跟踪、家暴、杀人等暴力案件时，犯罪行为就包含了行为主体、行为方式、受害对象和责任关系。&lt;/p&gt;
-&lt;p&gt;一起暴力犯罪的案件核心是什么？是“某人被伤害”这个结果，还是“某人实施了伤害行为”这个动作？&lt;/p&gt;
-&lt;p&gt;两者是同一事件的两面。&lt;/p&gt;
-&lt;p&gt;被动句只呈现前者、隐去后者，这是选择性地呈现半个案情。&lt;/p&gt;
-&lt;p&gt;所谓“突出案件”，在被动句的实际效果中，只突出了受害者的脆弱性与受难过程，施害者的行为反而退入了背景。&lt;/p&gt;
-&lt;p&gt;我们不会因为报道“某公司涉嫌违法排污”，就认为媒体把污染者作为关注重点，不关注环境污染。也不会因为报道“某官员涉嫌受贿”，就认为媒体把官员作为关注重点，忽视腐败问题。&lt;/p&gt;
-&lt;p&gt;为什么一涉及女性受害者，明确施暴者的行为，就会被理解成“把犯罪者放在关注重点”？&lt;/p&gt;
-&lt;p&gt;如果真要以案情为中心，那么“已婚男子谎称单身、实施暴力骚扰致女方坠亡”这种句式才更接近案情的完整结构。&lt;/p&gt;
-&lt;p&gt;因此，应该把施暴者的行为放在标题中，拒绝让犯罪行为在叙事中变成没有主体的自然灾害。&lt;/p&gt;
-&lt;p&gt;“受害者受害是既定事实，所以应前置”。&lt;/p&gt;
-&lt;p&gt;既定事实的呈现方式，是在分配责任。&lt;/p&gt;
-&lt;p&gt;新闻标题的任务并不是简单把“最大的事实”放在前面，它还囊括选择以什么语法关系来呈现这个事实。&lt;/p&gt;
-&lt;p&gt;它必须选择最能解释事件、最具有公共意义的表达来组织语言。&lt;/p&gt;
-&lt;p&gt;受害结果的确定性，不意味着受害结果比施暴行为更值得突出。&lt;/p&gt;
-&lt;p&gt;前置受害者，就是在效果上让既定事实以去责任化的方式被消费。&lt;/p&gt;
-&lt;p&gt;读者看到了一个受苦的女人，却看不到一个施害的男人。&lt;/p&gt;
-&lt;p&gt;国内对暴力犯罪在两性上的双标还表现在对于案件的命名上。&lt;/p&gt;
-&lt;p&gt;男性实施犯罪，通常以女受害者名字命名。女性实施犯罪，则以女性凶手名字命名。&lt;/p&gt;
-&lt;p&gt;典型的比如：江歌案、崔丽丽案、素媛案；劳荣枝案、梅姨案。&lt;/p&gt;
-&lt;p&gt;（劳荣枝是从犯，梅姨是团伙作案，她们都不是唯一或主要凶手）&lt;/p&gt;
-&lt;p&gt;对于国内流行称呼的“素媛案”，韩国本土媒体和司法文件对赵斗淳案的标准称呼是“赵斗淳事件”或受害者化名“娜英”，而“素媛”这个称呼主要来自电影，随后在中文互联网被广泛用于指代此案。&lt;/p&gt;
-&lt;p&gt;也就是说，以受害者之名命名案件，不是什么国际惯例或司法传统，是一种传播选择，把记忆锚定在受害者身上的选择。&lt;/p&gt;
-&lt;p&gt;这种传播选择，公众讨论的焦点会从犯罪偏移至受害者隐私，网络上的恶意揣测随之而来。&lt;/p&gt;
-&lt;p&gt;全世界都知道受害者的名字，加害者的名字和长相却无人知晓。&lt;/p&gt;
-&lt;p&gt;（国内还惯会给男性罪犯头像打马赛克）&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/0e87c9149c08bc60598f9fd12d4f703cfb1b8f22fd740e40a52a6ebac50ac12f.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;有人说这样命名是为警示后人。&lt;/p&gt;
-&lt;p&gt;“警示后人”是一个冠冕堂皇的理由，警示的前提是信息的完整。以受害者命名的案件，反复被唤起的是受害者的面孔、受害者的遭遇、受害者的“故事”。&lt;/p&gt;
-&lt;p&gt;施暴者的行为被浓缩成一个女性的名字，而这个名字被永久绑定在她遭受的暴力之上。&lt;/p&gt;
-&lt;p&gt;尤其对于儿童性侵受害者，媒体和公众更应该谨慎处理身份信息。&lt;/p&gt;
-&lt;p&gt;公共记忆的价值，不应建立在受害者被迫持续暴露于伤害之上。&lt;/p&gt;
-&lt;p&gt;最后，我最不能认同这位读者的一个观点是，ta强调自己的新闻学专业背景，提到这些问题都曾经被专门讨论过，之所以国内媒体呈现出这个现状，似乎是一种业内惯例。&lt;/p&gt;
-&lt;p&gt;对于这个观点，我大学时念的专业叫做：中文与新闻传播。所以我可能有一点点发言权。&lt;/p&gt;
-&lt;p&gt;提到新闻，它有一个特质是客观。&lt;/p&gt;
-&lt;p&gt;新闻客观性在实践中有效地隐藏了记者和消息来源的社会位置，而平衡观点的操作，依赖于记者对社会共识的预设，因此是高度意识形态化的。&lt;/p&gt;
-&lt;p&gt;女权主义是这样理解新闻客观性的：它反映的是中产阶级男性记者的工作倾向和思维方式，却一厢情愿地对真相给出权威定义，实际是将压迫机制合法化。&lt;/p&gt;
-&lt;p&gt;新闻业那些被后来奉为“普适”的原则和伦理，是在19世纪末西方的新闻编辑室中发展出来的，女记者被排除与边缘化，除非她们以与男性同行相同的方式从事新闻工作。&lt;/p&gt;
-&lt;p&gt;这些在男性主导的行业中锻造出来的规范，到20世纪已经凝固为一种专业意识形态。&lt;/p&gt;
-&lt;p&gt;“业内默认”不是性别中立的行业在真空中逐渐摸索出的最优解，它在特定群体（男性）占据主导位置、女性被挡在门外或被迫同化的条件下形成。&lt;/p&gt;
-&lt;p&gt;如果一位新闻专业的学生说“这是业内默认、有自己的考量”，她所援引的标准，已经是经过男性中心规范筛选和格式化之后的产物。&lt;/p&gt;
-&lt;p&gt;用“专业”来终结讨论，是把一段有性别排除史的形成过程，当成了无需再拷问的自然事实。&lt;/p&gt;
-&lt;p&gt;被动句在女性受害者标题中的偏好，不能归咎于某些记者有偏见的个体选择，它是在男性主导的文化语境中被强化、且因专业惯例之名而获得豁免的结构性句法习惯。&lt;/p&gt;
-&lt;p&gt;之所以说它是男性主导，不只是人数比例的问题。全世界的新闻室文化都被男性文化所主导，因为既定的新闻价值观和新闻常规从出现开始，就携带了这种基因。&lt;/p&gt;
-&lt;p&gt;男性的知识建构是全涉性的，它如此深地浸染了我们对世界的描述，以至于它几乎不可见；它以客观真理的面貌出现，却隐藏了只有一种性别观点的缺陷。&lt;/p&gt;
-&lt;p&gt;不仅是新闻，在几千年来父权的文化场域中，所有行业的解释权一直都被男性垄断。&lt;/p&gt;
-&lt;p&gt;这些行业中的默认规则，其中存在的错误和偏见，要等到女性进入之后才会被识别。&lt;/p&gt;
-&lt;p&gt;（被识别也不一定能迅速改变）&lt;/p&gt;
-&lt;p&gt;处于等级制顶端的男性群体由于忽略来自其他立场的知识来源，以“普遍真理”的持有者自居，往往失去自我批判的能力；处于边缘位置的女性群体，反而因她们独特的生活经验与立场，明察知识生产中的权力关系，因而获得更少偏见、更完整的知识图景。&lt;/p&gt;
-&lt;p&gt;专业性应当包含对自身形成条件和盲点的反思能力，不能用“我们内部讨论过、有考量”来关闭来自外部的质疑。&lt;/p&gt;
-&lt;p&gt;另外，关于一个行业，外行是否有资格指导内行呢？&lt;/p&gt;
-&lt;p&gt;我认为要分情况。&lt;/p&gt;
-&lt;p&gt;这取决于这个专业的知识性质、它与普通人生活的关系、以及普通人是否已经是这个行业的参与者而不只是旁观者。&lt;/p&gt;
-&lt;p&gt;比如艺术（美术）这种有欣赏门槛的专业，或者某些专业性很强、外行不具备相关知识背景无法参与讨论的行业，比如数学、航空航天、医学等。&lt;/p&gt;
-&lt;p&gt;这些专业判断有独立于从业者立场的检验机制。&lt;/p&gt;
-&lt;p&gt;新闻、语言、媒体不是。&lt;/p&gt;
-&lt;p&gt;它们每天被数亿人消费、又反过来塑造群体的认知。&lt;/p&gt;
-&lt;p&gt;受众是这个行业的构成性参与者，没有受众的阅读、转发、信任与质疑，新闻就不成为新闻。&lt;/p&gt;
-&lt;p&gt;这些行业的产品直接作用于公众的判断力，因此不能剥夺公众对它们生产逻辑的发言权。这在权威的合法性来源上是矛盾的：它不能一边行使影响公众的权力，却一边拒绝接受公众对权力行使方式的审视。&lt;/p&gt;
-&lt;p&gt;新闻业这个共同体的成员构成、价值预设和句式习惯带有未被标记的性别立场。&lt;/p&gt;
-&lt;p&gt;一条新闻的后果不像飞机失事那样可以追溯到工程缺陷。不当的负面标题造成的影响弥散、累积、难以归因。&lt;/p&gt;
-&lt;p&gt;成千上万条这样的标题可以在潜移默化中改变大众的集体认知。&lt;/p&gt;
-&lt;p&gt;语言即权力。&lt;/p&gt;
-&lt;p&gt;它是全体使用者的共同财产。&lt;/p&gt;
-&lt;p&gt;每一个母语者都拥有对语言使用的直觉判断力。&lt;/p&gt;
-&lt;p&gt;专业主义应当欢迎外部检验，因为它的权威建立在可被检验的理由之上，不应树立资格门槛。&lt;/p&gt;
-&lt;p&gt;归根结底，这是一个价值立场问题：究竟是把专业当作服务于人的工具，还是让人沦为专业的奴隶。&lt;/p&gt;
-&lt;p&gt;女人的名字不应该成为暴力的墓碑。&lt;/p&gt;
-&lt;p&gt;她们的人生，也不该在遭受伤害的那一刻，被新闻和公众永久定格。&lt;/p&gt;
-&lt;p&gt;如果一则新闻最终只让我们记住了一个女人如何受伤，却没有让我们更清楚地看见是谁伤害了她，这则新闻所完成的，恐怕只是对受害者的又一次展示，而不是对暴力的真正揭露。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:2246f71e-0637-5907-a893-05574e2841f4</id>
-    <title>熊倌儿｜廉价劳动力的另一面，是廉价的内需</title>
-    <updated>2026-12-05T01:24:38.000Z</updated>
-    <author>
-      <name>指南针成精</name>
-    </author>
-    <published>2026-12-05T01:24:38.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734652.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734652.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/4c66dae7773d4d09db91128b93e0a34272ef154386b491ab8a2447e38844b6a4.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ed8afebc3fbaa26c2cb77feb687bbb74fbc2dfc8e8d30988bf73dfc11e696ac3.png" alt="img" /&gt;&lt;/p&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;廉价劳动力的另一面，是廉价的内需&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%86%8A%E5%80%8C%E5%84%BF" target="_blank"&gt;熊倌儿&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.4&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/t4WMIblarbH4lkTduYEmZQ" target="_blank"&gt;微信公众号-史有八九&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%B7%A5%E4%BA%BA%E6%9D%83%E5%88%A9" target="_blank"&gt;工人权利&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;马克思在《资本论》里写过一句话：“一切现实的危机的最后原因，总是群众的贫穷和他们的消费受到限制。”&lt;/p&gt;
-&lt;p&gt;这句话文雅点儿就是：昨日入城市，归来泪满巾。遍身罗绮者，不是养蚕人。&lt;/p&gt;
-&lt;p&gt;通俗点儿解释便是：劳动者被压到连自己生产的东西都买不起了，那这些东西，最后要卖给谁？&lt;/p&gt;
-&lt;p&gt;廉价劳动力的反面，就是廉价的内需。&lt;/p&gt;
-&lt;p&gt;居民在收入没有实质改善之前，光靠发消费券、搞促销来“硬刺激消费”，效果很有限。&lt;/p&gt;
-&lt;p&gt;以前有个关于春运的段子，记者在春运的火车上随机采访乘客，问“您买到火车票了吗？”，结果连续问了十几个乘客都回答“买到了”，从而得出结论“大家今年都买到票了”。 &lt;/p&gt;
-&lt;p&gt;从最近部分媒体文章看，他们觉得：不是老百姓不愿意消费，而是供给侧改革没有跟上需求的变化。&lt;/p&gt;
-&lt;p&gt;这已经不是在火车上问乘客“票好买吗”， 现在的论调更像是：看到不少乘客买不起卧铺、只能挤硬座甚至买站票，记者凑过去总结道，“大家不再迷信卧铺的虚高溢价了，这是出行理念的成熟与迁移”。&lt;/p&gt;
-&lt;p&gt;总在供给侧找原因：老百姓不愿意消费，是因为供给没有跟上需求的变化，问题出在“供需错配”。&lt;/p&gt;
-&lt;p&gt;这话放在三四十年前没错。那会儿你手里有票子，也不一定能买到想要的东西和服务。&lt;/p&gt;
-&lt;p&gt;现在是什么时代？是高度竞争的商业社会。&lt;/p&gt;
-&lt;p&gt;任何一个有利可图的需求，都有一堆商家抢着往里扑。&lt;/p&gt;
-&lt;p&gt;只要你真有钱，吃喝玩乐，什么服务送不到你家门口？&lt;/p&gt;
-&lt;p&gt;没钱消费，不敢消费被他们说成 “拒绝智商税”、“追求质价比”、 “电商平台的低价算法制造的错觉”，还是老一套打法，强行“丧事喜办”的拔高。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/186e0f5340a23344aafcb1dac88e153e2f52bf0a0966ae1f0781037738f4c656.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;浙宣之前发文《中国消费降级是伪需求》，下面最高赞的评论是:“不止是降级，是不消费了”.&lt;/p&gt;
-&lt;p&gt;有没有降级，出门睁开眼就能看到。&lt;/p&gt;
-&lt;p&gt;我们小区门口的电动车以前随便停，现在晚回来一会儿，连个插空的地方都找不着。&lt;/p&gt;
-&lt;p&gt;10元快剪知道吧，一张凳子，一把推子，一块围布，往墙根底下一摆就开张了。去年在附近也就在两个街口看到过。&lt;/p&gt;
-&lt;p&gt;今年冬天，我已经在五六个路口都看到10元快剪了，甚至8元、5元都有了。&lt;/p&gt;
-&lt;p&gt;这难道也是消费迁移？追求质价比？&lt;/p&gt;
-&lt;p&gt;前阵子经济日报发文：“399元羽绒服卖断货”是消费降级吗。&lt;/p&gt;
-&lt;p&gt;文章拿“399元平价款卖断货”和“3000元高端款也在涨”并列，用来证明整体没降级。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/c413a876ca23ffc4ee8eaf6b42f00687d52a9d4ea2f1d10e48e1c3c5147a52ca.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;这不就是经济学里面典型的&lt;strong&gt;K型分化&lt;/strong&gt;吗？顶层消费力没受太大影响，底层和部分中产被迫向极致低价挤压，&lt;/p&gt;
-&lt;p&gt;据媒体援引西南财经大学中国家庭金融调查的数据测算，存款在5万元以下的家庭占52.3%，不足10万元的占74%，30万元以下的占94%。&lt;/p&gt;
-&lt;p&gt;换句话说，存款超过30万元的家庭，只有6%。&lt;/p&gt;
-&lt;p&gt;昨天我刷视频，一位卖鸡蛋汉堡的摊主说，今年来买鸡蛋汉堡的人，比往年少了很多。&lt;/p&gt;
-&lt;p&gt;那6%的人里，有多少会选择4.5元一个路边小吃？&lt;/p&gt;
-&lt;p&gt;钱在大多数人手里，发券、造场景才管用，因为有足够多的人买单。钱要是集中在少数人手里，再好的招也白搭——少数人再有钱，一天也就三顿饭，一冬天也买不了几件羽绒服。&lt;/p&gt;
-&lt;p&gt;消费不是由存款拉动的，而是由预期收入拉动的。&lt;/p&gt;
-&lt;p&gt;围着消费里里外外分析了一遍，唯独绕口了一个最实在的问题，老百姓兜里的钱，到底够不够？&lt;/p&gt;
-&lt;p&gt;扪心自问，问题真是消费吗？&lt;/p&gt;
-&lt;p&gt;什么产能过剩、消费不足、年轻人就业难，难道根子不都是在分配上吗？&lt;/p&gt;
-&lt;p&gt;拉动内需的办法一点儿也不复杂：涨工资，多放假。&lt;/p&gt;
-&lt;p&gt;让人有钱去消费，有时间去消费，有心情去消费，有保障去消费。&lt;/p&gt;
-&lt;p&gt;而不是按着头让人花钱，惦记着老百姓那点仨瓜俩枣的积蓄。&lt;/p&gt;
-&lt;p&gt;分配、社会保障、对未来的预期，这三件事不往前推，再多的新场景、新供给、新说法，也只是在问题外面绕圈子。&lt;/p&gt;
-&lt;p&gt;完。&lt;/p&gt;
-&lt;p&gt;其他文章：&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMjYyOTE4OA==&amp;amp;mid=2247485258&amp;amp;idx=1&amp;amp;sn=22f11ad98303329f4a1bd14be6f3430a&amp;amp;scene=21#wechat_redirect" target="_blank"&gt;西安红绿灯都开始“催款”了：狂飙十年后，到了结账的时候&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMjYyOTE4OA==&amp;amp;mid=2247485247&amp;amp;idx=1&amp;amp;sn=a81919b1bc64452ba8df1bf50c532697&amp;amp;scene=21#wechat_redirect" target="_blank"&gt;人民公社能让农民富起来吗？&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMjYyOTE4OA==&amp;amp;mid=2247485234&amp;amp;idx=1&amp;amp;sn=0dd68f4c09c358897464ce2124b83905&amp;amp;scene=21#wechat_redirect" target="_blank"&gt;没听懂“巴黎公社”，却挂出了中国第一块人民公社的牌子&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMjYyOTE4OA==&amp;amp;mid=2247485218&amp;amp;idx=2&amp;amp;sn=117074dac12ce83bccc10e55dbfd4575&amp;amp;scene=21#wechat_redirect" target="_blank"&gt;听惯了赞歌，便把实话当成了冒犯&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:cd3cbb10-477f-50cd-9475-cb1afe1e8450</id>
     <title>調查：越來越多非洲年輕人欲赴中國留學就業</title>
     <updated>2026-12-05T00:14:03.000Z</updated>
@@ -673,29 +810,6 @@ Justin：再给我看这些，发这个帖子的博主手机就爆炸&lt;/p&gt;
       <title>法国国际广播电台 RFI 中文（待测试）</title>
       <link rel="self" href="https://cn.rfi.fr/general/rss"/>
       <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:c32b642a-0b7d-5a7e-822a-3c3203753f33</id>
-    <title>【历史上的404】无知者嘲笑韩国军人不敢对民众开枪，太low了（2024年12月4日）</title>
-    <updated>2026-12-04T23:41:32.000Z</updated>
-    <author>
-      <name>指南针成精</name>
-    </author>
-    <published>2026-12-04T23:41:32.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734650.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734650.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/40a7421b8381d9c7f20af6db7c7bfa56843df20a5ec5185cab135ad924d6dfc6.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/3215bcf033e549fcf26f4be9c8df15050366ff9b89bef793a9c6c380f4676efd.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/4f7e273391b381a8730251b82b5e73a9a8a3b07bbaa25542a120c5010dc41d71.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/51aa1b3b9301608934cc7f986629b272c4a28dcf4800e668ed5efbdf2b3d42b6.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;该文章于 2024年12月4日被中国数字时代收录，原文已被删除。&lt;/p&gt;
-&lt;p&gt;2024年12月3日晚，韩国总统尹锡悦宣布紧急戒严。作者在文中称，这是自1979年以来韩国首次颁布戒严令，目的是应对反对党及李在明的压力。戒严令下达后，军队未能及时封锁国会。据文章所述，120名国会议员进入国会召开了会议。次日，总统办公室室长、首席秘书官等人集体辞职，执行戒严的军队首领也相继辞职。&lt;/p&gt;
-&lt;p&gt;该文是微信公众号“木白文笔平平”作者木白撰写的评论，发表于2024年12月4日。作者表示，他对韩国政局本身关注不多，更关注中文网络对戒严现场画面的反应。画面中，民众在国会外围堵、推搡执行任务的士兵，一名黑衣女子险些夺下士兵的枪械。作者记录，国内不少网友嘲讽韩国军人缺乏血性。一位网友留言希望军队对人民温柔一点，随即遭到大量嘲讽，有人回复：“你让暴力机器温柔点？”作者认为，嘲笑韩国军队的人应当自问“枪口抬高一厘米的由来在哪里”，并思考韩国民众为何在面对枪口时仍愿意站出来，又为何能够纠正总统的错误。他写道，如果总统的错误得不到纠正，民众连发声的资格都没有，那时才是需要嘲笑的。&lt;/p&gt;
-&lt;p&gt;收录页面：&lt;a href="https://chinadigitaltimes.net/chinese/713677.html"&gt;【404文库】木白文笔平平｜无知者嘲笑韩国军人不敢对民众开枪，太low了&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
     </source>
   </entry>
   <entry>
@@ -822,91 +936,6 @@ Justin：再给我看这些，发这个帖子的博主手机就爆炸&lt;/p&gt;
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:6aa4a4e3-0320-5b7b-9d69-9ef977f0c939</id>
-    <title>中国：从工业霸主到军事霸主</title>
-    <updated>2026-12-04T20:38:55.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-04T20:38:55.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261204-%E4%B8%AD%E5%9B%BD-%E4%BB%8E%E5%B7%A5%E4%B8%9A%E9%9C%B8%E4%B8%BB%E5%88%B0%E5%86%9B%E4%BA%8B%E9%9C%B8%E4%B8%BB"/>
-    <category term="时政"/>
-    <content type="html">英国新闻周报《经济学人》警告称，美国及其欧洲和亚洲盟友必须尽快在工业和贸易领域联手对抗中国，因为中国在机器人和人工智能领域的突破对世界和平构成威胁。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:da8489ff-b068-501f-83bd-ecba0e5ae91c</id>
-    <title>乌正努力避免农产品出口“灾难性”下滑</title>
-    <updated>2026-12-04T20:32:45.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-04T20:32:45.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261204-%E4%B9%8C%E6%AD%A3%E5%8A%AA%E5%8A%9B%E9%81%BF%E5%85%8D%E5%86%9C%E4%BA%A7%E5%93%81%E5%87%BA%E5%8F%A3-%E7%81%BE%E9%9A%BE%E6%80%A7-%E4%B8%8B%E6%BB%91"/>
-    <category term="时政"/>
-    <content type="html">乌克兰农业部长告诉法新社，由于俄罗斯加大了在黑海的袭击力度（俄罗斯的货物必须经过黑海），乌克兰正努力避免明年农产品出口出现“灾难性”下滑。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:cd3382ad-a3fc-5857-84f3-4d43cd7f458f</id>
-    <title>被判刑后   萨科齐首次发声喊冤</title>
-    <updated>2026-12-04T20:28:46.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-04T20:28:46.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261204-%E8%A2%AB%E5%88%A4%E5%88%91%E5%90%8E-%E8%90%A8%E7%A7%91%E9%BD%90%E9%A6%96%E6%AC%A1%E5%8F%91%E5%A3%B0%E5%96%8A%E5%86%A4"/>
-    <category term="时政"/>
-    <content type="html">法国巴黎上诉法院11月30日就法国前总统萨科齐涉嫌非法接受竞选资助一案宣布二审判决，维持一审5年监禁的判决。萨科齐12月4日发声再次强调自己是无辜的。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:4d40814e-43c7-564c-bb80-3d33c2538629</id>
-    <title>拉加德将出任世界经济论坛主席</title>
-    <updated>2026-12-04T20:25:27.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-04T20:25:27.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261204-%E6%8B%89%E5%8A%A0%E5%BE%B7%E5%B0%86%E5%87%BA%E4%BB%BB%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E8%AE%BA%E5%9D%9B%E4%B8%BB%E5%B8%AD"/>
-    <category term="时政"/>
-    <content type="html">据法新社周五报道，法国前欧洲央行行长克里斯蒂娜·拉加德表示，她“深感荣幸”当选达沃斯世界经济论坛（WEF）主席。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:8628be8b-d45b-5d6b-b020-d253ef9b0696</id>
-    <title>比特币自2024年8月以来首次跌破50,000美元</title>
-    <updated>2026-12-04T20:23:00.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-04T20:23:00.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261204-%E6%AF%94%E7%89%B9%E5%B8%81%E8%87%AA2024%E5%B9%B48%E6%9C%88%E4%BB%A5%E6%9D%A5%E9%A6%96%E6%AC%A1%E8%B7%8C%E7%A0%B450-000%E7%BE%8E%E5%85%83"/>
-    <category term="时政"/>
-    <content type="html">周五，比特币跌破象征性的5万美元大关，再次遭受重创，这与人们对人工智能（AI）崛起背景下加密货币加密技术的担忧有关。前一天，美国当局在八家科技巨头的支持下，呼吁“迅速”升级数据加密系统，以应对人工智能的爆炸式发展。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:0b5ec067-1c69-585b-9d3c-570380592be9</id>
     <title>美众院情报委员会要求黄仁勋9日出席其全体成员保密听证会</title>
     <updated>2026-12-04T18:29:17.000Z</updated>
@@ -958,40 +987,6 @@ Justin：再给我看这些，发这个帖子的博主手机就爆炸&lt;/p&gt;
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:dc8af457-0751-5f93-818f-b63cbf62af9e</id>
-    <title>美智库报告指中国2024年军备采购开支超越美国</title>
-    <updated>2026-12-04T17:49:03.000Z</updated>
-    <author>
-      <name>华盛顿特约记者 陈米亚</name>
-    </author>
-    <published>2026-12-04T17:49:03.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261204-%E7%BE%8E%E6%99%BA%E5%BA%93%E6%8A%A5%E5%91%8A%E6%8C%87%E4%B8%AD%E5%9B%BD2024%E5%B9%B4%E5%86%9B%E5%A4%87%E9%87%87%E8%B4%AD%E5%BC%80%E6%94%AF%E8%B6%85%E8%B6%8A%E7%BE%8E%E5%9B%BD"/>
-    <category term="时政"/>
-    <content type="html">美国华盛顿一家国防研究顾问机构最新报告指出，中国近年持续加快军事装备采购，2024年相关开支估计达1,580亿美元，比美国国防部高出约60亿美元，反映中国在新武器及军事系统的投资速度已超越美国。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:20793b5e-adb3-5fa0-bf36-6586742e3e47</id>
-    <title>涉华关键材料使用禁令将至 五角大楼在紧急案例中会给承包商豁免</title>
-    <updated>2026-12-04T16:43:38.000Z</updated>
-    <author>
-      <name>弗林</name>
-    </author>
-    <published>2026-12-04T16:43:38.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261204-%E6%B6%89%E5%8D%8E%E5%85%B3%E9%94%AE%E6%9D%90%E6%96%99%E4%BD%BF%E7%94%A8%E7%A6%81%E4%BB%A4%E5%B0%86%E8%87%B3-%E4%BA%94%E8%A7%92%E5%A4%A7%E6%A5%BC%E5%B0%86%E5%9C%A8%E7%B4%A7%E6%80%A5%E6%83%85%E5%86%B5%E4%B8%8B%E7%BB%99%E4%BA%88%E6%89%BF%E5%8C%85%E5%95%86%E8%B1%81%E5%85%8D"/>
-    <category term="时政"/>
-    <content type="html">五角大楼正告知国防承包商，即使在白宫更严格的限制措施于2027年1月1日生效后，该部门仍将针对禁止使用中国关键材料的禁令提供豁免，这凸显了美军在开发替代供应来源方面面临的挑战。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:c4476fea-d3af-5f60-8690-b5d36c115701</id>
     <title>黄仁勋证实黄乐英伟达求职说属实 相识者称黄乐和康伟的婚姻看起来真实</title>
     <updated>2026-12-04T15:48:19.000Z</updated>
@@ -1002,108 +997,6 @@ Justin：再给我看这些，发这个帖子的博主手机就爆炸&lt;/p&gt;
     <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261204-%E9%BB%84%E4%BB%81%E5%8B%8B%E8%AF%81%E5%AE%9E%E9%BB%84%E4%B9%90%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%B1%82%E8%81%8C%E8%AF%B4%E5%B1%9E%E5%AE%9E-%E7%9B%B8%E8%AF%86%E8%80%85%E7%A7%B0%E9%BB%84%E4%B9%90%E5%92%8C%E5%BA%B7%E4%BC%9F%E7%9A%84%E5%A9%9A%E5%A7%BB%E7%9C%8B%E8%B5%B7%E6%9D%A5%E7%9C%9F%E5%AE%9E"/>
     <category term="时政"/>
     <content type="html">英伟达首席执行官黄仁勋周四在美国参议院银行委员会作证称，他与黄乐的婚外情始于2024年下半年，结束于2025年底或2026年初。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:50b6ae63-478b-59d2-a35e-ba6692583544</id>
-    <title>英伟达先进芯片如何流入中国？</title>
-    <updated>2026-12-04T14:36:28.000Z</updated>
-    <author>
-      <name>林兰</name>
-    </author>
-    <published>2026-12-04T14:36:28.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%85%88%E8%BF%9B%E8%8A%AF%E7%89%87%E5%A6%82%E4%BD%95%E6%B5%81%E5%85%A5%E4%B8%AD%E5%9B%BD"/>
-    <category term="时政"/>
-    <content type="html">中国何以在美国严格出口限制下，仍然能够获得英伟达尖端先进芯片？ 在英伟达首席执行官黄仁勋12月3日出席美国国会参议院听证会、就有关可能涉中国间谍婚外情及英伟达芯片走私丑闻面对质询之际，法新社梳理中美间在芯片领域的科技角力以及中国如何获取英伟达受限先进芯片的多种途径。在周四的参院听证会上，美国共和、民主两党议员罕见一致对黄仁勋展开严厉质询，要求他解释英伟达芯片是否被非法转运至中国，以及企业是否存在监管漏洞。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:6066e3c9-48bd-59c8-a6eb-478f95cf911e</id>
-    <title>高效温室气体SF6 排放增加或抵消能源转型减排红利 中国电网公司有何对策？</title>
-    <updated>2026-12-04T14:25:13.000Z</updated>
-    <author>
-      <name>杨眉</name>
-    </author>
-    <published>2026-12-04T14:25:13.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%8E%AF%E5%A2%83%E4%B8%8E%E5%8F%91%E5%B1%95/20261204-%E9%AB%98%E6%95%88%E6%B8%A9%E5%AE%A4%E6%B0%94%E4%BD%93sf6-%E6%8E%92%E6%94%BE%E5%A2%9E%E5%8A%A0%E6%88%96%E6%8A%B5%E6%B6%88%E8%83%BD%E6%BA%90%E8%BD%AC%E5%9E%8B%E5%87%8F%E6%8E%92%E7%BA%A2%E5%88%A9-%E4%B8%AD%E5%9B%BD%E7%94%B5%E7%BD%91%E5%85%AC%E5%8F%B8%E6%9C%89%E4%BD%95%E5%AF%B9%E7%AD%96"/>
-    <category term="时政"/>
-    <content type="html">说到温室气体，大家一定都知道二氧化碳，甲烷等气体，但很少有人知道六氟化硫，英文缩写为SF6, 而它却是目前地球上温室效应最强的气体，它的全球变暖潜能值是二氧化碳的23900倍。这意味着大气中一吨六氟化硫就相当于23900吨二氧化碳。而且这种人工合成的气体的寿命超过三千年，是二氧化碳的寿命的近二十倍。那么，六氟化硫气体有何用处？SF6以其在电力领域的绝缘潜力而闻名。因此,它是能源基础设施的首选材料， 是任何电气网络中绝对必不可少的组件。中国拥有全球规模最大的电气网络，同时又是可再生能源的开发大国，中国是六氟化硫气体使用以及排放的第一大国。中国学者2024年就在自然杂志发表文章指出，2021年中国的六氟化硫的二氧化碳当量排放量就相当于荷兰或尼日利亚等国全国的二氧化碳的排放总量。他们警告说，倘若中国政府不实施具体的管控措施，那就可能会影响中国实现2060年碳中和目标的进展。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:08936771-138e-549d-a27a-3cfefd50dece</id>
-    <title>陈吉宁落马后上海两人工智能公司暂停赴港上市计划</title>
-    <updated>2026-12-04T13:44:24.000Z</updated>
-    <author>
-      <name>弗林</name>
-    </author>
-    <published>2026-12-04T13:44:24.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261204-%E9%99%88%E5%90%89%E5%AE%81%E8%90%BD%E9%A9%AC%E5%90%8E%E4%B8%8A%E6%B5%B7%E4%B8%A4%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%85%AC%E5%8F%B8%E6%9A%82%E5%81%9C%E8%B5%B4%E6%B8%AF%E4%B8%8A%E5%B8%82%E8%AE%A1%E5%88%92"/>
-    <category term="时政"/>
-    <content type="html">据路透社援引两位知情人士报导称，随着上海市委书记陈吉宁落马，中国人工智能初创企业阶跃星辰（StepFun）和无问芯穹（Infinigence AI）已暂停在香港上市的计划；与此同时，监管机构正加强对陈吉宁曾支持的科技投资项目的审查。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:b12dec6d-f4de-5608-8fd0-af1a3072338b</id>
-    <title>“鬼才歌星”黄明志获亚洲纪录与东盟纪录认证：复出的象征</title>
-    <updated>2026-12-04T13:39:40.000Z</updated>
-    <author>
-      <name>小山</name>
-    </author>
-    <published>2026-12-04T13:39:40.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261204-%E9%AC%BC%E6%89%8D%E6%AD%8C%E6%98%9F-%E9%BB%84%E6%98%8E%E5%BF%97%E8%8E%B7%E4%BA%9A%E6%B4%B2%E7%BA%AA%E5%BD%95%E4%B8%8E%E4%B8%9C%E7%9B%9F%E7%BA%AA%E5%BD%95%E8%AE%A4%E8%AF%81-%E5%A4%8D%E5%87%BA%E7%9A%84%E8%B1%A1%E5%BE%81"/>
-    <category term="时政"/>
-    <content type="html">长期游走于流行文化、社会议题与政治争议边缘的马来西亚创作歌手黄明志（Namewee），连日再度回到华语媒体视野。亚洲纪录（Asia Records）与东盟纪录（ASEAN Records）日前宣布，黄明志获得两项纪录认证。其中包括拥有最多支YouTube观看次数突破千万、且由本人包办词曲创作的华语音乐录影带（MV）纪录，以及发行原创歌曲语言种类最多创作歌手纪录。这一双重认证，已有观察人士认为是黄明志重返公众舞台的重要象征。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:efc5854c-27cd-52e3-8dad-dc89b27a772d</id>
-    <title>所谓法英领袖涉及俄乌冲突通话“完全出自俄罗斯宣传”  欧盟谴责</title>
-    <updated>2026-12-04T13:18:34.000Z</updated>
-    <author>
-      <name>罗拉</name>
-    </author>
-    <published>2026-12-04T13:18:34.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261204-%E6%89%80%E8%B0%93%E6%B3%95%E8%8B%B1%E9%A2%86%E8%A2%96%E6%B6%89%E5%8F%8A%E4%BF%84%E4%B9%8C%E5%86%B2%E7%AA%81%E9%80%9A%E8%AF%9D-%E5%AE%8C%E5%85%A8%E5%87%BA%E8%87%AA%E4%BF%84%E7%BD%97%E6%96%AF%E5%AE%A3%E4%BC%A0-%E6%AC%A7%E7%9B%9F%E8%B0%B4%E8%B4%A3"/>
-    <category term="时政"/>
-    <content type="html">欧盟委员会今天周五谴责莫斯科所称法国总统马克龙与英国首相伯纳姆的通话是“完全出自俄罗斯宣传”，并敦促欧盟不要“被其分散注意力”。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:5acff634-37a5-586d-a196-76efb92a0073</id>
-    <title>跨党派议员质疑黄仁勋　扬言扩大调查英伟达</title>
-    <updated>2026-12-04T12:59:20.000Z</updated>
-    <author>
-      <name>华盛顿特约记者 陈米亚</name>
-    </author>
-    <published>2026-12-04T12:59:20.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%BE%8E%E5%9B%BD%E4%B8%93%E6%A0%8F/20261204-%E8%B7%A8%E5%85%9A%E6%B4%BE%E8%AE%AE%E5%91%98%E8%B4%A8%E7%96%91%E9%BB%84%E4%BB%81%E5%8B%8B-%E6%89%AC%E8%A8%80%E6%89%A9%E5%A4%A7%E8%B0%83%E6%9F%A5%E8%8B%B1%E4%BC%9F%E8%BE%BE"/>
-    <category term="时政"/>
-    <content type="html">美国英伟达（Nvidia）执行长黄仁勋3日在参议院听证会上，遭到共和、民主两党议员联手质疑，从个人诚信、与涉嫌中国间谍女子的关系，到英伟达先进人工智能芯片流入中国，及特朗普政府介入其复职，均成为议员追问焦点。多名共和党议员更公开表示不相信黄仁勋的说法，质疑他将公司利益置于美国国家安全之上，显示华盛顿对这名科技业巨头的信任正面临考验。</content>
     <source>
       <title>法国国际广播电台 RFI 中文（待测试）</title>
       <link rel="self" href="https://cn.rfi.fr/general/rss"/>
@@ -1915,23 +1808,6 @@ https://shows.acast.com/initium-reports/20261204-international-jensen-huang-as-n
       <title>自由亚洲电台 RFA 中文（待测试）</title>
       <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
       <link rel="alternate" href="https://rfa.org"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:e5aac2f4-81c6-55dd-a1a4-e9949d476c0a</id>
-    <title>國際法院認定種族滅絕之後：誰來保障羅興亞人回家的權利？｜Whatsnew</title>
-    <updated>2026-12-02T07:05:28.000Z</updated>
-    <author>
-      <name>端傳媒編輯部</name>
-    </author>
-    <published>2026-12-02T07:05:28.000Z</published>
-    <link rel="alternate" href="https://theinitium.com/20261202-whatsnew-icj-judgment-myanmar-rohingya-genocide/"/>
-    <category term="时政"/>
-    <content type="html">&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/23247dbd29757c5d1ffb6443c494139fa70e47f61e766123a435d7fc167125f9.jpg" alt="國際法院認定種族滅絕之後：誰來保障羅興亞人回家的權利？｜Whatsnew" /&gt;&lt;p&gt;2026年11月19日，國際法院（ICJ）就「岡比亞訴緬甸案」作出具有里程碑意義的判決，法院以9票贊成、6票反對通過裁定，認為緬甸軍方2017年在若開邦北部的「清剿行動」中對羅興亞人實施了種族滅絕。這是該法院自1945年成立以後首次裁定一個國家犯有種族滅絕罪行。ICJ認定，緬甸違反了《1948年防止及懲治種族滅絕罪公約》，並責令緬甸立即採取有效措施，調查有被懷疑實施違反公約行為的人員，並對其提起訴訟、依法懲處；同時，法院也要求緬甸制定必要的法律，防止類似罪行再次發生，並為羅興亞人恢復公民權與提供補償。&lt;/p&gt;&lt;p&gt;恢復公民權意味著要創造條件，使羅興亞難民得以安全、自願、有尊嚴地返回原居住地、以及家庭團聚。法院將在後續訴訟階段確定賠償的數額及方式。緬甸則須在兩年內就其所採取的措施提交報告；此外，判決還認定，緬甸未能履行防止和懲治種族滅絕的義務，違反了妥善保存案件相關證據的責任。聯合國秘書長稱，這是國際法院首次裁定一個國家對實施種族滅絕負有責任。&lt;/p&gt;&lt;p&gt;該判決具有法律約束力，屬於終局判決，不得上訴。但國際法院本身沒有執法力量，其判決能否得到落實，很大程度上取決於各國及國際社會採取的行動。&lt;/p&gt;&lt;p&gt;在羅興亞人長期爭取承認與正義之路上，獲得這一判決無疑是重要時刻，但它也再次指向一個棘手問題：羅興亞人的處境將能因此改善嗎？尤其在他們被驅逐出原居住地後，不同政治與軍事力量控制著這些地區，且對羅興亞人的身份和權利仍存在分歧。&lt;/p&gt;&lt;h2&gt;&lt;strong&gt;羅興亞人的聲音：回家的前提&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;國際法庭宣判當天，住在孟加拉國考克斯巴扎（Cox's Bazar）難民營的羅興亞難民群體，在營中觀看了法庭現場直播，法官宣判結果時，所有人都站起來歡呼。自從2017年，緬甸軍方對羅興亞族群居住的若開邦施以大規模屠殺、性暴力和村莊焚燒以來，羅興亞人終於在這一刻正式獲得了國際社會的承認。這場軍事清剿行動最終導致2017年有超過70萬羅興亞難民湧入鄰國孟加拉國尋求避難。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/e2bf930d08174c08bd43deca2b802286420b9ea6c04f6549d4d15cab41d00b4c.jpg" alt="國際法院認定種族滅絕之後：誰來保障羅興亞人回家的權利？｜Whatsnew" loading="lazy" width="2000" height="1334" srcset="https://yunxiansy.github.io/yunxian-feeds/media/e2e6c7ffe8780aee69bc1fdee3fa0782c6a8688570c36291268ccce3b614073c.jpg 600w, https://yunxiansy.github.io/yunxian-feeds/media/684639092024bd96f237204410de03342a6b74ffafb33d733cc2349c61c4be62.jpg 1000w, https://yunxiansy.github.io/yunxian-feeds/media/7cf5e2c78fcd20793c390a8742dacb22358250c3310eed09c632d5abaefcc970.jpg 1600w, https://yunxiansy.github.io/yunxian-feeds/media/85c7887971a0673d1e4273fa45e5b6e5c47e0c1b378b0ab1a4ebf1d5dae77d03.jpg 2400w" /&gt;&lt;figcaption&gt;&lt;span&gt;2018年3月24日，孟加拉國考克斯巴扎（Cox's Bazar）附近的孟加拉灣，羅興亞難民在漁船上工作。攝：Clodagh Kilcoyne/Reuters/達志影像&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;國際法院的訴訟程序或許是羅興亞人尋求正義的重要一步，但大部分羅興亞人相信，若想實現真正有意義的變革，僅有國際法院的判決或國際社會的關注是不夠的。&lt;/p&gt;&lt;p&gt;一位在孟加拉難民營住了近10年的羅興亞青年，內溫・尤素夫（Nay Win Yusuf）告訴端傳媒：「我們感謝國際社會的關注，但我們更希望看到實際行動和持久的解決方案，而非僅僅是承諾。目前，我們回家的旅途依然遙遙無期。首先，國際社會需要同時解決我們在難民營中的安全、教育、醫療、生計機會以及行動自由等方面的問題，否則我們的日常生活仍然難以為繼；其次，我們需要的是切實行動、正義以及問責機制。歸根結底，我們最大的願望是能夠回到故鄉——若開邦（Arakan）。我們不願意以『難民』的身份回去，而應當是自願地、安全地，且有尊嚴地重返家園。實現這一目標的基本前提包括：享有完整的公民權利，羅興亞身份得到承認，擁有安全保障和行動自由，能夠獲得教育與醫療服務，歸還我們的土地與財產，並就針對我們族群所犯下的罪行伸張正義。」&lt;/p&gt;&lt;p&gt;此外，仍然讓羅興亞難民疑惑的問題是：「如果緬甸政府未來同意遣返羅興亞難民，他們究竟會把我們送往哪裡？「 這與當前若開邦戰爭局勢息息相關。截至2026年4月，若開軍（Arakan Army，簡稱AA）已經攻佔全邦17個鎮區中的14個，其中包括布迪當（Buthidaung）和孟都（Maungdaw），這兩個地區歷史上曾居住著大量羅興亞人口，也是目前孟加拉國羅興亞難民的主要來源地。與此同時，尚留在這些地區的羅興亞社區，在人身安全、自由遷徙，以及重返家園、恢復生計等方面，仍面臨著嚴峻挑戰。&lt;/p&gt;&lt;p&gt;尤素夫問道：「所以我們會被遣返到哪裡？誰來為我們的安全和人權提供保障？在土地、家園、公民身份以及基本權利等問題尚未得到明確解答的情況下，我們又怎能接受遣返呢？」&lt;/p&gt;&lt;h2&gt;&lt;strong&gt;反軍政府組織的回應&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;11月19日國際法院作出的判決，再次暴露了緬甸社會內部的分歧。&lt;/p&gt;&lt;p&gt;一方面，參與反對軍事獨裁運動的政治組織、民族組織和抵抗武裝對這一判決表示歡迎。他們認為，這是羅興亞人爭取正義的重要一步，也是建設更具包容性的聯邦主義民主聯邦（Federal Democratic Union）的重要契機。例如，民族團結政府（NUG）表示，尊重國際法院的權威及其判決，並承認追究責任的重要性。這一回應與此前全國民主聯盟（NLD，民盟）政府在2019年相關訴訟程序的立場有著顯著區別。不過，民族團結政府的公開立場不等於民盟所有成員的立場。前者是在2021年軍事政變後由民盟成員主導成立的，其成員不僅包括民盟人士，也來自其他政治背景和民族群體。&lt;/p&gt;&lt;p&gt;而對許多反軍政府運動的參與者來說，國際法庭的判決也提供了一個軍方罪行與緬甸人民區分開來的機會，並強調軍方實施暴行的對象不僅包括羅興亞人，也包括採用焚燒村莊、空襲、殺戮、逮捕和監禁等手段對全國其他族群實施暴行。例如，在11月19日國際法庭判決之後，緬甸軍方針對反抗地區平民的轟炸並未休止。根據 NBC News 報道，緬甸軍方在11月26日和11月28日對撣邦、若開邦和馬圭省發動多輪空襲，造成超過70人死亡、70余人受傷，死者包括婦女、兒童、教師及其他平民。因此，為羅興亞人伸張正義，是一場更廣泛的政治鬥爭的一部分，其目標是建立一個不再有任何群體因其族群或宗教身份而被剝奪權利的國家。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ec1a3d45ed54f82da9da0359522086248b1d998b8be1eb3ed988755d2464519f.jpg" alt="國際法院認定種族滅絕之後：誰來保障羅興亞人回家的權利？｜Whatsnew" loading="lazy" width="2000" height="1334" srcset="https://yunxiansy.github.io/yunxian-feeds/media/b43a7c1c9a1c22961ae813346698cba84fb817f6303f2b1573e9aa9fd3c6b47c.jpg 600w, https://yunxiansy.github.io/yunxian-feeds/media/63e46d21f024cdc7883d0c4a1a32836c599abbeea1707baac6d110e9795dbd4f.jpg 1000w, https://yunxiansy.github.io/yunxian-feeds/media/9c5f5084b269eb390cf8e244345e951f07fa13596f45e407504a6899ea9746bc.jpg 1600w, https://yunxiansy.github.io/yunxian-feeds/media/553e8d7460137626c4a031e68c69cb91487ee694aad43c811881bffcdcb0164c.jpg 2400w" /&gt;&lt;figcaption&gt;&lt;span&gt;2026年11月28日，緬甸西部若開邦（Rakhine State）的謬烏鎮（Mrauk-U），緬甸軍方發動空襲後，居民在遭摧毀房屋的瓦礫堆中搜尋。攝：AFP via Getty Images&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;此外，在一次關於該判決的討論中，緬甸種族滅絕研究學者、人權活動家佐尼博士（Dr. Maung Zarni）在討論該判決時，對 「國際司法在執行上存在選擇性」的廣泛爭議作出回應。他認為，批評強國不平等地適用國際法，並非完全沒有道理，但同時，選擇性不等於判決錯誤。因此，這種批評不應被用來否定國際法院針對緬甸作出的裁定。&lt;/p&gt;&lt;p&gt;他還強調了國家責任與個人刑事責任之間的區別。國際法院的裁決意味著緬甸應在《防止及懲治種族滅絕罪公約》框架下承擔一個國家的責任，而不是認定緬甸普通公民集體犯下了種族滅絕罪。個人是否承擔刑事責任，必須通過獨立的法律程序加以認定。這一區分意味著，對種族滅絕的追責是針對國家及其行為負責任，而非將集體罪責強加於整個民族。同時，也必須避免僅關注軍方罪行，而忽視其他可能參與或助長迫害的行為者所應承擔的責任。&lt;/p&gt;&lt;p&gt;而目前若開邦最具實力的軍事政治力量——若開軍，毫無疑問是影響羅興亞人未來的重要行動者。但目前，該組織並未對此裁決或羅興亞人問題提出政策性回應，僅在11月23日作出模糊承諾：「我們正在密切關注事態發展及整體局勢。我們將堅定捍衛真相與正義，並為若開邦的利益採取一切必要的行動。」&lt;/p&gt;&lt;p&gt;公眾對若開軍的態度存有疑惑並非空穴來風，若開軍總司令敦敏奈（Tun Myint Naing）2024年9月接受緬甸流亡媒體《伊洛瓦底》（The Irrawaddy）採訪時，他全程避免使用「羅興亞人」這個詞，僅談及與「穆斯林宗教領袖會晤」，「討論過去70年間穆斯林與若開族人之間的衝突，這些衝突曾導致雙方互不信任、彼此仇視」。&lt;/p&gt;&lt;h2&gt;&lt;strong&gt;緬甸軍政府的回應&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;軍方當局、緬甸民族主義組織（Ma Ba Tha）成員、部分佛教僧侶、聯邦鞏固與發展黨（USDP）及其它與軍方合作的政黨，延續了此前的基本立場，那就是仍將此案描述為「政治操弄」，否認羅興亞人身份，並反對國際法院的判決。&lt;/p&gt;&lt;p&gt;11月20日，緬甸外交部發表聲明，拒絕接受這一裁決。該聲明聲稱國際法院沒有對證據進行充分評估；並且進一步重申了緬甸軍方的立場，稱其在若開邦北部開展的軍事行動是針對若開羅興亞救世軍（ARSA）襲擊所採取的反恐措施。判決公佈後的一周之內，11月25日，由緬甸軍方支持的現任總統敏昂萊公開表示，不會完全承認國際法院判決。其政權將「落實其認為適當的措施，並拒絕執行其認為不適當的部分。」他沒有說明具體哪些措施會被拒絕，但這暗示著緬甸當局可能不會履行其應承擔的法律義務。&lt;/p&gt;&lt;p&gt;同時，國際法院的判決也使得緬甸國內民族主義和宗教動員重新成為社會焦點。11月29日，數百名民族主義者在勃固進行示威，抗議國際法院的判決。參與者包括長期煽動反羅興亞、反穆斯林情緒的極端民族主義僧侶吳偉拉杜（U Wirathu）。示威者將國際法院描述為「受伊斯蘭主義勢力操縱的機構」，並將司法問責問題轉化為對緬甸國家主權、佛教和民族身份認同的威脅。這場示威表明，緬甸根深蒂固的民族主義與宗教排斥意識形態並未消失，針對羅興亞人的迫害問題仍可能被政治力量利用，轉化為新一輪反穆斯林動員，而非促使社會反思和正視歷史責任。&lt;/p&gt;</content>
-    <source>
-      <title>端传媒</title>
-      <link rel="self" href="https://theinitium.com/rss/"/>
-      <link rel="alternate" href="https://theinitium.com/"/>
     </source>
   </entry>
   <entry>
