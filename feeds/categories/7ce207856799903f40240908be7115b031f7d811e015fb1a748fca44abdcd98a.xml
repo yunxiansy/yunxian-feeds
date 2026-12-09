@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>urn:uuid:90db934a-45fa-5688-9a58-5848b5bb7d29</id>
+  <title>财经 — Feeds</title>
+  <updated>2026-12-08T16:00:00.000Z</updated>
+  <author>
+    <name>Feeds</name>
+  </author>
+  <generator uri="https://github.com/llun/feeds">FeedsFetcher</generator>
+  <link rel="self" type="application/atom+xml" href="https://yunxiansy.github.io/yunxian-feeds/feeds/categories/7ce207856799903f40240908be7115b031f7d811e015fb1a748fca44abdcd98a.xml"/>
+  <link rel="alternate" type="text/html" href="https://yunxiansy.github.io/yunxian-feeds/"/>
+  <subtitle>Distinct stored items belonging to 财经</subtitle>
+  <entry>
+    <id>urn:uuid:25594769-b9af-5684-aafc-b422e38f5857</id>
+    <title>中企出海美国2026：进入冰封，扎根分化</title>
+    <updated>2026-12-08T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-08T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/f82a9b83-f3f5-4128-9fc4-fe37f919c623"/>
+    <category term="财经"/>
+    <content type="html">2027年真正待解的问题不是流量能否反弹，而是一家不被允许控股的企业，在美国可以本地化到什么程度</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:28d698f5-e3bc-5c9c-aaa8-699d42088c68</id>
+    <title>2027年中央经济工作会议和政策展望</title>
+    <updated>2026-12-08T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-08T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/fd44ed37-6c44-46de-8dbc-0c4e1b5ae7a3"/>
+    <category term="财经"/>
+    <content type="html">沈建光：展望2027年，需要特别关注的是外部形势更加严峻，出口能否持续增长的风险不容忽视，这也要求政策支持内需的措施更加迫切。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4171f9b0-2729-5dc9-ac11-cf48b881255b</id>
+    <title>选后谈蓝白分合、胜败：新竹县与台北市</title>
+    <updated>2026-12-08T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-08T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/c1f4e247-19ef-4d2a-9e7a-9068ecde3e90"/>
+    <category term="财经"/>
+    <content type="html">林原：国民党此次在经受“洋流”冲击后仍能保住北台湾的台北、新北与基隆，自有其策略成功之处。而其策略最不成功之处，则发生在新竹县。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4770d94a-3c5a-5a68-8c72-5b4d7a2ab161</id>
+    <title>扩大内需，首先要创造收入</title>
+    <updated>2026-12-08T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-08T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/0c7782dd-8a6e-4e07-81f3-3b657036b013"/>
+    <category term="财经"/>
+    <content type="html">刘海影：此次政治局会议提高了就业优先的政策地位，是值得欢迎的变化。但要从根本上解决内需不足问题，仍需要更深刻的经济政策转向。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4c1f156e-6cc5-52a4-a981-b07ae0a82ec5</id>
+    <title>重新审视2%的通胀目标</title>
+    <updated>2026-12-08T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-08T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/87557384-2bf4-4cea-bdcc-a7003cbbae4e"/>
+    <category term="财经"/>
+    <content type="html">孙丰伟：货币政策的智慧，不仅在于知道应当将通胀降至何处，更在于知道应当以怎样的速度、付出怎样的代价抵达那里。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:9c1545d2-4ae4-507a-a3a5-81a3aada5be0</id>
+    <title>零元面馆争议：慈善、市场与公共治理的边界</title>
+    <updated>2026-12-08T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-08T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/598eafae-29ae-4482-a768-d00f0ae3b0fd"/>
+    <category term="财经"/>
+    <content type="html">周健：当一项公益活动可能影响周边商户的商业利益时，公共部门应当如何介入？慈善服务的对象又应当由谁来界定？</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b73986e4-21cb-5c1c-ab64-1810c10e130d</id>
+    <title>从Minimax说起：不存在的AGI梦想</title>
+    <updated>2026-12-08T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-08T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/80e4d32a-f5bb-4aab-b004-181e54818348"/>
+    <category term="财经"/>
+    <content type="html">陈白：行业对于人工智能的技术讨论已经极为丰富，但人工智能究竟应该实现什么，还是一个非常模糊的命题。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ce42437f-4dfe-5e89-9a82-4dc170b10836</id>
+    <title>黄仁勋之后，轮到马斯克</title>
+    <updated>2026-12-08T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-08T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/4d4b0808-c604-4c62-8505-7b956c180c1d"/>
+    <category term="财经"/>
+    <content type="html">陆媛：马斯克已经证明了自己拥有集中权力、创造商业奇迹的能力。现在，他需要证明自己也拥有主动约束权力的智慧。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f3528152-f3c8-53f5-bb62-d1821fd9c687</id>
+    <title>地缘政治日趋严峻 招商局海外布局接连受挫</title>
+    <updated>2026-12-08T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-08T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/39cd2e18-9294-4e72-bf75-a32b396c7e5e"/>
+    <category term="财经"/>
+    <content type="html">招商局港口原拟收购巴西原油码头运营商Vast七成股权，双方一再延期、降价后仍未能交割，最终以失败告吹。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:fda86fe0-7008-5546-8ddb-363b8a09718b</id>
+    <title>机关与企业养老金差距为何扩大？</title>
+    <updated>2026-12-08T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-08T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/1f370a87-551c-4f89-9aee-f7912f85e559"/>
+    <category term="财经"/>
+    <content type="html">常红晓：目前公职人员的养老金标准远高于企业职工，更远高于包括农民在内的缺乏稳定就业的城乡居民。这不仅造成了巨大的财政负担，而且加剧了社保体系的阶层分割。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:37bf5dc1-2fb1-58c8-97ee-8a1cd4dc4de2</id>
+    <title>2026年德国对华政策：“中等强国”心态贯穿始终的一年</title>
+    <updated>2026-12-07T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-07T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/1d5e140d-ecd0-4d78-aa43-b3aae7e94176"/>
+    <category term="财经"/>
+    <content type="html">张冬方：回顾2026年，默茨在调整对华政策时，面对“大国”如中国，德国一边保持对话，一边开始借助欧盟作为整体的力量，以强硬博取主动权。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:92cd7bc0-0f77-5746-a69d-ed49cb709d4f</id>
+    <title>从自由贸易到管理型贸易（二）</title>
+    <updated>2026-12-07T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-07T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/3d771749-698b-463b-8246-bed4d684d576"/>
+    <category term="财经"/>
+    <content type="html">马晓野：各国二战后实践说明，一些政策手段与自由贸易理论在理念上或不兼容，但有助于克服缓解摩擦，使各国才可以迂回地向自由贸易理想目标逼进。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e734ea6f-049e-5959-93b9-8cc45ea5c629</id>
+    <title>“集中统一”还是“各显神通”？“一带一路”所展现的中国战略协调能力</title>
+    <updated>2026-12-07T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-07T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/d8ae4fbd-7915-4e6e-91b6-3187a7f2bd42"/>
+    <category term="财经"/>
+    <content type="html">成朝庭：在“一带一路”推进过程中，最高领导层能够制定宏伟的政治目标并实施大规模政策动员，但具体执行仍然依赖地方政府、企业、金融机构及其他行为体。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f04790db-deff-5f6b-b4eb-1032704e5528</id>
+    <title>宏力集团押注美国电池商 谋从钢材转型</title>
+    <updated>2026-12-07T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-07T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/a5d91378-3de1-4cd5-9f60-4e9e6f17f15d"/>
+    <category term="财经"/>
+    <content type="html">冷轧钢制品制造商宏力集团已同意以现金及股份支付8000万美元，收购美国高能量密度电池制造商Xell Energy的20%股权。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:03772eb3-4290-582d-82c0-5c6c858a59b8</id>
+    <title>新政权两周年，叙利亚的喜与忧</title>
+    <updated>2026-12-06T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-06T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/aa04eff4-408c-4863-8979-212cb0242cee"/>
+    <category term="财经"/>
+    <content type="html">朱兆一：回顾过去两年，叙利亚走出了国际孤立，恢复了国家机构的基本运转，扩大了中央政府的管辖范围，经济也开始走出长期萎靡，但政治包容、领土主权、财政能力和民生改善，仍是尚未完成的课题。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8b65cf80-6248-5232-9d43-93bab21e1a93</id>
+    <title>七千亿市值泡汤 恒大汽车难逃退市命运</title>
+    <updated>2026-12-06T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-06T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/f8760319-8a07-4613-9ee7-3c9f61456b52"/>
+    <category term="财经"/>
+    <content type="html">市值最高升逾7,000亿港元的恒大汽车，已经结束造车业务，并背负数百亿元债务，从港交所退市可能性极大。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:aad4efd7-bbc9-5de6-a613-1599e9ba29f4</id>
+    <title>从License-in到共同开发：一家美国药企眼中的中国创新药</title>
+    <updated>2026-12-06T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-06T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/b3a56e35-be0e-47bd-bc30-5bb462eccad5"/>
+    <category term="财经"/>
+    <content type="html">梅建平、陈剑：对中国创新药行业而言，角色变化的意义也正在于此：从引进一项产品，到参与一项研发；从承担区域市场功能，到与全球伙伴共同面对科学和开发的不确定性。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d84065ba-14c1-55ba-a486-55a290701485</id>
+    <title>展望2027：旧问题与新变量</title>
+    <updated>2026-12-06T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-06T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/22500fb8-d0a3-45fa-bd6a-d72241a83dc7"/>
+    <category term="财经"/>
+    <content type="html">徐瑾：全球贸易失衡、政府与民间加减杠杆的张力以及AI革命，共同决定了未来经济格局。2027是重估之年。价值在重估，技术在重估，经济模式也在重估。旧秩序在崩塌，新秩序正在将立未立之间。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:211df345-f3a1-5572-8d13-d1f413f8989e</id>
+    <title>一周世界舆论聚焦：金正恩访华的几个观察点</title>
+    <updated>2026-12-05T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-05T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/0672b58f-6c60-405c-b066-e0df4c64a03d"/>
+    <category term="财经"/>
+    <content type="html">曹辛：本次金正恩访华乃至中方对朝方的热情接待，实际上是两国阶段性的相互需要使然，但两国间的这种友好姿态是否具有可持续性，需要继续观察。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5a0287c6-4b89-51b5-a535-f96d73668bd1</id>
+    <title>展望2027：AI还是那条投资主线吗？</title>
+    <updated>2026-12-05T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-05T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/c737dc03-08e9-465d-a2f6-7decf94df07d"/>
+    <category term="财经"/>
+    <content type="html">黄凡：2027年AI投资最重要的变化，不是AI变强了或变弱了，而是评价标准变了：从“叙事”进入“报账”。明年开始，问的是收入、利润、自由现金流、资本回报率、资本开支到底能不能挣回来。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+</feed>
