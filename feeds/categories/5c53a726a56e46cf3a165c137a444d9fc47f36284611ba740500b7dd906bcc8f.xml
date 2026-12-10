@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:57a556ca-6e33-5fdf-9728-6129eac03c87</id>
   <title>时政 — Feeds</title>
-  <updated>2026-12-10T05:28:33.000Z</updated>
+  <updated>2026-12-10T23:18:36.000Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -10,6 +10,987 @@
   <link rel="self" type="application/atom+xml" href="https://yunxiansy.github.io/yunxian-feeds/feeds/categories/5c53a726a56e46cf3a165c137a444d9fc47f36284611ba740500b7dd906bcc8f.xml"/>
   <link rel="alternate" type="text/html" href="https://yunxiansy.github.io/yunxian-feeds/"/>
   <subtitle>Distinct stored items belonging to 时政</subtitle>
+  <entry>
+    <id>urn:uuid:9b3e0fd5-7112-5e4c-b910-9d37fb6ca1e1</id>
+    <title>欧盟终于就建立“军事申根区”达成了协议</title>
+    <updated>2026-12-10T23:18:36.000Z</updated>
+    <author>
+      <name>阿曼亭</name>
+    </author>
+    <published>2026-12-10T23:18:36.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261210-%E6%AC%A7%E7%9B%9F%E7%BB%88%E4%BA%8E%E5%B0%B1%E5%BB%BA%E7%AB%8B-%E5%86%9B%E4%BA%8B%E7%94%B3%E6%A0%B9%E5%8C%BA-%E8%BE%BE%E6%88%90%E4%BA%86%E5%8D%8F%E8%AE%AE"/>
+    <category term="时政"/>
+    <content type="html">法国世界报周四写道，在俄乌战争的背景下，欧盟成员国和欧洲议会于12月10日（星期四）就一项新法规达成协议。该法规旨在简化军队及军事装备在欧洲各国之间的调动，打破欧洲各国军事运输方面的行政和制度障碍，目的是更好地保卫欧洲大陆。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:eeb28885-37d0-595f-a940-96f104064b96</id>
+    <title>马克龙：法国“已准备好”就乌克兰问题重启和谈，遗憾俄罗斯仍在回避谈判</title>
+    <updated>2026-12-10T23:05:42.000Z</updated>
+    <author>
+      <name>阿曼亭</name>
+    </author>
+    <published>2026-12-10T23:05:42.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261210-%E9%A9%AC%E5%85%8B%E9%BE%99-%E6%B3%95%E5%9B%BD-%E5%B7%B2%E5%87%86%E5%A4%87%E5%A5%BD-%E5%B0%B1%E4%B9%8C%E5%85%8B%E5%85%B0%E9%97%AE%E9%A2%98%E9%87%8D%E5%90%AF%E5%92%8C%E8%B0%88%EF%BC%8C%E9%81%97%E6%86%BE%E4%BF%84%E7%BD%97%E6%96%AF%E4%BB%8D%E5%9C%A8%E5%9B%9E%E9%81%BF%E8%B0%88%E5%88%A4"/>
+    <category term="时政"/>
+    <content type="html">法国总统马克龙周四在社交平台X上表示，法国“已准备好”为推动乌克兰和平谈判作出努力，同时马克龙对俄罗斯“继续回避谈判”表示遗憾。
+ 
+俄罗斯总统普京则呼吁法国减少“反俄言论”，加强与俄罗斯合作。普京还表示，俄罗斯愿意与法国“全面恢复正常关系”。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4077e089-e48c-5034-821d-ed3cbf764cea</id>
+    <title>華人廚師梁傑財遇害，如何引爆美國司法、政治和輿論之爭？</title>
+    <updated>2026-12-10T23:00:00.000Z</updated>
+    <author>
+      <name>Jinpeng Li</name>
+    </author>
+    <published>2026-12-10T23:00:00.000Z</published>
+    <link rel="alternate" href="https://theinitium.com/20261211-international-jacky-liang-death-explainer/"/>
+    <category term="时政"/>
+    <content type="html">&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/5e14666fd743d6be6f205d172244d24da49029ae1018820e30a6526edaedb4b0.jpg" alt="華人廚師梁傑財遇害，如何引爆美國司法、政治和輿論之爭？" /&gt;&lt;p&gt;廣東恩平籍廚師梁傑財（Jacky Jie Cai Liang）2022年來到美國，在布魯克林班森賀幾家粵菜館當過廚師，掙錢供養患病的妻子、11歲的兒子和年邁的母親。他最近一直盼着再過幾天就能飛回廣東老家與家人們團聚。另一個好消息是，他和表弟吳繼明（Jimmy Wu）不久前才獲准合夥經營餐車，兩人正商量著明年賣掉手上的小餐車，換一輛更大的，賣家鄉的腸粉。&lt;/p&gt;&lt;p&gt;但梁傑財沒有等來這一切。&lt;/p&gt;</content>
+    <source>
+      <title>端传媒</title>
+      <link rel="self" href="https://theinitium.com/rss/"/>
+      <link rel="alternate" href="https://theinitium.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1526b4dd-8e8b-57a3-a051-4d5ce5dec79c</id>
+    <title>梁傑財之死：在紐約，折疊的一場悲劇</title>
+    <updated>2026-12-10T22:59:00.000Z</updated>
+    <author>
+      <name>洛松齊</name>
+    </author>
+    <published>2026-12-10T22:59:00.000Z</published>
+    <link rel="alternate" href="https://theinitium.com/20261211-opinion-death-of-jacky-jie-cai-liang/"/>
+    <category term="时政"/>
+    <content type="html">&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/62636f01d98143befe532108cc3391bb0a7f417fb9ede546c6ab38f8f26b0af8.jpg" alt="梁傑財之死：在紐約，折疊的一場悲劇" /&gt;&lt;p&gt;在紐約，一個華裔廚師被謀殺了。&lt;/p&gt;&lt;p&gt;11月25日，42歲的梁傑財晚上下班後乘搭紐約地鐵D線北行列車期間遭多名黑人青少年滋擾，其後被對方尾隨至漢密爾頓堡公園道車站月台，並遭毆打至重傷。12月4日，梁傑財宣告不治，留下留在中國的75歲母親、妻子和11歲的兒子。&lt;/p&gt;&lt;p&gt;生前，梁傑財在布魯克林一間粵菜餐廳擔任廚師，每日工作逾11小時，天亮前出門，直至入夜才下班回家。而在11月25日晚上，他最終未能回家，也未能如願搭上返回中國與家人團聚的飛機。&lt;/p&gt;&lt;h2&gt;失控的暴力：從結構受害者到街頭施害者&lt;/h2&gt;&lt;p&gt;自Covid-19疫情爆發以來，紐約市的重罪襲擊案件（Felony Assault）截至2026年已連續六年成長。通過追蹤數據，&lt;a href="https://www.vitalcitynyc.org/just-the-facts-on-new-york-city-subway-crime/?ref=theinitium.com"&gt;&lt;u&gt;紐約智庫Vital City發現&lt;/u&gt;&lt;/a&gt;地鐵犯罪的性質已從「有經濟動機的計畫性犯罪」轉變為「無經濟動機的突發性肢體暴力」。而如果扣除住宅內的家庭暴力和地鐵犯罪，&lt;a href="https://www.vitalcitynyc.org/crime-in-new-york-city-trends-statistics/?ref=theinitium.com"&gt;&lt;u&gt;Vital City發現&lt;/u&gt;&lt;/a&gt;紐約市發生在地面街道與商業場所的重罪襲擊自2019年以來上升了約40%至45%，而NYPD的內部統計也顯示，其中「加害人與受害者互不相識」的比例在2020年後顯著高於疫情前。&lt;/p&gt;&lt;p&gt;而根據&lt;a href="https://www.nyc.gov/site/nypd/stats/reports-analysis/crime-enf.page?ref=theinitium.com"&gt;&lt;u&gt;紐約警局（NYPD）發布的《犯罪與執法活動報告》&lt;/u&gt;&lt;/a&gt;，約佔紐約市總人口的15%至 16%的亞裔在整體暴力犯罪受害者中約佔10%至11%，若觀察不限於「仇恨犯罪」標籤的所有重罪襲擊數據，亞裔受害者人數在2019年至2025年間的增幅高達約30%至50%以上，主要集中於地鐵通勤與襲擊案件。&lt;/p&gt;</content>
+    <source>
+      <title>端传媒</title>
+      <link rel="self" href="https://theinitium.com/rss/"/>
+      <link rel="alternate" href="https://theinitium.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e9e3b6ad-befd-5c44-972c-9f007143002a</id>
+    <title>黃仁勳事件中，美國媒體的報道是否有失分寸？</title>
+    <updated>2026-12-10T22:58:00.000Z</updated>
+    <author>
+      <name>Ava Hu</name>
+    </author>
+    <published>2026-12-10T22:58:00.000Z</published>
+    <link rel="alternate" href="https://theinitium.com/20261211-international-jensen-huang-scandal-us-media-narratives/"/>
+    <category term="时政"/>
+    <content type="html">&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/d429059ddf05fb89bd2f4bc07bf560ae41cb3d6c51d897fcaef2b6808423330c.jpg" alt="黃仁勳事件中，美國媒體的報道是否有失分寸？" /&gt;&lt;p&gt;本次黃仁勳風波中，《紐約時報》於11月11日刊登的兩篇特約評論，在社交媒體招致大量批評。一篇名為「&lt;a href="https://www.nytimes.com/2026/11/11/opinion/jensen-huang-leather-jacket.html?ref=theinitium.com"&gt;黃仁勳令皮夾克愛好者蒙羞&lt;/a&gt;」，封面是一件硬挺的皮夾克。另一篇名為「&lt;a href="https://www.nytimes.com/2026/11/12/opinion/jensen-huang-nvidia.html?ref=theinitium.com"&gt;我寫了黃仁勳的傳記。以下是導致他垮臺的原因&lt;/a&gt;」，封面是黃仁勳站在巨大廣告牌前，低角度的聚光燈照在他臉上，表情尷尬驚慌。這張照片被放大到只剩黃仁勳的臉，不自然的表情佔據整個屏幕。&lt;/p&gt;</content>
+    <source>
+      <title>端传媒</title>
+      <link rel="self" href="https://theinitium.com/rss/"/>
+      <link rel="alternate" href="https://theinitium.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b0a3d622-66bf-57a2-b84f-d774d0aa919d</id>
+    <title>陷入战争泥潭的普京设法安慰俄罗斯民众</title>
+    <updated>2026-12-10T22:32:29.000Z</updated>
+    <author>
+      <name>安德烈</name>
+    </author>
+    <published>2026-12-10T22:32:29.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261210-%E9%99%B7%E5%85%A5%E6%88%98%E4%BA%89%E6%B3%A5%E6%BD%AD%E7%9A%84%E6%99%AE%E4%BA%AC%E8%AE%BE%E6%B3%95%E5%AE%89%E6%85%B0%E4%BF%84%E7%BD%97%E6%96%AF%E6%B0%91%E4%BC%97"/>
+    <category term="时政"/>
+    <content type="html">俄罗斯总统普京周四举行年度总结会，持续四小时，他利用“直播活动”的机会向俄罗斯人讲述他眼中的真相。记者和提问题的公民都经由克里姆林宫精心挑选，提的问题不少，但没有任何质疑，更像是一场电视独白。普京语调平稳，偶尔显露出一些倦意。一上来就宣布：“我们终将赢得完全的胜利 !”</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:78b55b37-fb20-54d4-a5f6-11dfe37bc405</id>
+    <title>民调：近半美国民众认为黄仁勋不应重掌英伟达</title>
+    <updated>2026-12-10T21:56:29.000Z</updated>
+    <author>
+      <name>华盛顿特约记者 陈米亚</name>
+    </author>
+    <published>2026-12-10T21:56:29.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261210-%E6%B0%91%E8%B0%83-%E8%BF%91%E5%8D%8A%E7%BE%8E%E5%9B%BD%E6%B0%91%E4%BC%97%E8%AE%A4%E4%B8%BA%E9%BB%84%E4%BB%81%E5%8B%8B%E4%B8%8D%E5%BA%94%E9%87%8D%E6%8E%8C%E8%8B%B1%E4%BC%9F%E8%BE%BE"/>
+    <category term="时政"/>
+    <content type="html">美国人工智能芯片巨头英伟达（Nvidia）执行长黄仁勋近期因涉及与一名涉嫌中国间谍有关的关系而受到外界关注。一项最新民意调查显示，近半数美国民众认为，黄仁勋不应在短暂离开公司领导职务后重新掌舵，认为他回任决定正确的受访者则不足三成。此外，过半受访者表示，即使影响美国经济，也应优先维护国家安全。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:9ff3725a-11c5-5633-bf1c-3679e8b732cd</id>
+    <title>法国海军在大西洋查获逾7吨可卡因 马克龙称重创贩毒集团</title>
+    <updated>2026-12-10T21:53:22.000Z</updated>
+    <author>
+      <name>安娜</name>
+    </author>
+    <published>2026-12-10T21:53:22.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261210-%E6%B3%95%E5%9B%BD%E6%B5%B7%E5%86%9B%E5%9C%A8%E5%A4%A7%E8%A5%BF%E6%B4%8B%E6%9F%A5%E8%8E%B7%E9%80%BE7%E5%90%A8%E5%8F%AF%E5%8D%A1%E5%9B%A0-%E9%A9%AC%E5%85%8B%E9%BE%99%E7%A7%B0%E9%87%8D%E5%88%9B%E8%B4%A9%E6%AF%92%E9%9B%86%E5%9B%A2"/>
+    <category term="时政"/>
+    <content type="html">法国总统马克龙周四（12月10日）晚宣布，法国海军在大西洋查获逾7吨可卡因。这是法国驻安的列斯部队今年最大规模的一次毒品缉查行动。马克龙称，这次行动“给贩毒集团以沉重打击”。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:91844b34-52b2-5e1d-a677-819290e46f5b</id>
+    <title>特朗普预计美中贸易休战协议将会得到延长</title>
+    <updated>2026-12-10T21:52:57.000Z</updated>
+    <author>
+      <name>安德烈</name>
+    </author>
+    <published>2026-12-10T21:52:57.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261210-%E7%89%B9%E6%9C%97%E6%99%AE%E9%A2%84%E8%AE%A1%E7%BE%8E%E4%B8%AD%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%8D%8F%E8%AE%AE%E5%B0%86%E4%BC%9A%E5%BE%97%E5%88%B0%E5%BB%B6%E9%95%BF"/>
+    <category term="时政"/>
+    <content type="html">在本年度第四次“特习会”仅剩几日之际，美国总统特朗普周四表示，他预计美中之间的贸易“休战”协议将会得到“延长”。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b06f8922-eb2d-5981-95a5-830dd9af0fd8</id>
+    <title>Anthropic首席执行官达里奥当选《时代》周刊年度人物</title>
+    <updated>2026-12-10T21:47:12.000Z</updated>
+    <author>
+      <name>安娜</name>
+    </author>
+    <published>2026-12-10T21:47:12.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261210-anthropic%E9%A6%96%E5%B8%AD%E6%89%A7%E8%A1%8C%E5%AE%98%E8%BE%BE%E9%87%8C%E5%A5%A5%E5%BD%93%E9%80%89-%E6%97%B6%E4%BB%A3-%E5%91%A8%E5%88%8A%E5%B9%B4%E5%BA%A6%E4%BA%BA%E7%89%A9"/>
+    <category term="时政"/>
+    <content type="html">美国《时代》周刊周四（12月10日）将人工智能巨头Anthropic首席执行官达里奥评为2026年“年度人物”。这一评选结果凸显人工智能的影响力日益扩大，也折射出这项技术如何成为贯穿全年的新闻焦点。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:83f90df7-a2c9-5e02-a95f-50a3af7784cb</id>
+    <title>马克龙吁欧洲合力支持法国人工智能公司Mistral 称其为“欧洲公共产品”</title>
+    <updated>2026-12-10T21:44:21.000Z</updated>
+    <author>
+      <name>安娜</name>
+    </author>
+    <published>2026-12-10T21:44:21.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261210-%E9%A9%AC%E5%85%8B%E9%BE%99%E5%90%81%E6%AC%A7%E6%B4%B2%E5%90%88%E5%8A%9B%E6%94%AF%E6%8C%81%E6%B3%95%E5%9B%BD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%85%AC%E5%8F%B8mistral-%E7%A7%B0%E5%85%B6%E4%B8%BA-%E6%AC%A7%E6%B4%B2%E5%85%AC%E5%85%B1%E4%BA%A7%E5%93%81"/>
+    <category term="时政"/>
+    <content type="html">法国总统马克龙周四（12月10日）呼吁欧洲“团结一致”，支持法国工智能公司米斯特拉尔人（Mistral AI）。马克龙称，这家公司是欧洲唯一有能力开发可与美中前沿模型竞争的尖端人工智能模型的企业，堪称“欧洲公共产品”。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:889ecf5d-7083-584f-ac5c-63029d7ab7c9</id>
+    <title>黄仁勋三赴国会接受质询 承诺加强英伟达芯片流向管控</title>
+    <updated>2026-12-10T21:34:55.000Z</updated>
+    <author>
+      <name>安娜</name>
+    </author>
+    <published>2026-12-10T21:34:55.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261210-%E9%BB%84%E4%BB%81%E5%8B%8B%E4%B8%89%E8%B5%B4%E5%9B%BD%E4%BC%9A%E6%8E%A5%E5%8F%97%E8%B4%A8%E8%AF%A2-%E6%89%BF%E8%AF%BA%E5%8A%A0%E5%BC%BA%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E6%B5%81%E5%90%91%E7%AE%A1%E6%8E%A7"/>
+    <category term="时政"/>
+    <content type="html">英伟达首席执行官黄仁勋周四（12月10日）宣布，公司将加强对其产品使用情况的监管，包括到客户现场核查芯片去向。美国国会周四再次就黄仁勋与一名疑似中国间谍的私情，以及英伟达先进芯片被转运至中国一事举行听证会。一些议员认为，这起丑闻可能演变成一场牵涉美国政府的政治风波，甚至波及一直公开力挺黄仁勋的特朗普。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:bbfe921e-2995-503c-9aa1-23480584396d</id>
+    <title>以色列新政府宣誓就职 埃森科特出任总理 马克龙致贺盼法以关系翻开新篇章</title>
+    <updated>2026-12-10T21:32:09.000Z</updated>
+    <author>
+      <name>安娜</name>
+    </author>
+    <published>2026-12-10T21:32:09.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261210-%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%94%BF%E5%BA%9C%E5%AE%A3%E8%AA%93%E5%B0%B1%E8%81%8C-%E5%9F%83%E6%A3%AE%E7%A7%91%E7%89%B9%E5%87%BA%E4%BB%BB%E6%80%BB%E7%90%86-%E9%A9%AC%E5%85%8B%E9%BE%99%E8%87%B4%E8%B4%BA%E7%9B%BC%E6%B3%95%E4%BB%A5%E5%85%B3%E7%B3%BB%E7%BF%BB%E5%BC%80%E6%96%B0%E7%AF%87%E7%AB%A0"/>
+    <category term="时政"/>
+    <content type="html">以色列前国防军总参谋长艾森科特周四（12月10日）赢得议会信任投票，接替内塔尼亚胡出任总理。艾森科特承诺带领以色列告别内塔尼亚胡长期执政的时代，弥合国内分歧，修复受损的国际声誉。马克龙致电祝贺希望法以关系翻开新篇章。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7f37290d-545d-5f03-8707-fa89e24fd8a1</id>
+    <title>G20特习会晤前夕，特朗普称美中贸易休战“将获延长”</title>
+    <updated>2026-12-10T16:08:29.000Z</updated>
+    <author>
+      <name>左依</name>
+    </author>
+    <published>2026-12-10T16:08:29.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261210-g20%E7%89%B9%E4%B9%A0%E4%BC%9A%E6%99%A4%E5%89%8D%E5%A4%95%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E7%BE%8E%E4%B8%AD%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98-%E5%B0%86%E8%8E%B7%E5%BB%B6%E9%95%BF"/>
+    <category term="时政"/>
+    <content type="html">美国总统特朗普周四（12月10日）表示，与中国之间将于明年1月到期的贸易休战协议预计将获得延长。预计特朗普与习近平将在下周一和周二于迈阿密举行的G20峰会期间会面。这将是两位领导人今年以来的第四次会晤。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:66a9b9d9-d3ea-528b-9587-26644d2ef278</id>
+    <title>日本拟未来五年投入超80万亿日元强化安保，考虑紧急情况下允许核武器入境</title>
+    <updated>2026-12-10T15:59:10.000Z</updated>
+    <author>
+      <name>左依</name>
+    </author>
+    <published>2026-12-10T15:59:10.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261210-%E6%97%A5%E6%9C%AC%E6%8B%9F%E6%9C%AA%E6%9D%A5%E4%BA%94%E5%B9%B4%E6%8A%95%E5%85%A5%E8%B6%8580%E4%B8%87%E4%BA%BF%E6%97%A5%E5%85%83%E5%BC%BA%E5%8C%96%E5%AE%89%E4%BF%9D%EF%BC%8C%E8%80%83%E8%99%91%E7%B4%A7%E6%80%A5%E6%83%85%E5%86%B5%E4%B8%8B%E5%85%81%E8%AE%B8%E6%A0%B8%E6%AD%A6%E5%99%A8%E5%85%A5%E5%A2%83"/>
+    <category term="时政"/>
+    <content type="html">综合共同社等多家日媒周四报导，日本政府拟将三份安保相关文件修改内容中提出的2027年起未来五年的防卫费与相关经费总额定为超80万亿日元（约合人民币3.3万亿元）。此外，日本政府还寻求在2031财年将安全保障相关支出提高至GDP的约3%（特朗普政府要求盟国将国防开支提高至占GDP的3.5%）。与此同时，日本政府还计划在即将修订的三份安保文件中写入一项例外条款，即在紧急情况下允许核武器进入日本境内。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ee89adf8-f6f6-5153-8ea9-a5be4113be01</id>
+    <title>花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱</title>
+    <updated>2026-12-10T15:09:21.000Z</updated>
+    <author>
+      <name>BBC 中文（待测试）</name>
+    </author>
+    <published>2026-12-10T15:09:21.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="时政"/>
+    <content type="html">BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。</content>
+    <source>
+      <title>BBC 中文（待测试）</title>
+      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c8fb52f2-dd8e-5e94-b4de-a17c320d1289</id>
+    <title>视频 澳大利亚禁止青少年使用社交媒体一周年之际 首罚TikTok</title>
+    <updated>2026-12-10T15:05:34.000Z</updated>
+    <author>
+      <name>罗拉</name>
+    </author>
+    <published>2026-12-10T15:05:34.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261210-%E8%A7%86%E9%A2%91-%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E7%A6%81%E6%AD%A2%E9%9D%92%E5%B0%91%E5%B9%B4%E4%BD%BF%E7%94%A8%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%80%E5%91%A8%E5%B9%B4%E4%B9%8B%E9%99%85-%E9%A6%96%E7%BD%9Atiktok"/>
+    <category term="时政"/>
+    <content type="html">在澳大利亚政府禁止16岁以下青少年使用社交媒体的禁令实施满一周年之际，该国监管机构因TikTok未按要求提交调查文件，向其开出36.4万澳元罚单，这也是澳大利亚首笔针对社交媒体平台的罚款，请看视频报道。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:3eaf2537-fc06-51e8-8a68-d8164b759b56</id>
+    <title>中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人</title>
+    <updated>2026-12-10T15:02:01.000Z</updated>
+    <author>
+      <name>BBC 中文（待测试）</name>
+    </author>
+    <published>2026-12-10T15:02:01.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/c6pw4ezx82wwo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="时政"/>
+    <content type="html">在中國，高等教育一直被視為通往穩定生活、「上岸」的敲門磚。然而，2026年高校畢業生人數創下歷史新高，加上經濟增長放緩，城鎮青年失業率升至近19%。BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的畢業生，並調查央國企招聘陷阱的幕後操盤人。</content>
+    <source>
+      <title>BBC 中文（待测试）</title>
+      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2aabefae-ae36-5877-add5-1d3da18e9022</id>
+    <title>中国汽车出口量首次在年内提前突破1000万辆，但国内销量已连续八个月下滑超20%</title>
+    <updated>2026-12-10T14:41:43.000Z</updated>
+    <author>
+      <name>左依</name>
+    </author>
+    <published>2026-12-10T14:41:43.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261210-%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%87%BA%E5%8F%A3%E9%87%8F%E9%A6%96%E6%AC%A1%E5%9C%A8%E5%B9%B4%E5%86%85%E7%AA%81%E7%A0%B41000%E4%B8%87%E8%BE%86%EF%BC%8C%E4%BD%86%E5%9B%BD%E5%86%85%E9%94%80%E9%87%8F%E5%B7%B2%E8%BF%9E%E7%BB%AD%E5%85%AB%E4%B8%AA%E6%9C%88%E4%B8%8B%E6%BB%91%E8%B6%8520"/>
+    <category term="时政"/>
+    <content type="html">中国汽车工业协会周四（12月10日）表示，今年1月至11月期间，中国汽车出口量已超过1000万辆，首次在年内突破千万，而新能源汽车占出口总量的一半以上。不过，该协会同时指出，国内市场依然承压。在结构性和周期性因素共同作用下，今年国内市场持续下滑，国内销量已经连续八个月下降超过20%。”</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:bafc9163-ba21-52c7-8a02-f6948b486c2f</id>
+    <title>每日一语 2026.12.9</title>
+    <updated>2026-12-10T14:27:44.000Z</updated>
+    <author>
+      <name>既要又要还要</name>
+    </author>
+    <published>2026-12-10T14:27:44.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734862.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;p&gt;政治不会放过你。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/5ea7257a510e7452fe20c6a595146dee6b3e9f91a689d66684e3c491e60095db.png" alt="image" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7cfa81ef-0529-5382-9bf4-cf6dc31dc142</id>
+    <title>万亿公债压顶    中美太空竞速</title>
+    <updated>2026-12-10T13:55:02.000Z</updated>
+    <author>
+      <name>曼谷特约记者 江枫</name>
+    </author>
+    <published>2026-12-10T13:55:02.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F/20261210-%E4%B8%87%E4%BA%BF%E5%85%AC%E5%80%BA%E5%8E%8B%E9%A1%B6-%E4%B8%AD%E7%BE%8E%E5%A4%AA%E7%A9%BA%E7%AB%9E%E9%80%9F"/>
+    <category term="时政"/>
+    <content type="html">2026年岁末之际，中美大国之间的地缘政治博弈正从地球表面的芯片出口管制升级为地球之外的太空基础设施竞逐。然而在极度烧钱的算力与太空探索竞赛中，全球金融体系已经亮起警惕‘高利率常态化’的红灯，提醒所有政策制定者、科技巨头与全球投资者低头审视前所未有的公债压力。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:6da6d749-22ea-5fdb-a5cd-d0d2329d3bae</id>
+    <title>《费加罗报》：欧盟拿出重磅措施应对中国的不公平竞争</title>
+    <updated>2026-12-10T13:50:05.000Z</updated>
+    <author>
+      <name>瑞迪</name>
+    </author>
+    <published>2026-12-10T13:50:05.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261210-%E8%B4%B9%E5%8A%A0%E7%BD%97%E6%8A%A5-%E6%AC%A7%E7%9B%9F%E6%8B%BF%E5%87%BA%E9%87%8D%E7%A3%85%E6%8E%AA%E6%96%BD%E5%BA%94%E5%AF%B9%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B8%8D%E5%85%AC%E5%B9%B3%E7%AB%9E%E4%BA%89"/>
+    <category term="时政"/>
+    <content type="html">围绕法国明年总统选举的话题占居10日出版的法国全国性大报头版版面。《费加罗报》聚焦最新一名加入参选人队伍的现任戛纳市长David Lisnard. 《解放报》则试图以法国南部城市卡尔卡松(Carcasonne) 在2026年市镇选举之后出现的变化，来解说倘若极右翼政党国民联盟执政，可能意味着什么。财经报刊《回声报》聚焦朝野围绕政府预算案争辩的僵局以及各派政治力量围绕退休金制度改革的争论。天主教报刊《十字架报》则重点关注难以引起各派政治力量重视的环境议题。关于中国，《回声报》和《费加罗报》都刊登文章，介绍欧盟委员会为应对中美等贸易大国压力，维护欧洲经贸利益而推出的新方案。《回声报》的报道强调，欧洲只是想面对北京谈判时能有更坚定的筹码，新提案是治标不治本的方案。《费加罗报》文章的标题则明确指出这项欧委会提案的目的是应对中国的不公平竞争。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:431ca45f-b224-5500-a933-7134de410d52</id>
+    <title>消息人士透露：DeepSeek拟以2500亿美元估值上市，较上一轮融资目标翻两倍</title>
+    <updated>2026-12-10T12:22:09.000Z</updated>
+    <author>
+      <name>左依</name>
+    </author>
+    <published>2026-12-10T12:22:09.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261210-%E6%B6%88%E6%81%AF%E4%BA%BA%E5%A3%AB%E9%80%8F%E9%9C%B2-deepseek%E6%8B%9F%E4%BB%A52500%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BC%B0%E5%80%BC%E4%B8%8A%E5%B8%82%EF%BC%8C%E8%BE%83%E4%B8%8A%E4%B8%80%E8%BD%AE%E8%9E%8D%E8%B5%84%E7%9B%AE%E6%A0%87%E7%BF%BB%E4%B8%A4%E5%80%8D"/>
+    <category term="时政"/>
+    <content type="html">路透独家消息显示，两位知情人士向路透社透露， DeepSeek计划在首次公开募股（IPO）中争取约2500亿美元的估值，并拟于明年2月初前向上海证券交易所提交上市申请文件。如果这一目标得以实现，DeepSeek的估值将接近几个月前水平的三倍。然而当前外界普遍对中国AI产业发展前景存疑，路透社11月底曾报道，美国出台的相关限制措施已经迫使至少一家中国AI企业推迟推出新模型。分析人士指出，随着美国最新限制措施生效，中国人工智能企业，包括DeepSeek在内，越来越需要依赖国产芯片，因为获取英伟达先进处理器的难度已显著增加。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:6598edb2-64af-503c-8b95-d5f803803568</id>
+    <title>搜狐新闻｜同在隧道中，两辆大巴的迥异命运</title>
+    <updated>2026-12-10T12:00:17.000Z</updated>
+    <author>
+      <name>既要又要还要</name>
+    </author>
+    <published>2026-12-10T12:00:17.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734861.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734861.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/d7aa5f3001b77c69c51c099ee6c2f46e6de5c2d004367fc7c9ab1d0435b1ca03.jpg" alt="" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/4c547005bd3b7e0e684a90fda582bbfbe6be7190cab85d8bf7ffef358d6b9923.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;12月5日，抢修人员在沈海高速福鼎段吉坑隧道内进行抢修作业。&lt;/p&gt;
+&lt;p&gt;文 | 王倩 李佳彤 田卓雅&lt;/p&gt;
+&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;搜狐新闻｜同在隧道中，两辆大巴的迥异命运&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%90%9C%E7%8B%90%E6%96%B0%E9%97%BB" target="_blank"&gt;原点记者&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.10&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/8JLOxMKp2asUHiGPiYpTAQ" target="_blank"&gt;微信公众号-搜狐新闻&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%90%89%E5%9D%91%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85" target="_blank"&gt;吉坑隧道事故&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;编辑 | 王潇&lt;/p&gt;
+&lt;p&gt;12月7日早上，福建漳州一家客运公司的会议室，四十多位大客车驾驶员聚在一起，讨论着前两天发生的沈海高速吉坑隧道事故中，鲁BC3986驾驶员的一个操作细节：车停下之后，门为什么没有在第一时间打开。&lt;/p&gt;
+&lt;p&gt;5日零时许，沈海高速吉坑隧道内一辆重型半挂货车起火，浓烟迅速蔓延，58部车辆被困。鲁BC3986客车内26人死亡、10人受伤，遇难者均来自这辆从山东威海开往福建莆田的大巴。生还者称，驾驶员未在起始阶段打开车门让乘客及时逃离，也未组织乘客逃生，后来两名驾驶员和售票员自行逃离车辆。&lt;/p&gt;
+&lt;p&gt;同一条隧道里，相隔一辆车的另一辆大巴，同样从山东开往福建，全员安全撤离。乘务员说，司乘人员发现情况不对，马上打开前后门，两名司机各守一个门，引导乘客下车，整个过程两到五分钟。同样的浓烟，两辆车结局不同。&lt;/p&gt;
+&lt;p&gt;事故调查仍在进行，但客运行业内部已经开始了关于“应急”的反思：当危险逼近，驾驶员的第一反应应当是什么？安全培训为何没能转化为现场处置能力？演练又怎样才能真正练到手上？&lt;/p&gt;
+&lt;h3&gt;“看到前面大巴司机的反应，感觉不可思议”&lt;/h3&gt;
+&lt;p&gt;“非常震惊。整个行业的人都很痛心。”林耀国是漳州一家客运车公司的负责人，从业13年，管理着大小客车上百部。&lt;/p&gt;
+&lt;p&gt;在他看来，鲁BC3986的驾驶员严重误判了情况，“司机必须要现场分析，根据现场的情况应急处置，前、后车门必须同时打开，叫所有人赶紧下车。再整车检查一遍，看车上还有没有人员，确定没有人员的话，驾驶员才可以撤离。”&lt;/p&gt;
+&lt;p&gt;“不是说他没有应急时间，完全有应急时间。”林耀国在新闻中注意到，事故现场附近还有另外一台大巴车，人员全部安全撤离，“对比太强烈了。这就是司机现场应急反应能力的差距。”&lt;/p&gt;
+&lt;p&gt;那辆和鲁BC3986相隔一辆车的大巴，同样从山东开往福建。该车乘务员邓先生在接受采访时回应，司乘人员发现情况不对，马上打开了前、后门，两个司机各守一个门，引导乘客下车，整个撤离过程花费两到五分钟。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/b9986212244622ef4ce32cd64ecef12af480961e8d5d3b1f7b90cb14d1bf7822.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;甘肃甘南一家客运车队的管理者孙卓看到新闻后的第一反应是“不可思议”。从业十多年，手下管着二十多名司机的孙卓说，司机的职责就是要组织、引导乘客疏散。“这趟车上，驾驶员好比班主任，出站那一刻，所有人的生命就交到你们手上了。”&lt;/p&gt;
+&lt;p&gt;孙卓介绍，他们车队也有与涉事车型一模一样的车。该车型除了前后门外，还有一处逃生门，四扇应急窗，不破坏玻璃、能打开的出口有7个，包括3个门，4扇窗。“就一个弹簧按钮，直接打开就行了。”&lt;/p&gt;
+&lt;p&gt;陕西的客运司机安康看到新闻，心里同样难受，觉得那位大巴司机的反应“有点迟钝了”。他设想自己在那个位置，“先观察，用最短的时间判断，确定过不去，就开门疏散。如果两个门，还要快一点。一个门的三十多座，最快一两分钟就能下完。”&lt;/p&gt;
+&lt;p&gt;林耀国从报道中看到，涉事客车的运营方是青岛青爱旅游汽车运输有限公司，这家公司成立时间不长，却已被多次处罚，“这家公司已经踩红线好几次。”他据此推测，对方平常疏于安全管理。&lt;/p&gt;
+&lt;p&gt;“企查查”信息显示，涉事客车所属的青爱公司成立于2025年7月。2026年4月至10月，半年内，该公司因“客运包车线路两端均不在车籍所在地"和“擅自改装已取得车辆运营证的车辆”等违法事实，三次受到行政处罚。在青岛公安交管部门公布的2026年10月高风险运输企业名单中，青爱公司在列。&lt;/p&gt;
+&lt;p&gt;案发当日，福鼎市公安局以涉嫌重大责任事故罪进行立案侦查，对逃生的起火货车驾驶员与后方客车司机等5名相关责任人员刑事拘留，案件正在进一步侦查中。&lt;/p&gt;
+&lt;h3&gt;“第一反应不是报警，是给老板打电话”&lt;/h3&gt;
+&lt;p&gt;多位客运从业者认为，问题不只出在某一个司机身上。日常安全培训如何补上应急操作的短板，是行业共同的考题。&lt;/p&gt;
+&lt;p&gt;安徽一家车队的老板张川管理着十几台客运大巴。车队的驾驶员每周三、周五晚上都会参加固定安全学习，但他直言“光学习，不到位”。他打算之后让司机每天发车前面对乘客演练：演示开应急窗、使用灭火器，一方面提醒乘客，一方面强化驾驶员的熟练度。&lt;/p&gt;
+&lt;p&gt;“很多司机遇事第一反应不是报警、不是开门，而是给老板打电话。”张川说，驾驶员的安全意识欠得太多。 他记得有一次，一名驾驶员在高速上爆胎，不打求救电话，不打应急电话，而是先打给他。“我是驾驶员出身，我敢说，相当一部分驾驶员都是这种心理素质。”&lt;/p&gt;
+&lt;p&gt;孙卓说，客运大巴出站前半个小时，车内两块电子屏幕就开始播放如何使用逃生门、灭火器、遇险逃生等安全告知视频。车子上高速跑十几分钟后，视频才能关闭。“但一般乘客也不太研究这些。”他安排了专人，每日一早一晚在司机群发布安全提醒，“我们每天每日都在强调安全。”&lt;/p&gt;
+&lt;p&gt;在林耀国看来，司机才是“定海神针”，“驾驶员一个人，可以救走整车人。只要司机培训够了，练出肌肉记忆，真出事不会慌。门一打开，给乘客说能走马上走，实在走不了，该破窗就破窗。两三分钟，就疏散好了。”&lt;/p&gt;
+&lt;p&gt;事实上，大巴车司机一直被要求常态化安全培训。交通运输部、公安部、应急管理部印发的《道路旅客运输企业安全管理规范》规定，客运驾驶员岗前培训不少于24学时；客运企业对客运驾驶员进行定期全覆盖培训，每人安全教育培训应当每月不少于2学时，内容应当包括：法律法规、典型交通事故案例、技能训练、安全驾驶经验交流、突发事件应急处置训练等。&lt;/p&gt;
+&lt;p&gt;林耀国的车队每月集中安全学习一次，培训时长约30分钟。培训大多是观看视频的形式，学习事故案例，司机再进行讨论。学习要签到，运管所有会有IP定位，人必须到公司，上传照片和地点。公司还会不定期组织消防演练，“放一个铁桶，点一把火，司机轮流使用灭火器去灭火。”林耀国说，即便没有一个同样的场景，有烟和火，司机还是会有真实的感受。&lt;/p&gt;
+&lt;p&gt;安康所在的运输公司，每周一早上开安全例会，要求全员参加，时长不少于一个半小时。先看事故视频，再传达公司会议精神，通报超速、超员、不按规定车道行驶的处理，讲防御性驾驶，会后还要讨论。“驾驶员在外地的，回来要补。”此外，还有不定期考核，组织驾驶员进行闭卷考试加实际操作。&lt;/p&gt;
+&lt;p&gt;“有的驾驶员，根本不知道应急开关在哪。”安康说，这种情况很少，但确实有，有的人是刚进公司，或者换了车型不熟悉。&lt;/p&gt;
+&lt;p&gt;“保持冷静，非常重要。”但在车队老板张川看来，即便完成了规定的安全学习，驾驶员的安全意识仍然达不到要求，处理应急问题照样慌乱。&lt;/p&gt;
+&lt;p&gt;“实质性的演练还是缺乏的。应急的情况千变万化，隧道这种事，驾驶员根本想不到。”张川说。&lt;/p&gt;
+&lt;p&gt;一名业内人士说，驾驶员安全培训也存在走过场的情况。“每家公司每个月都有安全学习教育，在手机上面做题目。很多时候就是把手机往那儿一放，人也不看，时间够了，学习就算通过了。”&lt;/p&gt;
+&lt;p&gt;“有的驾驶员，他只知道车上这个地方是应急门，但不知道怎么用。”张川补充说道，还有驾驶员觉得自己技术好，不会摊上这种事情，潜意识里演练就是别人的事。&lt;/p&gt;
+&lt;p&gt;他还提到，客运行业异地经营、挂靠脱管的车辆长期存在，“GPS在线，人已经脱离管理了”。在他看来，这也是安全培训难落地的背景。&lt;/p&gt;
+&lt;h3&gt;演练，能不能练到手上&lt;/h3&gt;
+&lt;p&gt;事故发生的当天，林耀国就组织了驾驶员线上学习。周末大多车辆外出，他要求所有驾驶员周一早上8点半，来公司进行车辆逐项核验。&lt;/p&gt;
+&lt;p&gt;检查灭火器、安全带、安全锤、底盘，更换临期灭火器，全部检查完毕已经过了10点。驾驶员再坐下来开会，一起分析这次事故。&lt;/p&gt;
+&lt;p&gt;会议最后的总结时，林耀国又强调了一遍，一旦发生类似情况，不考虑车，优先考虑人。“出现比较重大的事故，最不值钱就是车，那个时候车就是废铁。司机第一情况下，一定要安全把乘客送离。”&lt;/p&gt;
+&lt;p&gt;他的车队承接不少研学业务，日常管理中也在反复讲安全，“比如我们会分析，一个小孩在车上睡着了，假如司机没有去巡查，下车走了，夏天车上什么温度，会有什么后果。”&lt;/p&gt;
+&lt;p&gt;“一家企业如果没有安全，不要去谈盈利，赚再多钱没有用。像发生这种事情，一家企业干几辈子都不够应付这次的案件。没有安全，就没有后面的事。”&lt;/p&gt;
+&lt;p&gt;12月7日傍晚，林耀国接到当地交警通知，带着公司四十多位大客车驾驶员去参加“高速隧道桥面应急处置”专项培训。接下来，他还准备再开两三次安全警示会，并要求安全员每周固定往各个司机群发送警示案例，“这件事提醒着全国客运人时刻自省。”&lt;/p&gt;
+&lt;p&gt;7日上午，张川联系了当地交警支队的高速大队和县应急中心，申请在高速上做一次实战演练。“我们准备让乘客用真车去试，怎么敲玻璃，怎么逃生。车上你想不到的问题，各种情况都有。”&lt;/p&gt;
+&lt;p&gt;他现在对司机的最新要求是，每天出车前当着乘客演练一遍开应急门、应急天窗，灭火器、安全锤也挨个过手。从7日下午起，车队出车时照做。“跟坐飞机一样，空乘现场演示一遍，脑子里总归留点印象。”张川觉得，熟能生巧，长期练下来，驾驶员手上才有数。&lt;/p&gt;
+&lt;p&gt;12月8日，最高人民检察院对福建宁德吉坑隧道火灾事故案予以挂牌督办。事故调查还在进行。&lt;/p&gt;
+&lt;p&gt;（文内孙卓、安康为化名）&lt;/p&gt;
+&lt;p&gt;以独特的观点解释新闻的意义，用最真实的温度与态度守护独立思考的能力。一起来一次思想的碰撞吧。&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:af9a9e80-553b-5b68-8d5f-c3a97b5b2b5a</id>
+    <title>真实故事计划｜生育率敏感行业开始出清</title>
+    <updated>2026-12-10T11:57:16.000Z</updated>
+    <author>
+      <name>既要又要还要</name>
+    </author>
+    <published>2026-12-10T11:57:16.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734851.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734851.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/072823dc1e429aa3a38952abd4e03b1b5e89ac3f1fd59dd76d9ab87036b5ca2c.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/0a4a8932295ebfa68e75931ac5f0991503be17c37e5f11a1077ae3002abcce69.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;从月子中心、母婴店，到儿童乐园、幼儿园，人口结构变化带来的连锁反应，正沿着孩子成长的轨迹，一环环向后传递。&lt;/p&gt;
+&lt;p&gt;过去十年间，全国出生人口从1786万降到792万。&lt;/p&gt;
+&lt;p&gt;在一些从业者眼里，这已经是夕阳产业。有人苦撑，有人离场，也有人找到了新的活路。&lt;/p&gt;
+&lt;h3&gt;进账91.5元&lt;/h3&gt;
+&lt;p&gt;2026年11月下旬的一天，北京某天街一家97平米的儿童乐园，全天只卖出两件东西：一个60元的风火轮，一个31.5元的多美卡小车，进账91.5元。&lt;/p&gt;
+&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;真实故事计划｜生育率敏感行业开始出清&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%9C%9F%E5%AE%9E%E6%95%85%E4%BA%8B%E8%AE%A1%E5%88%92" target="_blank"&gt;真实故事计划&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.10&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/FSjiqYk2QpodKf1U-_baFw" target="_blank"&gt;微信公众号-真实故事计划&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%94%9F%E8%82%B2%E7%8E%87" target="_blank"&gt;生育率&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;33岁的陈默在北京干了这一行八年，最多时同时开着四家商场儿童乐园，如今只剩这一家。&lt;/p&gt;
+&lt;p&gt;2018、2019年是最火的时候。周末商场里的孩子像赶场一样，这个点学乒乓球，下个点上思维课，再下个点去学英语，他的店正好卡在孩子们的“课间”，门票40元就能玩一天。&lt;/p&gt;
+&lt;p&gt;“到了周末，店门口能排两三层家长，微信和支付宝一天五六十笔收款。刨去租金和人工，每家店一个月净赚两三万，旺季能到五六万。”说起那两年，陈默语气明显高了起来。&lt;/p&gt;
+&lt;p&gt;转折从2019年底开始。商场涨租、同场冒出四家竞品，加上随后几年的疫情，他陆续关掉几家店。疫情放开后，生意只好了不到半年就急转直下，“之后就是一年不如一年。”&lt;/p&gt;
+&lt;p&gt;即便如此，2026年元旦前后，陈默还是决定再赌一把。&lt;/p&gt;
+&lt;p&gt;他签下两年合同，背上每月2.7万元的租金和两个店员的工资，开了现在这家新店。上一年刚撤掉的旧店离这不算远，库房里攒下的设备放着也是放着，他想用新店接住老客。&lt;/p&gt;
+&lt;p&gt;可新店刚开张两天，看着账面上的收益，他“心里就一凉”。今年暑假期间，店里周六日也才卖一千多元，周中甚至有一天只卖了82元。以前429元一个的万代奥特曼变身器，每周能卖出去几个，现在摆了半年无人问津。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/d0015a30d821c4b15d946e445c32a632b6845f96a2d4156d1cf3758cf5ad8d82.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;图 ｜ 陈默的儿童乐园&lt;/p&gt;
+&lt;p&gt;玩具销售在商场里要面对杂物社的分流，在线上更拼不过低价。拼多多上蹲券买玩具，甚至比门店拿货价还便宜，大卖家平进平出走量、赚厂家返点，传统靠进销差价赚钱的小店根本无力招架。&lt;/p&gt;
+&lt;p&gt;店不在小区底商，没法去幼儿园引流，改区域、添新设备也收效甚微。要不要继续往里投钱，他一度陷入纠结：“万一之后生育率好起来了呢，就跟买彩票似的。”&lt;/p&gt;
+&lt;p&gt;几天前，一位曾在同一商场开撸猫馆、客群相近的朋友来找他聊天。盘完最近的生意，陈默原本还抱着一丝侥幸，觉得龙年出生的孩子不少，再挺两三年，等这波孩子长起来或许能好一点。&lt;/p&gt;
+&lt;p&gt;朋友当场拿出出生人口数据给他看——从2016年的1786万，一路跌到去年的792万。看完他彻底死了心：除非商场租金降下来，否则这行没有活路。&lt;/p&gt;
+&lt;p&gt;陈默还没离开，只是因为押金压在商场手里，“现在关店就拿不回来了，只能把剩下一年多硬挺过去”。&lt;/p&gt;
+&lt;p&gt;家里人看他天天着急上火，劝他回去上班，但他还是想自己做买卖，考虑过开九号电动车店、便利店，没再想过碰跟孩子有关的生意。&lt;/p&gt;
+&lt;p&gt;陈默不是个例。产房、月子中心、母婴店、儿童乐园、早教、幼儿园，这些靠一批批孩子接续的“生育率敏感行业”，曾经跟着孩子一起长大，如今也跟着孩子一起变少。&lt;/p&gt;
+&lt;h3&gt;换一群客人&lt;/h3&gt;
+&lt;p&gt;比起被合同和押金套牢的陈默，另一批更早感受到寒意的从业者，已经主动寻找出路。&lt;/p&gt;
+&lt;p&gt;凌晨三点，李敏和丈夫才把母婴店里的货搬空。能退的退给经销商，剩下的拉回家。房屋交接日期被临时提前，天亮后，这间铺子就要交给新租户改做美容。&lt;/p&gt;
+&lt;p&gt;两万元转让费加上退回的五千元押金，几乎抵得上他们关店前大半年的利润。最后那段时间，夫妻俩每天守店十一二个小时，扣掉4500元的房租、水电和物业，一个月只剩三四千元，有时一整天都等不来一个客人。&lt;/p&gt;
+&lt;p&gt;生意最好的时候，店里一个月营业额接近二十万，一天能卖三四箱奶粉；后来掉到十二三万，再滑到四五万。李敏说这是“温水煮青蛙”。&lt;/p&gt;
+&lt;p&gt;母婴店靠的是不断拉新，一个客户只做两三年。李敏一直盯着出生率看，按她的经验，前一年出生的孩子，才是次年的主力客源。龙年出生人口回升时，同行都盼着第二年能好做些，结果只是勉强持平。&lt;/p&gt;
+&lt;p&gt;门店上游也在跟着退潮。过去经销商舍得花钱维护门店，曾全包费用请她去武夷山玩三天两晚，年底两家经销商的饭局还曾经撞在同一天。如今，有的经销商已经关门，有的撤掉厦门办事处退回泉州。&lt;/p&gt;
+&lt;p&gt;品牌方拉新用的小罐试用装越来越少，甚至还开始绕过门店，直接给老客打电话、发短信，引导他们去更便宜的官方小程序下单。&lt;/p&gt;
+&lt;p&gt;关店后，李敏把主业换成了跨境电商，在速卖通上卖袜子，一个月能赚一万多元。老客户要奶粉，她依然送货上门或发快递。算下来，光是顺手给老客送货，这几个月赚得反而比关店前守店时多。  “丢的客户，肯定也没有房租贵。”&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/7fd29a1c03202dbe4ffca2f76b07c67c87466cf2c0f080735b081ade78dedbaf.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;图 ｜ 李敏曾经的母婴店&lt;/p&gt;
+&lt;p&gt;山水艺术幼儿园关门前的最后几天，楼上还是跑跳的孩子，楼下已经住进了几个老人。林凌挨个给家长打电话，把剩下的孩子转去她经营的另一所幼儿园。&lt;/p&gt;
+&lt;p&gt;这所园被她改成了养老院。“现在老龄化多严重啊，得跟着趋势走。”林凌有自己的现实考量，“场地空着也是空着，加上我们年纪大了，自己也有父母。”&lt;/p&gt;
+&lt;p&gt;原本的幼儿园带着院子，教室稍加改造就能住人，客源半径还比以前广了不少：孩子上幼儿园讲究就近，老人住进来不用天天接送，连周边县区的家庭都找了过来。&lt;/p&gt;
+&lt;p&gt;住进来的多是农村、郊区和工薪家庭的老人，不少已经不能自理。“家里上有老下有小，儿子要上班，请个住家保姆没四五千没人干，只能送到养老院。”&lt;/p&gt;
+&lt;p&gt;一个老人每月收两三千元。第一年收支平衡，第二年开始盈利，“现在一个月能赚万把块”。只是照护全年无休，琐事多、责任重，“钱没有当年办幼儿园可观，还很累”。&lt;/p&gt;
+&lt;p&gt;十多年前，林凌还是河南某三线城市的中学老师。二孩政策松动后，满大街都是孩子，她辞职办起民办幼儿园，完全不愁生源，一所园一年营收就能到百十来万。&lt;/p&gt;
+&lt;p&gt;如今，她手里还留着两所幼儿园。为了招生，学费降到每月八百八，发动家长转朋友圈、进小区做活动，报名就送园服书包，可这学期只新招来十个八个孩子，连一个班都凑不满。好不容易跟房东谈妥降租，两所园才勉强开下去。&lt;/p&gt;
+&lt;p&gt;“老师跟我们干了十几年，五险一金一直交着。”念着这些老员工，林凌还想再撑一撑。在她眼里，幼儿园早已成了夕阳产业：“孩子太少了，跟小孩有关的钱都难赚。”&lt;/p&gt;
+&lt;h3&gt;漫长的洗牌&lt;/h3&gt;
+&lt;p&gt;出生人口十年间缩水一半，并不意味着与孩子相关的需求彻底消失，而是终结了过去靠人口红利普涨的时代。&lt;/p&gt;
+&lt;p&gt;蛋糕不再变大，零售端整条产业链的利润开始重新分配。&lt;/p&gt;
+&lt;p&gt;奶粉巨头飞鹤2025年营收下降12.7%，归母净利润下降45.68%；澳优2026年上半年，羊奶粉和牛奶粉收入分别下降29.1%和45.6%。为了保住销量和利润，头部品牌开始削减渠道费用、收缩代理，直接绕开中间层触达消费者。&lt;/p&gt;
+&lt;p&gt;当上游收回渠道利润、线上又不断压低价格底线，靠进销差价的传统门店，生存空间迅速收窄。2016年二孩政策落地时，全国母婴实体店多达25万家，到2024年已缩减至12.9万家，业内预计2026年至少还要再减少1万家。&lt;/p&gt;
+&lt;p&gt;而在无法被线上替代的线下服务业里，出清则表现为供给过剩里的互相消耗。跑路潮和价格战，往往会把原本还能活下去的生意一起拖下水。&lt;/p&gt;
+&lt;p&gt;在儿童乐园、早教这类高度依赖预付费的赛道，疫情放开后，一些新进品牌走起快招路子，先拓店再放加盟，不再指望靠赚顾客的钱活下去。同行频频跑路，消耗的是整个行业的信用，家长也不敢再轻易办卡。&lt;/p&gt;
+&lt;p&gt;而在月子中心，消耗则直接演变成了价格战。月子中心的固定成本占比高达65%，但90%的同行都卷进了价格战。“不跟着降价就没客源，降价就亏本。”&lt;/p&gt;
+&lt;p&gt;2026年，常德、南宁、长沙、成都等地接连出现月子中心突然关门、客户退费和员工讨薪，不少门店入住率并不差，却在同行压价中住得越满、亏得越多。&lt;/p&gt;
+&lt;p&gt;市场里的商铺撑不住还能关门止损，甩掉房租重新来过；但落到医院、幼儿园和小学，牵扯公共服务与庞大的从业群体，退场和转身都没那么干脆。&lt;/p&gt;
+&lt;p&gt;最上游的产房最先空下来。安徽广德、福建莆田、江西赣州等地，均有医院暂停或停止了分娩服务。按国家卫健委的建议，人口30万以下的县，县医院和中医院的妇产科、儿科，要优先整合到县级妇幼保健院。&lt;/p&gt;
+&lt;p&gt;县级妇幼自身也在收缩。一位刚考上家乡县妇幼编制的医护，8月初去报到，院方就找她谈话：妇产科“人满为患，只能缩减不能进人”，医院正准备往综合方向转型。直到现在，她还在各个科室之间轮转。&lt;/p&gt;
+&lt;p&gt;沿着孩子的年龄线往后，压力已经落到学校和老师头上。教育部统计公报显示，2025年全国幼儿园减少2.14万所，在园幼儿少了约358万人，学前教育专任教师减少21.93万人，全国小学在校生也减少了约406万人。&lt;/p&gt;
+&lt;p&gt;许多从业者曾指望熬走同行就能迎来拐点，但出生人口的下滑不是一次性冲击。只要出生率还在下移，淘汰掉一批竞争者后，剩下的盘子依然不够分。&lt;/p&gt;
+&lt;p&gt;多地开始鼓励将闲置幼儿园改建为养老设施，但能像林凌那样腾出场地转出一条路的毕竟是少数；更多人面对的是直接退场。&lt;/p&gt;
+&lt;p&gt;林凌记得，当地教体局开会时多次提醒：实在经营不下去就尽早申请闭园，别等到房租和工资都付不出来。在她认识的同行里，已经有约三分之一不再办园。&lt;/p&gt;
+&lt;p&gt;跟着林凌干了十几年的老师们，知道幼儿园快撑不住了，早有了心理准备。林凌自己也清楚，真到了扛不住那天，还是得及时止损。&lt;/p&gt;
+&lt;p&gt;“我现在都是一个学期一个学期观望，不行就关。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;本文原载于公众号：真故研究室&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;撰文｜齐雅礼&lt;/p&gt;
+&lt;p&gt;编辑｜张   铎&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ce71dd57-0227-5950-86df-79c5f3b18d4f</id>
+    <title>澳大利亚：北京测试运载“大规模杀伤性武器”系统</title>
+    <updated>2026-12-10T11:46:46.000Z</updated>
+    <author>
+      <name>艾娃</name>
+    </author>
+    <published>2026-12-10T11:46:46.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261210-%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A-%E5%8C%97%E4%BA%AC%E6%B5%8B%E8%AF%95%E8%BF%90%E8%BD%BD-%E5%A4%A7%E8%A7%84%E6%A8%A1%E6%9D%80%E4%BC%A4%E6%80%A7%E6%AD%A6%E5%99%A8-%E7%B3%BB%E7%BB%9F"/>
+    <category term="时政"/>
+    <content type="html">澳大利亚认为中国7月在南太平洋进行的一次远程导弹发射，测试了一种具备运载“大规模杀伤性武器”的系统。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:3713c66c-2d88-5ab2-82f2-e11132cc472a</id>
+    <title>【异闻观止】西安公安｜今年以来，全国多所高校接连通报学生违规“翻墙”真实案例</title>
+    <updated>2026-12-10T11:46:07.000Z</updated>
+    <author>
+      <name>既要又要还要</name>
+    </author>
+    <published>2026-12-10T11:46:07.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734840.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734840.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/4c2e504787e2ea05d81471f5deaf8fd307018265ed8d4be06b4b5ed7ecc2301a.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;【异闻观止】成都公安｜警方科普：“墙”是我国官方网络审查监管系统，新闻专业学生翻墙浏览境外反华媒体被国家安全机关抓获&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%88%90%E9%83%BD%E5%85%AC%E5%AE%89" target="_blank"&gt;西安公安&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.10&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/6WusbddwPOzB47ip2UqFAA" target="_blank"&gt;微信公众号-成都公安&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%BF%BB%E5%A2%99" target="_blank"&gt;翻墙&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%80%81%E5%A4%A7%E5%93%A5%E9%A6%86" target="_blank"&gt;老大哥馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;本文引用或部分引用的作品，版权按照政府宣传材料和历史文件进行处理。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;&lt;strong&gt;CDT编者按：&lt;/strong&gt;近日，微信公众号“成都公安”转发了西安公安12月9日公布的一批“翻墙”警示案例，原标题为《高校生田某多次“翻墙”，主动接触境外敌对人员，收费炒作国内敏感事件、提供抹黑素材，出国接受培训搜集负面材料，被抓获》。文章在解释“什么是翻墙”时写道：“‘墙’即防火墙，是我国官方网络审查监管系统”。文章称，通过非官方授权的渠道访问境外网络，“无论动机如何、时长多少”，都属于非法“翻墙”，使用境外SIM卡、漫游服务访问受限网站也在其列；使用外服网游加速器等被动触发的情况则被归为“无意翻墙”。文章例举了多个因为翻墙遭到处罚的案例，建议学生“&lt;strong&gt;坚持通过央视、官媒、校内平台获取资讯&lt;/strong&gt;”。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;12月9日，西安公安公布一批警示案例。&lt;/p&gt;
+&lt;p&gt;在很多大学生眼里，翻墙只是解锁网络“自由”的小操作，是日常摸鱼、查资料的便捷方式，无伤大雅、无人追责。但真相远比你想象的严重，无数学生因为一时侥幸踩坑，留下终身遗憾。&lt;/p&gt;
+&lt;p&gt;“翻墙”既是违法行为，更是违纪行为。这不是一句口号——今年以来，全国多所高校接连通报学生因违规“翻墙”受到处理的真实案例，每一次通报的背后，都是一个被记入档案、要拿前途买单的教训。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;学生典型警示案例&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;案例1：高校学生李某翻墙登录境外招聘，从此坠入深渊&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;学生李某刷短视频看到高薪兼职广告，对方通过境外聊天软件对接，谎称走私一单赚五六万。李某翻墙沟通后偷渡出境，刚跨过边境就被持枪人员控制，人身自由完全剥夺，遭受暴力胁迫，后经家属报警、驻外使馆协助才平安回国。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;案例2：某研究生因翻墙感染勒索病毒，论文被加密&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;某研究生为查阅外文文献，下载“免费VPN”后电脑感染“勒索病毒”，毕业论文及实验数据全部被加密，黑客索要1比特币（约30万元）。因数据无法恢复，该生被迫延期毕业，并向警方报案&lt;strong&gt;（但因使用翻墙工具，未获立案支持）&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;案例3：某高校生田某长期翻墙浏览境外反华媒体，被境外势力侵蚀&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;某高校新闻专业学生田某，长期翻墙浏览境外反华媒体，思想被错误信息侵蚀。主动与境外敌对人员联络，收受经费炒作国内敏感事件、提供抹黑素材，还搭建反动网站散布谣言，出国接受敌对组织培训搜集负面材料。最终被国家安全机关抓获，依法追究刑事责任。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;案例4：某高校一名学生多次翻墙浏览、传播不良信息，被公安机关调查并谈话&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;某高校一名学生多次通过VPN翻墙软件违规登录境外网站，浏览不良信息，并&lt;strong&gt;以截图、录屏等方式保存后转发至宿舍微信群内，随即被公安机关调查并谈话&lt;/strong&gt;；其行为严重违反了国家互联网管理相关规定。后经学校研究决定，给予该生留校察看处分，处分期为12个月；同时记入本人档案、如实向用人单位反馈相关情况。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;案例5：阮某兜售翻墙VPN账号获利，被刑事拘留&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;2022年10月至2024年2月，阮某在网上开店、社交平台兜售翻墙 VPN 账号，一个账号卖给多人使用；2023 年 3 月聘请谭某做客服对接客户下载、登录教程，累计获利上百万元。2024 年 3 月警方跨省抓捕二人，以涉嫌提供侵入、非法控制计算机信息系统程序、工具罪刑事拘留。不少学生购买的翻墙软件，就来自这类犯罪团伙，软件自带木马，窃取手机照片、支付信息、账号密码。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;什么是“翻墙”？哪些行为属于“翻墙”&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;“墙”即防火墙，是我国官方网络审查监管系统。&lt;/strong&gt;翻墙指借助VPN、境外游戏加速器、代理插件等非官方技术，绕过IP封锁、内容过滤，非法访问境外受限网站、软件的违规行为。&lt;/p&gt;
+&lt;p&gt;分为有意翻墙、无意翻墙两类：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;有意翻墙：主动下载VPN、各类加速工具，手动修改网络设置，刻意登录境外社交、资讯、招聘、投资平台。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;无意翻墙：不了解软件后台机制被动触发，比如使用外服网游加速器、安装涉黄赌不明APP，软件后台自动跨境联网。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;strong&gt;哪些行为属于“翻墙”？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;根据《中华人民共和国计算机信息网络国际联网管理暂行规定》，&lt;strong&gt;只要是通过非官方授权的渠道访问境外网络，无论动机如何、时长多少，都属于非法“翻墙”行为&lt;/strong&gt;，包括但不限于：&lt;/p&gt;
+&lt;p&gt;购买/使用非正规VPN工具：市面上流通的各类“加速器”“跨境上网工具”，只要是能突破网络限制访问境外受限网站的，都属于非法翻墙工具。&lt;/p&gt;
+&lt;p&gt;安装修改网络配置的软件/插件：通过浏览器插件、系统代理设置、破解软件等方式绕过监管访问境外网站。&lt;/p&gt;
+&lt;p&gt;租用境外服务器自建翻墙渠道：自己搭建VPN、代理节点供个人或他人使用，这种行为性质更严重，还可能触犯“提供侵入、非法控制计算机信息系统程序、工具罪”。&lt;/p&gt;
+&lt;p&gt;使用境外SIM卡、漫游服务访问受限网站：&lt;strong&gt;部分人以为用境外手机卡上网就不算违法，本质上仍然属于绕过国内监管的非法联网行为。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;通过“翻墙路由器”“翻墙盒子”等硬件设备上网：专门改装的网络硬件设备，只要能实现非法访问境外网站的功能，使用即违法。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;“翻墙”行为的法律与纪律后果&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;《中华人民共和国计算机信息网络国际联网管理暂行规定》第六条：计算机信息网络直接进行国际联网，必须使用国家公用电信网提供的国际出入口信道。任何单位和个人不得自行建立或者使用其他信道进行国际联网。违反上述规定的，由公安机关依法给予警告、罚款等处罚。&lt;/p&gt;
+&lt;p&gt;《中国共产党纪律处分条例》第五十条、五十一条、五十二条：私自阅看、浏览、收听、传播涉及违规政治内容的网络文本、图片、音频、视频资料的，情节严重的，给予警告、严重警告或者撤销党内职务处分。&lt;/p&gt;
+&lt;p&gt;《中国共产党党员网络行为规定》第十四条：党员不得擅自建立、使用非法定信道浏览、访问、使用境外的网站、应用程序等。违反上述规定的，根据行为性质和情节轻重，依规依纪追究责任；涉嫌违法犯罪的，按照有关法律规定处理。&lt;/p&gt;
+&lt;p&gt;《中华人民共和国计算机信息网络国际联网管理暂行规定》第十四条：违反本规定第六条规定的，由公安机关责令停止联网，给予警告，&lt;strong&gt;可以并处15000元以下的罚款&lt;/strong&gt;；有违法所得的，没收违法所得。 &lt;/p&gt;
+&lt;p&gt;《中华人民共和国网络安全法》第二十九条：任何个人和组织不得从事非法侵入他人网络、干扰他人网络正常功能、窃取网络数据等危害网络安全的活动；不得提供专门用于从事侵入网络、干扰网络正常功能及防护措施、窃取网络数据等危害网络安全活动的程序、工具；明知他人从事危害网络安全的活动的，不得为其提供技术支持、广告推广、支付结算等帮助。&lt;/p&gt;
+&lt;p&gt;《中华人民共和国刑法》第二百八十五条：提供侵入、非法控制计算机信息系统程序、工具，情节严重的，会处以三年以下有期徒刑或者拘役，并处罚金；情节特别严重的，处三年以上七年以下有期徒刑，并处罚金。&lt;/p&gt;
+&lt;p&gt;如果行为人使用“翻墙”软件获得某些不实言论、信息后，进行散布、造谣，并造成不良影响的，还可能会触犯“寻衅滋事罪”或者“诽谤罪”等，或将受到刑事处罚。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;非法“翻墙”三大核心危害&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;个人财产与隐私泄露。绝大多数免费、付费翻墙软件无安全备案，服务器设在境外，自带木马后门。使用时你的账号密码、支付银行卡、通讯录、论文、照片定位数据会被后台窃取，极易遭遇跨境电信诈骗、资金盗刷。上海大学曾有研究生使用免费VPN，电脑中勒索病毒，毕业论文、实验数据全部加密，黑客索要高额赎金，最终被迫延期毕业。&lt;/p&gt;
+&lt;p&gt;极易落入境外诈骗、人口贩卖陷阱。境外聊天、招聘、投资平台充斥高薪偷渡、虚假理财骗局。学生翻墙接触后，容易被诱导偷渡出境，人身自由被控制、遭受殴打，被迫从事电诈、走私等违法活动，轻则财产尽失，重则人身安全受到严重威胁。&lt;/p&gt;
+&lt;p&gt;国家安全风险，遭受意识形态渗透。大量翻墙工具由境外间谍、敌对势力控制，后台持续回传设备内科研、校园、地理信息；境外平台充斥反华、极端、暴力虚假信息，专门针对青年学生洗脑拉拢，严重者会被策反，搜集涉密信息、发布抹黑言论，触犯危害国家安全相关罪名。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;结语&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;网络空间绝非法外之地，一次一时好奇的翻墙行为，可能带来罚款、处分、刑事案底、政审淘汰等终身不可逆的后果。广大青年学生应当树立法治与国家安全意识，依法文明上网，守住网络底线，守护个人前途与国家网络安全。&lt;/p&gt;
+&lt;p&gt;严守法律红线，坚决抵制一切翻墙工具。不下载、不购买、不分享VPN、境外加速器、代理插件；不主动翻墙访问境外网站、社交软件。确有外文文献、国际学术交流需求，向学校网信、图书馆申请官方合规跨境学术通道。&lt;/p&gt;
+&lt;p&gt;规范软件下载渠道，警惕风险应用。仅在手机官方应用商店安装软件，拒绝来路不明、标注“海外加速”“翻墙上网”的App、浏览器插件；不随意点击境外陌生链接。&lt;/p&gt;
+&lt;p&gt;树立国家安全意识，自觉抵御不良信息。坚持通过央视、官媒、校内平台获取资讯，不浏览、不评论、不转发境外平台未经证实的谣言、反华内容；发现推广翻墙、境外诈骗、有害信息，通过12377网信举报平台举报。&lt;/p&gt;
+&lt;p&gt;保护个人信息，防范财产与人身风险。不在境外网站填写身份证、银行卡、家庭住址等敏感信息；不轻信“境外高薪、一月百万、零风险海外理财”广告，拒绝任何偷渡出境、远程刷单、跨境兼职邀约。&lt;/p&gt;
+&lt;p&gt;来源：西安公安&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:08d5bd04-5cc3-5b32-9e9b-904a04215ae3</id>
+    <title>视频 芬兰与俄罗斯之间的边界</title>
+    <updated>2026-12-10T10:49:49.000Z</updated>
+    <author>
+      <name>罗拉</name>
+    </author>
+    <published>2026-12-10T10:49:49.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261210-%E8%A7%86%E9%A2%91-%E8%8A%AC%E5%85%B0%E4%B8%8E%E4%BF%84%E7%BD%97%E6%96%AF%E4%B9%8B%E9%97%B4%E7%9A%84%E8%BE%B9%E7%95%8C"/>
+    <category term="时政"/>
+    <content type="html">在芬兰城市伊马特拉，距离芬兰与俄罗斯边境仅7公里，自2023年底以来一直处于关闭状态。在12月6日在芬兰独立109周年纪念日当天，约8千人聆听了西贝柳斯的《芬兰颂》。这部作品创作于1899年，旨在抗议俄罗斯对芬兰的“俄罗斯化”。法国国际广播电台（RFI）采访了前来参加庆祝活动的芬兰民众。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:52cf357f-dc7c-5dcd-84b3-c15e5eaa340b</id>
+    <title>「洗過頭」了嗎？來揭開洗澡迷思真相</title>
+    <updated>2026-12-10T10:09:52.000Z</updated>
+    <author>
+      <name>BBC 中文（待测试）</name>
+    </author>
+    <published>2026-12-10T10:09:52.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/c8r4g7642v1no/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="时政"/>
+    <content type="html">在 #ShowerTok 話題標籤下，網紅們正把原本平凡的淋浴變成繁複的美容儀式。但這些額外步驟和產品，真的對我們的皮膚有益嗎？</content>
+    <source>
+      <title>BBC 中文（待测试）</title>
+      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:06177318-722f-507a-8f9b-acce1916a1a5</id>
+    <title>极昼工作室｜34岁被大厂裁员后，我干了30份日结工</title>
+    <updated>2026-12-10T10:00:46.000Z</updated>
+    <author>
+      <name>不忘初心</name>
+    </author>
+    <published>2026-12-10T10:00:46.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734837.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734837.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/8abaa7187c5dcb2ff46687b43d3d26456f6e3219eb3f68779bb795e3c645e9ba.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;34岁被大厂裁员后，我干了30份日结工&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%9E%81%E6%98%BC%E5%B7%A5%E4%BD%9C%E5%AE%A4" target="_blank"&gt;吕煦宬&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.7&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://archive.is/uuKni" target="_blank"&gt;微信公众号“极昼工作室”&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%97%A5%E7%BB%93%E5%B7%A5" target="_blank"&gt;日结工&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%AF%9D%E8%AF%AD%E9%A6%86" target="_blank"&gt;话语馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;34岁这年，郭锵锵被互联网大厂裁员了。接下来近一年，她一头扎进日结市场，前后干了 30 多种活儿。&lt;/p&gt;
+&lt;p&gt;这些活儿形形色色：帮摄影师搬道具、陪人办出院手续、在后厨擦土豆丝，也穿上人偶服，在广告片里扮演一个发疯的打工人，又或者去听一场30元报酬的公益讲座。&lt;/p&gt;
+&lt;p&gt;从年薪30万到一单挣几十、几百元，她没有“脱下长衫”的挣扎，觉得这是“弯腰捡小钱”，也给失业后的生活建立了新秩序。&lt;/p&gt;
+&lt;p&gt;一些大厂人看了她的日结经历，觉得“很治愈”，提供了失业后的另一种可能。但做得越久，郭锵锵自己却越感受到，灵活就业背后的局限。&lt;/p&gt;
+&lt;p&gt;以下是她的讲述。&lt;/p&gt;
+&lt;p&gt;文丨吕煦宬&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/3d00b6e393d21b702ddbd98526c7413f342b5168d1ba555b50dd8f377ed82a28.png" alt="image" /&gt;&lt;/p&gt;
+&lt;p&gt;我做日结最直接的原因，是找不到合适的工作——被裁前，我就在投简历，但都没有回音。在家待着，我妈催我出去找活儿干。&lt;strong&gt;她说如果我40岁在家躺平了，她能接受，但我34岁，还这么年轻。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;与其在家焦虑，不如先做点什么。我最初想做咖啡师，专门办了健康证，但面试都没过，说不要零经验的。摇奶茶的也问过，对方说只招18-25岁的。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;我的第一份日结工，是在社交平台上找到的。一条帖子招摄影助理，刚好在我家附近。一开始，摄影师和另一个女生说好了。后来那个女生“鸽”了，摄影师问我能不能顶上，我马上答应。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;那天上午，送完孩子，我骑小电驴到了地铁站，开始帮忙搬相机、箱子、道具。到了活动现场，我负责站在粉色气球前，喊“321”，引导大家拍照。下午一点半，拍摄结束，200元到账。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;这之后，我开始找各种活儿，特别是钱多、活轻松、离家近的日结。在社交平台，我搜关键词“兼职”，加上地名，搜多了，就驯化了大数据，首页老给我推。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;比如我接到了一个小区物业的活儿，调研居民改造意愿。不需要什么技巧，敢跟人沟通就行，一天300块。按照名单，一个个给居民打电话或上门调研，不过就是费口舌、费腿。这个项目持续了一周，我赚了2000多元。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;我也主动发帖，揽陪诊、跑腿一类的活儿。&lt;strong&gt;有客户让我陪她去办孩子的出院手续。我只是帮忙推了一下轮椅，就拿了150块。还有个男孩在国外，让我帮打电话，咨询社保里的钱能不能取出来，给了我50块。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/3008c723d184746039ce01d4472e12ae00b6b538290c5d800269247a92aa809b.png" alt="image" /&gt;&lt;/p&gt;
+&lt;p&gt;● 做摄影助理时搬的设备。讲述者 提供&lt;/p&gt;
+&lt;p&gt;做日结，我没有脱下长衫的挣扎，在我看来是弯腰捡小钱，还给生活建立了新秩序。有个半导体工厂老板找过我，说如果我实在找不到工作，可以去他的工厂。每个月6500，每周工作五天半，我婉拒了。这点工资，干点啥不好。我找工作的要求是月薪一万，离家近，不加班。&lt;/p&gt;
+&lt;p&gt;今年5月，也就是失业的第三个月，我算了下，日结收入有7000多元。最大的收入，是给外国游客做问卷。这个活儿也是我在社交平台上刷到的，计件制，填一份问卷赚20块。&lt;/p&gt;
+&lt;p&gt;这是个碰运气的活儿。有时四个小时就能做20份，但有次我连续被五个游客拒绝，到下午六点，才收到10份。调研对样本也有要求，得是中青年、自由行的游客。但总体上算时间灵活、性价比高的了。&lt;/p&gt;
+&lt;p&gt;其次是自媒体流量费。那段时间，我把做日结的体验都发在公众号上，涨粉很快，一天两三百，总数快1万粉，当时都以为自媒体要成功了。&lt;/p&gt;
+&lt;p&gt;但日结工主打一个“手停口停”，收入不稳定。到下个月，做问卷的活没了，收入掉到了5000元。自媒体被限流，连带着陪诊、跑腿的活也少了。&lt;/p&gt;
+&lt;p&gt;暑假来了，7月份，我的收入变成三位数，579元，大部分是流量费。&lt;/p&gt;
+&lt;p&gt;那个月我带娃去湖北过暑假。&lt;strong&gt;唯一的日结活，是去家附近的党群服务中心，听了场公益法律宣传讲座。签完到，就可以找对接人领30元。人在会场就行，玩手机也没事。市场上，这种活儿叫“会议充场”。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;我加入了一个中介拉的志愿者群，经常协助各种工会活动。比如最近一次，是去一个竞赛现场当志愿者。距离不近，骑小电驴要半小时，得干一天，让我出门的动力是日结300元。活动开始前，需求方在群里问，谁能做表格文档。虽然我讨厌数学，但觉得办公三件套还是可以轻松拿捏的。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;到了后才知道，我的一个任务是统计分数，算出冠亚季军。&lt;strong&gt;关键是，专家不打分，只告诉我们，谁第一名、谁第二名，让我们自己编具体的分数。还不能瞎填，要符合他给的排序，分大分项、小分项。我们弄了好半天，用AI编了三张表，才搞定。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;这让我想起在大厂的日子，很多工作也是“屎上雕花”——上面的人拍拍脑袋，下面的人跑断腿。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/0aa32060f15ecfc83f6070bc36bcc092bb952f54482fcb822020f2d83b45062d.png" alt="image" /&gt;&lt;/p&gt;
+&lt;p&gt;● “会议充场”。讲述者 提供&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/f6eabe7f98fbd2daf5609601a59197b46a8db11f61bb452e8b9bf94444bb62ad.png" alt="image" /&gt;&lt;/p&gt;
+&lt;p&gt;我不喜欢过去在大厂的工作，就是为了赚钱。&lt;strong&gt;但现在想，大厂真的是普通人赚钱的捷径。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;失业前，我的年薪是30万。按每月22个工作日算，时薪是142块。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;现在看，我也算尝过时代红利了。2017年，硕士毕业，我拿到了3家大公司的offer，进了其中名头最响的保险巨头A公司，做总部管培生。我的第一学历是三本，放在现在，简历初筛都过不了。&lt;strong&gt;那时候，应届生转正，每年有七八万的年终奖。团建说走就走，住五星级酒店、吃黑珍珠餐厅。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;四年前，进互联网大厂也不算难。我把简历挂到平台上，没过几分钟就被领导看到了。她也是A公司出来的，甚至我的大领导也是。面试时，大领导提醒说，保险在大厂里算是边缘业务。但当时我很看好互联网，也对大厂有滤镜。我告诉大领导：“信心比黄金更珍贵。”&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;那时候我对未来充满期待。傍晚，租房中介带我去看房、熟悉环境，我坐在他的电动车后面，绕办公楼溜了一圈。我还记得，那天天空是深蓝色的，几栋高楼方方正正，玻璃格子透出白光，非常气派。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;入职后，工作挺顺利的，当时的领导对我特别好。2个月后，我和前夫在附近一个新楼盘买了房，花了400万。这之后，房价还小涨了一波。&lt;strong&gt;当时感觉自己每个节点都踩对了，像是在人生巅峰。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;但变化很快一个接一个来了。&lt;strong&gt;房价跌了，婚姻出问题了，工作也越来越危险。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;部门业绩不好，招我进来的两个领导陆续离职。组织架构三个月一变，看着熟悉的面孔一个个离开，我开始找“活水”的机会，后来争取去到了新业务线，但又遇上了不对付的领导。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;我的新岗位相当于传话的角色，收集一线业务员的工作进展，再汇报给领导。新领导很抠细节，但我是个粗线条的人。在会上，我答不出来她追问的细节，她会当众点我的名字，说：“怎么这么基础的东西都不知道？”&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;我对数字不敏感，这些年是硬着头皮在做数据分析，只能分析到表层。领导不会直说自己的标准，要我猜。我脑子不够灵光，得反复沟通。好不容易磨出来的，她也不满意。她想要一个和她想象中一样的样板间，有同事确实能做到。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;大厂里，有同事很拼。在之前的部门，我一直拿的是B的绩效。拿A的男同事，每天晚上自觉加班到12点。他人很聪明、逻辑强，做PPT、汇报的能力都比我好。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;去年年底，我还在冲刺月底的业务，正算完一个很难搞的佣金。领导突然出现，敲了敲我的桌子说：“我们找地方聊一聊。”&lt;strong&gt;我当时就知道，是要裁我了。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;市场上不缺我这样的大基层，比我年轻的，薪水要得还更少。&lt;strong&gt;我在大厂调部门时，他们没多久就找来一个女生顶替我的岗位。她不到30岁，也是A公司出来的。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;其实最后那半年，我一直有被裁的危机感，已经把工作当日结做了。正式离职前，我就在找工作。当时有朋友内推了保险公司的岗位，简历发过去就没了下文。这些年，保险行业也在缩水。&lt;/p&gt;
+&lt;p&gt;被裁员3个月后，我等到了第一次面试机会，也是朋友的内推。那天我特意化了妆，穿了西装，很久没这么正式了。我花了两个小时，从郊区去到公司，大概20分钟结束了面试。面试官评价我能干，但稳定性不足。我猜想还是因为年龄和薪酬。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/f63506c6ec6835964d579a0c114558b7f836a1f234bdb75041410e46ee3983ec.png" alt="image" /&gt;&lt;/p&gt;
+&lt;p&gt;被裁后很长一段时间，我没有太大焦虑。&lt;strong&gt;我是那种每次快红灯的时候，就会慢下来的人。骑着小电驴慢悠悠到斑马线，耐心等红灯再过马路。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;我觉得人生也是这样，与其冒风险，不如慢一点。这年头，只要不加杠杆不梭哈，&lt;strong&gt;一个有手有脚的正常人是很难饿死的。而且我比较幸运的是，没有车贷和房贷。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;被裁后，我也想给自己放个长假，体验一些没做过的事。我在一个广告片的拍摄现场，扮过人偶“苦瓜小姐”。导演让我演出打工人“平静的疯感”。我双手用力捶桌面、砸键盘，把文件举过头顶，再扔下去，把我没在职场发过的疯都发了一遍，挺好玩的。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;为了让我的健康证回本，我还做了一次后厨帮工。那天，我摘了一大箱豆角，洗菜，还擦了20斤土豆丝。我平常不做家务，站到第三个小时时，腿已经僵了。4小时，收入92块，时薪23块。我只干了一次，太累了，身体吃不消。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/f607fa4ef46b34f9dab2a299b515b5e4948076e0faa694245dca97b6ddbdc414.png" alt="image" /&gt;&lt;/p&gt;
+&lt;p&gt;● 扮人偶时工作人员给的一个挂脖风扇，防中暑。讲述者 提供&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/350b185ef4547b38043e0bd742e2dcaf8e4be957aa1faca5450cd4be37d00121.png" alt="image" /&gt;&lt;/p&gt;
+&lt;p&gt;● 做日结的后厨。讲述者 提供&lt;/p&gt;
+&lt;p&gt;失业半年的时候，我专门算了账，各种收入加起来，只有2万多，没有之前打工一个月工资高。&lt;/p&gt;
+&lt;p&gt;日结做久了，也想找到一些更稳定的收入来源，找新方向，最好工作和带娃能平衡。8月份的时候，我刷到一个托管班老师的招聘，离我家很近。我应聘进去做老师，想打探一下这门生意怎么样，有没有可能自己也开一家。&lt;/p&gt;
+&lt;p&gt;一开始，说好工作时间是每天下午三点半到晚上七点半，负责接孩子、辅导12个五年级小朋友的英语作业，4个小时100块钱。我寻思，收入刚好够交社保，不耽误白天的事，还能包一顿晚饭。&lt;/p&gt;
+&lt;p&gt;结果，只有第一天是准时下班的。学生的作业变多，我的工作量也跟着变多。托管班的老板不满意我每天卡着点来上下班。有天晚上八点多，我要下班了，他给我塞了一张隔壁班的英语卷子，让我教那个学生写。我拒绝了，说家里还有事。&lt;/p&gt;
+&lt;p&gt;自己开托管班也不一定能挣多少钱。20多个学生，一个人收1200块，包一顿饭，还要管作业。场地的成本一年最少也要七八万吧，还有老师的人工，还要承担各种风险。&lt;/p&gt;
+&lt;p&gt;我想过要不要当“人贩子”，做日结工中介。中介抽成少的十几二十块，多的可能上百。我碰到过黑中介，最后结款给的和最初答应的不一样。我去找中间人协调，最后钱到手了，但那个中介很不服气，骂我“傻逼”，我没回他。&lt;strong&gt;在日结的市场里，这种恶意是很直白的。不像在公司，可能是暗戳戳的。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;我看过一个委托我跑腿的人的首页。他接各种服务，跑腿、喂猫，再外包订单，赚差价。我找到这个人，结果他说，让我先交一笔会费。我猜，可能他手上的也不是一手资源。日结市场特别不透明，抽成到最后，不剩多少钱了。不像公司开工资，起码是明码标价的。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;不少大厂人关注我的账号，说我的日结经历很治愈。我不知道治愈在哪里，可能是因为提供了失业后各种可能性。但我自己做到现在，觉得日结只是更深的剥削——没有五险一金和任何福利保障，只有到手的工资，还不如外包。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/972df0ba28c12010067ae9d030b6bfd7d004486313be10d1ed9dc43f26dec0c2.png" alt="image" /&gt;&lt;/p&gt;
+&lt;p&gt;● 后厨的日结工资。讲述者 提供&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ff2061bbc6dbfe81f5ad211074220f90405866d84e0bac4ab60d1e709b04a52d.png" alt="image" /&gt;&lt;/p&gt;
+&lt;p&gt;回想起来，过去9年的职场经历像是一场梦。我靠着公司，享受过好的福利待遇，体验过经济上行时期的美好，已经算幸运的。&lt;/p&gt;
+&lt;p&gt;刚失业那会儿，我没事就下楼遛弯。有遛狗的奶奶得知我失业了，安慰我，说她闺女之前也一样。有个邻居是老公被裁员了，在家看孩子。她感慨说，怎么认识的35岁左右的，都被裁过一轮了。&lt;/p&gt;
+&lt;p&gt;我妈在一家国企干了一辈子，一开始也不理解为什么我会被裁、被裁后还找不到工作。后来，她得知楼下年薪百万的程序员被裁一年后都没找到工作，还听说小区里的物业来了个海归，才没有继续念叨我。&lt;/p&gt;
+&lt;p&gt;这几年，我住的这个小区的房价跌了近一半。小区里贫富差距挺大的，有人有好几套房，还有家庭是为了让小孩上附近的国际学校置办的房产。像我这样只有一处住处的，算是下沉的中产。&lt;/p&gt;
+&lt;p&gt;某种程度上，这个房子也困住了我。这周围的企业，多是做半导体、机器人的，我都投过简历，没有回音。曾经有一家互联网大厂找我去做外包，月薪一万。我拒绝了，因为通勤实在太远了。&lt;/p&gt;
+&lt;p&gt;小区里现在会做日结的人不止我一个。我认识一个做代销的邻居，他说这两年生意不好干，碰到合适的日结，我会带他一起去。他老婆是个餐饮公司的主管，她不介意，还说：“只要有钱的话，你喊他去，反正他在家闲着也没事。”&lt;strong&gt;后来，她也跟我一起做过监考员，赚了90块。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/120d6b18e0af4662a319166db51381fe090150f6b4e9ec9a5ab344866e34c1c4.png" alt="image" /&gt;&lt;/p&gt;
+&lt;p&gt;● 做完日结，骑小电驴回家。吕煦宬 摄影&lt;/p&gt;
+&lt;p&gt;我现在的想法是，先靠存款活着，同时努力找找其它收入，把这接下来20年过掉。&lt;/p&gt;
+&lt;p&gt;我不打算回老家，不想断了这儿的社保。湖北的教育太卷了，我不想让儿子回去上学。他刚上小学一年级，我得等他再长大一些，才能真正躺平。&lt;/p&gt;
+&lt;p&gt;我不是一个物欲很强的人。除了买过两个COACH的包，平时挺节俭的。失业后，更是处处想着省钱。在拼多多为了返现评价，在大众点评上薅霸王餐。以前出门都是打车，现在基本都靠小电驴。现在天冷了，骑小电驴去做兼职的时候，有种命很苦的感觉。&lt;/p&gt;
+&lt;p&gt;我妈比我更节省，见我给儿子买双五六十的鞋，都要叨叨半天。以前我会给她3000元生活费。她说现在我没工作了，不用我给钱，让我把亲密付关了，买菜也不花我的钱。她每个月有退休金，收入比我稳定。&lt;/p&gt;
+&lt;p&gt;到11月底，我已经失业了大半年。这个月底，我一算账，发现这个月只赚了3000多，是前几个月的一半。我每个月的日常开支、社保、商保等支出一共是一万。剩下的缺口，都要动用存款。&lt;/p&gt;
+&lt;p&gt;我突然理解了以前公司为什么要打节点、冲业绩。11月19日这天，我接了一个活动协助的活儿，早上7点就要到岗布置会场，一直到下午3点半结束。日结工资300块，时薪差不多35块，算不错的了。&lt;strong&gt;但要是放在以前，要求这么早到岗的活儿，我是不会做的。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/49354692b4c8bc444cbae15d3279eba281174f8dc03bd44ab1fdd13623581d5f.jpg" alt="img" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:10f15843-8508-5598-b484-01c1b5189544</id>
+    <title>梁傑財遇害 為何引發中國網絡討伐谷愛凌等亞裔名人？</title>
+    <updated>2026-12-10T09:57:25.000Z</updated>
+    <author>
+      <name>BBC 中文（待测试）</name>
+    </author>
+    <published>2026-12-10T09:57:25.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cx62p1z336rjo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="时政"/>
+    <content type="html">梁傑財遇害後，中國網民要求亞裔名人表態，谷愛凌、歐陽萬成等人陷入輿論風暴。事件亦引發外界對名人發聲責任、身分認同與群體代表性的討論。</content>
+    <source>
+      <title>BBC 中文（待测试）</title>
+      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c7041599-26e2-54e9-8678-a1e6dc5ab17e</id>
+    <title>黄仁勋将年薪降至1美元，并放弃价值1.89亿美元的股票奖励</title>
+    <updated>2026-12-10T09:54:48.000Z</updated>
+    <author>
+      <name>左依</name>
+    </author>
+    <published>2026-12-10T09:54:48.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261210-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%B0%86%E5%B9%B4%E8%96%AA%E9%99%8D%E8%87%B31%E7%BE%8E%E5%85%83%EF%BC%8C%E5%B9%B6%E6%94%BE%E5%BC%83%E4%BB%B7%E5%80%BC1-89%E4%BA%BF%E7%BE%8E%E5%85%83%E7%9A%84%E8%82%A1%E7%A5%A8%E5%A5%96%E5%8A%B1"/>
+    <category term="时政"/>
+    <content type="html">根据周三（12月9日）向美国证券交易委员会（SEC）提交的一份文件显示，在重新执掌美国芯片巨头英伟达之后，黄仁勋接受了董事会的建议，将自己的年薪降至每年1美元。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:50f975e3-dc4d-5e44-a1de-73a6e21f992d</id>
+    <title>「人類動物園」：種族歧視如何被包裝成娛樂與教育</title>
+    <updated>2026-12-10T09:52:43.000Z</updated>
+    <author>
+      <name>BBC 中文（待测试）</name>
+    </author>
+    <published>2026-12-10T09:52:43.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/c6kg74r21pxpo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="时政"/>
+    <content type="html">19世紀至20世紀初，歐美盛行舉辦「人類動物園」（human zoos），公開「展覽」來自殖民地的族群。近期，法國將六名曾在巴黎遭展示的非洲原住民遺骸歸還故土，再次引發外界反思。</content>
+    <source>
+      <title>BBC 中文（待测试）</title>
+      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4d1c5e4a-fc4f-5ed8-96ea-beb9caab5c61</id>
+    <title>黄仁勋将重返国会接受质询，但此次闭门听证不会发布会后记录</title>
+    <updated>2026-12-10T09:39:01.000Z</updated>
+    <author>
+      <name>左依</name>
+    </author>
+    <published>2026-12-10T09:39:01.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261210-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%B0%86%E9%87%8D%E8%BF%94%E5%9B%BD%E4%BC%9A%E6%8E%A5%E5%8F%97%E8%B4%A8%E8%AF%A2%EF%BC%8C%E4%BD%86%E6%AD%A4%E6%AC%A1%E9%97%AD%E9%97%A8%E5%90%AC%E8%AF%81%E4%B8%8D%E4%BC%9A%E5%8F%91%E5%B8%83%E4%BC%9A%E5%90%8E%E8%AE%B0%E5%BD%95"/>
+    <category term="时政"/>
+    <content type="html">在上周已经两次出席国会听证会之后，英伟达首席执行官黄仁勋将于周四再次来到华盛顿接受国会质询。据悉，此次闭门听证不会发布会后记录。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:bf87d817-1746-5737-a208-72f52e4f7d8c</id>
+    <title>欧盟达成新协议：军队跨境调动将大幅提速，以应对俄威胁升级</title>
+    <updated>2026-12-10T09:20:21.000Z</updated>
+    <author>
+      <name>左依</name>
+    </author>
+    <published>2026-12-10T09:20:21.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261210-%E6%AC%A7%E7%9B%9F%E8%BE%BE%E6%88%90%E6%96%B0%E5%8D%8F%E8%AE%AE-%E5%86%9B%E9%98%9F%E8%B7%A8%E5%A2%83%E8%B0%83%E5%8A%A8%E5%B0%86%E5%A4%A7%E5%B9%85%E6%8F%90%E9%80%9F%EF%BC%8C%E4%BB%A5%E5%BA%94%E5%AF%B9%E4%BF%84%E5%A8%81%E8%83%81%E5%8D%87%E7%BA%A7"/>
+    <category term="时政"/>
+    <content type="html">在俄罗斯对欧洲大陆构成的威胁不断加剧的背景下，欧盟周四（12月10日）宣布，已就加快27个成员国军队在欧盟境内的机动部署达成协议。据悉，这项统一规则不仅将适用于27个成员国的所有武装部队，也将适用于军队越来越频繁使用的民间服务承包商。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7c308b73-6a88-5115-bf41-5eac841fd0bc</id>
+    <title>国际人权日：多个亚洲社群将在巴黎举行静态集会，呼吁关注中国等地的人权问题</title>
+    <updated>2026-12-10T09:05:01.000Z</updated>
+    <author>
+      <name>法广</name>
+    </author>
+    <published>2026-12-10T09:05:01.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261210-%E5%9B%BD%E9%99%85%E4%BA%BA%E6%9D%83%E6%97%A5-%E5%A4%9A%E4%B8%AA%E4%BA%9A%E6%B4%B2%E7%A4%BE%E7%BE%A4%E5%B0%86%E5%9C%A8%E5%B7%B4%E9%BB%8E%E4%B8%BE%E8%A1%8C%E9%9D%99%E6%80%81%E9%9B%86%E4%BC%9A%EF%BC%8C%E5%91%BC%E5%90%81%E5%85%B3%E6%B3%A8%E4%B8%AD%E5%9B%BD%E7%AD%89%E5%9C%B0%E7%9A%84%E4%BA%BA%E6%9D%83%E9%97%AE%E9%A2%98"/>
+    <category term="时政"/>
+    <content type="html">12月10日是国际人权日。当天，亚洲各地流亡社群齐聚位于巴黎第16区巴黎夏乐宫（Palais de Chaillot）前的特罗卡德罗广场（Place du Trocadéro et du 11 Novembre）和人权广场（Parvis des Droits de l’Homme），举行静态集会，呼吁关注亚洲的人权问题。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0d36d2a7-4237-5496-bb72-6b2e9cebcd2d</id>
+    <title>“祖母无法为孙子讲故事”  嘉洛揭露中共消灭藏语政策</title>
+    <updated>2026-12-10T08:55:51.000Z</updated>
+    <author>
+      <name>自由亚洲电台 RFA 中文（待测试）</name>
+    </author>
+    <published>2026-12-10T08:55:51.000Z</published>
+    <link rel="alternate" href="https://rfa.org/mandarin/yataibaodao/2026/12/10/gyal-lo-awarded-2026-asia-democracy-and-human-rights-award-by-taiwan-foundation-for-democracy-tfd/"/>
+    <category term="时政"/>
+    <content type="html">&lt;p&gt;&lt;b&gt;藏人教育社会学者与人权捍卫者嘉洛博士（Dr. Gyal Lo）于12月10日获得台湾民主基金会颁发第21届亚洲民主人权奖。&lt;/b&gt;嘉洛致词时表示，他要将这份荣誉献给身在西藏境内的同胞，尤其是那些为了民族自由而牺牲生命的人，“以及那些即使面对重重艰难，依然坚定守护自身语言、文化、信仰与民族认同的人们。”&lt;/p&gt;&lt;p&gt;颁奖日适逢世界人权日，加上近日美英日等13国也发布联合声明，关切中共跨境镇压手段日益恶化情况，更提及西藏寄宿学校迫使孩童与家人分开，助长文化与与语言消灭的政策。嘉洛博士接受自由亚洲电台访问时表示，这代表全球都在关注西藏儿童，不同的政府、组织机构在同一时间为西藏儿童发声，“是令我非常欣慰的一件事”。&lt;/p&gt;&lt;p&gt;他指出，“我觉得这不是偶然，因为全球发出良心的声音，是出于对弱势儿童的保护，我希望将来会有更多的这样的声音在同一时间发出来，尤其今天是世界人权日这样的一个日子。”&lt;/p&gt;&lt;h4&gt;&lt;b&gt;赖清德感谢嘉洛致力人权工作 让世界看见藏族儿童的生存困境&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;赖清德总统与台湾民主基金会董事长、立法院长韩国瑜均出席颁奖典礼。赖清德颁发奖座给嘉洛，韩国瑜颁发10万美元奖助金。出席者包括台湾国安会秘书长吴钊燮、外交部政务次长陈明祺、台湾民主基金会执行长廖达琪及各国驻台使节代表等。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/f4a4c34899b91f699924c3a4f8f1f3bdeae6d8a6ed9ae476afd225e8f53aea29.jpg" alt="赖清德总统在致词中感谢嘉洛博士长年为人权所做的努力与贡献。" height="3024" width="1500" /&gt;&lt;figcaption&gt;赖清德总统在致词中感谢嘉洛博士长年为人权所做的努力与贡献。&lt;/figcaption&gt;&lt;small&gt;(记者张平/摄影)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;赖清德在致词中感谢嘉洛博士长年为人权所做的努力与贡献，“博士冒着人身风险，亲自走访西藏50多所寄宿幼儿园，透过田野调查纪录孩子们远离家庭，逐渐与母语和文化疏离的现实。”赖清德表示，嘉洛在面对威权政府的严密监控与庞大压力，2020年被迫离开故乡，但仍持续研究与书写，在国际上为藏人发声，“让世界看见藏族儿童面临的生存困境。”&lt;/p&gt;&lt;p&gt;赖清德指出，台湾长期面对来自中国的压力与威胁，“我们努力守护民主自由，就是希望下一代能够自由选择自己的生活，也能够传承这块土地的语言和我们的文化。”赖清德强调，民主没有回头路、人权没有局外人，“我们不仅仅要守住台湾的民主，更要把对人权的关怀延伸到国际之外，支持所有的威权阴影下，努力为自由奋斗的人们。”&lt;/p&gt;&lt;h4&gt;&lt;b&gt;韩国瑜：嘉洛被迫流亡海外正是西藏极不自由写照&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;韩国瑜致词时也指出，台湾民主基金会自2003年创立以来，便与全球理念相近的伙伴合作推动，提升民主人权。2006年创办的亚洲民主人权奖旨在表扬亚洲区域中，在促进民主与提倡人权普世价值方面具杰出贡献的个人与团体。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/901a23c31e5a1194676f062f5fb6218dce9b37c928a70b0a12a5d89b9065f7b5.jpg" alt="台湾民主基金会董事长韩国瑜称嘉洛被迫流亡海外正是西藏极不自由写照。" height="3024" width="1500" /&gt;&lt;figcaption&gt;台湾民主基金会董事长韩国瑜称嘉洛被迫流亡海外正是西藏极不自由写照。&lt;/figcaption&gt;&lt;small&gt;(记者张平/摄影)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;韩国瑜感谢嘉洛博士为了西藏人民的基本人权发声所做的努力，将原本不为人知的压迫，暴露在国际大众的注视之下，这也使他承受各种巨大风险，导致2020年为逃避严酷政治报复被迫流亡海外，“虽然承受离散的痛苦，仍拒绝噤声，将个人焦虑转换为国际的行动。”&lt;/p&gt;&lt;p&gt;韩国瑜引述自由之家全球自由指数，指出西藏始终被列为全世界最不自由的区域，自2017年有纪录以来，西藏在政治权利与公民自由受限的情况下，仅获满分100分中的0至1分，嘉洛的遭遇就是这个分数的具体证据。&lt;/p&gt;&lt;p&gt;他表示，尽管台湾在自由之家的自由评比之中稳定获得90分以上，但亮眼的分数并不代表台湾的民主没有进步的空间，“我们的社会也同样面临到严重的资讯，操弄政治极化降低了公共讨论的品质，我们不应该自满，更应该积极守护这些珍贵的价值。”&lt;/p&gt;&lt;h4&gt;&lt;b&gt;揭露西藏大规模推行寄宿学校制度、抹除藏人语言文化&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;此次获奖的嘉洛博士拥有加拿大多伦敦大学教育社会学博士学位，长期深入西藏进行实地调查，纪录并揭露中共在西藏大规模推行的寄宿学校及幼儿园制度。他发现，近百万名藏人幼童与少年被迫与家庭分离，进入全中文环境接受教育，致使藏人下一代逐渐失去母语能力、宗教信仰与传统文化认同。&lt;/p&gt;&lt;p&gt;他因面临逮捕风险而被迫流亡海外后便与“图伯特行动中心”（Tibet Action Institute）合作，成为揭露西藏寄宿学校政策最关键的亲历目击者与学者代表。过去数年来，他多次前往联合国人权理事会、加拿大国会、美国国际宗教自由委员会及欧美多国听证会作证与简报，并于《纽约时报》（The New York Times）及《外交事务》（Foreign Affairs）等国际媒体发表专文。&lt;/p&gt;&lt;p&gt;他的实地调查与倡议，直接促成联合国人权专家发表联合声明，欧洲议会通过谴责决议，并促使美、加、德等六国在联合国普遍定期审议中提出废除该制度的要求。2024年，他代表“图伯特行动中心”获颁美国国家民主基金会（NED）民主奖（Democracy Award）。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/688ab5835020fbf4d153b5bd146da838c38fbdf0c5785a83a6ef5eb496eb9911.jpg" alt="嘉洛博士获奖致词表示，希望将这份荣誉献给在西藏境内的同胞。" height="4284" width="1500" /&gt;&lt;figcaption&gt;嘉洛博士获奖致词表示，希望将这份荣誉献给在西藏境内的同胞。&lt;/figcaption&gt;&lt;small&gt;(记者张平/摄影)&lt;/small&gt;&lt;/figure&gt;&lt;h4&gt;&lt;b&gt;从文革到习近平时代 嘉洛：中共对藏人压迫加剧&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;嘉洛在获奖致词中，以中英藏语表达对不同对象的感谢。嘉洛感谢台湾民主基金会授予他这份崇高荣誉，也感谢台湾人民长期对西藏的声援。他表示，特别感谢“图伯特行动中心”的同事与家人，并且希望将这份荣誉献给在西藏境内的同胞，“尤其是为了民主自由而牺牲生命的人，以及面对重重艰难仍坚定守护自身语言、文化、信仰与民族认同的人们。”&lt;/p&gt;&lt;p&gt;谈及自己的生命故事，嘉洛说他7岁开始接受正式教育，当时正值中国文化大革命期间，天天都得在教室里听汉族教师讲着外来语言。所幸他每天放学都能回家，和家人说藏语、在自己的文化环境中成长，“学校没有成功地教育我，但我的家庭与社群从未停止教导我认识自己、理解自己是谁。几十年后，我才真正明白，这段经历是多么珍贵。”&lt;/p&gt;&lt;p&gt;嘉洛指出，他在兰州西北民族大学就读期间，接受穆杰桑丹（Muge Samten）等杰出藏族学者指导下，才首次学习自己国家的历史，也意识到他所接受的教育存在的问题，不只是被教导了什么，更在于被禁止学习什么，“这场思想上的觉醒彻底改变了我的人生。我开始转向社会学，希望理解教育如何能够促进西藏社会的发展。”&lt;/p&gt;&lt;p&gt;之后嘉洛前往加拿大求学，拿下了第二个硕士学位与教育社会学博士学位，并选择在2015年，也就是习近平掌权、对西藏政治镇压与文化抹除加剧的年代返回家乡。然而，在大学任教期间，他却亲眼见证中国寄宿制学前教育政策对他的两位侄孙女所造成的影响。&lt;/p&gt;&lt;h4&gt;&lt;b&gt;嘉洛目睹寄宿学校对侄孙女影响，对藏族文化语言逐渐陌生&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;嘉洛指出，两位侄孙女当时只有四、五岁，她们和当年的嘉洛一样接受外来语言的教育，“但与我不同的是，她们在每天放学后，无法回到家人身边。那个当年保护我藏族身分认同的唯一重要条件，如今却正从她们身上被夺走。”也因此他便一头栽入针对中国的殖民式寄宿幼儿园政策的田野调查。&lt;/p&gt;&lt;p&gt;“请想像，一位祖母无法用自己的母语向孙子讲述故事；请想像，父母眼睁睁看着自己的孩子逐渐疏离自己的文化；再想像，这样的事情正在一整个民族范围内发生。”嘉洛痛心表示，这便是有意识、有计划地对一个文明的摧毁。&lt;/p&gt;&lt;p&gt;他说，藏人并非反对现代教育，也不反对学习其他语言，更不是反对经济发展，而是希望藏人孩童在认识世界的同时，不会忘记自己是谁，“当现代化剥夺了一个民族掌握自身未来的权利时，它就成为一种殖民同化的工具。”&lt;/p&gt;&lt;h4&gt;&lt;b&gt;嘉洛：在台湾接受奖项意义非凡&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;嘉洛指出，在台湾接受此奖项意义非凡，原因正是台湾的民主并非当权者所赐，而是历经世世代代的奋斗与进步，一步步争取来的成果，“对西藏人民而言，这同样是去殖民化的核心意义”。他认为，去殖民化不只是从外来占领中获得解放，更意味着重新找回历史意识、文化认同、思想自主，以及塑造自身未来的能力。&lt;/p&gt;&lt;p&gt;嘉洛表示，他相信台湾的民主将持续鼓舞所有为自由与尊严奋斗的人们，“我也相信，总有一天，西藏将摆脱中国的占领与殖民统治，重新获得自由。”&lt;/p&gt;</content>
+    <source>
+      <title>自由亚洲电台 RFA 中文（待测试）</title>
+      <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
+      <link rel="alternate" href="https://rfa.org"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b637799c-8095-5d03-a33b-a96734b095de</id>
+    <title>美国众院通过禁止进口中国汽车法案，中国回应指该措施将损害美国消费者利益</title>
+    <updated>2026-12-10T08:53:06.000Z</updated>
+    <author>
+      <name>林兰</name>
+    </author>
+    <published>2026-12-10T08:53:06.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261210-%E7%BE%8E%E5%9B%BD%E4%BC%97%E9%99%A2%E9%80%9A%E8%BF%87%E7%A6%81%E6%AD%A2%E8%BF%9B%E5%8F%A3%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E6%B3%95%E6%A1%88%EF%BC%8C%E4%B8%AD%E5%9B%BD%E5%9B%9E%E5%BA%94%E6%8C%87%E8%AF%A5%E6%8E%AA%E6%96%BD%E5%B0%86%E6%8D%9F%E5%AE%B3%E7%BE%8E%E5%9B%BD%E6%B6%88%E8%B4%B9%E8%80%85%E5%88%A9%E7%9B%8A"/>
+    <category term="时政"/>
+    <content type="html">美国众议院周三（12月9日）以口头表决方式一致通过了一项法案，将禁止所有中国汽车进口到美国，相关禁令至少持续至2042年。这是数十年来美国最重要的汽车立法，但法案在参议院通过的前景仍不明朗。中国周四对此回应表示，这种保护主义措施损害的是美国消费者的利益。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4fe5e4af-445b-5300-bbbe-3d3d8641c3ec</id>
+    <title>朝鲜连续发射弹道导弹 日本强烈抗议 日美韩紧急磋商</title>
+    <updated>2026-12-10T08:24:38.000Z</updated>
+    <author>
+      <name>东京特约记者 楚良一</name>
+    </author>
+    <published>2026-12-10T08:24:38.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261210-%E6%9C%9D%E9%B2%9C%E8%BF%9E%E7%BB%AD%E5%8F%91%E5%B0%84%E5%BC%B9%E9%81%93%E5%AF%BC%E5%BC%B9-%E6%97%A5%E6%9C%AC%E5%BC%BA%E7%83%88%E6%8A%97%E8%AE%AE-%E6%97%A5%E7%BE%8E%E9%9F%A9%E7%B4%A7%E6%80%A5%E7%A3%8B%E5%95%86"/>
+    <category term="时政"/>
+    <content type="html">日本防卫省9日宣布，朝鲜于当天下午4时27分左右和4时43分左右，从境内内陆地区向东发射了至少两枚弹道导弹。据推测，两枚导弹均落在日本专属经济区（EEZ）以外。尚未确认有任何损失。日本政府通过驻北京大使馆渠道向朝鲜提出了严正抗议。日本防卫省10日下午宣布，朝鲜发射了疑似弹道导弹的物体，并表示接到后续情报后马上发表。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:78423793-5c1d-510c-a3fe-34b7aacd0b73</id>
+    <title>民调：港人对新闻自由评分跌至40.2分 咸指传媒批评港府更多顾忌</title>
+    <updated>2026-12-10T08:02:09.000Z</updated>
+    <author>
+      <name>香港特约记者 麦燕庭</name>
+    </author>
+    <published>2026-12-10T08:02:09.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261210-%E6%B0%91%E8%B0%83-%E6%B8%AF%E4%BA%BA%E5%AF%B9%E6%96%B0%E9%97%BB%E8%87%AA%E7%94%B1%E8%AF%84%E5%88%86%E8%B7%8C%E8%87%B340-2%E5%88%86-%E5%92%B8%E6%8C%87%E4%BC%A0%E5%AA%92%E6%89%B9%E8%AF%84%E6%B8%AF%E5%BA%9C%E6%9B%B4%E5%A4%9A%E9%A1%BE%E5%BF%8C"/>
+    <category term="时政"/>
+    <content type="html">香港记者协会的最新调查显示，以100分为满分，市民对香港新闻自由状况评分下跌至40.2分，较上一次明显下跌2分，是七年来首度录得显着下跌，且跌幅罕有地大於新闻工作者评分的跌幅。记协指出，公众认为本地传媒批评政府时有更多顾虑和更常出现自我审查，而记者采访时更易遭受滋扰丶威胁或暴力伤害亦已到了令公众不能忽视的地步。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:092a158d-cd7a-53d9-8aa0-384867fac66f</id>
+    <title>輝達出口管制風暴衝擊AI供應鏈：台積電為何仍難取代？｜Whatsnew</title>
+    <updated>2026-12-10T07:00:00.000Z</updated>
+    <author>
+      <name>陳曦</name>
+    </author>
+    <published>2026-12-10T07:00:00.000Z</published>
+    <link rel="alternate" href="https://theinitium.com/20261210-whatsnew-taiwan-nvidia-scandal-tsmc-impact/"/>
+    <category term="时政"/>
+    <content type="html">&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/78d4900d7bf38c3535d23b2bbcaf19ca25c5435b3cf88ae711f0539e306366bd.jpg" alt="輝達出口管制風暴衝擊AI供應鏈：台積電為何仍難取代？｜Whatsnew" /&gt;&lt;p&gt;AI龍頭輝達（NVIDIA，又稱英偉達）深陷監管審查、走私疑雲與高層人事震盪風暴，牽動全球科技神經。隨著美國加強防堵先進AI晶片流向中國，台灣AI伺服器與半導體供應鏈也面臨嚴格的出口法規檢視；與此同時，美國總統特朗普在12月4日親赴台積電亞利桑那州鳳凰城晶圓廠動土典禮，大肆宣傳「製造業回流」，再度將台積電推上美中AI爭霸的戰略前線。在市場恐慌與地緣博弈交織的當下，台灣AI供應鏈究竟承受何種衝擊？以台積電為核心的半導體陣營又將迎來怎樣的格局變化？&lt;/p&gt;&lt;h2&gt;&lt;strong&gt;輝達聽證會引爆監管風暴&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;輝達執行長黃仁勳婚外情案，牽動了華府對高階AI晶片外流中國的極度焦慮。&lt;a href="https://thehill.com/homenews/administration/6245480-trump-phoenix-tsmc-nvidia/?ref=theinitium.com"&gt;《國會山報》&lt;/a&gt;（The Hill）報導，黃仁勳在12月3日赴參議院的公開聽證會、亦預計出席12月10日眾議院的機密閉門聽證會，面對國會兩黨議員長達數小時的嚴格質詢，調查重點在於輝達先進AI晶片是否遭非法轉運走私至中國，以及因黃仁勳婚外情對象黃樂疑似為中國情報人員，所衍生的國家安全風險。&lt;/p&gt;&lt;p&gt;儘管在特朗普介入施壓輝達董事會後，黃仁勳得以在11月23日重返執行長職位，但風波已引發市場對高階晶片出口禁令升級的強烈擔憂。&lt;/p&gt;&lt;p&gt;監管寒風迅速吹向台灣。&lt;a href="https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/?ref=theinitium.com"&gt;《路透社》&lt;/a&gt;報導，輝達公開表示正在檢視潛在的出口管制違規行為，並重新評估在台灣生產及運送的部分受管制產品出貨，以嚴格符合美國出口規範。由於全球絕大多數用於AI應用的先進晶片均在台灣製造，輝達「重新評估出貨」的聲明一出，立刻重挫投資人信心，導致台灣加權股價指數同日（12月7日）收盤時重挫5.1%。&lt;/p&gt;</content>
+    <source>
+      <title>端传媒</title>
+      <link rel="self" href="https://theinitium.com/rss/"/>
+      <link rel="alternate" href="https://theinitium.com/"/>
+    </source>
+  </entry>
   <entry>
     <id>urn:uuid:d3c63ade-f2a4-5073-8abf-b6c59c4f0613</id>
     <title>美聯儲升息，特朗普要求降息：這意味著什麼？</title>
@@ -37,7 +1018,7 @@
     <published>2026-12-10T04:41:55.000Z</published>
     <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734832.html"/>
     <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734832.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/e7dbde2894a3c7acfb4220bd1335e49694643d213f2713462e28234db2973de7.jpg" alt="" /&gt;&lt;/a&gt;&lt;p&gt;&lt;strong&gt;CDT编辑注：&lt;/strong&gt;正面连接12月1日发表的《猪无所依》已被404，&lt;a href="https://chinadigitaltimes.net/chinese/734494.html"&gt;点击这里查看CDT存档&lt;/a&gt;。&lt;/p&gt;
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734832.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/e7dbde2894a3c7acfb4220bd1335e49694643d213f2713462e28234db2973de7.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;strong&gt;CDT编辑注：&lt;/strong&gt;正面连接12月1日发表的《猪无所依》已被404，&lt;a href="https://chinadigitaltimes.net/chinese/734494.html"&gt;点击这里查看CDT存档&lt;/a&gt;。&lt;/p&gt;
 &lt;p&gt;一篇《猪无所依》，让河南新蔡王飞夫妇的故事走进大众视野。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/04e1af004efc46de009f0926841d243c99352d4cb3bd530fc0ec7d9dce847f33.jpg" alt="img" /&gt;&lt;/p&gt;
 &lt;p&gt;2023年1月，河南驻马店新蔡县，王飞夫妇因涉嫌诈骗被警方带走。&lt;/p&gt;
@@ -113,6 +1094,23 @@
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:8060c364-605b-5fea-a963-ef35c08ba5a7</id>
+    <title>想养狗但没条件？在中国，你可以用app租赁宠物</title>
+    <updated>2026-12-10T03:12:11.000Z</updated>
+    <author>
+      <name>BERRY WANG,TIFFANY MAY</name>
+    </author>
+    <published>2026-12-10T03:12:11.000Z</published>
+    <link rel="alternate" href="https://cn.nytimes.com/china/20261209/china-pet-rental-app/?utm_source=RSS"/>
+    <category term="时政"/>
+    <content type="html">收入低、房租高、居住空间狭小，许多年轻人负担不起养宠物的成本，租赁平台为他们提供了无需承担长期责任的陪伴。但也有动物权益组织批评该平台缺乏必要保障措施。&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/b5c2cdde0a74931bb07b0b218361ac1480cf01e7c33091ae490861edb738bd9d.jpg" alt="在中国，“汪步”应用的用户租来雪纳瑞犬“威士忌”和比格犬“奥斯卡”，带它们外出散步。 Lexie Li and Sylvia Xu" /&gt;&lt;/p&gt;                    &lt;p&gt;Lexie Li and Sylvia Xu&lt;/p&gt;                    &lt;p&gt;在中国，“汪步”应用的用户租来雪纳瑞犬“威士忌”和比格犬“奥斯卡”，带它们外出散步。&lt;/p&gt;</content>
+    <source>
+      <title>纽约时报中文版（待测试）</title>
+      <link rel="self" href="https://cn.nytimes.com/rss/"/>
+      <link rel="alternate" href="https://cn.nytimes.com"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:cca728c6-3ae2-5dc7-bb26-dc6b965ca519</id>
     <title>Nvidia將黃仁勳年薪降至1美元 涉中國間諜醜聞恐面臨巨額罰款</title>
     <updated>2026-12-10T03:04:00.000Z</updated>
@@ -181,20 +1179,142 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:ee89adf8-f6f6-5153-8ea9-a5be4113be01</id>
-    <title>花23萬元能買一份國企工作？BBC調查中國「鐵飯碗」背後的招聘陷阱</title>
-    <updated>2026-12-10T01:50:58.000Z</updated>
+    <id>urn:uuid:b64ddb2b-9326-5b36-901e-f4537cfd0253</id>
+    <title>真实故事计划｜地铁杀人案背后的留日语校生和他们的家庭</title>
+    <updated>2026-12-10T02:00:09.000Z</updated>
     <author>
-      <name>BBC 中文（待测试）</name>
+      <name>不忘初心</name>
     </author>
-    <published>2026-12-10T01:50:58.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <published>2026-12-10T02:00:09.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734835.html"/>
     <category term="时政"/>
-    <content type="html">BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。</content>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734835.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/a7eb5256325714ec2301b5f2c3510bbf5533a36a746361964cb1c72132f9034c.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;地铁杀人案背后的留日语校生和他们的家庭&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%9C%9F%E5%AE%9E%E6%95%85%E4%BA%8B%E8%AE%A1%E5%88%92" target="_blank"&gt;王梦源 冷晓峰 肖瑶 李清 罗方丹&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.4&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://archive.is/FUP6A" target="_blank"&gt;微信公众号“真实故事计划”&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%95%99%E5%AD%A6%E7%94%9F" target="_blank"&gt;留学生&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%AF%9D%E8%AF%AD%E9%A6%86" target="_blank"&gt;话语馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;11月30日，20岁的中国留学生张雨轩，在日本东京马喰町地铁站，将一名陌生的19岁日本女性推下站台致死。&lt;/p&gt;
+&lt;p&gt;他刚到日本的语言学校就读不到两个月。他供述犯罪动机，是希望母亲赴日与他见面。被母亲拒绝后，他寻求杀人、获死刑的结果，兑现用以逼迫母亲的自杀的威胁。&lt;/p&gt;
+&lt;p&gt;案件引发舆论对于在日语校生中一些特殊群体的关注。近年来，越来越多无法在国内主流教育系统完成学业，十几二十岁、徘徊于社会边缘的孩子们，开始涌入日本。他们通常出身中产阶级家庭，童年与父母的阶级滑落焦虑相伴。日本留学的低门槛、服务周到，能够使父母的教育预期维系下去，同时也“接纳”了孩子们的心理障碍和社会化缺陷。&lt;/p&gt;
+&lt;p&gt;漂洋过海之后，久处于社会边缘的张雨轩，向另一个国度的无辜者，伸出那双原本想要扼住家人的手。&lt;/p&gt;
+&lt;h2&gt;地铁杀人事件&lt;/h2&gt;
+&lt;p&gt;站在站台边缘往下看，铁轨距离脚底的高度有一米多，怕高的人，会不自觉地往后退。&lt;/p&gt;
+&lt;p&gt;即便后退，站在离边缘两步远的盲道之后，也能看见站台底部的景象，提示人群危险的存在。灰褐色的方形石块铺在两条铁轨中间，石块间隙的断裂处，有水流从底部淌过。&lt;/p&gt;
+&lt;p&gt;列车没有来时，不息的流水声回荡在空旷通道中，成为此刻异常宁静的站台中的唯一声响。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/9de1e33a5c55b070b605faf659a945351ccc6d58f42b5e71a9dde1130ea26080.jpg" alt="image" /&gt;&lt;/p&gt;
+&lt;p&gt;图丨12月1日晚上21点 ，日本东京马喰町地铁站&lt;/p&gt;
+&lt;p&gt;东京的12月1日晚21点，悲剧发生后一天，平日人流汹涌的日本东京JR总武线马喰町站，站台上如今只有零星几名行人。站台的拱形墙壁漆黑，没有列车时，隧道两头是深不见底的黑洞。&lt;/p&gt;
+&lt;p&gt;一位身着全套黑色西装、背蓝色双肩包的中年男子路过，注意到站台边缘摆放的白色花束。伫立良久，他将手中刚买的瓶装奶茶放在花束旁边，瓶身依然温热。这是一种深受上班族和大学生喜爱的、口味很甜的红茶奶茶。&lt;/p&gt;
+&lt;p&gt;11月30日傍晚，19岁、正读大一的学生簗瀬遥就站在这里，在最后一节车厢即将停靠的位置，排在候车队伍的第一排，紧邻站台边缘。她的好友们向日媒讲述，这是一位“对每个人都很友善”的女孩。她偏爱毛茸茸的衣物，说话细声细语，曾是中学里的尖子生，住在郊外的千叶县家中。周一晚上，她独自一人搭车回家。&lt;/p&gt;
+&lt;p&gt;18点40分，列车进站，铁轨的摩擦声逐渐接近。簗瀬遥没有注意到身后的蓝衣男子。列车即将驶入站台时，张雨轩双手猛推簗瀬遥的双肩。&lt;/p&gt;
+&lt;p&gt;簗瀬遥摔落铁轨，不久后确认死亡。&lt;/p&gt;
+&lt;p&gt;这一结果符合凶手张雨轩的目标。警方在案发现场以涉嫌谋杀未遂逮捕了20岁的中国留学生张雨轩。据日媒报道，他向警方供述，自己特意挑选站台上最后一节车厢停靠的位置，因为这里火车进站时速度最快，“我觉得肯定能把人杀死。”&lt;/p&gt;
+&lt;p&gt;张雨轩和簗瀬遥素不相识，两人当天也没有过任何交流。张雨轩供述，他有意将女性作为目标，“我觉得如果是比我矮的女性，就能轻易把她推落到铁轨上。”&lt;/p&gt;
+&lt;p&gt;关于犯罪动机，张雨轩供述道：“我以为在日本犯罪就能见到母亲。”&lt;/p&gt;
+&lt;p&gt;与张雨轩共同居住一个半月的中国籍室友小李，旁观了他与母亲相处中的异常表现。“我听到他和母亲打电话，像是在吵架。争吵声非常激烈，我感到很害怕。”他向日媒讲述道。&lt;/p&gt;
+&lt;p&gt;杀人前两个半小时，11月30日下午16:00左右，小李听到张雨轩拨通了母亲的电话，希望她可以再来日本一趟。&lt;/p&gt;
+&lt;p&gt;张雨轩在2026年10月才刚抵达日本，开启在语言学校的学习。小李记得，这两个月，母亲唐英已经两次前往日本看望儿子，两次都是在接到儿子电话的当天赶到。距离这通电话最近的一次见面，是10天前的11月20日，她陪伴了张雨轩一周，直至11月27日离开。&lt;/p&gt;
+&lt;p&gt;母亲唐英离开日本三天后，再次接到儿子要求见面的电话。这一次，她表达了拒绝。&lt;/p&gt;
+&lt;p&gt;面对母亲的拒绝，张雨轩以死威胁，“（你不来）我就从公寓跳下去。”母亲说：“随你便。”&lt;/p&gt;
+&lt;p&gt;这天，在一起合租的三室一厅出租屋里，小李看见张雨轩情绪激烈，踢飞了房间外面的垃圾桶，屋里一片狼藉，“以前，他的暴躁只表现在关着门的房间里。”他向日媒讲述。&lt;/p&gt;
+&lt;p&gt;后续调查中，警方在张雨轩的随身物品中发现了药片。他说那是母亲寄来的治疗抑郁症的药物。他还向警方提及自己曾在中国殴打父母、有被送进精神病院的经历，精神状态也曾迫使他从高中的国际学校辍学。&lt;/p&gt;
+&lt;p&gt;随着凶手信息的不断披露，舆论开始关注到留日语校生中的特殊群体。在东京，许多在日本正在或者曾经就读语言学校的华人分享了类似的观察：近年来，越来越多无法在国内主流教育系统完成学业，十几二十岁、徘徊于社会边缘的孩子们，开始涌入日本。&lt;/p&gt;
+&lt;p&gt;一些人将国内没能解决的情绪问题带去日本。社媒上流传着2024年底，一名中国学生在语言学校的崩溃时刻：由于没带教材、没有听课，被老师提醒可能影响出勤记录，一个男生在语校教室里用中文大声争吵，一脚踢翻桌子。&lt;/p&gt;
+&lt;p&gt;问题早发生在他们赴日之前。高中因精神问题辍学的张雨轩，来日本仅2个月。同一群体的许多学生，和他一样压力大、有亲子矛盾、家庭问题或精神障碍，因各种原因，在国内难以持续到校学习。他们通常反复休学，在探索出路时，关注到日本留学。&lt;/p&gt;
+&lt;p&gt;而日本的语言学校，几乎是这类群体最好的选择。“日本留学服务就像给申请者当妈，国内帮你选校，到日本还能帮你租房、办手机卡，啥都能做，即便是社交困难、没有独立生活能力、日语基本零基础，也能跟着中介申上语言学校。”一位日本语言学校毕业生小刘说。小刘2018年入读语言学校，后来在日本硕士毕业，生活五年多，认识许多语言学校在读和毕业生。&lt;/p&gt;
+&lt;p&gt;日本的语言学校申请门槛相对其它国家较低，而留学服务又非常成熟——这意味着，一个没有考出太高语言成绩、学习困难、社会化能力不足、生活常识匮乏的人，可以在不熟悉日本社会的基础上，落地日本，在包办下开启异国生活。&lt;/p&gt;
+&lt;p&gt;即便孩子在国内已经出了问题，这些中产家庭仍然可以将孩子送去日本，继续国内难以实现的教育预期，缓解有关阶级滑落的焦虑。&lt;/p&gt;
+&lt;p&gt;事发两天后，12月2日，室友小李向多家日本媒体发去了一封约6000字的长信。在信中，他用大量篇幅反思中国的家庭教育和社会环境，并反对针对张雨轩母亲的舆论审判。&lt;/p&gt;
+&lt;p&gt;小李说自己曾在中国长期从事教育工作，目前在日本学习日语，和张雨轩就读同一个语言学校。“这次事件的嫌疑人是我的室友……我认为，无论是谁，都应该为自己的行为承担相应的责任。在与他共同生活的过程中，我也有机会接触到他的母亲。在我的印象中，她是一位关心自己孩子的母亲。”在关于张雨轩的所有公开叙述中，无论媒体还是当事人都鲜少提及父亲。&lt;/p&gt;
+&lt;p&gt;信件中，小李尝试提出这次事件背后暴露的问题：“为什么一个国家的家庭、教育和社会环境中积累的问题，最终却以伤害另一个国家无辜民众的方式表现出来？”&lt;/p&gt;
+&lt;h2&gt;唯一的出路&lt;/h2&gt;
+&lt;p&gt;母亲唐英曾担心自己会死在儿子手里。&lt;/p&gt;
+&lt;p&gt;“子众文化”公众号的一篇文章记载，一次与儿子发生肢体冲突后，她临时向这家疗愈团体机构约了一场电话咨询。电话另一端，接听咨询的人感受到了她的颤抖。&lt;/p&gt;
+&lt;p&gt;长期以来，母亲唐英与张雨轩绑定，承担孩子并不稳定的精神状态。&lt;/p&gt;
+&lt;p&gt;母亲唐英有很高的教育程度，曾经有着稳定工作。据公开资料显示，她硕士毕业于上海交通大学的会计专业，拥有注册会计师证书，从事审计、财务以及企业管理超15年。&lt;/p&gt;
+&lt;p&gt;但为了照料张雨轩，唐英离开从学校到职场耕耘多年的行业，转而从事时间更为自由的保险工作。脱离专事案头的会计行业后，她并不完全适应依赖人脉的新工作，要付出额外精力去练习与人打交道。这些烦恼她都在疗愈团体中倾诉，并被记录成文。&lt;/p&gt;
+&lt;p&gt;这家名为“子众文化”的疗愈团体机构于2016年由创始人陈秀芳在上海开办，开设混杂“禅修”“基督”等宗教文化的个人成长课程和情感咨询服务。&lt;/p&gt;
+&lt;p&gt;她也曾在机构中反思自己的教育方式，将孩子失控的暴力，归咎于自己的强硬管教。“把孩子的头压到马桶里，逼孩子认识到自己的错误和冥顽不化..……. ”&lt;/p&gt;
+&lt;p&gt;家庭内部亲子间难以协调的矛盾，一度发展成暴力和死亡威胁，笼罩在唐英的头上。唐英向机构的咨询者讲述，张雨轩情绪失控时，曾经抄起刀指向父母。&lt;/p&gt;
+&lt;p&gt;母亲一度从这家疗愈团体机构中找到慰藉。在相关活动照片里，从2022年到近两年的线上群组视频中，唐英时常出现。聆听着陈秀芳的主持，她与其他家庭责任相仿的中年女性一同，在家打坐、冥想，神情安逸舒展，背后墙上还悬挂着她和丈夫早年的婚纱照。&lt;/p&gt;
+&lt;p&gt;在机构中，她也得到了其他失意家长的陪伴。公众号发布的许多学员自述，纷纷提及失控的孩子：初一休学、无法沟通的；父母离婚边缘、抗拒上学的；主动提出休学调整状态的……面对这些孩子，家长的反应大致相同：“崩溃”“不太有主意”“抓狂，完全不知所措”“人生再次经历重创”。&lt;/p&gt;
+&lt;p&gt;她也积极参与到线下集体冥想活动的事务里。这些线下活动有时参与者多达四十多人。2022年5月的一次，众人坐满在一处空间开阔的大厅，排列成以主持人为中心的同心圆，各自盘腿坐于坐垫上。活动有发泄效果，除冥想外，还有唱歌、吼叫的环节。活动结束后，唐曾协助整理活动音频。&lt;/p&gt;
+&lt;p&gt;后来，机构似乎提供了助她摆脱儿子控制的内心力量。唐英多次在恐惧中向机构临时约咨询时间。这种咨询可以达到一个半小时750元。&lt;/p&gt;
+&lt;p&gt;一篇陈秀芳写作的“改编自个案咨询”的文章，影射了唐英与其子的经历。陈秀芳直接以母亲口吻讲述：“你有一次把刀拿出来朝着我挥舞，威胁我说，如果妈妈没有利用价值了，就把妈妈杀了……妈妈曾经一次次情不自禁地心理咨询老师面前大哭，全身都瑟瑟发抖。”&lt;/p&gt;
+&lt;p&gt;文中还记录了母亲在机构鼓励下心态转变，面向孩子说出的一段内心絮语：“从头到尾，你都不是弱者，你不需要我的拯救和赎罪。你是一个彻头彻尾的‘控制者’。你牢牢地掌握了‘我想要做个好妈妈’的心理，我最怕‘到头来落个失败母亲’的名声。&lt;/p&gt;
+&lt;p&gt;你真是很厉害，牢牢地掌握了我的弱点，控制了我的弱点。然后支使我去做很多我不愿意做的事情。”&lt;/p&gt;
+&lt;p&gt;面对唐英这样的家长，陈秀芳许多时候劝他们和孩子划定边界。2017年的一期播客中，陈秀芳劝她的家长听众停止过度自责，“让你的过去见鬼去吧。”另一期播客中，谈及努力也无法改善的人际关系，她说：“那就直接放弃吧，放弃治疗那段关系。”&lt;/p&gt;
+&lt;p&gt;类似的观念仍然出现在“子众文化”有关亲子关系的文章中。2019年1月2日，“子众文化”发布《学会“放弃”你的孩子》；2021年8月，发布《我的育儿观第一关，跟孩子做分离》。&lt;/p&gt;
+&lt;p&gt;家中是暴力的儿子，团体中是有同类困扰的家长和支持自己的精神导师。母亲在团体中越发努力参与，最后得到了集体的认可。一篇记录中，“飞升后”的唐英得到导师的评价是：“百折不挠、资质愚钝、信任到位。”&lt;/p&gt;
+&lt;p&gt;能够拒绝孩子的需求，和孩子划清边界，是母亲唐英花费大量时间、金钱以达到的“飞升”。11月30日电话中的拒绝，在这套理念下，也许正是一次不易的“自我成长”实践。&lt;/p&gt;
+&lt;p&gt;和母亲关系紧张、和现实生活充满斥力的张雨轩，内心有另一个充满引力的世界。据日媒报道，张雨轩一直喜欢日本电车和动漫，休息日的时候，他会经常看电车。他曾向室友讲述，来日留学前，他的梦想是当一名日本列车员。&lt;/p&gt;
+&lt;p&gt;母亲曾了解到他的渴望。据日媒披露照片，来语言学校之前，唐英曾多次带张雨轩前往日本旅行。&lt;/p&gt;
+&lt;p&gt;抓住张雨轩的这一项明显的兴趣，也许是母亲能为孩子谋划的唯一出路。因精神问题从国际学校辍学后，儿子张雨轩赴日完成大学教育的前路，清晰摆在了唐英的面前。&lt;/p&gt;
+&lt;h2&gt;边缘者&lt;/h2&gt;
+&lt;p&gt;10月，距离杀人还有不足两月的张雨轩，刚刚获得学生签证来到日本，入读玉川国际学院。&lt;/p&gt;
+&lt;p&gt;有37年历史的玉川国际学院位于台东区浅草桥。这是一所由企业开办、面向外国留学生的日语学校。&lt;/p&gt;
+&lt;p&gt;校舍并不是一个开放的校区，而是一栋相对封闭的地上建筑。半弧形玻璃外墙的8层建筑坐落在十字路口，更像中国街头常见的培训机构样貌。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/1555fb86f9c778ac523051686055682b3ff4a04a17f7fbd79a119b46d46efae6.jpg" alt="image" /&gt;&lt;/p&gt;
+&lt;p&gt;图丨12月2日，玉川国际学院门口&lt;/p&gt;
+&lt;p&gt;12月2日下午14点，事发两天后，学校大门紧闭。透过铁栏杆的缝隙向里张望，能望见学校在门口摆放的圣诞节装饰，进门左侧是一棵大圣诞树，原木色的前台上挂着麋鹿头饰、圣诞老人贴画。&lt;/p&gt;
+&lt;p&gt;门口摆放着绿植和鲜花，张贴着往年从语言学校毕业，被大学录用的学生名单，并按照被录校学校的档次阶梯式排列：除了几位东南亚人之外，几乎全是中国籍学生。&lt;/p&gt;
+&lt;p&gt;这里的课程从基础日语一直延伸到升学辅导。学生可以先学习语言，再为报考日本的大学、大学院或专门学校做准备。学校每年有四次入学机会，分别在一月、四月、七月和十月。张雨轩在十月入学的升学班，学制是一年半。&lt;/p&gt;
+&lt;p&gt;国内职高毕业、很难考上好大学的林晴，曾在2014年主动选择赴日留学，申请到玉川国际学院。这是林晴备考日本大学的第一站。她印象里，当时班上大部分中国同学都抱着升学目的。&lt;/p&gt;
+&lt;p&gt;对于日语能力尚不足、高中辍学的张雨轩而言，玉川也是他进入日本社会的跳板。但过渡期的生活也并不完全轻松。&lt;/p&gt;
+&lt;p&gt;玉川对出勤率有着严格的要求。多位玉川毕业生表示，较为严厉的班主任会限制病假以外的课程缺勤。&lt;/p&gt;
+&lt;p&gt;这种管理与留学生的在留资格密切相关。根据日本相关部门的规定，如果学生在语言学校出勤率存在问题，可能无法批准日本签证的延续。同时，日本大学在发放入学许可前，必须确认学生在语言学校期间的出勤率达到80%以上。如出勤率不达标，大学可能直接拒绝录取。&lt;/p&gt;
+&lt;p&gt;2025年，一项针对日本语言学校中国留学生的访谈研究发现，许多学生担忧在有限的时间内未能考取大学：这意味着较高的留学投入可能无法换来预期的学历，他们能否继续留在日本也成为问题。&lt;/p&gt;
+&lt;p&gt;但毕业生林晴回忆，即便在明确的考核标准下，玉川的许多学生对升学也并不积极。她当时的班上大多是中国人，由几位日本老师轮流教授日语的听力、单词和语法等课程。&lt;/p&gt;
+&lt;p&gt;她觉得教师教学水平高，班上氛围融洽。但上课时间，部分忙于兼职的同学会趴在桌子上睡觉。2018年入读东京语言学校的马飞则观察到，班上大部分学生都会在课堂上睡觉，因兼职而疲倦的只是少数，更多人是前一晚熬夜打游戏。&lt;/p&gt;
+&lt;p&gt;语言学校通常采用半日授课制，给成年的赴日留学生以自由支配的时间，满足其各自的生活所需。因此，许多渴望就读日本名校的人，会在课下前往私塾即升学补习机构，接受应试训练，有时还需要兼职维持生活开销。&lt;/p&gt;
+&lt;p&gt;半天自由支配的时间，有升学压力的林晴也选择外出游玩。林晴曾和同学们一起去过富士山、迪士尼乐园。有些活动是学校组织。在异国他乡，这种同一语言的社交圈，成了她疏解压力的出口。&lt;/p&gt;
+&lt;p&gt;目前还在玉川学院就读、即将毕业的学生王轩，也体会过类似的孤独感。他发现，在一些班里，东南亚学生越来越多。他很少与同学交流，更不想参加语校那些“无聊的活动”。&lt;/p&gt;
+&lt;p&gt;近些年来，类似张雨轩这样缺乏学习动力、封闭自己的在日语校生正变得越来越多。四年前在日本语校就读的木子，也曾关注到这一群体的精神问题。&lt;/p&gt;
+&lt;p&gt;2022年下半年，辞掉国内媒体工作的木子赴日留学。同年10月，木子选择一所位于东京核心地段的语校就读。一边上课，一边准备一年两次的留学生考试。&lt;/p&gt;
+&lt;p&gt;和26岁的木子不同，班上大部分学生都很年轻。三分之二的人都是中国人，年纪普遍在20岁左右。他们大多在国内完成高中学业后，被父母安排赴日，就读语校的目的是考上日本当地的大学。&lt;/p&gt;
+&lt;p&gt;入学不久，木子就观察到这批留学生的异样。木子认识一位18岁中国女生，高中毕业后独自来日本，在语校备考大学。初见时，她的脸、脖子都是溃烂的，喜欢穿黑色衣服、戴黑色口罩，平日独来独往，很少与人交流。&lt;/p&gt;
+&lt;p&gt;木子记得这位女生的社交主页，每一条动态都在诉说自己的痛苦，透露出一种极度的绝望感，朋友圈封面和头像都是纯黑色。她告诉木子，自己长期受心理问题困扰，来日本是想攻读心理学专业。&lt;/p&gt;
+&lt;p&gt;持续留意她的动态后，木子发现，她的痛苦很大程度来源于家庭。小时候，她在学校遭遇过校园暴力，被同学欺负过，而从小到大，父母和她经常吵架，都不理解她的感受。来到日本后，这种情况也没有得到改善。面对她内心的痛苦，父母反过来指责她“为什么每天这么想不开”。&lt;/p&gt;
+&lt;p&gt;类似的情况并不罕见。第三次升班后，木子碰到一位比自己小3岁、来语校备考研究生的中国女生。她上课时会突然站起来，跑到教室后面疯狂地跳；在外面吃饭时，也会突然和旁边的人说话。后来，她告诉木子，自己一直有多动症和焦虑症，靠吃药治疗；赴日后也去医院治疗过，病情才被控制住。&lt;/p&gt;
+&lt;p&gt;2024年4月，木子从语校毕业，进入日本一所大学读攻读社会学专业的研究生。读研期间，他结合自己经历，从社会学视角开始思考两个问题：为什么大量的中国留学生被父母送到日本学习，以及为什么他们陷入严重的心理困扰。&lt;/p&gt;
+&lt;p&gt;木子发现，这类人群可以被定义为中国教育失败的缩影。他们多出身于重视教育的中产家庭，父母会包办孩子学习。当孩子在国内学业受挫后，家长常把出国当作另寻出路，甚至带有“甩包袱”心态，却低估了问题的复杂性。这些孩子到了异国，又要同时面对考学与生活压力，因而更容易陷入心理困扰。&lt;/p&gt;
+&lt;p&gt;根据日本网在2025年的报道，自2023年以来，就读日本日语学校的国际学生比例不断提升，其中，人数最多的是中国学生。报道中，几位受访的语校教师表示，中国学生在课堂的表现是：注意力不集中，没有礼貌，有时整节课都趴在课桌上睡觉。&lt;/p&gt;
+&lt;p&gt;来语言学校的中国留学生逐渐分化为两类，一类延续国内主流教育思路，凭借疯狂刷题备战大学入学考试，是“优等生”。另一类，则是在国内从主流教育系统中，因为家庭、精神问题、亲子矛盾等各种原因跌落的“教育边缘者”。&lt;/p&gt;
+&lt;p&gt;来日本之前积累的问题，更难以在异国他乡中疗愈。他们在迷茫与封闭中逐渐陷入另一种边缘，无法和“优等生”共同学习、打成一片，也难以和日本社会建立联系。&lt;/p&gt;
+&lt;h2&gt;失乐园&lt;/h2&gt;
+&lt;p&gt;站在张雨轩和室友共居的宿舍门口，视野前方是八级向上的台阶，通往一个开放的露台。&lt;/p&gt;
+&lt;p&gt;露台四面无窗，位于这栋9层高的白色公寓顶楼边缘，面朝街道。往下俯瞰，是坚硬的水泥地。&lt;/p&gt;
+&lt;p&gt;杀人后，张雨轩供述，他原本想从公寓跳下去自杀，但因为害怕疼痛，便想借杀人后被判死刑来达到同一目的。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/df258e5e8a6377ed612e849e7f2e8c13159b74e8832e18ce170307202a625aad.jpg" alt="image" /&gt;&lt;/p&gt;
+&lt;p&gt;图丨12月2日，张雨轩公寓露台往下俯瞰的场景&lt;/p&gt;
+&lt;p&gt;最近几天，东京落日通常在四五点，很快入夜。12月2日16点，在张雨轩和母亲最后一次通话的48小时后，天色已暗。17点，远处的鸟越神社传来悠扬的报时钟声，让人心情平静。&lt;/p&gt;
+&lt;p&gt;如果不向下看，而是向四周张望，这里实则视野开阔，公寓对面是一所三层高的幼儿园，远处还能看到亮灯的晴空塔。&lt;/p&gt;
+&lt;p&gt;张雨轩住的是学校为学生安排的宿舍，在东京都台东区浅草桥附近的一栋公寓。这栋建于1983年的建筑近年翻修过。与两侧外观略显陈旧的日式住宅和商铺相比，整栋楼的白色外立面显得更加整洁，也更具现代感。整栋楼实行一梯一户，每层只有一户。&lt;/p&gt;
+&lt;p&gt;张雨轩住在九楼，一套65.8平方米的三室一厅。原本这里有3位同学一起居住，后来其中一位因为受不了张雨轩的噪音而搬走，只剩下小李。&lt;/p&gt;
+&lt;p&gt;客厅连接着三间卧室，每间卧室的面积都在10平方米左右。相较于常见的留学生单间宿舍，这样的面积和房型算是宽敞，房租也在整个街区处于中上水平。附近，旧式住宅、商铺与神社交错，带着东京传统街区特有的市井生活气息。&lt;/p&gt;
+&lt;p&gt;同行的一位语校毕业生说，在日本住在这样“宁静祥和”的街区，又在街区里住这样装修很新的公寓，看这样的景象，实际是相对奢侈的。&lt;/p&gt;
+&lt;p&gt;相较于一种对留学生独立、兼职、蜗居的想象，张雨轩的情况更接近另一种：住宿条件良好，生活便利。&lt;/p&gt;
+&lt;p&gt;但这种便利也可能为一种封闭的生活提供助力。从公寓楼出来，步行只三分钟就可以抵达玉川国际学院，步行距离加在一起不足300米。一梯一户的公寓，除了共乘电梯，无法和邻居打照面。从宿舍到学校上课的两个月，每天单程只看3分钟固定风景。&lt;/p&gt;
+&lt;p&gt;张雨轩在此接续他国内中断的升学路。小李向日媒讲述，张雨轩在语言学校的教室会听不懂老师讲课的内容，有时显得沮丧。&lt;/p&gt;
+&lt;p&gt;对于初到异国、二十岁出头的年轻人来说，语言不只是学习内容，更是与周边建立联系的工具。语言上的不自信，会使人将自我包裹起来，表现出内向和退缩，加剧社交半径的收窄。&lt;/p&gt;
+&lt;p&gt;但这条半径的一端，还有张雨轩心中的精神乐园。日本御宅文化的重要聚集地秋叶原，距离学校，步行只有七分钟。这里聚集着大量动漫、游戏和电子产品商店。过去，母亲陪张雨轩赴日旅行多次，他常常造访这里。&lt;/p&gt;
+&lt;p&gt;在试图控制母亲而失败的那天，11月30日周一，张雨轩于傍晚离开浅草桥的公寓，放弃上八级楼梯去露台跳楼的想法，也没有选择前往秋叶原告慰自己。&lt;/p&gt;
+&lt;p&gt;他选择乘坐公交车前往约3公里外的东京站。抵达东京站之后，他辗转换乘到JR总武快速线。这条线路，是刻意挑选后的结果。张雨轩供述，他知道这条线路的车站还没有安装站台屏蔽门。&lt;/p&gt;
+&lt;p&gt;他原本打算在新日本桥站下车。但由于车厢内乘客众多，过于拥挤，没有成功。他选择在下一站马喰町下车。&lt;/p&gt;
+&lt;p&gt;载他抵达这一终点的列车，很快驶离了。有关这一天的不详预感，在他以刀指向父母的那些年，早早地悬在他的家庭之上。唐英曾向精神导师倾诉：“这样的一个有暴力倾向的孩子，将来怎么在社会上立足，社会会接纳他吗？”&lt;/p&gt;
+&lt;p&gt;监控拍到张雨轩曾在站台徘徊了大约15分钟。他供述，自己一开始因为害怕，没有立刻行动。此间，他目送两三辆列车抵达又驶离。最后，他下定决心，站在了19岁的簗瀬遥身后，伸出那双想要扼住家人的手。&lt;/p&gt;
+&lt;p&gt;*文中部分受访者信息有模糊&lt;/p&gt;
+&lt;p&gt;-END-&lt;/p&gt;</content>
     <source>
-      <title>BBC 中文（待测试）</title>
-      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
     </source>
   </entry>
   <entry>
@@ -351,88 +1471,20 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:44b1e498-5def-5f0d-a93a-803d5307a10b</id>
-    <title>在中国被拘留的美国地震学家已出庭受审</title>
-    <updated>2026-12-09T21:28:21.000Z</updated>
+    <id>urn:uuid:c5a4992b-0149-5406-b45e-200b0a0198c9</id>
+    <title>白宫通讯主任张振熙辞职：特朗普政府的“斗犬”</title>
+    <updated>2026-12-09T18:49:28.000Z</updated>
     <author>
-      <name>安娜</name>
+      <name>SHAWN McCREESH</name>
     </author>
-    <published>2026-12-09T21:28:21.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261209-%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%A2%AB%E6%8B%98%E7%95%99%E7%9A%84%E7%BE%8E%E5%9B%BD%E5%9C%B0%E9%9C%87%E5%AD%A6%E5%AE%B6%E5%B7%B2%E5%87%BA%E5%BA%AD%E5%8F%97%E5%AE%A1"/>
+    <published>2026-12-09T18:49:28.000Z</published>
+    <link rel="alternate" href="https://cn.nytimes.com/usa/20261210/steven-cheung-trump-white-house/?utm_source=RSS"/>
     <category term="时政"/>
-    <content type="html">美国地震学家陈友林（Youlin Chen，音译）的妻子及为他提供援助的非政府组织表示，陈友林已在中国出庭受审。他于2024年11月被中方逮捕，受到间谍罪指控。美方则认定他遭到“任意拘押”。</content>
+    <content type="html">张振熙是特朗普的理想发言人，他的好斗、粗野、粗俗且极具冒犯性的表达成功传达了特朗普白宫的态度。他将美国政府的最高通讯职位完全用于攻击政府的批评者。&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/800f9213a0096537227fe4b3b2b637089ca7c424aa44ea2b45a4c629866d2c4a.jpg" alt="去年，白宫通讯主任张振熙在“空军一号”上。 Al Drago for The New York Times" /&gt;&lt;/p&gt;                    &lt;p&gt;Al Drago for The New York Times&lt;/p&gt;                    &lt;p&gt;去年，白宫通讯主任张振熙在“空军一号”上。&lt;/p&gt;</content>
     <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:f9b2123b-7a5c-529a-a485-6daa937939f0</id>
-    <title>马克龙与泽连斯基巴黎会晤推迟 法方称预计近期举行</title>
-    <updated>2026-12-09T21:25:17.000Z</updated>
-    <author>
-      <name>安娜</name>
-    </author>
-    <published>2026-12-09T21:25:17.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261209-%E9%A9%AC%E5%85%8B%E9%BE%99%E4%B8%8E%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E5%B7%B4%E9%BB%8E%E4%BC%9A%E6%99%A4%E6%8E%A8%E8%BF%9F-%E6%B3%95%E6%96%B9%E7%A7%B0%E9%A2%84%E8%AE%A1%E8%BF%91%E6%9C%9F%E4%B8%BE%E8%A1%8C"/>
-    <category term="时政"/>
-    <content type="html">法国总统府周三(12月9日）晚间宣布，法国总统马克龙与乌克兰总统泽连斯基原定10日在巴黎举行的会晤因日程安排问题，经双方协商一致推迟。法国总统府称，会晤预计将在近期举行。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:10111ca5-2ff1-5e79-88b6-536c36aa56dd</id>
-    <title>法国外长将访华 聚焦乌克兰与人工智能安全</title>
-    <updated>2026-12-09T21:21:37.000Z</updated>
-    <author>
-      <name>安娜</name>
-    </author>
-    <published>2026-12-09T21:21:37.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261209-%E6%B3%95%E5%9B%BD%E5%A4%96%E9%95%BF%E5%B0%86%E8%AE%BF%E5%8D%8E-%E8%81%9A%E7%84%A6%E4%B9%8C%E5%85%8B%E5%85%B0%E4%B8%8E%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%89%E5%85%A8"/>
-    <category term="时政"/>
-    <content type="html">法国外交部宣布，法国外长巴罗将于10日到11日访问北京，讨论乌克兰、缅甸和人工智能等议题，并出席影片《戴高乐之战》在中国的首映。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:b2f02990-393e-5a0c-b7b1-da38508c14d5</id>
-    <title>美联储加息25个基点 沃什称密切关注人工智能遭利用扰乱金融体系风险</title>
-    <updated>2026-12-09T21:17:20.000Z</updated>
-    <author>
-      <name>安娜</name>
-    </author>
-    <published>2026-12-09T21:17:20.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261209-%E7%BE%8E%E8%81%94%E5%82%A8%E5%8A%A0%E6%81%AF25%E4%B8%AA%E5%9F%BA%E7%82%B9-%E6%B2%83%E4%BB%80%E7%A7%B0%E5%AF%86%E5%88%87%E5%85%B3%E6%B3%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%81%AD%E5%88%A9%E7%94%A8%E6%89%B0%E4%B9%B1%E9%87%91%E8%9E%8D%E4%BD%93%E7%B3%BB%E9%A3%8E%E9%99%A9"/>
-    <category term="时政"/>
-    <content type="html">美联储周三（12月9日）将联邦基金利率目标区间上调25个基点至4%至4.25%。最新预测显示，面对持续高于目标的通胀，美联储2027年可能再加息至少两次。美联储主席凯文·沃什在会后记者会上表示，美联储正密切关注人工智能被恶意用于扰乱美国金融体系的风险。他并表示，与美国总统特朗普关系“很好”，乐于同他交流。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:bbbda8ef-2354-5f9b-a81b-653a72176554</id>
-    <title>英伟达风波：鲁比奥强调须落实芯片出口管制</title>
-    <updated>2026-12-09T21:14:41.000Z</updated>
-    <author>
-      <name>安娜</name>
-    </author>
-    <published>2026-12-09T21:14:41.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261209-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%A3%8E%E6%B3%A2-%E9%B2%81%E6%AF%94%E5%A5%A5%E5%BC%BA%E8%B0%83%E9%A1%BB%E8%90%BD%E5%AE%9E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6"/>
-    <category term="时政"/>
-    <content type="html">美国国务卿鲁比奥周三(12月9日）表示，美国必须落实芯片出口管制。鲁比奥预计将就英伟达相关事件在国会作证。这起事件涉及间谍嫌疑和人工智能芯片被走私至中国的问题。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+      <title>纽约时报中文版（待测试）</title>
+      <link rel="self" href="https://cn.nytimes.com/rss/"/>
+      <link rel="alternate" href="https://cn.nytimes.com"/>
     </source>
   </entry>
   <entry>
@@ -487,108 +1539,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:c5a4992b-0149-5406-b45e-200b0a0198c9</id>
-    <title>白宫通讯主任张振熙辞职：特朗普政府的“斗犬”</title>
-    <updated>2026-12-09T17:25:59.000Z</updated>
-    <author>
-      <name>SHAWN McCREESH</name>
-    </author>
-    <published>2026-12-09T17:25:59.000Z</published>
-    <link rel="alternate" href="https://cn.nytimes.com/usa/20261210/steven-cheung-trump-white-house/?utm_source=RSS"/>
-    <category term="时政"/>
-    <content type="html">张振熙是特朗普的理想发言人，他的好斗、粗野、粗俗且极具冒犯性的表达成功传达了特朗普白宫的态度。他将美国政府的最高通讯职位完全用于攻击政府的批评者。&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/800f9213a0096537227fe4b3b2b637089ca7c424aa44ea2b45a4c629866d2c4a.jpg" alt="去年，白宫通讯主任张振熙在“空军一号”上。 Al Drago for The New York Times" /&gt;&lt;/p&gt;                    &lt;p&gt;Al Drago for The New York Times&lt;/p&gt;                    &lt;p&gt;去年，白宫通讯主任张振熙在“空军一号”上。&lt;/p&gt;</content>
-    <source>
-      <title>纽约时报中文版（待测试）</title>
-      <link rel="self" href="https://cn.nytimes.com/rss/"/>
-      <link rel="alternate" href="https://cn.nytimes.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:2dbd329d-d400-56b9-af53-33ca58558304</id>
-    <title>Megaspeed：从未授权邵舒韦代表公司行事</title>
-    <updated>2026-12-09T15:46:19.000Z</updated>
-    <author>
-      <name>左依</name>
-    </author>
-    <published>2026-12-09T15:46:19.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261209-megaspeed-%E4%BB%8E%E6%9C%AA%E6%8E%88%E6%9D%83%E9%82%B5%E8%88%92%E9%9F%A6%E4%BB%A3%E8%A1%A8%E5%85%AC%E5%8F%B8%E8%A1%8C%E4%BA%8B"/>
-    <category term="时政"/>
-    <content type="html">综合CNBC和路透社报导，新加坡公司 Megaspeed 周三（12月9日）表示，从未授权中国商人邵舒韦以任何身份代表公司开展活动。此前，美国司法部指控邵舒韦与Megaspeed合作，将受美国出口管制的英伟达技术转运至中国。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:102fd3bb-b5fe-5d8f-a619-7f307c16067c</id>
-    <title>台湾11月出口增速显著放缓，美方芯片管制影响引发担忧</title>
-    <updated>2026-12-09T15:43:28.000Z</updated>
-    <author>
-      <name>左依</name>
-    </author>
-    <published>2026-12-09T15:43:28.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261209-%E5%8F%B0%E6%B9%BE11%E6%9C%88%E5%87%BA%E5%8F%A3%E5%A2%9E%E9%80%9F%E6%98%BE%E8%91%97%E6%94%BE%E7%BC%93%EF%BC%8C%E7%BE%8E%E6%96%B9%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E5%BD%B1%E5%93%8D%E5%BC%95%E5%8F%91%E6%8B%85%E5%BF%A7"/>
-    <category term="时政"/>
-    <content type="html">台湾政府周三公布的数据显示，在科技产业带动下持续增长的台湾出口，11月增速明显放缓，不仅出乎分析师预料，也加剧了外界对英伟达事件可能产生负面影响的担忧。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:5933dfb2-d8fa-5af2-b291-7dedd8906163</id>
-    <title>今年第四次习特会之前，中美频繁过招</title>
-    <updated>2026-12-09T14:59:36.000Z</updated>
-    <author>
-      <name>瑞迪</name>
-    </author>
-    <published>2026-12-09T14:59:36.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261209-%E4%BB%8A%E5%B9%B4%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%B9%A0%E7%89%B9%E4%BC%9A%E4%B9%8B%E5%89%8D%EF%BC%8C%E4%B8%AD%E7%BE%8E%E9%A2%91%E7%B9%81%E8%BF%87%E6%8B%9B"/>
-    <category term="时政"/>
-    <content type="html">2026年可以说是中美两大国领导人密集举行高峰会谈的一年。几天之后的20国集团领导人峰会上，中国国家主席习近平将在迈阿密与美国总统特朗普举行今年以来的第四次会晤。如果说前三次会谈，双方领导人都力图呈现在激烈竞争中谋求双边关系稳定发展的努力的话， 随着20国集团迈阿密峰会日期临近，中美两国似乎正频繁过招。英伟达首席执行官黄仁勋婚外情风波引发美国朝野对先进制程芯片对华出口管制议题的高度关注，调查不断深入并扩大之际，最新消息显示，中国政府以间谍罪名秘密审判了一名已经在押两年的美国地震学者。连日来，中美双方彼此都在强化在人工智能领域的小院高墙，而双方一年前达成的贸易休战如今也面对特朗普新关税措施的威胁。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:91c25e72-1ad6-5a5b-bcc2-28b590de499b</id>
-    <title>为防范间谍活动，欧盟拟禁止从国外远程控制联网汽车</title>
-    <updated>2026-12-09T14:37:51.000Z</updated>
-    <author>
-      <name>左依</name>
-    </author>
-    <published>2026-12-09T14:37:51.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261209-%E4%B8%BA%E9%98%B2%E8%8C%83%E9%97%B4%E8%B0%8D%E6%B4%BB%E5%8A%A8%EF%BC%8C%E6%AC%A7%E7%9B%9F%E6%8B%9F%E7%A6%81%E6%AD%A2%E5%A4%96%E5%9B%BD%E6%9C%BA%E6%9E%84%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6%E8%81%94%E7%BD%91%E6%B1%BD%E8%BD%A6"/>
-    <category term="时政"/>
-    <content type="html">欧盟周三（12月9日）宣布，计划禁止外国机构或国家远程控制联网汽车，或利用此类车辆从事间谍活动。此前，挪威曾曝出军方租赁的中国汽车涉嫌造成敏感信息泄露。这一事件凸显了联网汽车和自动驾驶汽车可能带来的安全风险。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:7c8366d8-0cfe-5ebe-a0ff-b2cac282ffee</id>
-    <title>"力量对比的逆转令人震惊": 当坚持自贸原则的德国力促欧盟抵御中国商品浪潮</title>
-    <updated>2026-12-09T14:34:24.000Z</updated>
-    <author>
-      <name>呢喃</name>
-    </author>
-    <published>2026-12-09T14:34:24.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261209-%E5%8A%9B%E9%87%8F%E5%AF%B9%E6%AF%94%E7%9A%84%E9%80%86%E8%BD%AC%E4%BB%A4%E4%BA%BA%E9%9C%87%E6%83%8A-%E5%BD%93%E5%9D%9A%E6%8C%81%E8%87%AA%E8%B4%B8%E5%8E%9F%E5%88%99%E7%9A%84%E5%BE%B7%E5%9B%BD%E5%8A%9B%E4%BF%83%E6%AC%A7%E7%9B%9F%E6%8A%B5%E5%BE%A1%E4%B8%AD%E5%9B%BD%E5%95%86%E5%93%81%E6%B5%AA%E6%BD%AE"/>
-    <category term="时政"/>
-    <content type="html">12月9日出刊的法国主流日刊有多则和中国相关的报道。首先一起来看费加罗报有关“欧盟对中国贸易逆差难以为继”的报道。当中指出，欧盟对中国的贸易逆差，每过去一个月，局势就对欧盟来说更进一步恶化。12月8日公布的数据显示，2026年11月，中国贸易机器正在加速运转，中国对世界其他地区的出口额同比再次暴涨，本次涨幅超过30％。2026年的贸易顺差已经达到1.159万亿美元，有望打破2025年接近1.2万亿美元的纪录，而这一数字是2019年的三倍。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:d55e6f38-4a68-5666-a950-c2b7035f9252</id>
     <title>宏福苑大火一週年：失去家園之後，何處是家？｜端聞 Podcast</title>
     <updated>2026-12-09T12:30:00.000Z</updated>
@@ -614,40 +1564,6 @@ https://shows.acast.com/initium-reports/20261209-hongkong-wang-fuk-court-fire-1y
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:57c3ea46-e053-5d25-a97f-89fa72fccf8e</id>
-    <title>台当局批准上海副市长赴台参加“双城论坛”</title>
-    <updated>2026-12-09T12:29:20.000Z</updated>
-    <author>
-      <name>左依</name>
-    </author>
-    <published>2026-12-09T12:29:20.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261209-%E5%8F%B0%E5%BD%93%E5%B1%80%E6%89%B9%E5%87%86%E4%B8%8A%E6%B5%B7%E5%89%AF%E5%B8%82%E9%95%BF%E8%B5%B4%E5%8F%B0%E5%8F%82%E5%8A%A0-%E5%8F%8C%E5%9F%8E%E8%AE%BA%E5%9D%9B"/>
-    <category term="时政"/>
-    <content type="html">路透社称，台湾当局已批准上海市副市长下周赴台参加一年一度的“台北-上海城市论坛”（简称“双城论坛”）。这是目前台湾与中国大陆之间仅存的高级别官方交流平台。“双城论坛”于2010年启动，由台北与上海轮流主办。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:27bf04df-273f-5586-a1c6-e909d8de650a</id>
-    <title>无国界记者: 2026年全球记者遇害数字20年最低</title>
-    <updated>2026-12-09T12:18:52.000Z</updated>
-    <author>
-      <name>瑞迪</name>
-    </author>
-    <published>2026-12-09T12:18:52.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261209-%E6%97%A0%E5%9B%BD%E7%95%8C%E8%AE%B0%E8%80%85-2026%E5%B9%B4%E5%85%A8%E7%90%83%E8%AE%B0%E8%80%85%E9%81%87%E5%AE%B3%E6%95%B0%E5%AD%9720%E5%B9%B4%E6%9C%80%E4%BD%8E"/>
-    <category term="时政"/>
-    <content type="html">国际非政府组织无国界记者9日发布的年度报告显示，2026年全球有35名记者因新闻报道工作而遇害，创最近20年来最低水平。但报告也显示，针对媒体工作者的暴力袭击事件频发引人忧虑。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:bf35ac6e-44b4-56c4-8116-eb95511773bc</id>
     <title>航空旅客管理軟件 Amadeus 故障波及香港日本 影響上萬旅客</title>
     <updated>2026-12-09T12:10:07.000Z</updated>
@@ -662,23 +1578,6 @@ https://shows.acast.com/initium-reports/20261209-hongkong-wang-fuk-court-fire-1y
       <title>BBC 中文（待测试）</title>
       <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
       <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:7bd0b469-7741-53dd-8a28-52a30995de48</id>
-    <title>中情局可能与美国AI头部企业分享情报，中国表示“严重关切”</title>
-    <updated>2026-12-09T11:51:20.000Z</updated>
-    <author>
-      <name>左依</name>
-    </author>
-    <published>2026-12-09T11:51:20.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261209-%E4%B8%AD%E6%83%85%E5%B1%80%E5%8F%AF%E8%83%BD%E4%B8%8E%E7%BE%8E%E5%9B%BDai%E5%A4%B4%E9%83%A8%E4%BC%81%E4%B8%9A%E5%88%86%E4%BA%AB%E6%83%85%E6%8A%A5%EF%BC%8C%E4%B8%AD%E5%9B%BD%E8%A1%A8%E7%A4%BA-%E4%B8%A5%E9%87%8D%E5%85%B3%E5%88%87"/>
-    <category term="时政"/>
-    <content type="html">针对媒体报道称美国中央情报局（CIA）可能向美国人工智能领域的龙头企业分享情报和分析，以帮助其保持对中国竞争对手的领先优势，中国政府周三（12月9日）表示“严重关切”。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
     </source>
   </entry>
   <entry>
@@ -699,264 +1598,6 @@ https://shows.acast.com/initium-reports/20261209-hongkong-wang-fuk-court-fire-1y
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:99d53c73-82eb-5506-b792-ddb1f4350c33</id>
-    <title>后代聊斋｜一个“冢中枯骨”的春秋大梦</title>
-    <updated>2026-12-09T11:37:24.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-09T11:37:24.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734827.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734827.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/ce7cabb6b1cf5f684b69aae9b65eefd87fd2a47c73cbb8b1375c799eed845e20.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/bfb226c8c047c24ba4819d1b976c70505e2c61173286192c38de8d2d0734307a.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;【冢中枯骨】38×38 纸本水墨｜河夫作品（AI变脸，原图已在微店上架，阅读原文可进店咨询收藏）&lt;/p&gt;
-&lt;p&gt;袁枚《续子不语》，有一个极讽刺的段子。&lt;/p&gt;
-&lt;p&gt;扬州汪某，借住苏州上方山某寺中。大白天，忽听见台阶下有人絮絮叨叨。他喊其他客人一起来听，也都听到了。众人怀疑有鬼来申诉冤屈，便约了寺里僧人，拿了锄头往下挖。挖到差不多五尺深，掘出一具腐朽棺木，里面有一副枯骨，除此之外别无他物，不知声自何来，于是把棺骨重新掩埋。&lt;/p&gt;
-&lt;p&gt;过一会，地下又响起喃喃私语声，像是从棺木中传出来的。众人侧耳细听，却一个字都听不清，细思极恐。有人说，西房德音禅师道行高深，能听懂鬼话，何不请他来听听？汪某和众人一同去请禅师。禅师俯身贴地听了许久，很不屑地说：“不用理它。此鬼前世身居高位，习惯了别人的阿谀奉承，死后无人吹捧，寂寞难耐，才在棺里自夸自赞。”众人大笑散去，土里的赞声也慢慢渐渐消失。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/58a8eb2f75b50636cd6b122a817fbbb139abddcc20385509e36a00c454a04c0b.png" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;袁枚当过县官，有理由相信他是一个不喜欢听人阿谀奉承的人，所以讽刺起那个已成为“冢中枯骨”的大官，毫无心理障碍。&lt;/p&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;后代聊斋｜一个“冢中枯骨”的春秋大梦&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%90%8E%E4%BB%A3%E8%81%8A%E6%96%8B" target="_blank"&gt;余少镭&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.9&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/aNxZinDxX7ija7_eTAvlug" target="_blank"&gt;微信公众号-后代聊斋&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%A7%B0%E5%B8%9D" target="_blank"&gt;称帝&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;不过，说起“冢中枯骨”，就不得不提到历史上另一个姓袁的：&lt;/p&gt;
-&lt;p&gt;袁术。&lt;/p&gt;
-&lt;p&gt;《三国演义》“煮酒论英雄”那一回，曹孟德问刘玄德对天下英雄的看法，玄德首提袁术，因为他“兵粮足备”。孟德嗤之以鼻，笑曰：“&lt;strong&gt;冢中枯骨，吾早晚擒之&lt;/strong&gt;！”&lt;/p&gt;
-&lt;p&gt;不过，这是演义。正史中给袁术冠以“冢中枯骨”之名的，不是曹操，而是金句王孔融。&lt;/p&gt;
-&lt;p&gt;据《三国志·先主传》，徐州牧陶谦病重时对糜竺说：“非刘备不能安此州也。”陶谦病逝，糜竺前去请刘备来当徐州牧，刘备说我何德何能，袁术离这里不远，他可是“四世五公，海内所归”，舍他其谁。&lt;/p&gt;
-&lt;p&gt;“四世五公”指的是袁家四代人中，当过“三公”（司马、司徒、司空）的有五位，实乃众望所归。&lt;/p&gt;
-&lt;p&gt;刘备此言一出，徐州本地官员陈登即说：“公路骄豪，非治乱之主。”袁术自以为是，肆意妄为，并不是“治乱之主”的首选。&lt;/p&gt;
-&lt;p&gt;时任北海相的孔融随即补了一刀：“&lt;strong&gt;袁公路岂忧国忘家者邪？冢中枯骨，何足介意。&lt;/strong&gt;”袁术难道是会忧国忧民人吗？他只不过是冢中枯骨，不值一提。&lt;/p&gt;
-&lt;p&gt;可见袁术在汉末各路豪强中的风评，差到不能再差。&lt;/p&gt;
-&lt;p&gt;不过，“冢中枯骨”还是颇有文化含量的贬词，像我这种没文化的来评他，四个字：胸大无脑。&lt;/p&gt;
-&lt;p&gt;胸大，是说他胸怀大志。&lt;/p&gt;
-&lt;p&gt;汉末群雄蜂起，那么多人想当皇帝，但稍有脑子的都清楚，一旦称*帝，就会成为众矢之的，所以就连后来一手遮天的曹操都只敢擦边，挟天子以令诸侯。&lt;/p&gt;
-&lt;p&gt;偏偏袁术就敢。&lt;/p&gt;
-&lt;p&gt;据《后汉书》卷七十五《刘焉袁术吕布列传》载：&lt;/p&gt;
-&lt;p&gt;初，术在南阳，户口尚数十百万，而不修法度，以钞掠为资，奢恣无厌，百姓患之。又少见谶书，言“代汉者当涂高”，自云名字应之。又以袁氏出陈为舜后，以黄代赤，德运之次，遂有僭逆之谋。又闻孙坚得传国玺，遂拘坚妻夺之。&lt;/p&gt;
-&lt;p&gt;袁术当南阳太守时，全郡人口还有几十上百万，可是他不依法治郡，全靠劫掠抢夺来供自己挥霍，奢侈放纵，贪得无厌，百姓苦袁久矣。&lt;/p&gt;
-&lt;p&gt;饶是如此，他依然觊觎帝位。而给予他底气的，首先是谶纬。&lt;/p&gt;
-&lt;p&gt;谶纬是儒家玄学，可理解为政治预言，乱世之中最流行。《后汉书》说袁术年少时见过一本谶纬书，里面写着“代汉者当塗高”，他的理解是，“塗”既指泥土，也通“途”，而“袁”字上面正是“土”，“术”字也有“城邑中的道路”之义，他字“公路”，也应了“途”字，所以，代汉者不是他，还能是谁。&lt;/p&gt;
-&lt;p&gt;高，实在是高。&lt;/p&gt;
-&lt;p&gt;袁术还相信，袁姓是舜帝之后——春秋时的陈国开国之君，陈胡公妫[guī]满，是公认的舜帝后裔；陈胡公有一后代叫妫诸，字伯爰[yuán]，妫诸的孙子叫涛涂，以祖父字“伯爰”中的“爰”为氏，“爰”又写成辕、袁等，后世固定为袁姓。&lt;/p&gt;
-&lt;p&gt;总之，姓袁的天生自带帝王DNA。&lt;/p&gt;
-&lt;p&gt;不过，袁术最硬的底气，还是来自传国玉玺。&lt;/p&gt;
-&lt;p&gt;传国玉玺是当年秦始皇命李斯用蓝田玉刻制的，上有“受命于天，既寿永昌”八个字，是君权神授的象征、印信，有了它，就等于有了上天的认证。《后汉书》载，“江东猛虎”孙坚原来是认袁术为带头大哥的，十八路诸侯群殴董卓，董卓挟持献帝逃出洛阳，迁都长安。孙坚攻入洛阳，打扫战场时，从一口井里捡到传国玉玺。这事不知怎么被袁术知道了，他可不管什么兄弟不兄弟，悍然派人抓了孙坚夫人，逼孙坚交出玉玺。&lt;/p&gt;
-&lt;p&gt;有五帝血脉，有谶纬预言，有玉玺撑腰，袁术怎能不膨胀。&lt;/p&gt;
-&lt;p&gt;董卓死后，部将李傕、郭汜作乱，兴平二年(195)，献帝被李傕、郭汜赶出长安，连个安身之所都没有。袁术觉得机会来了，开始为称*帝造势。他先探部下口风：“&lt;strong&gt;今海内鼎沸，刘氏微弱，吾家四世公辅，百姓所归，欲应天顺民，于诸君何如？&lt;/strong&gt;”(《后汉书》)&lt;/p&gt;
-&lt;p&gt;姓刘的已经不行了，我家四代公卿，又是“百姓所归”，所以我准备应天命顺民心，你们意下如何。&lt;/p&gt;
-&lt;p&gt;前面“海内所归”是刘备说的，这次“百姓所归”是袁术自己说的。他也清楚，要跨出最后一步，除了天命，还需要拿民心来当遮羞布。&lt;/p&gt;
-&lt;p&gt;结果，此言一出，“众莫敢对”，大家都很无语。在沉默的大多数中，也有勇敢站出来明确表示反对的，如主簿阎象、处士张范、张承兄弟等，都直言不讳，说称*帝乃不自量力，必遭群起而攻之。&lt;/p&gt;
-&lt;p&gt;坐拥江东的孙策，是被袁术抢去传国玉玺的孙坚的儿子，当时跟袁术关系还算不错，听说袁术想称*帝，也来信好言相劝，说从古至今，这种事都是最危险的，千万别迷信谶纬，铸成大错。&lt;/p&gt;
-&lt;p&gt;孙策的书信一到，“术不纳，策遂绝之”，袁术根本不听，孙策也将他拉黑了。&lt;/p&gt;
-&lt;p&gt;过了一年多，建安二年(197)，袁术终于憋不住，让术士张炯编造符命（上天预示帝王受命的符兆），在寿春正式称*帝。&lt;/p&gt;
-&lt;p&gt;此时汉献帝还在，袁术也不敢太高调，只称“仲家帝”。仲，即排行第二，也就是说，袁术自认老二，不敢超越当今天子。反正献帝总是被各路枭雄倒腾，迟早要玩完，到那时，他袁术就名正言顺由“仲帝”升为“大帝”了。&lt;/p&gt;
-&lt;p&gt;要说二，袁术还真是二。之前孔融骂他是“冢中枯骨”，现在他自称“仲家”，却不想想，“冢”“仲”同音，而“家”字上面一点往下移，也是“冢”，简直是在帮孔融圆他的预言——那是谶纬盛行的年代，正儿八经载入《后汉书》里的，还有一首预言董卓将死的童谣：“千里草，何青青；十日卜，不得生。”用的也是拆字法。&lt;/p&gt;
-&lt;p&gt;与其说是玄学或巧合，不如说是历史规律在起作用，当袁术自称“仲家帝”时，孔融的诅咒也就开始应验了。&lt;/p&gt;
-&lt;p&gt;前面说过，《后汉书》说袁术当南阳太守时就“不修法度，以钞掠为资，奢恣无厌”，称*帝后更是骄奢淫逸，纵情声色，单是宠妾就有几百个，一个个锦衣玉食。为了保证穷奢极欲的可持续性，就必须搜刮民脂民膏，《三国志·武帝纪》说：“袁术在江淮，取给蒲蠃。民人相食，州里萧条。”&lt;/p&gt;
-&lt;p&gt;因为袁术不断搜括、榨取，搞到江淮一带人吃人，百业萧条，几成人间地狱。&lt;/p&gt;
-&lt;p&gt;而他一称*帝，原来依附各路势力纷纷离开，同时也给了各路枭雄攻打他的名义。吕布、曹操先后前来征讨，袁术一败再败，只好把宫室烧掉，四处逃窜，想投奔原部下，却被无情拒绝，众叛亲离，只好把帝号这个烫手山芋送给他本来很瞧不起的异母哥哥袁绍，袁绍也派儿子袁谭到青州接应袁术。曹操闻讯，派刘备半路拦截，袁术到不了青州，又退回寿春，结果，在距离寿春还有八十里的江亭，“因愤慨结病，欧(呕)血死”。”&lt;/p&gt;
-&lt;p&gt;《三国志·袁术传》裴松之注引《吴书》说，袁术到江亭时，又饿又渴，问厨子，说军中只剩麦皮三十斛了。当时正是盛夏，袁术想喝蜜水，厨子说没有蜜，袁术坐在床上，哀声叹气，良久，大喊一声：“袁术至于此乎！”一头栽倒床下，“呕血斗余而死”。&lt;/p&gt;
-&lt;p&gt;《三国演义》还给厨子加了句台词。当袁术说他想喝蜜水时，厨子说：“止有血水，安有蜜水！”于是，袁术“大叫一声，倒于地下，吐血斗余而死”。&lt;/p&gt;
-&lt;p&gt;那时候一斗的容量差不多十升，装水是20斤，血浓于水，而人体的血量最多占体重的8%，能吐血一斗有余的人，体重至少必须达到250斤。&lt;/p&gt;
-&lt;p&gt;可见，“仲家帝”不但二，还是个二百五。&lt;/p&gt;
-&lt;p&gt;袁术的下场，应该吓到了他哥袁绍。本来，当袁术要将帝号传给袁绍时，《后汉书》上说，“绍阴然其计”，暗地里是同意的。但袁绍毕竟没他弟那么二，他也先征求手下的意见，发现几乎人人反对，也就不敢宣称什么“百姓所归”了，虽然当时他的实力远超孟德、玄德等，也知道自己德不配位，不敢再称*帝。&lt;/p&gt;
-&lt;p&gt;有意思的是，一千七百年后，又有一个姓袁的“冢中枯骨”，也是以为自己乃“百姓所归”，“顺势而为”，称*帝后才发现，“百姓所归”其实是“众矢之的”，最后也跟袁术一样，在全国人民的反对声中郁闷死去。&lt;/p&gt;
-&lt;p&gt;历史的剧本，便总是这样被洗稿。&lt;/p&gt;
-&lt;p&gt;本文洗稿老号旧文&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:144b87a5-fddc-5ecf-87da-2d6fddb717a3</id>
-    <title>亮见｜华人厨师梁杰财死后，谷爱凌被骂上了热搜</title>
-    <updated>2026-12-09T11:35:52.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-09T11:35:52.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734823.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734823.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/26471abdf80fbf1ecba73c4e20e3ddff5295a509e2d50cfa71e7ad439ac3d736.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/d095466623e9c05406965d26a2c0f4eeeae42cab880d60095881221c9e51a260.png" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;文丨魏春亮&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;42岁的华人厨师梁杰财，于11月25日，在纽约地铁被几名未成年人残酷殴打，虽然经过好几天的生命维持治疗，但还是在12月4日去世了。&lt;/p&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;亮见｜华人厨师梁杰财死后，谷爱凌被骂上了热搜&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%BA%AE%E8%A7%81" target="_blank"&gt;魏春亮&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.9&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/Kbtcw6LObesQ40yORwpz0w" target="_blank"&gt;微信公众号-亮见&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%B0%B7%E7%88%B1%E5%87%8C" target="_blank"&gt;谷爱凌&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;梁杰财的惨死，在美国引起了极大轰动：&lt;/p&gt;
-&lt;p&gt;特朗普痛批袭击者是畜生，马斯克表示自己会捐款，众多中国和华裔明星捐款或发声，纽约、芝加哥、西雅图等地也已经举行或者即将举行万人游行活动、和平集会及悼念活动……&lt;/p&gt;
-&lt;p&gt;而在这场席卷美国的超级风暴中，有一个人被骂上了热搜——&lt;/p&gt;
-&lt;p&gt;谷爱凌。&lt;/p&gt;
-&lt;p&gt;事件刚爆发后，温子仁、刘思慕、温明娜、欧阳靖等华裔明星早早就开始发声、走上街头，让更多人知道这件事。&lt;/p&gt;
-&lt;p&gt;但人们很快发现，影响力更大的谷爱凌好像并没有任何动作。&lt;/p&gt;
-&lt;p&gt;有位在美国的博主“孙老奶”，连发两条视频，呼吁名人表态。而这条视频，也有网友@了谷爱凌，而且浏览记录也显示谷爱凌看了这个视频。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/b3b27343838fea7fe428412b673f497181c8ddadfb1c2d8ed00c6e20393d86f6.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;谷爱凌不发声也就罢了，可就在已经看过“孙老奶”视频后的12月7日，谷爱凌没有发声，而是转发了5月被《纽约时报》评为最时尚人物的帖子，照片上她穿着一件美美的泡泡裙子，成为众人的焦点。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/6a97159c0786c1daff3799944956a7efaa13b7c5ecae3ad159f579a8e1f22809.jpg" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;所以“孙老奶”非常失望，发了条视频说不知道谷爱凌怎么了，他不理解，在所有人都需要她发声的时刻，她还在聊什么名利场里的裙子能排到第几名。&lt;/p&gt;
-&lt;p&gt;他甚至怀疑，谷爱凌转发泡泡裙子，是不是一种挑衅。&lt;/p&gt;
-&lt;p&gt;而在昨天晚上，谷爱凌在外网和微博为梁杰财发声。&lt;/p&gt;
-&lt;p&gt;而在声明中，她特意强调不要“在面对困难时任由内部分裂加剧”，“当我们不将彼此的不同变成相互攻击的武器时，我们才最有力量”，似乎在对网友催她发声的回应。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/6541a017dfff1a5ff58ac8d32287e187addf8ce135d7390b3e768a498b578c1a.jpg" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/d3a5c4117f6eba4c1d32909bfa0a7e45e534deb0dff662843bb52a35602ea22d.png" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;发声的同时，谷爱凌也捐了款。公开募捐页面显示她捐出111111美元，是该募捐中单笔第二高的捐款。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/16f2e33a2a93c23d3ac6574c07686e81929fdcad8d218024c8d353628d558295.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;但是，即使谷爱凌发声了，评论区也不是很买账。有人质疑，“你不是关心他，你只是被骂怕了”，“再不发不能赚中国人民的钱了”。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/5c29f37a7f128d5215eef8ead166542f966ca76d2db1a90055e14d480715f46b.jpg" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;有意思的是，谷爱凌发声后，还跑到“孙老奶”评论区回复，解释晚发声的原因是“先留出合适的时间来哀悼、消化这场悲剧” 。&lt;/p&gt;
-&lt;p&gt;谷爱凌还正面回击，称：&lt;/p&gt;
-&lt;p&gt;“在亚裔社群遭遇悲剧的当下，你选择霸凌、骚扰、指责其他华人，往轻了说令人费解，往重了说十分恶毒”。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/6c6e87ecedf55ba9f44aebeb0dba12f49fc22d05752f16935525cc9f2763104b.jpg" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/66791062bc31e0c9d2d7a44ed7189e5700228cc9853e88c5e0de86900a469336.jpg" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;谷爱凌的这一系列“火力全开”的回应，引起了粉丝的极大不满。&lt;/p&gt;
-&lt;p&gt;粉丝们希望谷爱凌站出来发声，不仅仅是因为她是在美国声量最大的华裔之一，更直接的原因还在于，她在支持黑人的时候发声可是很积极的。&lt;/p&gt;
-&lt;p&gt;就比如，2020年，黑人乔治·弗洛伊德遭警察暴力致死后，美国爆发了“Black Lives Matter”运动，当时的谷爱凌不但把INS的头像和页面背景变黑以示支持，还呼吁人们采取实际行动，包括联系当地政治领导人、给参议员写信、参加和平抗议。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/1d3120ac74c0621a25cfb6196310920d0bcd54b5c128b3d4a25de44dd3279e5a.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;为黑人发声，尚且如此卖力，而现在轮到跟她关系更加密切的中国人惨死，她先是在已经看到呼吁名人发声的视频时保持沉默，然后晒出一张美美的泡泡裙子的照片，又在众人谴责之下发了一篇为自己辩解的声援文字，发完后还和网友在评论区对线，再回怼呼吁她发声的博主是在“霸凌”……&lt;/p&gt;
-&lt;p&gt;这一系列操作，极大败坏了谷爱凌的路人缘，我看到最新的热搜，谷爱凌的视频账号已经掉粉6万多。&lt;/p&gt;
-&lt;p&gt;作为一个运动员和公众人物，谷爱凌确实没有必须关注社会议题的义务，但作为亚裔精英，她却有一定的责任为中国人的不幸发声。&lt;/p&gt;
-&lt;p&gt;谷爱凌一直以亚裔身份，积极参与国际平权与反歧视运动，也曾多次表达对少数族裔处境的关注。&lt;/p&gt;
-&lt;p&gt;这些公开表达不仅为她塑造了积极的国际公众形象，也在一定程度上提升了她的国际声誉和商业价值。&lt;/p&gt;
-&lt;p&gt;换句话说，谷爱凌如今的商业价值，或者说成功，除了滑雪冠军、奥运会冠军的身份，还包括少数族裔给她的形象加持。&lt;/p&gt;
-&lt;p&gt;既然如此，你就不能只享受权利，而不履行义务；不能只享受好处，而不愿意出力。&lt;/p&gt;
-&lt;p&gt;最起码，粉丝和网友对她的要求和质疑，不能被粗暴地定性为“霸凌”、“恶毒”和“内部分裂”。&lt;/p&gt;
-&lt;p&gt;有个网友的留言，可能代表了一部分人的心声：&lt;/p&gt;
-&lt;p&gt;挣钱的时候是亚裔，得奖的时候是亚裔，拉票的时候是亚裔，发表获奖感言的时候是亚裔，但是需要为亚裔的人身安全发声的时候应该就是白人了。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/5b9e37c0504755c8f6630eba04abac86464beb2cde44a5d6d989c1011b9587cc.jpg" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;不过，作为一个长期关注国内社会议题的博主，我虽然觉得谷爱凌有为梁杰财发声的责任，但我也认为“君子论迹不论心”，不管早发声，还是晚发声，都是好样的。&lt;/p&gt;
-&lt;p&gt;我看到，除了谷爱凌，王力宏、刘亦菲、杨紫琼、王嘉尔、周杰伦、吴彦祖、林书豪等等一众明星，都为梁杰财发声或捐款了。&lt;/p&gt;
-&lt;p&gt;这些明星，多多少少都和美国有些联系，所以他们对发生在美国的自己同胞的不幸遭遇，都表现出了同情和支持。这让人欣慰，因为他们为公众人物树立了良好的榜样：&lt;/p&gt;
-&lt;p&gt;发声才会被看到，发声才能引起重视，发声而非沉默才有意义！&lt;/p&gt;
-&lt;p&gt;远方的自己同胞的哭声已经被听到，也许近处的自己同胞的哭声，也能被声量更大的明星或公众人物听到吧？今天已经有那么多明星为地铁里的梁杰财发声，也许在未来，会有更多明星为大巴车里的人发声吧？&lt;/p&gt;
-&lt;p&gt;愿中国的明星都能像上面那些发声者一样摆脱冷气，只是向上走，不必听自暴自弃者流的话。能做事的做事，能发声的发声。有一分热，发一分光。&lt;/p&gt;
-&lt;p&gt;与大家共勉。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:fbc9fa1d-c1f8-52a8-9eab-dd28b01743ab</id>
-    <title>【CDT关注】工劳小报｜江湖再会，工劳小报即日起停止更新</title>
-    <updated>2026-12-09T11:22:27.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-09T11:22:27.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734810.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734810.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/c5f88da33b75e0160e762980798e018c50ee7b3f41a636d00bd619a6cebc3d88.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;【CDT关注】工劳小报｜江湖再会，工劳小报即日起停止更新&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%B7%A5%E5%8A%B3%E5%B0%8F%E6%8A%A5" target="_blank"&gt;工劳小报&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.8&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://feed.laborinfocn7.com/" target="_blank"&gt;工劳小报&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%B7%A5%E5%8A%B3%E5%B0%8F%E6%8A%A5" target="_blank"&gt;工劳小报&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;12月8日，关注中国基层劳动者的电子报《工劳小报》发布公告《江湖再会，工劳小报即日起停止更新》，宣布停刊。《工劳小报》自2022年发布试刊，至今已走过四年，停更时距第100期“还差临门一脚”。&lt;/p&gt;
-&lt;p&gt;据&lt;a href="https://feed.laborinfocn7.com/about/" target="_blank"&gt;工劳网&lt;/a&gt;官方介绍“工劳快讯”和《工劳小报》出自同一团队：前者是收集劳工新闻的频道，后者是在频道投稿基础上编辑出版的电子报。它们先在Telegram创办了“工劳快讯：关注当代打工人”频道，接受公众投稿和备份，由志愿编辑确认后发布，长期收集整理与中国工人、劳动权益相关的新闻和社交媒体资讯。“工劳”取工人与劳动的简称，也谐音“功劳”，意在强调基层劳动者对社会运转的贡献。《工劳小报》即在这些投稿的基础上编辑而成：2022年6月12日发布试刊第0期&lt;a href="https://search.laborinfocn.com/articles/662" target="_blank"&gt;《陷在疫情里》&lt;/a&gt;，7月出版第1期&lt;a href="https://search.laborinfocn.com/articles/717" target="_blank"&gt;《老去的工人》&lt;/a&gt;，此后以邮件订阅的方式定期发出；从第65期起分为“新闻刊”和“主题专刊”，新闻刊每两周一期。内容分为“处境”“权益”“分析”三部分：反映劳动者工作和生活状况的报道，工人维权、劳动政策和法律判决的消息，以及批判性地理解劳动者处境、反思社会结构的文章，涉及工厂工地、生活服务、交通运输、白领、教育医疗等多个行业。&lt;/p&gt;
-&lt;p&gt;除了网页版和邮件订阅，工劳快讯和《工劳小报》还在多个平台同步更新，包括Telegram频道“工劳快讯：关注当代打工人”（@laborpower）、X账号“工劳快讯：关注当代打工人”（@laborpowercn）、Instagram账号“工劳小报”（@gonglaoxiaobao），以及Matters上的“工劳小报”（@editorlabor）；网页版还先后启用了多个备用域名。中国数字时代曾多次转载工劳快讯和《工劳小报》的内容（见文末列表）。&lt;/p&gt;
-&lt;p&gt;今年10月，长期整理劳工数据及学术研究的独立媒体“中国劳动趋势”宣布停刊，坦言“政治环境骇人”。《工劳小报》10月出版的第92期则报道，关注劳工事件的青年小五被刑事拘留，其盘点2025年劳动事件的文章成了指认其“寻衅滋事”的罪状（详见CDT此前文章&lt;a href="https://chinadigitaltimes.net/chinese/733707.html"&gt;《工劳小报｜青年因盘点劳动事件被刑拘，多地城管暴力驱逐摊贩》&lt;/a&gt;、&lt;a href="https://chinadigitaltimes.net/chinese/733481.html"&gt;《【CDT报告汇】中国传媒研究计划：从劳工维权者被捕到独立媒体删帖封号，中国劳工议题遭系统性噤声（外二篇）》&lt;/a&gt;）。这些案例说明，劳工议题已被划入高度敏感地带，仅仅是关注本身，都需要承担巨大风险。&lt;/p&gt;
-&lt;p&gt;该公告发布后，不少网友在评论区表达了遗憾，也有网友猜测停刊是否与外部压力有关。公告未说明是否受到了具体压力，只写道“社会空间持续收缩，政治与安全方面的压力始终存在”；与此同时，公告也强调，AI、媒体和传播方式的快速变化，在冲击Newsletter这种传统的传播形式。它们还坦言，某种程度上，“恰恰是因为国内劳工相关内容受到的严格限制，才让这样一份并不新鲜的小报有了存在的空间”。工劳小报停了，但它记录的欠薪、裁员、工伤与抗争并没有停止，这四年近百期的记录，是一份反映中国劳动者处境的重要档案。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/842995fa3bbc6cd82675fd15198de1473e81649e50113aabaeea738a41f95848.png" alt="image" /&gt;&lt;br /&gt;
-&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/cf06a28c2453f6e95fb80ef55d6cdd3c2b20bd7b469fee36e5e862fc6b32391b.png" alt="image" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;以下为《工劳小报》发布的停更&lt;a href="https://x.com/laborpowercn/status/2130324996019175502"&gt;公告全文&lt;/a&gt;：&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;【江湖再会，工劳小报即日起停止更新】&lt;/p&gt;
-&lt;p&gt;没想到有一天，终于要敲下这样的文字。从2022年发布试刊开始，到今天，工劳小报已经走过了四年。就在距离第100期还差临门一脚的时候，我们决定在此告别。&lt;/p&gt;
-&lt;p&gt;先跟各位素未谋面的读者说声抱歉。以后每两周的邮箱里，不会再有这样长长的信件来打扰大家了。那些关于劳动者的、沉痛的、负面的、被剥削的、被打压的、没什么“正能量”的消息，从此又少了一个固定出现的地方。说不定，这也是一种解脱。&lt;/p&gt;
-&lt;p&gt;毕竟，现实已经足够沉重。关心身边的人，有时都已经成为一种奢侈，更不用说去思考那些结构性的问题，去理解那些与自己处境不完全相同的劳动者正在经历什么。&lt;/p&gt;
-&lt;p&gt;但小报的结束，并不是因为这些问题消失了。恰恰相反，是因为四年过去，问题还在那里，而我们所处的时代已经发生了很大的变化。&lt;/p&gt;
-&lt;p&gt;社会空间持续收缩，政治与安全方面的压力始终存在。与此同时，AI、媒体和传播方式的快速变化，也让“小报”这种东西在2026年的今天显得有些尴尬。Newsletter、手抄报，这些诞生于数百年前的传播形式能够一路活到今天，本身都快称得上某种活化石了。&lt;/p&gt;
-&lt;p&gt;工劳小报能够继续存在四年，也并不是因为我们的形式有多新颖，内容有多独特。某种程度上，恰恰是因为国内劳工相关内容受到的严格限制，才让这样一份并不新鲜的小报有了存在的空间。&lt;/p&gt;
-&lt;p&gt;这些关注，是逼仄现实的结果；这条路，也是缺乏出路之下的出路。而今天，我们越来越觉得，真正需要寻找的，可能已经不只是另一条传播的出路。&lt;/p&gt;
-&lt;p&gt;四年过去，我们走出了疫情，却没有走进一个更加轻松的世界。&lt;/p&gt;
-&lt;p&gt;漫长的经济危机仍在发酵。失业、裁员、欠薪、超时劳动、职业伤害越来越频繁地进入普通人的生活。白领与蓝领的界限在模糊，工作的稳定感正在消失，一个个稳固的大厦逐渐崩塌，未来变得越来越难以预期。资本主义的危机愈发凸显，劳动者也越来越难以看清自己还能走向哪里。&lt;/p&gt;
-&lt;p&gt;这个时代其实已经不太缺少“问题”了。我们也不缺少告诉大家“现实很糟糕”的新闻。劳动现场每时每刻都在提醒我们现实的残酷。资本的剥削与国家的压制，有时候甚至赤裸得已经不需要谁再来揭露。&lt;/p&gt;
-&lt;p&gt;打开手机，我们每天都可以看到新的裁员、新的欠薪、新的工伤、新的失业者。&lt;/p&gt;
-&lt;p&gt;看见问题当然仍然重要。但仅仅看见，越来越不够了。&lt;/p&gt;
-&lt;p&gt;这个时代真正缺乏的，或许是对行动的想象，以及一次又一次行动的尝试。&lt;/p&gt;
-&lt;p&gt;但关于行动，我们没有多少足以拿出来宣称成功的经验，也没有一个现成的答案可以告诉大家：劳动者应该如何组织，普通人应该如何行动，我们又该如何改变眼前这一切。并且，它们也很难再用过去小报的方式去整理和分享。&lt;/p&gt;
-&lt;p&gt;不过，所谓行动，本来也未必需要从什么轰轰烈烈的大事开始。&lt;/p&gt;
-&lt;p&gt;有人遭遇欠薪、裁员，身边有人愿意陪他去仲裁。有人在工作中受伤，有人帮他寻找法律和医疗资源。有人第一次站出来维护自己的权益，身边有朋友愿意排除万难支持他。一个人遇到的困难，不再只是他自己的倒霉，而逐渐成为一群人共同面对的问题。&lt;/p&gt;
-&lt;p&gt;这些事情不会登上热搜，也未必能够改变什么宏大的东西。但人与人之间的关系，就是从这里开始改变的。也许这就是所谓的、如今有些遥远的“江湖”。&lt;/p&gt;
-&lt;p&gt;江湖并不是什么浪漫的武侠世界，也不是等待某位英雄出现的地方。&lt;/p&gt;
-&lt;p&gt;它可以只是正式体制之外，打工人与打工人之间一点一点建立起来的横向联结。没有谁天然是领袖，也没有谁生来就是大侠。有人懂一点知识，有人认识几个朋友，有人有过仲裁的经验，有人只是愿意在另一个人最无助的时候站在旁边、在另一个人挺身而出的时候无条件支持。&lt;/p&gt;
-&lt;p&gt;今天你帮我，明天我们一起去帮另一个人。从一个人到两个人，从两个人到一群人。&lt;/p&gt;
-&lt;p&gt;互助产生信任，信任让共同的行动成为可能。而一次次共同的行动，又让原本彼此陌生的人，逐渐意识到大家面对的或许并不只是各自的命运。&lt;/p&gt;
-&lt;p&gt;我们终究不能等待一个英雄，或某位大侠，从天而降拯救芸芸众生。&lt;/p&gt;
-&lt;p&gt;但普通的你我，可以彼此成为对方的侠客。&lt;/p&gt;
-&lt;p&gt;所以，工劳小报到这里结束了。&lt;/p&gt;
-&lt;p&gt;但劳动者面对的问题不会因此结束，我们之间的关系也不应该随着一封Newsletter的停更而结束。&lt;/p&gt;
-&lt;p&gt;如果过去四年，我们做的事情更多是记录、整理和传播那些发生在劳动现场的故事，那么在下一个阶段，我们更想知道的是：当我们已经看见了这些问题之后，我们还能一起做些什么？&lt;/p&gt;
-&lt;p&gt;这个问题，我们一起去尝试吧。&lt;/p&gt;
-&lt;p&gt;我们一起去认识身边的人，去互相帮助，去建立信任，去学习组织，去经历成功，也经历失败。&lt;/p&gt;
-&lt;p&gt;打工人们，互助，信任，团结起来。&lt;/p&gt;
-&lt;p&gt;我们有自己的江湖。&lt;/p&gt;
-&lt;p&gt;江湖再会！&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;中国数字时代此前转载的部分工劳快讯、工劳小报文章：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/695598.html"&gt;《【404文库】封酒｜工劳快讯：汕尾美团骑手罢工取得阶段性胜利》&lt;/a&gt;（2023.5.5）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/718167.html"&gt;《工劳小报｜2025五一特刊国内版：被消费的劳动节，拒绝噤声的劳动者》&lt;/a&gt;（2025.5.17）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/719543.html"&gt;《工劳小报｜烟花易爆，工人难逃》&lt;/a&gt;（2025.7.12）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/719894.html"&gt;《工劳小报｜“法定”工资难到手》&lt;/a&gt;（2025.7.26）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/720015.html"&gt;《工劳小报｜医院关停，医护埋单》&lt;/a&gt;（2025.7.30）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/720212.html"&gt;《工劳小报｜别让工钱飞》&lt;/a&gt;（2025.8.6）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/720834.html"&gt;《工劳小报｜高温与洪水：气候危机下的劳动者》&lt;/a&gt;（2025.8.30）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/721162.html"&gt;《工劳小报｜教育行业乱象衰退并存，社保新规加压中小企业》&lt;/a&gt;（2025.9.13）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/721714.html"&gt;《工劳小报｜外包保洁遭地铁碰撞伤亡，新规落地外卖员需缴税》&lt;/a&gt;（2025.10.8）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/721792.html"&gt;《工劳小报｜7省违发养老金超8千万，多地曝残障人员遭强迫劳动》&lt;/a&gt;（2025.10.12）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/722137.html"&gt;《工劳小报｜河北建筑工人设路障讨薪，三大外卖平台拟取消超时罚款》&lt;/a&gt;（2025.10.25）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/722839.html"&gt;《工劳小报｜国企欠薪海外劳工受害，就业艰难保险入不敷出》&lt;/a&gt;（2025.11.22）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/724114.html"&gt;《工劳小报｜【2025劳动事件回顾】容易受伤的身体、修不好的劳动风险与压抑中的反抗》&lt;/a&gt;（2026.1.3）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/724609.html"&gt;《工劳小报｜幸福航空员工集体讨薪，长沙外卖骑手示威反歧视》&lt;/a&gt;（2026.1.24）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/725097.html"&gt;《工劳小报｜包钢爆炸10死84伤，程序员接连过劳死》&lt;/a&gt;（2026.2.7）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/725371.html"&gt;《工劳小报｜42名农民工讨薪三年未果，骑手春节被迫待命》&lt;/a&gt;（2026.2.21）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/733707.html"&gt;《工劳小报｜青年因盘点劳动事件被刑拘，多地城管暴力驱逐摊贩》&lt;/a&gt;（2026.11.8）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/734146.html"&gt;《【重温】工劳小报｜华特集团工人连日罢工，“耻辱合影”折射教师职业困境》&lt;/a&gt;（2026.11.22）&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;以下为中国数字时代摘录的部分网友评论：&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;super_hero90376：讽刺的是，停刊才换来了流量。&lt;/p&gt;
-&lt;p&gt;GuaiTie4619：你们的文章写的都很好，我也看了快三年了，谢谢你们为广大的劳动者发声和奉献。&lt;/p&gt;
-&lt;p&gt;ac86369：被铁盘上门了吗？&lt;/p&gt;
-&lt;p&gt;6JXr6udOhNjfwhB：謝謝你們，四年來辛苦了。&lt;/p&gt;
-&lt;p&gt;tianyuxiao10：不怪你们，已经做的很好了。&lt;/p&gt;
-&lt;p&gt;Chengqi_Qi：一路保重，又少了一个为劳动人民发声的平台。&lt;/p&gt;
-&lt;p&gt;anmooosll：愿有后人接力。&lt;/p&gt;
-&lt;p&gt;Tank8964_ccp150：被共惨了。&lt;/p&gt;
-&lt;p&gt;shawn_wzx：今宵多珍重！谢谢你们曾经的付出！&lt;/p&gt;
-&lt;p&gt;Cyberxinfang：四年、将近一百期，谢谢工劳小报一直替打工人记下这些故事。江湖再会！&lt;/p&gt;
-&lt;p&gt;miaoyuJF：太遗憾了！工劳小报在季风书园一直颇受欢迎，大学图书馆也来订。&lt;/p&gt;
-&lt;/blockquote&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:77fe2fd2-0712-5a4d-aec0-04d0d1c66ac6</id>
     <title>美英日13国批中共跨境镇压 民运人士：对新西兰没跟进谴责很失望</title>
     <updated>2026-12-09T11:18:54.000Z</updated>
@@ -971,57 +1612,6 @@ https://shows.acast.com/initium-reports/20261209-hongkong-wang-fuk-court-fire-1y
       <title>自由亚洲电台 RFA 中文（待测试）</title>
       <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
       <link rel="alternate" href="https://rfa.org"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:a1f41cd3-a7e1-5e80-99f1-8e7c3c77e03a</id>
-    <title>本君亲自遥遥领先｜勃列日涅夫精心包装的“苏联梦”，人民半个字都不信</title>
-    <updated>2026-12-09T10:01:31.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-09T10:01:31.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734830.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734830.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/f871bf86bb3bd6cebac35724de0e3797d58e6b6d1f60af796372c8dc65eee11a.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;1978年，一张照片传遍苏联各大报刊：勃列日涅夫站在贝阿铁路的茫茫荒原上，身边簇拥着年轻的建设者。官方叙事里，贝阿铁路是社会主义征服蛮荒、开发西伯利亚资源的伟大丰碑，是一代苏联人理想与热血的象征。报纸、电影、小说轮番歌颂这条铁路，把它塑造成苏联时代最后一场声势浩大的建设宣传运动。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/9205f4427c2eb2c5b5f326debfa3f7be36dd4a8c4502ef633a60e21b00514fbe.png" alt="img" /&gt;&lt;br /&gt;
-&lt;/p&gt;&lt;p&gt;勃列日涅夫1978年视察斯克沃罗季诺的贝阿铁路（BAM）施工现场。横幅上写着：‘贝阿铁路——列宁共青团的骄傲’。&lt;/p&gt;
-&lt;p&gt;可这些奔赴荒原的年轻人，很多不是为了投身社会主义宏大建设，而是冲着高额补贴而来：攒一笔钱，回到城市装修公寓、买下一辆私家车。那些响彻工地的劳动热情、民族友谊的口号，在年轻一代眼里，慢慢变成了空洞、滑稽的套话。&lt;/p&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;本君亲自遥遥领先｜勃列日涅夫精心包装的“苏联梦”，人民半个字都不信&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%9C%AC%E5%90%9B%E4%BA%B2%E8%87%AA%E9%81%A5%E9%81%A5%E9%A2%86%E5%85%88" target="_blank"&gt;本君亲自遥遥领先&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.9&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/qA6NLEUanB7eKDSDkK7miA" target="_blank"&gt;微信公众号-本君亲自遥遥领先&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB" target="_blank"&gt;勃列日涅夫&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%BA%BA%E7%89%A9%E9%A6%86" target="_blank"&gt;人物馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;这条横跨西伯利亚的铁路，恰好是勃列日涅夫整个意识形态工程的缩影：他亲手打造了“发达社会主义”这一全新理论，把它写进宪法，用来替代赫鲁晓夫不切实际的共产主义承诺，试图为苏联找到一套稳定、务实的新叙事。&lt;/p&gt;
-&lt;p&gt;但这套精心设计的意识形态外壳，从诞生之初就充满矛盾：它既要对标西方发达资本主义国家，又要回避体制深层的结构性难题；它试图平衡党内斯大林主义保守派与温和自由派，最终造出一个所有人都觉得似是而非、难以落地的宏大概念。后人简单把勃列日涅夫时代贴上“重新斯大林化”的标签，事实远比这个结论复杂得多。&lt;/p&gt;
-&lt;p&gt;勃列日涅夫从来不是理论家，他是从基层一步步走上来的工程师、党务干部。在他的认知里，社会主义最好的证明，就是看得见的巨型工程、稳步提升的民生福利。&lt;/p&gt;
-&lt;p&gt;他刚上台时，甚至要求撰稿人尽量少在讲话里堆砌列宁引文，只是随着权力巩固，仪式化的理论包装必不可少，列宁语录又重新回到了他的文稿之中——这大多是助手们事后挑选、拼接进去的。&lt;/p&gt;
-&lt;p&gt;对于勃列日涅夫而言，意识形态是工具，而非信仰。他的排序十分清晰：首要目标是实现国家繁荣，理论论述只是用来支撑这套政策的配套说辞。如果需要，他会鼓励顾问灵活解读经典，创造适配现实的新提法。正是在这样的思路之下，“发达社会主义”应运而生。&lt;/p&gt;
-&lt;p&gt;它的诞生，首先是为了给赫鲁晓夫的冒进承诺“拆雷”。赫鲁晓夫曾经高调宣称，苏联将在1980年建成共产主义，这个目标完全脱离现实，给苏共埋下巨大的信任危机。勃列日涅夫用“发达社会主义”划出缓冲地带：苏联已经迈入社会主义的成熟阶段，以消费需求、集约化增长为核心特征，这是通往共产主义漫长道路上的一站。&lt;/p&gt;
-&lt;p&gt;简单来说，列宁的经典公式是“共产主义=苏维埃政权+全俄电气化”，勃列日涅夫改写了时代命题：发达社会主义，核心就是稳定的物质供给、持续改善的民生消费。他直白地提出，苏联人民争取共产主义胜利的主战场就是经济，任务是夯实共产主义的物质技术基础。&lt;/p&gt;
-&lt;p&gt;这套提法刚被抛出，就在高层理论圈引发激烈争论。意识形态保守派戈利科夫直接向勃列日涅夫进言：“发达社会主义是一个虚构、不科学的公式，和马克思主义学说并不相容。”还有人指出，指出马克思、恩格斯只划分了社会主义、共产主义两个阶段，根本不存在“发达社会主义”这一中间层级。&lt;/p&gt;
-&lt;p&gt;不过，政研室干部们还是为这套理论找到了四重政治价值：对内，教育全党认清社会主义发展的长期性，摒弃一步跨入共产主义的幻想；对外，向当时和苏共存在路线分歧的中共表明，苏联走在正确道路上；在冷战格局中，证明苏联是能够和美国、日本等发达资本主义国家对等比拼的社会主义强国；同时，确立苏联在亚非新兴社会主义国家之中的领先地位。多重现实诉求叠加，让勃列日涅夫下定决心，推动这个存在理论瑕疵的概念落地。&lt;/p&gt;
-&lt;p&gt;1972年苏联成立五十周年庆祝大会上，勃列日涅夫完整定义了发达社会主义的内涵：城乡稳固的现代化技术基础，不再是社会主义经济的初步铺垫；社会结构持续融合，阶级差异不断缩小；全民教育水平显著提升；拥有稳定的法律体系、规范立法程序，苏维埃机构发挥更大作用，也就是“发达社会主义民主”。&lt;/p&gt;
-&lt;p&gt;五年之后，1977年苏联宪法正式出台，“发达社会主义”被写入文本，这也是后世常说的勃列日涅夫宪法。它从法理层面巩固了勃列日涅夫的权力秩序：明确党对政府拥有指示权，扩大最高苏维埃主席团职权，而勃列日涅夫随后当选主席团主席。在苏联宪法谱系里，它承接1924年列宁宪法、1936年斯大林宪法，成为属于勃列日涅夫时代的标志性政治遗产。&lt;/p&gt;
-&lt;p&gt;有趣的是，这部宪法的底层构想，最早其实来自赫鲁晓夫。赫鲁晓夫时期就设想在宪法中同时写明人民主权和党的领导作用，只是方案搁置。勃列日涅夫接过框架，嵌入“发达社会主义”的核心论断，把它变成自己的政治成果。宪法里提出一个全新的历史论断：在发达社会主义条件下，形成了“苏联人民”这个新的历史性共同体，工人、农民、知识分子之间的界限不断消融，国内各民族实现平等。&lt;/p&gt;
-&lt;p&gt;从1977年5月草案公布，到10月7日最高苏维埃表决通过，四个月里，媒体、企业、党组织掀起全民大讨论。勃列日涅夫对外宣称，总计1.4亿人参与讨论，占到总人口五分之四，证明宪法是全民共同起草的成果，是社会主义民主的生动体现。但他的助手沙赫纳扎罗夫很早就提出警告：这套宣传过于宣言化，缺少普通人能够感知的现实案例支撑。理论只有专家在讨论，没有真正走进日常生活。&lt;/p&gt;
-&lt;p&gt;民间的质疑直白而尖锐：如果建成发达社会主义花了六十年，那抵达共产主义还要多久？一边是“发达社会主义”的宏大口号，一边是街头泛滥的酗酒、物资短缺，强烈的反差让民众充满困惑。民众诉求也有明确的倾向：少数人呼吁拓展民主权利，超过半数的意见集中在打击酗酒、整治社会寄生虫。&lt;/p&gt;
-&lt;p&gt;勃列日涅夫清楚，苏联民众的认知水平持续提升，老式口号已经很难打动人心。1978年，他公开抱怨大众媒体的宣传说服力持续下滑，形式主义、刻板套话泛滥，于是提议组建由苏斯洛夫牵头的委员会，系统性改进思想宣传工作。&lt;/p&gt;
-&lt;p&gt;他甚至一度酝酿修订1961年赫鲁晓夫时期的旧党纲，打造一份适配发达社会主义的新纲领。助手沙赫纳扎罗夫草拟的思路，弱化激烈的阶级斗争修辞，把重心放在“全面发展的人”，建设物质与精神双重富足的共产主义社会，同时刻意和纯粹的消费主义划清界限。&lt;/p&gt;
-&lt;p&gt;勃列日涅夫希望这套新意识形态，能成为苏联公民稳定的生活哲学，如同美国人的“追求幸福”“美国梦”一样深入人心。虽然修订计划没有落地，却足以看出他改造意识形态的野心。&lt;/p&gt;
-&lt;p&gt;回到贝阿铁路的荒原工地，就能看懂勃列日涅夫这套宏大工程与意识形态的宿命。他想用巨型工程证明社会主义的改造能力，用“发达社会主义”理论稳住社会预期，用平衡路线弥合党内撕裂，用稳定的消费福利换取民众的支持。他反对赫鲁晓夫的冒进，也拒绝斯大林的高压，试图走出一条温和、务实、以民生为核心的中间道路。&lt;/p&gt;
-&lt;p&gt;但矛盾的根源始终没有解开：发达社会主义是一套用来解释现状、稳住预期的理论，却没有办法回答体制本身的深层难题。口号可以写进宪法，宏伟铁路可以铺进西伯利亚荒原，可当年轻人奔赴工地的目的只是赚钱买车，当民间一边享受福利一边对宏大叙事日渐麻木，这套精心搭建的意识形态，就慢慢失去了感召力。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;CDT编者按：&lt;/strong&gt;文中个别细节与史实略有出入，供参考：勃列日涅夫于1977年6月当选最高苏维埃主席团主席，早于同年10月新宪法通过；1924年苏联宪法通过时列宁已经去世，通常所说的“列宁宪法”指1918年俄罗斯苏维埃联邦社会主义共和国宪法；赫鲁晓夫时期的1961年党纲提出的是到1980年“基本建成”共产主义社会。对勃列日涅夫时代意识形态感兴趣的读者，可参阅德国历史学者苏珊娜·沙滕贝格（Susanne Schattenberg）所著的勃列日涅夫传记（英译本 Brezhnev: The Making of a Statesman）。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
     </source>
   </entry>
   <entry>
@@ -1042,23 +1632,6 @@ https://shows.acast.com/initium-reports/20261209-hongkong-wang-fuk-court-fire-1y
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:98fa7b9e-8c45-5537-933f-ee34d07a3fb6</id>
-    <title>欧盟拟推出快速贸易反制机制，中国称“坚决维护自身权益”</title>
-    <updated>2026-12-09T09:46:37.000Z</updated>
-    <author>
-      <name>左依</name>
-    </author>
-    <published>2026-12-09T09:46:37.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261209-%E6%AC%A7%E7%9B%9F%E6%8B%9F%E6%8E%A8%E5%87%BA%E5%BF%AB%E9%80%9F%E8%B4%B8%E6%98%93%E5%8F%8D%E5%88%B6%E6%9C%BA%E5%88%B6%EF%BC%8C%E4%B8%AD%E5%9B%BD%E7%A7%B0-%E5%9D%9A%E5%86%B3%E7%BB%B4%E6%8A%A4%E8%87%AA%E8%BA%AB%E6%9D%83%E7%9B%8A"/>
-    <category term="时政"/>
-    <content type="html">法新社报导，在中欧关系严重紧张之际，欧盟周三（12月9日）计划提出一项新机制，使欧盟能够在极短时间内禁止来自第三国的进口产品，以回应该国采取的报复性措施。中国则表示，将坚决维护自身权益。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:79b15527-c507-5d68-9acf-0ee3646fb581</id>
     <title>美国起诉中国籍商人 指控其协助Megaspeed将搭载英伟达芯片的服务器转运至中国</title>
     <updated>2026-12-09T09:42:19.000Z</updated>
@@ -1073,108 +1646,6 @@ https://shows.acast.com/initium-reports/20261209-hongkong-wang-fuk-court-fire-1y
       <title>自由亚洲电台 RFA 中文（待测试）</title>
       <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
       <link rel="alternate" href="https://rfa.org"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:3c087c2a-6893-546d-a0f6-35595026bcd2</id>
-    <title>中俄举行战略磋商 一致誓言“坚决制止日本再武装图谋”</title>
-    <updated>2026-12-09T09:23:04.000Z</updated>
-    <author>
-      <name>东京特约记者 楚良一</name>
-    </author>
-    <published>2026-12-09T09:23:04.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261209-%E4%B8%AD%E4%BF%84%E4%B8%BE%E8%A1%8C%E6%88%98%E7%95%A5%E7%A3%8B%E5%95%86-%E4%B8%80%E8%87%B4%E8%AA%93%E8%A8%80-%E5%9D%9A%E5%86%B3%E5%88%B6%E6%AD%A2%E6%97%A5%E6%9C%AC%E5%86%8D%E6%AD%A6%E8%A3%85%E5%9B%BE%E8%B0%8B"/>
-    <category term="时政"/>
-    <content type="html">2026年12月8日，中共中央政治局委员、中央外办主任王毅在北京同俄罗斯联邦安全会议秘书绍伊古共同主持中俄第二十一轮战略安全磋商，据中国外交部12月8日报道，双方一致认为要坚定捍卫二战成果和战后国际秩序，坚决制止日本再武装图谋，决不允许军国主义死灰复燃，再度祸害世界。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:4f7b7031-4e14-5a1a-a5e9-1ebbc218668a</id>
-    <title>朝鲜向日本海发射多枚弹道导弹</title>
-    <updated>2026-12-09T09:07:21.000Z</updated>
-    <author>
-      <name>左依</name>
-    </author>
-    <published>2026-12-09T09:07:21.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261209-%E6%9C%9D%E9%B2%9C%E5%90%91%E6%97%A5%E6%9C%AC%E6%B5%B7%E5%8F%91%E5%B0%84%E5%A4%9A%E6%9E%9A%E5%BC%B9%E9%81%93%E5%AF%BC%E5%BC%B9"/>
-    <category term="时政"/>
-    <content type="html">韩国军方表示，朝鲜周三（12月9日）发射了多枚短程弹道导弹。此次发射距离朝鲜领导人结束对中国的国事访问仅数日时间。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:89d20d49-d484-5a83-949c-b5201c938ba3</id>
-    <title>美众议院拟审议年度国防法案，新增对华芯片限制措施</title>
-    <updated>2026-12-09T08:54:07.000Z</updated>
-    <author>
-      <name>左依</name>
-    </author>
-    <published>2026-12-09T08:54:07.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261209-%E7%BE%8E%E4%BC%97%E8%AE%AE%E9%99%A2%E6%8B%9F%E5%AE%A1%E8%AE%AE%E5%B9%B4%E5%BA%A6%E5%9B%BD%E9%98%B2%E6%B3%95%E6%A1%88%EF%BC%8C%E6%96%B0%E5%A2%9E%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E9%99%90%E5%88%B6%E6%8E%AA%E6%96%BD%E5%B9%B6%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD"/>
-    <category term="时政"/>
-    <content type="html">美国众议院一名资深共和党议员周二（12月8日）公布了一份超过4000页的年度国防法案文本，其中包括收紧中国获取人工智能芯片渠道的措施，并将禁止中国汽车进入美国市场的规定正式写入法律。这项法案最快可能于本周在众议院进行表决。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:824fe866-7c04-5527-be23-de5ca128f3ee</id>
-    <title>家屬指ChatGPT致兒子死亡　醫生警告使用人工智能有風險</title>
-    <updated>2026-12-09T08:53:14.000Z</updated>
-    <author>
-      <name>BBC 中文（待测试）</name>
-    </author>
-    <published>2026-12-09T08:53:14.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cwm2mpej25zzo/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="时政"/>
-    <content type="html">資深醫師警告民眾，勿用AI當醫生或心理師。兩名青少年家屬指控ChatGPT鼓勵危險用藥與自殺念頭，導致兒子死亡，並已對OpenAI提告。</content>
-    <source>
-      <title>BBC 中文（待测试）</title>
-      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:e94ec9ca-12de-5565-859f-71358d362607</id>
-    <title>日本广岛一牙科诊所发生枪击事件，两人死亡</title>
-    <updated>2026-12-09T08:23:49.000Z</updated>
-    <author>
-      <name>左依</name>
-    </author>
-    <published>2026-12-09T08:23:49.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20261209-%E6%97%A5%E6%9C%AC%E5%B9%BF%E5%B2%9B%E4%B8%80%E7%89%99%E7%A7%91%E8%AF%8A%E6%89%80%E5%8F%91%E7%94%9F%E6%9E%AA%E5%87%BB%E4%BA%8B%E4%BB%B6%EF%BC%8C%E4%B8%A4%E4%BA%BA%E6%AD%BB%E4%BA%A1"/>
-    <category term="时政"/>
-    <content type="html">日本警方表示，周三（12月9日），在日本西部广岛市一家牙科诊所内传出枪声后，两人被发现死亡。日本拥有世界上最低的凶杀率之一，并且由于实行严格的枪支管制法律，涉枪暴力事件极为罕见。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:1188c829-4fb6-5d54-9e65-d3780b10a333</id>
-    <title>宏福苑业主权利疑团未释 大业主港府仍以非常规手段通过议决 有业主斥不公</title>
-    <updated>2026-12-09T08:18:01.000Z</updated>
-    <author>
-      <name>香港特约记者 麦燕庭</name>
-    </author>
-    <published>2026-12-09T08:18:01.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261209-%E5%AE%8F%E7%A6%8F%E8%8B%91%E4%B8%9A%E4%B8%BB%E6%9D%83%E5%88%A9%E7%96%91%E5%9B%A2%E6%9C%AA%E9%87%8A-%E5%A4%A7%E4%B8%9A%E4%B8%BB%E6%B8%AF%E5%BA%9C%E4%BB%8D%E4%BB%A5%E9%9D%9E%E5%B8%B8%E8%A7%84%E6%89%8B%E6%AE%B5%E9%80%9A%E8%BF%87%E8%AE%AE%E5%86%B3-%E6%9C%89%E4%B8%9A%E4%B8%BB%E6%96%A5%E4%B8%8D%E5%85%AC"/>
-    <category term="时政"/>
-    <content type="html">导致168人死亡的香港大埔宏福苑火灾已过去一年，管理问题仍令灾民存疑，港府在取得大部份灾民业权的情况下，召开业主大会，期间不单止有可疑男子在场指摄，大会更以非常规方式通过委聘新的核数师，被愤而离场的业主批评，有欠公允。有评论指，这种只重打压少数不满声音而不处理深层次问题的取态，将成香港的巨大隐患。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
     </source>
   </entry>
   <entry>
@@ -1330,23 +1801,6 @@ https://shows.acast.com/initium-reports/20261209-hongkong-wang-fuk-court-fire-1y
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:c3f03d73-73ac-557d-b419-070ebd4d28b4</id>
-    <title>美國起訴 Megaspeed 關聯人士 涉對華轉運巨額輝達芯片</title>
-    <updated>2026-12-09T03:40:19.000Z</updated>
-    <author>
-      <name>BBC 中文（待测试）</name>
-    </author>
-    <published>2026-12-09T03:40:19.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cm5y1xl2l641o/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="时政"/>
-    <content type="html">新加坡公司超速國際（Megaspeed）因 Nvidia 與黃仁勳的持續醜聞而被推到風口浪尖上。</content>
-    <source>
-      <title>BBC 中文（待测试）</title>
-      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:1a485272-e10c-5f35-81f5-57f76fe0c3dd</id>
     <title>波兰总理访华，向北京强调俄罗斯威胁</title>
     <updated>2026-12-09T03:10:07.000Z</updated>
@@ -1466,82 +1920,6 @@ https://shows.acast.com/initium-reports/20261209-hongkong-wang-fuk-court-fire-1y
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:ccf4309f-ae31-5d04-8a2c-37751b787aba</id>
-    <title>【历史上的404】大雪时节，回忆三年（2022年12月8日）</title>
-    <updated>2026-12-08T23:39:26.000Z</updated>
-    <author>
-      <name>小学博士</name>
-    </author>
-    <published>2026-12-08T23:39:26.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734759.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734759.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/ef9d13518ddff30b0811429b8afb8a05e4b9917f431977eaea5c5a2db39037ca.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/3215bcf033e549fcf26f4be9c8df15050366ff9b89bef793a9c6c380f4676efd.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/178e2f0c596cbc2b6340fe99d5124d07e02ed48a8ded10107b15ebe5dafa317f.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/b94ccc576e2c14cdf75e253d734a5690d14e56366a2d4576e6c878b95d28e421.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;该文章于 2022年12月8日被中国数字时代收录，原文已被删除。&lt;/p&gt;
-&lt;p&gt;2022年12月7日，国务院联防联控机制综合组发布《关于进一步优化落实新冠肺炎疫情防控措施的通知》，即“新十条”。当天是二十四节气中的“大雪”。文章认为，继11月11日“二十条”之后，“新十条”再次宣告三年疫情迎来拐点。同日，公众号“荡秋千的妇女2号”刊发作者虹光的投稿。据CDT编者按，此文原题《写在疫情三年之际：15件大事与82个细节》，首发账号已被永封，转发方只能以外链加截图形式发出。&lt;/p&gt;
-&lt;p&gt;文章是一份按关键词编排的纪事。作者以“造谣者”“人传人”“武汉封城”“方舱医院”“健康码”“二十条”等15个关键词为纲，列出82个细节，起于2020年1月李文亮被派出所训诫，止于多处常态化核酸检测亭拆除。文中援引的统计称，人口超千万的17个城市中有15个经历过“静默”或跨区流动限制，受影响的常住人口超过2亿。许多细节落在个人身上：2020年3月，医生刘凯在护送病人做CT途中停下，让住院近一个月的87岁老人看了一次日落；2022年4月，货车司机陈师傅滞留杭州一处防疫检查点7天，再吃到热米饭时嚎啕大哭。文末引述一位朋友的话：“虽然大规模全面核酸是今年四月才开始，但我感觉自己已经做了一辈子。”&lt;/p&gt;
-&lt;p&gt;收录页面：&lt;a href="https://chinadigitaltimes.net/chinese/690689.html"&gt;【404文库】荡秋千的妇女2号｜大雪时节，回忆三年&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:3a8eaa77-0043-5fb7-95d2-deae7a253ba9</id>
-    <title>两年前逃亡莫斯科的叙利亚前总统阿萨德，如今过着怎样的生活？</title>
-    <updated>2026-12-08T23:29:56.000Z</updated>
-    <author>
-      <name>阿曼亭</name>
-    </author>
-    <published>2026-12-08T23:29:56.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261208-%E4%B8%A4%E5%B9%B4%E5%89%8D%E9%80%83%E4%BA%A1%E8%8E%AB%E6%96%AF%E7%A7%91%E7%9A%84%E5%8F%99%E5%88%A9%E4%BA%9A%E5%89%8D%E6%80%BB%E7%BB%9F%E9%98%BF%E8%90%A8%E5%BE%B7%EF%BC%8C%E5%A6%82%E4%BB%8A%E8%BF%87%E7%9D%80%E6%80%8E%E6%A0%B7%E7%9A%84%E7%94%9F%E6%B4%BB"/>
-    <category term="时政"/>
-    <content type="html">2024年12月8日，叙利亚前总统巴沙尔·阿萨德政权垮台，阿萨德随后逃往俄罗斯，并与家人在莫斯科避难。
- 
-整整两年过去了，这位曾经统治叙利亚24年的前总统如今过着隐居的生活。他住在豪华的住所里，继续享受着优越的物质生活，无需担心被引渡回大马士革，但他却处于与外界隔绝的状态。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:2ec2c6ba-e40b-568a-a8a4-b1de2091c9b0</id>
-    <title>极右翼战后首次执掌一州  德国的转折点？</title>
-    <updated>2026-12-08T23:25:45.000Z</updated>
-    <author>
-      <name>安德烈</name>
-    </author>
-    <published>2026-12-08T23:25:45.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261208-%E6%9E%81%E5%8F%B3%E7%BF%BC%E6%88%98%E5%90%8E%E9%A6%96%E6%AC%A1%E6%89%A7%E6%8E%8C%E4%B8%80%E5%B7%9E-%E5%BE%B7%E5%9B%BD%E7%9A%84%E8%BD%AC%E6%8A%98%E7%82%B9"/>
-    <category term="时政"/>
-    <content type="html">最终，胜负仅取决于区区三票之差，然而在德国现代史上划出一道鸿沟。12月8日是一个不平常的日子，自1949年德意志联邦共和国成立以来首次，一位极右翼人士当选州长，执掌德国16个联邦州中的一个。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:d9762803-f599-52fb-8e5b-d0dd9d292c86</id>
-    <title>2027社会保障预算案：法国政府宣布使用宪法第49.3条款，启动政府责任程序</title>
-    <updated>2026-12-08T23:19:50.000Z</updated>
-    <author>
-      <name>阿曼亭</name>
-    </author>
-    <published>2026-12-08T23:19:50.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261208-2027%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%A2%84%E7%AE%97%E6%A1%88-%E6%B3%95%E5%9B%BD%E6%94%BF%E5%BA%9C%E5%AE%A3%E5%B8%83%E4%BD%BF%E7%94%A8%E5%AE%AA%E6%B3%95%E7%AC%AC49-3%E6%9D%A1%E6%AC%BE%EF%BC%8C%E5%90%AF%E5%8A%A8%E6%94%BF%E5%BA%9C%E8%B4%A3%E4%BB%BB%E7%A8%8B%E5%BA%8F"/>
-    <category term="时政"/>
-    <content type="html">法国总理勒科尔尼周二在国民议会宣布援引法国宪法第49.3条，启动政府责任程序，绕过议会投票表决，推动通过2027年社会保障预算案的第一部分（第一部分为收入部分）。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:bb11d665-eadf-5faf-9a41-6916b0511186</id>
     <title>中國《刑事訴訟法》修訂涉「指定居所監視居住」，哪些爭議仍未解決？</title>
     <updated>2026-12-08T23:00:00.000Z</updated>
@@ -1576,104 +1954,6 @@ https://shows.acast.com/initium-reports/20261209-hongkong-wang-fuk-court-fire-1y
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:72fe2cde-a9d5-5de8-92a2-359e794f4b6b</id>
-    <title>快捷指令｜X下架了，国区App Store还能下载哪些海外App？</title>
-    <updated>2026-12-08T22:41:43.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-08T22:41:43.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734804.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734804.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/81be6201d61b21c4b93fd8a59a11f0334959e35f23ed67d401101e31eeaf45f9.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;12月6日，&lt;strong&gt;X（原 Twitter）已从中国大陆App Store下架&lt;/strong&gt;。截至 12月8日，港区和美区仍有上架记录，苹果和 X 暂未公开说明下架原因。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/264bb54430a0ff8a573e742903839a3bb549b27ddba1a3e309b580e3c5578802.png" alt="img" /&gt;&lt;/p&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;快捷指令｜X 下架了，国区 App Store 还能下载哪些海外 App？&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%BF%AB%E6%8D%B7%E6%8C%87%E4%BB%A4" target="_blank"&gt;快捷指令&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.8&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/Z3AV19XkDPR14Xk4ZWs0BQ" target="_blank"&gt;微信公众号-快捷指令&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5" target="_blank"&gt;网络审查&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%80%81%E5%A4%A7%E5%93%A5%E9%A6%86" target="_blank"&gt;老大哥馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;回看过去十年，2016年底《纽约时报》中、英文客户端从国区下架。2017年轮到微软旗下的 Skype，随后 Twitch、Discord 也相继下架。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;2024年4月19日，WhatsApp、Threads、Telegram 和 Signal 同一天从国区消失。&lt;/strong&gt; 其中苹果确认 WhatsApp 和 Threads 是应要求移除。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/3b93962b09383733972c2ba332a05664e572c8b77e101c9e8220fbe579ec1d63.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;2025年 Snapchat 和 BBC 国际新闻客户端也先后下架。今年3月亚马逊 Kindle 阅读 App 同样被监测到从国区下架。&lt;/p&gt;
-&lt;p&gt;不过国区商店里仍能找到不少熟悉的海外 App。除了 &lt;strong&gt;YouTube 和 Instagram&lt;/strong&gt;，Meta 旗下的 &lt;strong&gt;Facebook 和 Messenger&lt;/strong&gt; 也还在。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/6c75ed2949efb8839c88b403f035753fd0fb5eade451f4a68c2786429fcf0634.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;Chrome、Gmail、Tinder、维基百科、Steam Mobile 仍有国区页面，连《华尔街日报》和《金融时报》的英文版客户端也在架。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/de9f2c76cbc8fcd44fc8c0033af5d499f52f49ad818d96dec52160e0214f5ad9.png" alt="image" /&gt;&lt;/p&gt;
-&lt;p&gt;不过按照苹果的要求，所有互联网内容供应商要上架国区 App Store 需要提供 ICP 备案号，这也是为何现在越来越多 App 都无法在国区提供下载。&lt;/p&gt;
-&lt;p&gt;如果你手机已经安装上述已下架 App，建议不要卸载，或者注册使用外区苹果 ID 重新安装。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;以下为中国数字时代编辑摘自网友评论：&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;HypeR：真恶心，直接拿斧子把海底光缆一剁不就得了，自个玩自个的。&lt;/p&gt;
-&lt;p&gt;Doggie..：以后出国都不允许。&lt;/p&gt;
-&lt;p&gt;脑壳大：不要搞得大家都没有app用。&lt;/p&gt;
-&lt;p&gt;佳宝：没有vpn都用不了，下架就下架了～ 反正我有vpn。&lt;/p&gt;
-&lt;p&gt;怪兽Jerry：懂的人下架就下架，不懂的人下架就下架。&lt;/p&gt;
-&lt;/blockquote&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:6ced060a-54a3-5d64-a46c-31c2f66e8302</id>
-    <title>美国起诉一名中国商人 指其涉嫌向中国走私英伟达芯片</title>
-    <updated>2026-12-08T21:34:00.000Z</updated>
-    <author>
-      <name>安娜</name>
-    </author>
-    <published>2026-12-08T21:34:00.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261208-%E7%BE%8E%E5%9B%BD%E8%B5%B7%E8%AF%89%E4%B8%80%E5%90%8D%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA-%E6%8C%87%E5%85%B6%E6%B6%89%E5%AB%8C%E5%90%91%E4%B8%AD%E5%9B%BD%E8%B5%B0%E7%A7%81%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87"/>
-    <category term="时政"/>
-    <content type="html">美国检方起诉一名中国商人，指控他为新加坡超速国际公司（Megaspeed）向中国转运装有英伟达芯片的服务器提供协助。超速国际卷入了涉及英伟达首席执行官黄仁勋的风波。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:df96f408-2165-57c5-9bc2-bd74271fa7be</id>
-    <title>法国启动大规模核电计划 拟新建最多20座反应堆</title>
-    <updated>2026-12-08T21:29:33.000Z</updated>
-    <author>
-      <name>安娜</name>
-    </author>
-    <published>2026-12-08T21:29:33.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261208-%E6%B3%95%E5%9B%BD%E5%90%AF%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E6%A0%B8%E7%94%B5%E8%AE%A1%E5%88%92-%E6%8B%9F%E6%96%B0%E5%BB%BA%E6%9C%80%E5%A4%9A20%E5%BA%A7%E5%8F%8D%E5%BA%94%E5%A0%86"/>
-    <category term="时政"/>
-    <content type="html">法国总统马克龙8日在爱丽舍宫主持召开核能政策委员会会议后，宣布启动一项大规模核电计划，拟新建最多20座新一代核反应堆，其中首批6座已确定建设。马克龙表示，欧盟委员会已原则同意首批6座反应堆的融资方案。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:651bb5f8-e620-570d-b3e3-7b0f619a1b58</id>
-    <title>纽约华裔厨师梁杰财遭3青少年围殴身亡　警方增派百人巡逻</title>
-    <updated>2026-12-08T21:27:23.000Z</updated>
-    <author>
-      <name>华盛顿特约记者 陈米亚</name>
-    </author>
-    <published>2026-12-08T21:27:23.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261208-%E7%BA%BD%E7%BA%A6%E5%8D%8E%E8%A3%94%E5%8E%A8%E5%B8%88%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%AD3%E9%9D%92%E5%B0%91%E5%B9%B4%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1-%E8%AD%A6%E6%96%B9%E5%A2%9E%E6%B4%BE%E7%99%BE%E4%BA%BA%E5%B7%A1%E9%80%BB"/>
-    <category term="时政"/>
-    <content type="html">美国纽约市42岁华裔厨师梁杰财（Jacky Liang Jie Cai）感恩节前夕在地铁遭3名青少年袭击，头部重创，送院抢救9天后于12月4日不治。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:bfda899a-0341-51c5-9053-b93e44493d1e</id>
     <title>紐約中國移民廚師梁傑財遇害案，目前已知的細節</title>
     <updated>2026-12-08T19:14:29.000Z</updated>
@@ -1701,23 +1981,6 @@ https://shows.acast.com/initium-reports/20261209-hongkong-wang-fuk-court-fire-1y
     <link rel="alternate" href="https://cn.nytimes.com/business/20261209/leapmotor-stellantis-fiat-ev-china/?utm_source=RSS"/>
     <category term="时政"/>
     <content type="html">零跑T03约27个月前上市，迅速成为意大利最畅销的电动汽车，直观说明了中国品牌在欧洲市场的迅猛势头。价格优势对消费者而言是福音，对欧洲汽车制造商却是痛苦之源。&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/9e5abd0dc0eb0632067a2528c528e5c091119fdfc5f069c54f350699aa4ccc05.jpg" alt="罗马的一辆零跑T03。 Emanuele Camerini for The New York Times" /&gt;&lt;/p&gt;                    &lt;p&gt;Emanuele Camerini for The New York Times&lt;/p&gt;                    &lt;p&gt;罗马的一辆零跑T03。&lt;/p&gt;</content>
-    <source>
-      <title>纽约时报中文版（待测试）</title>
-      <link rel="self" href="https://cn.nytimes.com/rss/"/>
-      <link rel="alternate" href="https://cn.nytimes.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:8060c364-605b-5fea-a963-ef35c08ba5a7</id>
-    <title>想养狗但没条件？在中国，你可以用app租赁宠物</title>
-    <updated>2026-12-08T18:13:14.000Z</updated>
-    <author>
-      <name>BERRY WANG,TIFFANY MAY</name>
-    </author>
-    <published>2026-12-08T18:13:14.000Z</published>
-    <link rel="alternate" href="https://cn.nytimes.com/china/20261209/china-pet-rental-app/?utm_source=RSS"/>
-    <category term="时政"/>
-    <content type="html">收入低、房租高、居住空间狭小，许多年轻人负担不起养宠物的成本，租赁平台为他们提供了无需承担长期责任的陪伴。但也有动物权益组织批评该平台缺乏必要保障措施。&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/b5c2cdde0a74931bb07b0b218361ac1480cf01e7c33091ae490861edb738bd9d.jpg" alt="在中国，“汪步”应用的用户租来雪纳瑞犬“威士忌”和比格犬“奥斯卡”，带它们外出散步。 Lexie Li and Sylvia Xu" /&gt;&lt;/p&gt;                    &lt;p&gt;Lexie Li and Sylvia Xu&lt;/p&gt;                    &lt;p&gt;在中国，“汪步”应用的用户租来雪纳瑞犬“威士忌”和比格犬“奥斯卡”，带它们外出散步。&lt;/p&gt;</content>
     <source>
       <title>纽约时报中文版（待测试）</title>
       <link rel="self" href="https://cn.nytimes.com/rss/"/>
@@ -1878,57 +2141,6 @@ https://shows.acast.com/initium-reports/20261209-hongkong-wang-fuk-court-fire-1y
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:88e31b36-8344-5534-86b9-daf1015bc46f</id>
-    <title>錯怪塔利班？從「塔利班抹去女性姓名」的不準確報道說起</title>
-    <updated>2026-12-07T22:59:00.000Z</updated>
-    <author>
-      <name>茉莉</name>
-    </author>
-    <published>2026-12-07T22:59:00.000Z</published>
-    <link rel="alternate" href="https://theinitium.com/20261208-international-women-name-under-taliban/"/>
-    <category term="时政"/>
-    <content type="html">&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/7bd29e2dca09809c37e393f3c6355fe52aca914a58c9339711f4d444422178de.jpg" alt="錯怪塔利班？從「塔利班抹去女性姓名」的不準確報道說起" /&gt;&lt;p&gt;11月12日，阿富汗獨立媒體「贊時代」（Zan Times）與英國《衛報》（The Guardian）聯合發表&lt;a href="https://www.theguardian.com/global-development/2026/nov/12/taliban-ban-male-doctors-treating-women-afghanistan?ref=theinitium.com"&gt;&lt;u&gt;調查報道&lt;/u&gt;&lt;/a&gt;，揭示阿富汗女性在醫療過程中面臨的困境。報道最後指出，阿富汗北部巴爾赫省（Balkh）的部分地方官員曾通過口頭指令，要求醫療機構在患者記錄與處方中以「Bibi」代替女性患者的真實姓名。這一做法被認為進一步限制了女性在醫療體系中的身份識別。&lt;/p&gt;&lt;p&gt;此後，隨着其他媒體的轉述，原本關於地方醫療機構的調查逐漸演變成「塔利班全面抹去女性姓名」。&lt;a href="https://english.elpais.com/international/2026-11-23/afghan-women-stripped-of-their-names-are-called-granny-or-goat.html?ssm=TW_CC&amp;amp;&amp;amp;ref=theinitium.com"&gt;&lt;u&gt;西班牙《國家報》在報道&lt;/u&gt;&lt;/a&gt;中將「山羊」和「母牛」等稱謂與阿富汗女性權益活動人士拉蕾·奧斯曼尼（Laleh Osmany）的觀點聯繫起來，稱阿富汗官員在很多情況下會用這些詞稱呼女性。&lt;/p&gt;&lt;p&gt;然而，這些消息中存在幾個需要釐清的概念。「Bibi」是阿富汗及周邊地區使用的一種女性尊稱，可以理解為「女士」或「夫人」，在某些語境中也指年長女性或祖母，本身並不具有侮辱性。而原始調查所涉及的是地方醫療機構的具體實踐，並未證明塔利班頒布了禁止全國女性使用自己姓名的統一法令。&lt;/p&gt;&lt;p&gt;11月28日，&lt;a href="https://solidaritycommittee.org/afghan-women-deserve-better-than-misleading-headlines/?ref=theinitium.com"&gt;&lt;u&gt;奧斯曼尼專門發表聲明&lt;/u&gt;&lt;/a&gt;，澄清自己從未聲稱塔利班官方下令稱女性為「山羊」或「母牛」，也沒有說這些稱謂被用於官方文件。她此前談論的是阿富汗長期存在的文化習俗：在部分地區，公開提及女性的真實姓名被視為不合適，因此有些人會使用與動物有關的貶稱代替女性姓名。&lt;/p&gt;</content>
-    <source>
-      <title>端传媒</title>
-      <link rel="self" href="https://theinitium.com/rss/"/>
-      <link rel="alternate" href="https://theinitium.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:5a1bddff-b166-5dfa-a9d7-9870aad3c6c6</id>
-    <title>【華爾街日報】輝達醜聞令對華鷹派更有底氣，川普對華休戰面臨考驗</title>
-    <updated>2026-12-07T22:58:00.000Z</updated>
-    <author>
-      <name>端傳媒編輯部</name>
-    </author>
-    <published>2026-12-07T22:58:00.000Z</published>
-    <link rel="alternate" href="https://theinitium.com/20261208-wsj-the-nvidia-scandal-is-emboldening-china-hawks-and-testing-trumps-truce/"/>
-    <category term="时政"/>
-    <content type="html">&lt;div&gt;&lt;div&gt;編按：《華爾街日報》是全球最具影響力的財經媒體之一，每日產出大量深度報導，涵蓋國際政治、商業財經與科技趨勢。在「WSJ守護精選」欄目中，端傳媒編輯每週二、四從中挑選涉及中國、科技、中美關係等華文讀者最關心議題的報導。&lt;/div&gt;&lt;/div&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/75263e02944206924ca33600835fdc26e4dc4d2126444b587f3a1ab8d8c49b42.jpg" alt="【華爾街日報】輝達醜聞令對華鷹派更有底氣，川普對華休戰面臨考驗" /&gt;&lt;p&gt;國會兩黨議員已釋放明確信號：美國總統唐納德·川普(Donald Trump)第二任期內&lt;a href="https://cn.wsj.com/articles/%E6%B7%B1%E5%9C%B3%E5%B3%B0%E6%9C%83%E4%B8%8A-%E7%82%BA%E4%BD%95%E5%B7%9D%E6%99%AE%E5%92%8C%E7%BF%92%E8%BF%91%E5%B9%B3%E9%83%BD%E4%B8%8D%E5%A4%A7%E5%8F%AF%E8%83%BD%E6%8F%90%E5%8F%8A%E8%BC%9D%E9%81%94-a6bd07e9?ref=theinitium.com"&gt;對華力求不生波瀾&lt;/a&gt;的做法已經終結，&lt;a href="https://cn.wsj.com/articles/%E8%BC%9D%E9%81%94%E9%A2%A8%E6%B3%A2%E8%83%8C%E5%BE%8C%E6%BD%9B%E4%BC%8F%E8%91%97%E9%BE%90%E5%A4%A7%E7%9A%84%E4%B8%AD%E5%9C%8B%E6%83%85%E5%A0%B1%E6%A9%9F%E5%99%A8-3ee1aaa9?ref=theinitium.com"&gt;國家安全重新成為美中關係焦點議題&lt;/a&gt;。&lt;/p&gt;&lt;p&gt;輝達(Nvidia)醜聞喚醒了共和黨鷹派，也讓民主黨人底氣更足，尤其是在黃仁勳上周四就中國企業和軍方獲取美國人工智慧(AI)技術&lt;a href="https://cn.wsj.com/articles/%E9%BB%83%E4%BB%81%E5%8B%B3-%E5%85%A8%E7%9F%A5%E5%9E%8B-%E6%8E%8C%E9%96%80%E4%BA%BA%E5%BD%A2%E8%B1%A1%E5%9C%A8%E5%9C%8B%E6%9C%83%E5%B1%B1%E5%B4%A9%E5%A1%8C%E7%9A%84%E4%B8%80%E5%A4%A9-404c323a?ref=theinitium.com"&gt;接受質詢時表現不穩&lt;/a&gt;之後。如今，議員們正準備收緊對輝達晶片的管制，以此作為國會瞄準美國最大對手的鋒利矛頭。&lt;/p&gt;&lt;p&gt;他們正力推在年度國防支出方案中納入多項條款，並向商務部施壓，要求整頓晶片出口，這可能引發國會與總統的正面交鋒。若此舉未果，更嚴格的管制料將成為明年國會議程的重頭戲，而剛剛手握更大權力的民主黨人正試圖將川普描繪成在國家安全問題上態度軟弱。民主黨人還打算挑戰其他看似意在安撫中國政府的政策，例如暫緩向台灣運送武器。&lt;/p&gt;&lt;p&gt;這場角力恐將引發激烈碰撞。&lt;a href="https://cn.wsj.com/articles/%E5%8C%97%E4%BA%AC%E8%87%AA%E4%BB%A5%E7%82%BA%E5%B7%B2%E6%90%9E%E5%AE%9A%E5%B7%9D%E6%99%AE-%E4%BD%86%E5%BE%88%E5%BF%AB%E6%9C%83%E7%99%BC%E7%8F%BE%E4%BB%96%E7%84%A1%E6%B3%95%E6%8E%8C%E6%8E%A7%E5%85%A8%E5%B1%80-58a4d4e3?ref=theinitium.com"&gt;處境艱難的川普設想&lt;/a&gt;由兩個核大國友好地共同主導世界，這與國會力圖遏制中國技術、經濟和軍事進步的努力尖銳對立。圍繞驅動AI的晶片展開的爭奪，正是這場衝突的核心所在。&lt;/p&gt;</content>
-    <source>
-      <title>端传媒</title>
-      <link rel="self" href="https://theinitium.com/rss/"/>
-      <link rel="alternate" href="https://theinitium.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:48ec0869-1720-5761-a782-769d146c549c</id>
-    <title>张国清空降上海救火 习近平为何复刻张德江模式</title>
-    <updated>2026-12-07T22:46:51.000Z</updated>
-    <author>
-      <name>安德烈</name>
-    </author>
-    <published>2026-12-07T22:46:51.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261207-%E5%BC%A0%E5%9B%BD%E6%B8%85%E7%A9%BA%E9%99%8D%E4%B8%8A%E6%B5%B7%E6%95%91%E7%81%AB-%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BA%E4%BD%95%E5%A4%8D%E5%88%BB%E5%BC%A0%E5%BE%B7%E6%B1%9F%E6%A8%A1%E5%BC%8F"/>
-    <category term="时政"/>
-    <content type="html">中共政治局委员、被视为政坛新星的上海市委书记陈吉宁落马引发的高层震荡或可暂告一段落，另一名政治局委员、国务院副总理张国清空降上海，“兼任上海市委书记”，上任伊始，周一便在首次会议上对中共总书记习近平大表忠心。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:26fb93c6-7cfb-5e5d-8427-87ddebf4d333</id>
     <title>华裔厨师被殴致死案：亚裔要求伸张正义，凶手被控谋杀</title>
     <updated>2026-12-07T17:57:41.000Z</updated>
@@ -1997,23 +2209,6 @@ https://shows.acast.com/initium-reports/20261209-hongkong-wang-fuk-court-fire-1y
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:ca3cfdaa-b28c-59b2-9af9-3b3fd37a1b86</id>
-    <title>補看週末：東京與紐約的華人身影</title>
-    <updated>2026-12-07T11:00:00.000Z</updated>
-    <author>
-      <name>端傳媒編輯部</name>
-    </author>
-    <published>2026-12-07T11:00:00.000Z</published>
-    <link rel="alternate" href="https://theinitium.com/202061207-weekly/"/>
-    <category term="时政"/>
-    <content type="html">&lt;div&gt;&lt;div&gt;這一週，從東京的月台到紐約的長橋，異鄉華人低頭悼念也上街發聲，在他鄉的個人命運，不免成為族群的註腳。無需擔心沒時間跟上新聞——每逢東亞時間週一、週五，定時開啟端周報，我們帶你快速掌握近期的新聞關鍵時刻。&lt;br /&gt;&lt;br /&gt;每份周報當中，端傳媒圖片編輯為我們精選數張全球新聞攝影作品，捕捉未及納入報導的事件瞬間。今天的題圖來自路透社攝影記者Hasnoor Hussain：2026年12月7日，馬來西亞盧穆特，一名即將從馬來西亞遣返回國的緬甸公民坐在一輛巴士內。&lt;/div&gt;&lt;/div&gt;&lt;h1&gt;☁兩岸三地&lt;/h1&gt;&lt;h3&gt;&lt;strong&gt;東京車站推人致死案後，留日華人舉辦靜默悼念&lt;/strong&gt;&lt;/h3&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/cc47ced21eab637ae6e39ddaae920f8bf69d7797a94aa3c06777f595c8da0f7d.jpg" alt="補看週末：東京與紐約的華人身影" /&gt;&lt;p&gt;11月30日，東京JR馬喰町站發生19歲女性簗瀨遙遭20歲中國籍留學生張雨軒從月台推落鐵軌&lt;a href="https://www.cna.com.tw/news/aopl/202612050213.aspx?ref=theinitium.com"&gt;身亡事件&lt;/a&gt;。12月5日晚間，留日中國人社群在事發車站外舉行靜默悼念集會。主辦方強調犯罪者須為行為負責，同時呼籲社會關照陷入困境的人，表示華人社群「越是此刻越不能隱身」。現場仍出現緊張場面，有日本民眾怒斥活動者，獻花處亦有留言強烈要求判處死刑。&lt;/p&gt;&lt;p&gt;東京都知事&lt;a href="https://www.cna.com.tw/news/aopl/202612040303.aspx?ref=theinitium.com"&gt;小池百合子&lt;/a&gt;則在記者會上將事件與中國抗日影視作品連結，稱「那個國家從早到晚播放抗日電影」，遭記者質疑帶有歧視意味。事件已然在日本社會與在日華人間留下深刻裂痕。&lt;/p&gt;</content>
-    <source>
-      <title>端传媒</title>
-      <link rel="self" href="https://theinitium.com/rss/"/>
-      <link rel="alternate" href="https://theinitium.com/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:5836d2ae-f33a-5529-9a75-0ce8b09d47d3</id>
     <title>“未统先治” 台湾示警北京扩大对台管辖战略</title>
     <updated>2026-12-07T10:07:04.000Z</updated>
@@ -2028,23 +2223,6 @@ https://shows.acast.com/initium-reports/20261209-hongkong-wang-fuk-court-fire-1y
       <title>自由亚洲电台 RFA 中文（待测试）</title>
       <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
       <link rel="alternate" href="https://rfa.org"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:03f560d3-3f1a-5714-ae7b-780cadd70064</id>
-    <title>2026年遊戲大盤點：爆款、失利與遺珠</title>
-    <updated>2026-12-07T08:37:52.000Z</updated>
-    <author>
-      <name>BBC 中文（待测试）</name>
-    </author>
-    <published>2026-12-07T08:37:52.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cqx2ed315z22o/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="时政"/>
-    <content type="html">這些遊戲引起了我們的注意，它們也反映了整體電子遊戲業的現況。</content>
-    <source>
-      <title>BBC 中文（待测试）</title>
-      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
     </source>
   </entry>
   <entry>
@@ -2113,23 +2291,6 @@ https://shows.acast.com/initium-reports/20261209-hongkong-wang-fuk-court-fire-1y
       <title>BBC 中文（待测试）</title>
       <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
       <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:3afd7e7e-070a-5811-bdd1-84f8cc9b83f4</id>
-    <title>東京推人落軌案：邊緣人、沉默的官媒與無可避免的撕裂</title>
-    <updated>2026-12-06T23:00:00.000Z</updated>
-    <author>
-      <name>白駒</name>
-    </author>
-    <published>2026-12-06T23:00:00.000Z</published>
-    <link rel="alternate" href="https://theinitium.com/20261207-mainland-japan-tokyo-station-fatal-pushing-incident/"/>
-    <category term="时政"/>
-    <content type="html">&lt;h2&gt;一、朋友圈子裏的邊緣人&lt;/h2&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ed084d78276d433f49f7d7cbf53e796c3151832394e9078190be1d64bf184763.jpg" alt="東京推人落軌案：邊緣人、沉默的官媒與無可避免的撕裂" /&gt;&lt;p&gt;看到新聞的時候，李鵬第一反應是不敢相信，自己認識的人竟然出現在日本的命案中。日本當地時間11月30日傍晚，年僅19歲的日本女大學生簗瀨遙在馬喰町的站台候車時，被人從身後推下站台，遭進站列車撞擊身亡，嫌犯20歲的中國籍男子張雨軒當場被逮捕。張雨軒在事發前兩個月才抵達日本，在東京一所語言學校留學。&lt;/p&gt;&lt;p&gt;在張雨軒來日本留學前，李鵬和張雨軒在國內見過兩面。第一次是在聚餐上，張雨軒和李鵬的共同朋友邀請了張雨軒，李鵬主動跟張雨軒搭話，但對方很冷淡，眼神沒有波動，「好像沉浸在自己的世界裏」。李鵬的印象中，張雨軒總是皺着眉頭，在吃飯過程中幾乎沒有主動和人交流。&lt;/p&gt;&lt;p&gt;第二次見面，兩人起了衝突。今年3月前後，他們在一次朋友聚會中碰面，當時李鵬提到日本社會諸如經濟蕭條等諸多問題，突然激怒了張雨軒，對方突然用日語指責李鵬「自我中心」，兩人吵了幾句，張雨軒不一會兒就離開了。如今他回憶起這個場景覺得，「可能因為我很高，他不敢起衝突」。&lt;/p&gt;&lt;p&gt;李鵬告訴端傳媒，在他印象中張雨軒總是朋友圈子裏的邊緣人，「很情緒化」。周圍朋友提及張雨軒時，大多默認他「性格有點不正常」。&lt;/p&gt;</content>
-    <source>
-      <title>端传媒</title>
-      <link rel="self" href="https://theinitium.com/rss/"/>
-      <link rel="alternate" href="https://theinitium.com/"/>
     </source>
   </entry>
   <entry>
@@ -2211,23 +2372,6 @@ https://shows.acast.com/initium-reports/20261209-hongkong-wang-fuk-court-fire-1y
     <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&amp;at_campaign=rss"/>
     <category term="时政"/>
     <content type="html">作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。然而，中國處理對非洲關係的方式也受到批評。</content>
-    <source>
-      <title>BBC 中文（待测试）</title>
-      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:261c0e44-7b3a-5a3e-8463-2dce2cc91c24</id>
-    <title>黃仁勳在美國聽證會上說了什麼？</title>
-    <updated>2026-12-04T11:27:05.000Z</updated>
-    <author>
-      <name>BBC 中文（待测试）</name>
-    </author>
-    <published>2026-12-04T11:27:05.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="时政"/>
-    <content type="html">輝達（英偉達）執行長黃仁勳因與涉嫌為中國間諜的黃樂交往一事後，首次出席美國參議院公開聽證會。他向國會表示，自己不認為黃樂是間諜，也「從未向她提供任何敏感或機密資訊」。</content>
     <source>
       <title>BBC 中文（待测试）</title>
       <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
@@ -2674,23 +2818,6 @@ https://shows.acast.com/initium-reports/20261209-hongkong-wang-fuk-court-fire-1y
       <title>BBC 中文（待测试）</title>
       <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
       <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:39fddc29-42c8-55a6-9334-8b35e2269355</id>
-    <title>文革六十周年：从历史记忆到现实警示</title>
-    <updated>2026-11-24T22:03:54.000Z</updated>
-    <author>
-      <name>自由亚洲电台 RFA 中文（待测试）</name>
-    </author>
-    <published>2026-11-24T22:03:54.000Z</published>
-    <link rel="alternate" href="https://rfa.org/mandarin/xinwenkuaixun/2026/11/24/cultural-revolution-60th-anniversary/"/>
-    <category term="时政"/>
-    <content type="html">&lt;p&gt;11月21日，“六十年后，反思文革”专题研讨会在美国加州六四纪念馆举行。馆长王丹主持，汉学家林培瑞、《河殇》原总撰稿人苏晓康、文革亲历者及研究者任松林，以及律师陈闯创参与讨论。&lt;/p&gt;&lt;p&gt;王丹在开幕词中表示，文革至今仍是中共的禁忌，并将反思这段历史与理解当下中国联系起来。他认为，遗忘历史创伤会影响人们对现实的判断。 &lt;/p&gt;&lt;p&gt;林培瑞则从群体竞争、给对手贴标签等心理机制切入，分析普通人如何在政治运动中走向相互伤害。他强调，文革中的极端现象不能仅归因于中国文化，还需要审视普遍人性如何被政治权力利用。 &lt;/p&gt;</content>
-    <source>
-      <title>自由亚洲电台 RFA 中文（待测试）</title>
-      <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
-      <link rel="alternate" href="https://rfa.org"/>
     </source>
   </entry>
   <entry>

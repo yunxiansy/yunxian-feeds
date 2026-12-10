@@ -11,6 +11,23 @@
   <link rel="alternate" type="text/html" href="https://yunxiansy.github.io/yunxian-feeds/"/>
   <subtitle>Distinct stored items belonging to 财经</subtitle>
   <entry>
+    <id>urn:uuid:37546803-590b-52dc-b107-028fe61b833f</id>
+    <title>投资者爱上酸枣滋味 齐云山股价飙升</title>
+    <updated>2026-12-09T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-09T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/314c0bea-7967-4678-978b-b4128a1845c7"/>
+    <category term="财经"/>
+    <content type="html">尽管零食制造商齐云山业绩平平，股价自上市以来却一路飙升。公司已公布新的扩产计划，为股价涨势提供支撑</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:76d7471c-ce7c-5ca8-a4ba-1c8749e4536b</id>
     <title>俄乌战争外溢与欧洲战略自主</title>
     <updated>2026-12-09T16:00:00.000Z</updated>
@@ -55,6 +72,23 @@
     <link rel="alternate" href="https://www.ftchinese.com/story/f0083473-8078-4858-aea2-743f0805c4eb"/>
     <category term="财经"/>
     <content type="html">郑志刚：英伟达的董事会在此次黄仁勋事件中表现如何？英伟达董事会运行是有效的吗？</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:cfd5fc40-11cf-521d-80fa-d7e24514acf1</id>
+    <title>每周时事分析：英伟达已成为地缘政治标志</title>
+    <updated>2026-12-09T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-09T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/d8147a8d-8d9e-4b45-ab65-d63119d63d78"/>
+    <category term="财经"/>
+    <content type="html">曹辛：英伟达及其芯片产品已成为中美高科技博弈的试金石，它由黄仁勋事件引发，在民主党国会中期选举大胜的背景下，这种态势还在进一步发酵。</content>
     <source>
       <title>FT中文网</title>
       <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
@@ -310,40 +344,6 @@
     <link rel="alternate" href="https://www.ftchinese.com/story/a5d91378-3de1-4cd5-9f60-4e9e6f17f15d"/>
     <category term="财经"/>
     <content type="html">冷轧钢制品制造商宏力集团已同意以现金及股份支付8000万美元，收购美国高能量密度电池制造商Xell Energy的20%股权。</content>
-    <source>
-      <title>FT中文网</title>
-      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
-      <link rel="alternate" href="https://www.ftchinese.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:03772eb3-4290-582d-82c0-5c6c858a59b8</id>
-    <title>新政权两周年，叙利亚的喜与忧</title>
-    <updated>2026-12-06T16:00:00.000Z</updated>
-    <author>
-      <name>FT中文网</name>
-    </author>
-    <published>2026-12-06T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.ftchinese.com/story/aa04eff4-408c-4863-8979-212cb0242cee"/>
-    <category term="财经"/>
-    <content type="html">朱兆一：回顾过去两年，叙利亚走出了国际孤立，恢复了国家机构的基本运转，扩大了中央政府的管辖范围，经济也开始走出长期萎靡，但政治包容、领土主权、财政能力和民生改善，仍是尚未完成的课题。</content>
-    <source>
-      <title>FT中文网</title>
-      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
-      <link rel="alternate" href="https://www.ftchinese.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:d84065ba-14c1-55ba-a486-55a290701485</id>
-    <title>展望2027：旧问题与新变量</title>
-    <updated>2026-12-06T16:00:00.000Z</updated>
-    <author>
-      <name>FT中文网</name>
-    </author>
-    <published>2026-12-06T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.ftchinese.com/story/22500fb8-d0a3-45fa-bd6a-d72241a83dc7"/>
-    <category term="财经"/>
-    <content type="html">徐瑾：全球贸易失衡、政府与民间加减杠杆的张力以及AI革命，共同决定了未来经济格局。2027是重估之年。价值在重估，技术在重估，经济模式也在重估。旧秩序在崩塌，新秩序正在将立未立之间。</content>
     <source>
       <title>FT中文网</title>
       <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
