@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:90db934a-45fa-5688-9a58-5848b5bb7d29</id>
   <title>财经 — Feeds</title>
-  <updated>2026-12-08T16:00:00.000Z</updated>
+  <updated>2026-12-09T16:00:00.000Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -10,6 +10,57 @@
   <link rel="self" type="application/atom+xml" href="https://yunxiansy.github.io/yunxian-feeds/feeds/categories/7ce207856799903f40240908be7115b031f7d811e015fb1a748fca44abdcd98a.xml"/>
   <link rel="alternate" type="text/html" href="https://yunxiansy.github.io/yunxian-feeds/"/>
   <subtitle>Distinct stored items belonging to 财经</subtitle>
+  <entry>
+    <id>urn:uuid:76d7471c-ce7c-5ca8-a4ba-1c8749e4536b</id>
+    <title>俄乌战争外溢与欧洲战略自主</title>
+    <updated>2026-12-09T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-09T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/98d1bdd8-7a9d-4ac8-b8c0-0726ecc45cba"/>
+    <category term="财经"/>
+    <content type="html">孙兴杰：俄乌战争结束的前景不明朗，甚至存在外溢与升级的风险。这场战争推动欧洲成为一个更有军事能力、也更有战略意识的政治空间，朝着战略自主的方向演进。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c20c375e-65c3-5b49-9b11-377d2995c7ae</id>
+    <title>AI会怎样改变商学院？</title>
+    <updated>2026-12-09T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-09T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/88eeac3b-5d18-4aad-be58-eea33deed3b4"/>
+    <category term="财经"/>
+    <content type="html">刘劲：决定商学院前途的，不是它能开设多少AI课程、发表多少论文，而是它能否把研究、人才和企业实践结合起来，创造竞争者难以替代的价值。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:cfc20aa1-cdc0-5fdd-b34b-0a7247f41d50</id>
+    <title>如何使董事会运行更有效？</title>
+    <updated>2026-12-09T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-09T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/f0083473-8078-4858-aea2-743f0805c4eb"/>
+    <category term="财经"/>
+    <content type="html">郑志刚：英伟达的董事会在此次黄仁勋事件中表现如何？英伟达董事会运行是有效的吗？</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
   <entry>
     <id>urn:uuid:25594769-b9af-5684-aafc-b422e38f5857</id>
     <title>中企出海美国2026：进入冰封，扎根分化</title>
@@ -147,6 +198,23 @@
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:efacde65-afdb-5aa6-8a43-62560e78e49e</id>
+    <title>第一代农民工已经老去，他们该如何退休？</title>
+    <updated>2026-12-08T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-08T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/c01448e7-26b3-44dd-8184-fb22569fd8d5"/>
+    <category term="财经"/>
+    <content type="html">刘远举：第一代打工农民，这些低收入群体、低社会阶层老人，实际上充当了当下老龄化问题的缓冲垫，使得中国的老龄化问题，看起来没有那么严重。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:f3528152-f3c8-53f5-bb62-d1821fd9c687</id>
     <title>地缘政治日趋严峻 招商局海外布局接连受挫</title>
     <updated>2026-12-08T16:00:00.000Z</updated>
@@ -266,40 +334,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:8b65cf80-6248-5232-9d43-93bab21e1a93</id>
-    <title>七千亿市值泡汤 恒大汽车难逃退市命运</title>
-    <updated>2026-12-06T16:00:00.000Z</updated>
-    <author>
-      <name>FT中文网</name>
-    </author>
-    <published>2026-12-06T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.ftchinese.com/story/f8760319-8a07-4613-9ee7-3c9f61456b52"/>
-    <category term="财经"/>
-    <content type="html">市值最高升逾7,000亿港元的恒大汽车，已经结束造车业务，并背负数百亿元债务，从港交所退市可能性极大。</content>
-    <source>
-      <title>FT中文网</title>
-      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
-      <link rel="alternate" href="https://www.ftchinese.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:aad4efd7-bbc9-5de6-a613-1599e9ba29f4</id>
-    <title>从License-in到共同开发：一家美国药企眼中的中国创新药</title>
-    <updated>2026-12-06T16:00:00.000Z</updated>
-    <author>
-      <name>FT中文网</name>
-    </author>
-    <published>2026-12-06T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.ftchinese.com/story/b3a56e35-be0e-47bd-bc30-5bb462eccad5"/>
-    <category term="财经"/>
-    <content type="html">梅建平、陈剑：对中国创新药行业而言，角色变化的意义也正在于此：从引进一项产品，到参与一项研发；从承担区域市场功能，到与全球伙伴共同面对科学和开发的不确定性。</content>
-    <source>
-      <title>FT中文网</title>
-      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
-      <link rel="alternate" href="https://www.ftchinese.com/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:d84065ba-14c1-55ba-a486-55a290701485</id>
     <title>展望2027：旧问题与新变量</title>
     <updated>2026-12-06T16:00:00.000Z</updated>
@@ -310,40 +344,6 @@
     <link rel="alternate" href="https://www.ftchinese.com/story/22500fb8-d0a3-45fa-bd6a-d72241a83dc7"/>
     <category term="财经"/>
     <content type="html">徐瑾：全球贸易失衡、政府与民间加减杠杆的张力以及AI革命，共同决定了未来经济格局。2027是重估之年。价值在重估，技术在重估，经济模式也在重估。旧秩序在崩塌，新秩序正在将立未立之间。</content>
-    <source>
-      <title>FT中文网</title>
-      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
-      <link rel="alternate" href="https://www.ftchinese.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:211df345-f3a1-5572-8d13-d1f413f8989e</id>
-    <title>一周世界舆论聚焦：金正恩访华的几个观察点</title>
-    <updated>2026-12-05T16:00:00.000Z</updated>
-    <author>
-      <name>FT中文网</name>
-    </author>
-    <published>2026-12-05T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.ftchinese.com/story/0672b58f-6c60-405c-b066-e0df4c64a03d"/>
-    <category term="财经"/>
-    <content type="html">曹辛：本次金正恩访华乃至中方对朝方的热情接待，实际上是两国阶段性的相互需要使然，但两国间的这种友好姿态是否具有可持续性，需要继续观察。</content>
-    <source>
-      <title>FT中文网</title>
-      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
-      <link rel="alternate" href="https://www.ftchinese.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:5a0287c6-4b89-51b5-a535-f96d73668bd1</id>
-    <title>展望2027：AI还是那条投资主线吗？</title>
-    <updated>2026-12-05T16:00:00.000Z</updated>
-    <author>
-      <name>FT中文网</name>
-    </author>
-    <published>2026-12-05T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.ftchinese.com/story/c737dc03-08e9-465d-a2f6-7decf94df07d"/>
-    <category term="财经"/>
-    <content type="html">黄凡：2027年AI投资最重要的变化，不是AI变强了或变弱了，而是评价标准变了：从“叙事”进入“报账”。明年开始，问的是收入、利润、自由现金流、资本回报率、资本开支到底能不能挣回来。</content>
     <source>
       <title>FT中文网</title>
       <link rel="self" href="https://www.ftchinese.com/rss/feed"/>

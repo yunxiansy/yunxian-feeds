@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:9072992f-d3c2-5f93-b26d-7ae3c308b386</id>
   <title>AI — Feeds</title>
-  <updated>2026-12-09T16:12:52.905Z</updated>
+  <updated>2026-12-10T06:42:09.545Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -13,11 +13,11 @@
   <entry>
     <id>urn:uuid:6f8eed6c-751e-5012-b68c-368f7e4b4ff5</id>
     <title>MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践</title>
-    <updated>2026-12-09T16:12:52.905Z</updated>
+    <updated>2026-12-10T06:42:09.545Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-09T16:12:52.905Z</published>
+    <published>2026-12-10T06:42:09.545Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html"/>
     <category term="AI"/>
     <content type="html">&lt;blockquote&gt;
@@ -177,13 +177,142 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:bc2337d6-e6f5-5306-b1d5-4bc14ddd4567</id>
-    <title>SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化</title>
-    <updated>2026-12-09T16:12:52.900Z</updated>
+    <id>urn:uuid:64ff4492-b697-5bbb-ad9f-48b69293e53c</id>
+    <title>从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路</title>
+    <updated>2026-12-10T06:42:09.542Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-09T16:12:52.900Z</published>
+    <published>2026-12-10T06:42:09.542Z</published>
+    <link rel="alternate" href="https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html"/>
+    <category term="AI"/>
+    <content type="html">&lt;p&gt;算法工程师的一天是“改代码—提交训练—等待—看日志—决定下一步”，过程中还经常被打断。我们团队从 Karpathy 的 AutoResearch 出发，经过三次架构重构，搭建出一套可在企业云端训练平台使用的算法研究自进化系统：系统从单线程 LOOP 探索升级为 CyclicGraph Engine 图探索架构，用状态机保证长周期运行的稳定性，并通过“业务知识库 + 真实大闭环 + 经验自动沉淀”实现系统自进化、越用越好用。&lt;/p&gt;
+&lt;p&gt;在结构、目标与场景均不相同的两个业务建模项目中，单任务完成耗时较人工基线分别减少约 85% 与 83%，其中一个算法模型已将系统自主推导的方案推全上线，并取得线上收益；另一个多目标项目中，系统产出的方案在全部 12 个预估目标上同时超过人工基线。两个项目唯一的共同点是同一套系统架构，说明增益来自架构本身。本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。&lt;/p&gt;
+&lt;h2&gt;1 背景：算法工程师的时间都去哪了？&lt;/h2&gt;
+&lt;p&gt;一个算法工程师的典型工作流是：修改代码、推送代码、提交训练、等待、查看日志提取指标、与上一轮对比、决定下一步。等待的间隙，工程师会切换到其他任务，但切换有成本，时间利用不充分；如果训练在凌晨完成，还要等到第二天继续。一天下来，大约完成 2~3 次实质性迭代。真正需要判断力的环节，反而被切换和等待挤压得所剩无几。&lt;/p&gt;
+&lt;p&gt;2025 年底，Andrej Karpathy 开源了 &lt;a href="https://github.com/karpathy/autoresearch" target="_blank"&gt;AutoResearch&lt;/a&gt;：一个在单张 H100 上训练 5000 万参数教学级 GPT 的实验原型。仓库只有三个文件：program.md 用自然语言描述研究规则，train.py 是 Agent 唯一可自主修改的训练代码，prepare.py 负责评估。正是这个极简组合，让 LLM 驱动的研究在夜间和周末自动运行。约两天内，系统运行约 700 次实验，产出约 20 个针对 val_bpb 的正向提交。这套循环背后有一个刻意的信任设计：负责评估的 prepare.py 被冻结为不可修改文件，Agent 只能改训练代码而不能改评估函数，从机制上杜绝了“篡改裁判”的可能；而 keep/reset 的 Git 棘轮机制让每一步改进都可审计、可回滚。&lt;/p&gt;
+&lt;p&gt;这让我们看到了“让 Agent 自主迭代”的可能性。但把它搬进企业场景后，三个问题很快暴露：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;可信度问题&lt;/strong&gt;：规则全部以自然语言 Prompt 声明，模型幻觉会导致执行不完全可信；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;运行环境差异&lt;/strong&gt;：本地单机与企业云端训练平台差异巨大，Agent 需要异步执行，评价指标要体现业务差异性；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;LOOP 架构的根本局限&lt;/strong&gt;：keep/reset 本质是可回滚的单线程串行 LOOP，效果改善就 commit、退化就 reset，同一时刻只能维护一条时间线。多数 AutoResearch 实践者（包括最初的我们）都沿用了这套单线程思路。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ea83dd72845088fba07c6745e33de0032a717ded29ebac45878d149d830bef0a.png" alt="Karpathy AutoResearch 的 LOOP 机制：keep/reset 单线程串行循环" /&gt;&lt;figcaption&gt;Karpathy AutoResearch 的 LOOP 机制：keep/reset 单线程串行循环&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;本文要讲的，是我们如何在三个月内经历三次架构重构，最终跳出 LOOP 架构，从“跑起来”走到“能自动化、自进化”：V1 回答“能不能跑”，V2 回答“能不能稳定地跑”，V3 回答“能不能跑得又快又准”。&lt;/p&gt;
+&lt;h2&gt;2 设计理念：我们想造一个什么样的系统？&lt;/h2&gt;
+&lt;p&gt;在展开架构细节之前，先说清楚我们的五条设计理念，后面所有取舍都由此推导：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;高效、高性价比&lt;/strong&gt;。Agent 的夜间与周末算力是“闲置产能”，系统要能把人的注意力从执行中解放出来，只保留在高价值判断上。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;与底层 Agent 基座解耦&lt;/strong&gt;。Agent 基座能力在快速进步，模型每几个月就有性价比更优的选择。系统不应该绑死在任何一家基座上，而是通过良好的 Harness 设计“搭便车”——基座升级，系统免费受益。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;系统自进化，越用越好用&lt;/strong&gt;。经验、工具、Skill 不应该每次从零开始，而应在使用中自动总结、经人工校验后沉淀回系统。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;用真实的大闭环获取优质数据&lt;/strong&gt;。离线指标提升只是中间站，方案上线后的真实反馈回流知识库，才是垂直场景里最稀缺的数据。系统在使用中不断积累业务知识，形成自进化的飞轮。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;可信优先&lt;/strong&gt;。无人值守的长周期循环里，一次错误会成为下一轮决策的输入，逐轮放大。凡是能用代码表达的约束，一律不放在 prompt 里。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2&gt;3 三次架构演进：从 LOOP 到 CyclicGraph Engine&lt;/h2&gt;
+&lt;p&gt;三个版本不是提前规划的路线图，而是被真实问题驱动的演进。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/a0f9b10b56eb0519a6e4fc493dacdf9a72317d97f454164382c181018090c392.png" alt="AutoResearch 架构演进：V1 LOOP → V2 状态机 → V3 图探索（Spawn-Converge）" /&gt;&lt;figcaption&gt;AutoResearch 架构演进：V1 LOOP → V2 状态机 → V3 图探索（Spawn-Converge）&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3&gt;3.1 V1 把 LOOP 搬上企业云端&lt;/h3&gt;
+&lt;p&gt;定时任务 + Shell 脚本周期性触发，单个 Agent 串行完成检查、提取、分析、改代码的全链路，报告归档到云端协作文档。V1 实现了企业云端的 AutoResearch，但上下文爆炸、状态同步不及时等问题造成了低效。&lt;/p&gt;
+&lt;h3&gt;3.2 V2 异步循环与显式状态机&lt;/h3&gt;
+&lt;p&gt;每次触发创建全新会话，状态持久化在 JSON 状态文件中，解决了长会话带来的上下文爆炸问题。架构拆分为 Monitor 与 Iterator 两个角色，依靠状态文件的 phase 字段互斥路由，同一时刻只有一个角色工作。状态文件只保留决策所需的最小信息，目标是把探索结果压缩为可复用的决策依据；这是针对 ML 迭代场景的定制设计，与通用图编排框架的“全量状态”思路不同。另一个关键决策是“无状态触发 + 有状态文件”：Agent 不同步等待训练（训练动辄数小时，长会话等待既浪费上下文也不可靠），而是靠定时触发的新会话在下一次唤起时从状态文件恢复现场，这为 V3 的异步并行打下了地基。&lt;/p&gt;
+&lt;h3&gt;3.3 V3 CyclicGraph Engine 图探索架构&lt;/h3&gt;
+&lt;p&gt;V3 打破了 V1、V2 沿用的单线程 LOOP 限制，核心机制是 Spawn-Converge：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Spawn&lt;/strong&gt;：决策层的主 Agent 把一个大问题拆成 3~4 个互斥的差异化假设（例如“特征不足”与“结构不足”），派发给执行层；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;执行&lt;/strong&gt;：子 Agent 通过上下文隔离并行地各自修改代码、提交训练，互不知情，因而不会被彼此的中间结论带偏；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Converge&lt;/strong&gt;：训练完成后，主 Agent 汇总对比几份独立结果、提炼洞察，并决策下一轮方向组合。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ab4af005ac204247c20ae7e2bc1e211f14d230c130c09b28edc2f0d84fc0d120.png" alt="AutoResearch V3 全景架构：论文雷达 + CyclicGraph Engine 图探索" /&gt;&lt;figcaption&gt;AutoResearch V3 全景架构：论文雷达 + CyclicGraph Engine 图探索&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;需要强调的是，这与“多开几个实验同时跑”有本质区别。并行只是手段，配套的是三步闭环：主 Agent 先拆互斥假设，子 Agent 各自独立验证，主 Agent 最后收拢对比做决策。如果只并行、不收拢，就退化成了多开实验。&lt;/p&gt;
+&lt;p&gt;调度层面，系统自 V2 起逐步演进为&lt;strong&gt;状态机驱动&lt;/strong&gt;：异步触发 + 状态恢复，Agent 不同步等待训练，而是依靠状态机在下次触发时查询结果。这是对“训练需要数小时”这一物理约束的合理架构回应，也显著提升了系统稳定性与流程灵活度。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/2e037ae1c90b0ee3645d98b093a3ecadeeb197a4509d4e8f2d231c972e702756.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3&gt;3.4 图架构带来的探索效率跃升&lt;/h3&gt;
+&lt;p&gt;图架构的效率收益可以直接量化。在同一个建模项目上：LOOP 架构下 10 次迭代耗时 3 天（0.14 次/小时）且未取得突破；切换为图架构后，12 次迭代仅耗时 4.7 小时（2.55 次/小时）并达成目标，迭代速度相差 18 倍（完整效果见第 8 节）。&lt;/p&gt;
+&lt;p&gt;差异并非来自单次训练变快，而是来自四点：正交并行把每轮的信息获取量提升约 3 倍；“汇总—分发”的组织形式提高了单位时间内的有效决策数；边界探针快速确定参数的上下界；单变量控制避免了因变量混淆产生的无效迭代。&lt;/p&gt;
+&lt;h2&gt;4 垂直耦合：把 AutoResearch 长在业务场景里&lt;/h2&gt;
+&lt;p&gt;通用 Agent 不懂你的业务。让系统真正可用的关键，是把它垂直耦合到具体业务场景，而这靠的是&lt;strong&gt;业务知识库 + 真实大闭环&lt;/strong&gt;。&lt;/p&gt;
+&lt;h3&gt;4.1 业务知识库 系统的“入职培训”&lt;/h3&gt;
+&lt;p&gt;初始化一个新项目时，系统会要求提供基础业务知识库（建模目标、样本口径、历史结论、约束边界），并结合自动化的初始调研构建方向池，保证知识库的起点是干净的。&lt;/p&gt;
+&lt;h3&gt;4.2 渐进式调研机制&lt;/h3&gt;
+&lt;p&gt;系统的调研方式分三层：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;初始化调研&lt;/strong&gt;：项目启动时建立方向池，对调研来源做筛选；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;渐进式调研&lt;/strong&gt;：研究过程中按需补充，而不是一次性塞满上下文；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;强制调研&lt;/strong&gt;：当指标边际提升缓慢、连续多轮在同一方案内打转时，触发逃逸机制，强制切换维度并重新调研——避免系统在局部最优里空转烧资源。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;4.3 真实大闭环 自进化飞轮的燃料&lt;/h3&gt;
+&lt;p&gt;离线指标提升只是中间站。方案上线后的真实反馈（线上实验结论、业务口径的指标变化）会回流进知识库，成为系统在垂直场景内最稀缺的优质数据。离线指标升降是明确的、可机器判读的；线上闭环数据则校准“离线好”与“线上好”之间的偏差。在系统使用过程中，通过知识、经验与工具的持续积累与回流，实现系统在垂直场景的自进化。&lt;/p&gt;
+&lt;h2&gt;5 可信度设计：无人值守时，凭什么相信系统？&lt;/h2&gt;
+&lt;p&gt;长周期自动循环中，Agent 的不可靠行为分为两类，成因和治理手段完全不同：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;认知层幻觉&lt;/strong&gt;：输出在语言上自洽、在事实上错误，例如把训练波动归因为某个并不存在的因素，或把参数填成不存在的取值。它不会报错，只会悄悄把后续决策引向错误方向。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;执行层偏差&lt;/strong&gt;：工具调用失败、返回结果与预期不符，例如平台接口超时、任务 ID 过期、日志字段缺失导致指标解析为空。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;治理原则是一句话：&lt;strong&gt;凡是能用代码表达的约束，一律不放在 Prompt 里&lt;/strong&gt;。Prompt 里写“不要重复已证伪方向”并不足够，Agent 仍可能认为“这次情况不同”；但已证伪方向一旦写入状态文件的硬约束列表，下一轮就会在代码逻辑层面被直接跳过。针对执行层偏差，系统在三个环节设防：关键状态以状态文件为唯一事实源，易过期字段（如任务 ID）每轮强制重新读取，禁止复用上下文旧值；所有平台调用封装为幂等化工具，返回值做结构化校验，字段缺失或格式异常即判定失败，而非带着空值继续执行；区分代码故障与基础设施故障，前者计入证伪记录并触发方案调整，后者自动重试且不占用轮次预算。&lt;/p&gt;
+&lt;h3&gt;5.1 原始证据优先：指标与 diff 都要“原件”&lt;/h3&gt;
+&lt;p&gt;系统保留每一轮探索的原始指标提升和原始代码 diff。Agent 的分析可能有幻觉，但指标数据和代码修改本身是确定真实的。任何一轮的结论都可以回溯到证据链，而不是回溯到某段叙述。这一点来自我们对幻觉复合效应的观察：循环里错误结论一旦被喂入下一轮上下文，就会在错误前提上叠加错误推理，步步错但步步“看起来合理”；唯一的反制，是让训练结果这样的物理事实成为不可绕过的校验锚点——模型可以幻觉“学习率太小”，但训练跑完后的指标曲线不会配合它幻觉。&lt;/p&gt;
+&lt;h3&gt;5.2 上下文隔离与交叉验证&lt;/h3&gt;
+&lt;p&gt;子 Agent 探索时上下文相互隔离，或改用不同模型，从两条路径验证同一个假设，检测分歧。汇总时主 Agent 对照几份独立结果再做决策，天然带一层交叉验证。交叉验证并非每轮都做（成本太高），而是在主 Agent 置信度偏低、连续多轮指标同向恶化、或归因涉及方向性决策时触发；分歧结论同时保留并转入人工审查，而非简单投票取多数。&lt;/p&gt;
+&lt;h3&gt;5.3 二级人机校验 Skill 草稿机制&lt;/h3&gt;
+&lt;p&gt;系统在执行过程中会自动总结工具使用经验与踩坑处理方法，沉淀出可复用的 Skill 草稿，经过“系统初筛 + 人工审核”的两级校验后，正式写入系统工具集。一个真实例子：早期批次中训练平台参数服务器连接异常的处理经验被系统自动整理为 Skill 草稿，人工审核后反哺至工具集，此后系统自主应对数百次同类基础设施故障，全程无需人工介入。已入库的 Skill 也会在后续使用中通过审核机制持续自完善。这背后是一条反幻觉的晋升链：经验先作为带证据的低层级记录存在，满足复用规则并通过人工审核后才晋升为正式 Skill，未经外部验证的结论永远不进入知识库，只暂存在临时区。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/1b0054f60a1ddd0e636257b0dc597e6509fd467ea657810cf545f7d9ab6e0c05.png" alt="主 Agent 与系统记忆交互架构" /&gt;&lt;figcaption&gt;主 Agent 与系统记忆交互架构&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3&gt;5.4 归因：自进化系统的“慢变量”&lt;/h3&gt;
+&lt;p&gt;Agent 的归因（“为什么这个方向有效”）仍是开放难题。我们的答案不是某个单点技术，而是三方面积累：知识库的积累让归因有业务依据，调研的积累让归因有论文依据，真实实验数据的积累让归因有证据依据。归因能力是慢变量——Harness 建设得好，它会随使用时长持续变好；这本身就是自进化系统设计的一部分。&lt;/p&gt;
+&lt;h3&gt;5.5 Harness 决定系统上限&lt;/h3&gt;
+&lt;p&gt;我们把套在通用 Agent 外、让它在生产流程中稳定行动的一组运行规则（状态文件、工具返回校验、失败恢复、经验库、硬约束、提示词）称为 Harness。外部也有同方向的实证：LangChain 的编码 Agent 全程使用同一个模型，仅调整 System Prompt、Tools、Middleware 三个 Harness 维度，在 Terminal Bench 2.0 的 89 个跨领域任务上得分从 52.8% 提升至 66.5%。同一个模型，换一套工作机制，差异达到 14 个百分点。我们的三次重构，本质上就是在与底层通用 Agent 解耦的前提下，打磨这套领域特定的 Harness，它决定系统是加速发现真理，还是加速传播错误。基座模型的能力红利人人可得，而 Harness 是差异化竞争力的所在。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/bf98e821585c7a6b3965765f7dc9a2c7534f627bb575e0a24b6855cb0769b15c.jpg" alt="Agent Harness 与能力层级：L2 状态记忆 → L3 自主调度 → L4 自主研究" /&gt;&lt;figcaption&gt;Agent Harness 与能力层级：L2 状态记忆 → L3 自主调度 → L4 自主研究&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h2&gt;6 与 Agent 基座解耦，享受 Agent 红利&lt;/h2&gt;
+&lt;p&gt;系统与底层 Agent 基座彻底解耦，核心设计是“无状态触发 + 有状态文件”：状态全部落在 JSON 文件里，每次触发都是全新会话。这个设计带来三重收益：随时可触发——不受会话生命周期限制，定时、手动、事件驱动任意唤起；零空转——Agent 不同步等待动辄数小时的训练，触发即工作、完成即退出，长周期任务中也能充分利用计算资源；基座自由——不依赖任何基座的会话记忆或专有能力，Agent 基座升级后，系统可无缝切换。&lt;/p&gt;
+&lt;p&gt;在前端交互层，我们尝试过 IM 机器人、内部 Agent 平台、自建沙箱等多种形态，框架设计与交互形态完全解耦——换个入口，系统照常运转。&lt;/p&gt;
+&lt;h2&gt;7 真实使用体验：从一句需求到自主迭代&lt;/h2&gt;
+&lt;p&gt;对使用者来说，开启一个新项目非常轻：&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;用户&lt;/strong&gt;：我要开始一个新项目，需要给你提供什么？&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;系统&lt;/strong&gt;：需要提供基础业务知识库（若有缺失，会询问补充）、需要优化的业务指标、报告归档的云端文档目录、迭代上限和阈值指标（主要用来防止无限制消耗资源），并给出一份可直接填写的需求模板。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;用户&lt;/strong&gt;：填写模板文档，把链接发给系统。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;系统&lt;/strong&gt;：启动自动迭代。中途用户可随时询问进度、打断；如果不打断，系统会在达成目标或达到上限时自行停止。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;项目启动后的典型体验是&lt;/strong&gt;：周五启动，周一回来发现系统已自主完成十余轮迭代，核心指标显著改善，期间零人工介入。这直接修正了我们对人机分工的初始设定（“AI 执行、人监督每一轮方向”）；实践后收敛出的分工边界是：人的价值集中在少数几个高杠杆节点上，而非分散在每一轮的执行监督中。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/14e33c3564a2622108b3b8d347f17e8f3b2d8ffbfa33f49e44246b14eefba85f.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h2&gt;8 效果、验证与边界&lt;/h2&gt;
+&lt;h3&gt;8.1 效果：效率增益来自架构本身&lt;/h3&gt;
+&lt;p&gt;在两个模型结构、优化目标、场景均不相同的建模项目上，系统给出了高度一致的答案：单任务完成耗时较人工基线分别减少约 85% 与 83%。两个项目唯一的共同点是同一套系统架构，这说明增益来自架构，而不是某个项目的特殊性。其中一个项目中，系统自主推导出的优化方案（不在任何参考论文中）已通过全部验证并推全上线，取得线上收益；另一个多目标项目中，全部 12 个预估目标均超过人工基线。&lt;/p&gt;
+&lt;h3&gt;8.2 与传统 AutoML 的差异&lt;/h3&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/497fdd362d6ebd6b8a0237e2e85fbaa91f56b7cb5ab4b648792b6e3e85d1b3a8.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;最关键的一点：工程界主流的 AutoML 默认“正确答案在预定义搜索空间内”。而在我们的实际案例中，正确答案恰恰不在初始空间内——系统需要先证伪并退出一个错误的问题框架，再从论文的数学结构中推导出新的候选方案。这是能力层级的差异（从“执行给定方向”到“自主生成假设”），而非搜索效率的差异。&lt;/p&gt;
+&lt;h3&gt;8.3 三层验证：自主方案上线和反哺经验&lt;/h3&gt;
+&lt;p&gt;验证覆盖三件事：离线指标、线上实验、可解释性检验。前两件决定上线和推全——离线指标达标后，用线上 A/B 实验结果的置信区间判断是否推全；第三件决定能不能进硬约束库——若 Agent 给不出合理的推导，即使指标好也不入库，避免错误经验污染知识库，无法判断是否可入库时转人工审核。&lt;/p&gt;
+&lt;h3&gt;8.4 适用边界与诚实的局限&lt;/h3&gt;
+&lt;p&gt;这套架构适用于同时满足三个条件的场景：有明确的可量化指标；单次实验成本可接受；实验结果可逆。它不适用于评价高度主观、搜索空间完全开放、或单次实验成本极高且不可逆的场景。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;基础设施依赖&lt;/strong&gt;：训练资源是最大的外部瓶颈，系统只能降低资源消耗，无法从根源消除资源紧张；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;经验迁移的幻觉风险&lt;/strong&gt;：涉及垂直业务领域的经验库跨项目复用，可能把局部经验错误泛化，当前靠人工审核卡点拦截；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;归因可解释性有限&lt;/strong&gt;：系统能推导出有效方案，但“为什么有效”的归因解释仍不够严谨，需人工交叉验证后才能进入硬约束库。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;下一步的方向：一是提升自进化稳定性 —— 自进化技术架构方向已确定，后续持续打磨状态机与流程稳定性；二是知识迁移中的幻觉问题 —— 如何稳定复用跨业务的经验，保证经验库干净稳定；三是探索更友好的交互与使用体验。&lt;/p&gt;
+&lt;h2&gt;9 结语：从 Karpathy 出发，走到更远的地方&lt;/h2&gt;
+&lt;p&gt;Karpathy 的 AutoResearch 是一个在单张 H100 上跑教学级 GPT 的实验原型。我们所做的，是把这套理念搬进企业云端的真实业务场景：在工程化过程中发现单线程 LOOP 的根本局限，用 CyclicGraph Engine 的图探索架构打破它；用状态机保障长周期运行的稳定性；用业务知识库和真实大闭环，让系统在垂直场景里越用越好用。&lt;/p&gt;
+&lt;p&gt;我们相信，Agent 自主研究的真正价值不在于“比人更快地搜索已有空间”，而在于“能够证伪错误的前提，并主动扩展搜索空间”。当系统能够从论文的数学结构中推导出人类未给定的方案，并在真实业务中验证有效时，它已经从“执行工具”走向了“研究伙伴”。这条路才刚刚开始。&lt;/p&gt;
+&lt;p&gt;最后回到方法论本身。三个月三次重构给我们的最大启发是：自主研究系统的核心工程量不在模型侧，而在 Harness 侧——状态机、硬约束、证据链、晋升门槛这些“不性感”的基础设施，才是决定系统可信度的分水岭。评估这套系统的正确方式也不是看它跑得多快，而是看它犯错之后能否被证据纠正、被约束拦住、被经验库记住。可复现、可审计、可回滚，是自主研究系统比效率更重要的底座。&lt;/p&gt;
+&lt;h2&gt;10 参考文献及补充说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;[1] Andrej Karpathy. &lt;a href="https://github.com/karpathy/autoresearch" target="_blank"&gt;AutoResearch&lt;/a&gt;. GitHub, 2025&lt;/li&gt;
+&lt;li&gt;[2] Ryan Lopopolo. &lt;a href="https://openai.com/index/harness-engineering/" target="_blank"&gt;Harness engineering: leveraging Codex in an agent-first world&lt;/a&gt;. OpenAI, 2026&lt;/li&gt;
+&lt;li&gt;[3] LangChain. &lt;a href="https://blog.langchain.com/the-anatomy-of-an-agent-harness/" target="_blank"&gt;The Anatomy of an Agent Harness&lt;/a&gt;. LangChain Blog&lt;/li&gt;
+&lt;li&gt;[4] 统计口径说明：本文统一以“一个训练任务”作为一次迭代的计数单位（并行方向分别计入），含因指标崩溃被证伪的探索性失败；人工基线按实际投入迭代的工作日折算；系统侧仅统计正常执行批次，基础设施故障导致的批次不计入分母。18 倍为图架构相对本系统自身 LOOP 架构的提升；85% 与 83% 为相对人工基线的单任务耗时减少，两者分母不同。&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <source>
+      <title>美团技术团队</title>
+      <link rel="self" href="https://tech.meituan.com/feed"/>
+      <link rel="alternate" href="https://tech.meituan.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:bc2337d6-e6f5-5306-b1d5-4bc14ddd4567</id>
+    <title>SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化</title>
+    <updated>2026-12-10T06:42:09.542Z</updated>
+    <author>
+      <name>美团技术团队</name>
+    </author>
+    <published>2026-12-10T06:42:09.542Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;blockquote&gt;
@@ -535,142 +664,13 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:64ff4492-b697-5bbb-ad9f-48b69293e53c</id>
-    <title>从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路</title>
-    <updated>2026-12-09T16:12:52.899Z</updated>
-    <author>
-      <name>美团技术团队</name>
-    </author>
-    <published>2026-12-09T16:12:52.899Z</published>
-    <link rel="alternate" href="https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html"/>
-    <category term="AI"/>
-    <content type="html">&lt;p&gt;算法工程师的一天是“改代码—提交训练—等待—看日志—决定下一步”，过程中还经常被打断。我们团队从 Karpathy 的 AutoResearch 出发，经过三次架构重构，搭建出一套可在企业云端训练平台使用的算法研究自进化系统：系统从单线程 LOOP 探索升级为 CyclicGraph Engine 图探索架构，用状态机保证长周期运行的稳定性，并通过“业务知识库 + 真实大闭环 + 经验自动沉淀”实现系统自进化、越用越好用。&lt;/p&gt;
-&lt;p&gt;在结构、目标与场景均不相同的两个业务建模项目中，单任务完成耗时较人工基线分别减少约 85% 与 83%，其中一个算法模型已将系统自主推导的方案推全上线，并取得线上收益；另一个多目标项目中，系统产出的方案在全部 12 个预估目标上同时超过人工基线。两个项目唯一的共同点是同一套系统架构，说明增益来自架构本身。本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。&lt;/p&gt;
-&lt;h2&gt;1 背景：算法工程师的时间都去哪了？&lt;/h2&gt;
-&lt;p&gt;一个算法工程师的典型工作流是：修改代码、推送代码、提交训练、等待、查看日志提取指标、与上一轮对比、决定下一步。等待的间隙，工程师会切换到其他任务，但切换有成本，时间利用不充分；如果训练在凌晨完成，还要等到第二天继续。一天下来，大约完成 2~3 次实质性迭代。真正需要判断力的环节，反而被切换和等待挤压得所剩无几。&lt;/p&gt;
-&lt;p&gt;2025 年底，Andrej Karpathy 开源了 &lt;a href="https://github.com/karpathy/autoresearch" target="_blank"&gt;AutoResearch&lt;/a&gt;：一个在单张 H100 上训练 5000 万参数教学级 GPT 的实验原型。仓库只有三个文件：program.md 用自然语言描述研究规则，train.py 是 Agent 唯一可自主修改的训练代码，prepare.py 负责评估。正是这个极简组合，让 LLM 驱动的研究在夜间和周末自动运行。约两天内，系统运行约 700 次实验，产出约 20 个针对 val_bpb 的正向提交。这套循环背后有一个刻意的信任设计：负责评估的 prepare.py 被冻结为不可修改文件，Agent 只能改训练代码而不能改评估函数，从机制上杜绝了“篡改裁判”的可能；而 keep/reset 的 Git 棘轮机制让每一步改进都可审计、可回滚。&lt;/p&gt;
-&lt;p&gt;这让我们看到了“让 Agent 自主迭代”的可能性。但把它搬进企业场景后，三个问题很快暴露：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;可信度问题&lt;/strong&gt;：规则全部以自然语言 Prompt 声明，模型幻觉会导致执行不完全可信；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;运行环境差异&lt;/strong&gt;：本地单机与企业云端训练平台差异巨大，Agent 需要异步执行，评价指标要体现业务差异性；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;LOOP 架构的根本局限&lt;/strong&gt;：keep/reset 本质是可回滚的单线程串行 LOOP，效果改善就 commit、退化就 reset，同一时刻只能维护一条时间线。多数 AutoResearch 实践者（包括最初的我们）都沿用了这套单线程思路。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ea83dd72845088fba07c6745e33de0032a717ded29ebac45878d149d830bef0a.png" alt="Karpathy AutoResearch 的 LOOP 机制：keep/reset 单线程串行循环" /&gt;&lt;figcaption&gt;Karpathy AutoResearch 的 LOOP 机制：keep/reset 单线程串行循环&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;本文要讲的，是我们如何在三个月内经历三次架构重构，最终跳出 LOOP 架构，从“跑起来”走到“能自动化、自进化”：V1 回答“能不能跑”，V2 回答“能不能稳定地跑”，V3 回答“能不能跑得又快又准”。&lt;/p&gt;
-&lt;h2&gt;2 设计理念：我们想造一个什么样的系统？&lt;/h2&gt;
-&lt;p&gt;在展开架构细节之前，先说清楚我们的五条设计理念，后面所有取舍都由此推导：&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;高效、高性价比&lt;/strong&gt;。Agent 的夜间与周末算力是“闲置产能”，系统要能把人的注意力从执行中解放出来，只保留在高价值判断上。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;与底层 Agent 基座解耦&lt;/strong&gt;。Agent 基座能力在快速进步，模型每几个月就有性价比更优的选择。系统不应该绑死在任何一家基座上，而是通过良好的 Harness 设计“搭便车”——基座升级，系统免费受益。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;系统自进化，越用越好用&lt;/strong&gt;。经验、工具、Skill 不应该每次从零开始，而应在使用中自动总结、经人工校验后沉淀回系统。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;用真实的大闭环获取优质数据&lt;/strong&gt;。离线指标提升只是中间站，方案上线后的真实反馈回流知识库，才是垂直场景里最稀缺的数据。系统在使用中不断积累业务知识，形成自进化的飞轮。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;可信优先&lt;/strong&gt;。无人值守的长周期循环里，一次错误会成为下一轮决策的输入，逐轮放大。凡是能用代码表达的约束，一律不放在 prompt 里。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2&gt;3 三次架构演进：从 LOOP 到 CyclicGraph Engine&lt;/h2&gt;
-&lt;p&gt;三个版本不是提前规划的路线图，而是被真实问题驱动的演进。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/a0f9b10b56eb0519a6e4fc493dacdf9a72317d97f454164382c181018090c392.png" alt="AutoResearch 架构演进：V1 LOOP → V2 状态机 → V3 图探索（Spawn-Converge）" /&gt;&lt;figcaption&gt;AutoResearch 架构演进：V1 LOOP → V2 状态机 → V3 图探索（Spawn-Converge）&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h3&gt;3.1 V1 把 LOOP 搬上企业云端&lt;/h3&gt;
-&lt;p&gt;定时任务 + Shell 脚本周期性触发，单个 Agent 串行完成检查、提取、分析、改代码的全链路，报告归档到云端协作文档。V1 实现了企业云端的 AutoResearch，但上下文爆炸、状态同步不及时等问题造成了低效。&lt;/p&gt;
-&lt;h3&gt;3.2 V2 异步循环与显式状态机&lt;/h3&gt;
-&lt;p&gt;每次触发创建全新会话，状态持久化在 JSON 状态文件中，解决了长会话带来的上下文爆炸问题。架构拆分为 Monitor 与 Iterator 两个角色，依靠状态文件的 phase 字段互斥路由，同一时刻只有一个角色工作。状态文件只保留决策所需的最小信息，目标是把探索结果压缩为可复用的决策依据；这是针对 ML 迭代场景的定制设计，与通用图编排框架的“全量状态”思路不同。另一个关键决策是“无状态触发 + 有状态文件”：Agent 不同步等待训练（训练动辄数小时，长会话等待既浪费上下文也不可靠），而是靠定时触发的新会话在下一次唤起时从状态文件恢复现场，这为 V3 的异步并行打下了地基。&lt;/p&gt;
-&lt;h3&gt;3.3 V3 CyclicGraph Engine 图探索架构&lt;/h3&gt;
-&lt;p&gt;V3 打破了 V1、V2 沿用的单线程 LOOP 限制，核心机制是 Spawn-Converge：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Spawn&lt;/strong&gt;：决策层的主 Agent 把一个大问题拆成 3~4 个互斥的差异化假设（例如“特征不足”与“结构不足”），派发给执行层；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;执行&lt;/strong&gt;：子 Agent 通过上下文隔离并行地各自修改代码、提交训练，互不知情，因而不会被彼此的中间结论带偏；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Converge&lt;/strong&gt;：训练完成后，主 Agent 汇总对比几份独立结果、提炼洞察，并决策下一轮方向组合。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ab4af005ac204247c20ae7e2bc1e211f14d230c130c09b28edc2f0d84fc0d120.png" alt="AutoResearch V3 全景架构：论文雷达 + CyclicGraph Engine 图探索" /&gt;&lt;figcaption&gt;AutoResearch V3 全景架构：论文雷达 + CyclicGraph Engine 图探索&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;需要强调的是，这与“多开几个实验同时跑”有本质区别。并行只是手段，配套的是三步闭环：主 Agent 先拆互斥假设，子 Agent 各自独立验证，主 Agent 最后收拢对比做决策。如果只并行、不收拢，就退化成了多开实验。&lt;/p&gt;
-&lt;p&gt;调度层面，系统自 V2 起逐步演进为&lt;strong&gt;状态机驱动&lt;/strong&gt;：异步触发 + 状态恢复，Agent 不同步等待训练，而是依靠状态机在下次触发时查询结果。这是对“训练需要数小时”这一物理约束的合理架构回应，也显著提升了系统稳定性与流程灵活度。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/2e037ae1c90b0ee3645d98b093a3ecadeeb197a4509d4e8f2d231c972e702756.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h3&gt;3.4 图架构带来的探索效率跃升&lt;/h3&gt;
-&lt;p&gt;图架构的效率收益可以直接量化。在同一个建模项目上：LOOP 架构下 10 次迭代耗时 3 天（0.14 次/小时）且未取得突破；切换为图架构后，12 次迭代仅耗时 4.7 小时（2.55 次/小时）并达成目标，迭代速度相差 18 倍（完整效果见第 8 节）。&lt;/p&gt;
-&lt;p&gt;差异并非来自单次训练变快，而是来自四点：正交并行把每轮的信息获取量提升约 3 倍；“汇总—分发”的组织形式提高了单位时间内的有效决策数；边界探针快速确定参数的上下界；单变量控制避免了因变量混淆产生的无效迭代。&lt;/p&gt;
-&lt;h2&gt;4 垂直耦合：把 AutoResearch 长在业务场景里&lt;/h2&gt;
-&lt;p&gt;通用 Agent 不懂你的业务。让系统真正可用的关键，是把它垂直耦合到具体业务场景，而这靠的是&lt;strong&gt;业务知识库 + 真实大闭环&lt;/strong&gt;。&lt;/p&gt;
-&lt;h3&gt;4.1 业务知识库 系统的“入职培训”&lt;/h3&gt;
-&lt;p&gt;初始化一个新项目时，系统会要求提供基础业务知识库（建模目标、样本口径、历史结论、约束边界），并结合自动化的初始调研构建方向池，保证知识库的起点是干净的。&lt;/p&gt;
-&lt;h3&gt;4.2 渐进式调研机制&lt;/h3&gt;
-&lt;p&gt;系统的调研方式分三层：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;初始化调研&lt;/strong&gt;：项目启动时建立方向池，对调研来源做筛选；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;渐进式调研&lt;/strong&gt;：研究过程中按需补充，而不是一次性塞满上下文；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;强制调研&lt;/strong&gt;：当指标边际提升缓慢、连续多轮在同一方案内打转时，触发逃逸机制，强制切换维度并重新调研——避免系统在局部最优里空转烧资源。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;4.3 真实大闭环 自进化飞轮的燃料&lt;/h3&gt;
-&lt;p&gt;离线指标提升只是中间站。方案上线后的真实反馈（线上实验结论、业务口径的指标变化）会回流进知识库，成为系统在垂直场景内最稀缺的优质数据。离线指标升降是明确的、可机器判读的；线上闭环数据则校准“离线好”与“线上好”之间的偏差。在系统使用过程中，通过知识、经验与工具的持续积累与回流，实现系统在垂直场景的自进化。&lt;/p&gt;
-&lt;h2&gt;5 可信度设计：无人值守时，凭什么相信系统？&lt;/h2&gt;
-&lt;p&gt;长周期自动循环中，Agent 的不可靠行为分为两类，成因和治理手段完全不同：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;认知层幻觉&lt;/strong&gt;：输出在语言上自洽、在事实上错误，例如把训练波动归因为某个并不存在的因素，或把参数填成不存在的取值。它不会报错，只会悄悄把后续决策引向错误方向。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;执行层偏差&lt;/strong&gt;：工具调用失败、返回结果与预期不符，例如平台接口超时、任务 ID 过期、日志字段缺失导致指标解析为空。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;治理原则是一句话：&lt;strong&gt;凡是能用代码表达的约束，一律不放在 Prompt 里&lt;/strong&gt;。Prompt 里写“不要重复已证伪方向”并不足够，Agent 仍可能认为“这次情况不同”；但已证伪方向一旦写入状态文件的硬约束列表，下一轮就会在代码逻辑层面被直接跳过。针对执行层偏差，系统在三个环节设防：关键状态以状态文件为唯一事实源，易过期字段（如任务 ID）每轮强制重新读取，禁止复用上下文旧值；所有平台调用封装为幂等化工具，返回值做结构化校验，字段缺失或格式异常即判定失败，而非带着空值继续执行；区分代码故障与基础设施故障，前者计入证伪记录并触发方案调整，后者自动重试且不占用轮次预算。&lt;/p&gt;
-&lt;h3&gt;5.1 原始证据优先：指标与 diff 都要“原件”&lt;/h3&gt;
-&lt;p&gt;系统保留每一轮探索的原始指标提升和原始代码 diff。Agent 的分析可能有幻觉，但指标数据和代码修改本身是确定真实的。任何一轮的结论都可以回溯到证据链，而不是回溯到某段叙述。这一点来自我们对幻觉复合效应的观察：循环里错误结论一旦被喂入下一轮上下文，就会在错误前提上叠加错误推理，步步错但步步“看起来合理”；唯一的反制，是让训练结果这样的物理事实成为不可绕过的校验锚点——模型可以幻觉“学习率太小”，但训练跑完后的指标曲线不会配合它幻觉。&lt;/p&gt;
-&lt;h3&gt;5.2 上下文隔离与交叉验证&lt;/h3&gt;
-&lt;p&gt;子 Agent 探索时上下文相互隔离，或改用不同模型，从两条路径验证同一个假设，检测分歧。汇总时主 Agent 对照几份独立结果再做决策，天然带一层交叉验证。交叉验证并非每轮都做（成本太高），而是在主 Agent 置信度偏低、连续多轮指标同向恶化、或归因涉及方向性决策时触发；分歧结论同时保留并转入人工审查，而非简单投票取多数。&lt;/p&gt;
-&lt;h3&gt;5.3 二级人机校验 Skill 草稿机制&lt;/h3&gt;
-&lt;p&gt;系统在执行过程中会自动总结工具使用经验与踩坑处理方法，沉淀出可复用的 Skill 草稿，经过“系统初筛 + 人工审核”的两级校验后，正式写入系统工具集。一个真实例子：早期批次中训练平台参数服务器连接异常的处理经验被系统自动整理为 Skill 草稿，人工审核后反哺至工具集，此后系统自主应对数百次同类基础设施故障，全程无需人工介入。已入库的 Skill 也会在后续使用中通过审核机制持续自完善。这背后是一条反幻觉的晋升链：经验先作为带证据的低层级记录存在，满足复用规则并通过人工审核后才晋升为正式 Skill，未经外部验证的结论永远不进入知识库，只暂存在临时区。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/1b0054f60a1ddd0e636257b0dc597e6509fd467ea657810cf545f7d9ab6e0c05.png" alt="主 Agent 与系统记忆交互架构" /&gt;&lt;figcaption&gt;主 Agent 与系统记忆交互架构&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h3&gt;5.4 归因：自进化系统的“慢变量”&lt;/h3&gt;
-&lt;p&gt;Agent 的归因（“为什么这个方向有效”）仍是开放难题。我们的答案不是某个单点技术，而是三方面积累：知识库的积累让归因有业务依据，调研的积累让归因有论文依据，真实实验数据的积累让归因有证据依据。归因能力是慢变量——Harness 建设得好，它会随使用时长持续变好；这本身就是自进化系统设计的一部分。&lt;/p&gt;
-&lt;h3&gt;5.5 Harness 决定系统上限&lt;/h3&gt;
-&lt;p&gt;我们把套在通用 Agent 外、让它在生产流程中稳定行动的一组运行规则（状态文件、工具返回校验、失败恢复、经验库、硬约束、提示词）称为 Harness。外部也有同方向的实证：LangChain 的编码 Agent 全程使用同一个模型，仅调整 System Prompt、Tools、Middleware 三个 Harness 维度，在 Terminal Bench 2.0 的 89 个跨领域任务上得分从 52.8% 提升至 66.5%。同一个模型，换一套工作机制，差异达到 14 个百分点。我们的三次重构，本质上就是在与底层通用 Agent 解耦的前提下，打磨这套领域特定的 Harness，它决定系统是加速发现真理，还是加速传播错误。基座模型的能力红利人人可得，而 Harness 是差异化竞争力的所在。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/bf98e821585c7a6b3965765f7dc9a2c7534f627bb575e0a24b6855cb0769b15c.jpg" alt="Agent Harness 与能力层级：L2 状态记忆 → L3 自主调度 → L4 自主研究" /&gt;&lt;figcaption&gt;Agent Harness 与能力层级：L2 状态记忆 → L3 自主调度 → L4 自主研究&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h2&gt;6 与 Agent 基座解耦，享受 Agent 红利&lt;/h2&gt;
-&lt;p&gt;系统与底层 Agent 基座彻底解耦，核心设计是“无状态触发 + 有状态文件”：状态全部落在 JSON 文件里，每次触发都是全新会话。这个设计带来三重收益：随时可触发——不受会话生命周期限制，定时、手动、事件驱动任意唤起；零空转——Agent 不同步等待动辄数小时的训练，触发即工作、完成即退出，长周期任务中也能充分利用计算资源；基座自由——不依赖任何基座的会话记忆或专有能力，Agent 基座升级后，系统可无缝切换。&lt;/p&gt;
-&lt;p&gt;在前端交互层，我们尝试过 IM 机器人、内部 Agent 平台、自建沙箱等多种形态，框架设计与交互形态完全解耦——换个入口，系统照常运转。&lt;/p&gt;
-&lt;h2&gt;7 真实使用体验：从一句需求到自主迭代&lt;/h2&gt;
-&lt;p&gt;对使用者来说，开启一个新项目非常轻：&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;用户&lt;/strong&gt;：我要开始一个新项目，需要给你提供什么？&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;系统&lt;/strong&gt;：需要提供基础业务知识库（若有缺失，会询问补充）、需要优化的业务指标、报告归档的云端文档目录、迭代上限和阈值指标（主要用来防止无限制消耗资源），并给出一份可直接填写的需求模板。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;用户&lt;/strong&gt;：填写模板文档，把链接发给系统。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;系统&lt;/strong&gt;：启动自动迭代。中途用户可随时询问进度、打断；如果不打断，系统会在达成目标或达到上限时自行停止。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;项目启动后的典型体验是&lt;/strong&gt;：周五启动，周一回来发现系统已自主完成十余轮迭代，核心指标显著改善，期间零人工介入。这直接修正了我们对人机分工的初始设定（“AI 执行、人监督每一轮方向”）；实践后收敛出的分工边界是：人的价值集中在少数几个高杠杆节点上，而非分散在每一轮的执行监督中。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/14e33c3564a2622108b3b8d347f17e8f3b2d8ffbfa33f49e44246b14eefba85f.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h2&gt;8 效果、验证与边界&lt;/h2&gt;
-&lt;h3&gt;8.1 效果：效率增益来自架构本身&lt;/h3&gt;
-&lt;p&gt;在两个模型结构、优化目标、场景均不相同的建模项目上，系统给出了高度一致的答案：单任务完成耗时较人工基线分别减少约 85% 与 83%。两个项目唯一的共同点是同一套系统架构，这说明增益来自架构，而不是某个项目的特殊性。其中一个项目中，系统自主推导出的优化方案（不在任何参考论文中）已通过全部验证并推全上线，取得线上收益；另一个多目标项目中，全部 12 个预估目标均超过人工基线。&lt;/p&gt;
-&lt;h3&gt;8.2 与传统 AutoML 的差异&lt;/h3&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/497fdd362d6ebd6b8a0237e2e85fbaa91f56b7cb5ab4b648792b6e3e85d1b3a8.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;最关键的一点：工程界主流的 AutoML 默认“正确答案在预定义搜索空间内”。而在我们的实际案例中，正确答案恰恰不在初始空间内——系统需要先证伪并退出一个错误的问题框架，再从论文的数学结构中推导出新的候选方案。这是能力层级的差异（从“执行给定方向”到“自主生成假设”），而非搜索效率的差异。&lt;/p&gt;
-&lt;h3&gt;8.3 三层验证：自主方案上线和反哺经验&lt;/h3&gt;
-&lt;p&gt;验证覆盖三件事：离线指标、线上实验、可解释性检验。前两件决定上线和推全——离线指标达标后，用线上 A/B 实验结果的置信区间判断是否推全；第三件决定能不能进硬约束库——若 Agent 给不出合理的推导，即使指标好也不入库，避免错误经验污染知识库，无法判断是否可入库时转人工审核。&lt;/p&gt;
-&lt;h3&gt;8.4 适用边界与诚实的局限&lt;/h3&gt;
-&lt;p&gt;这套架构适用于同时满足三个条件的场景：有明确的可量化指标；单次实验成本可接受；实验结果可逆。它不适用于评价高度主观、搜索空间完全开放、或单次实验成本极高且不可逆的场景。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;基础设施依赖&lt;/strong&gt;：训练资源是最大的外部瓶颈，系统只能降低资源消耗，无法从根源消除资源紧张；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;经验迁移的幻觉风险&lt;/strong&gt;：涉及垂直业务领域的经验库跨项目复用，可能把局部经验错误泛化，当前靠人工审核卡点拦截；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;归因可解释性有限&lt;/strong&gt;：系统能推导出有效方案，但“为什么有效”的归因解释仍不够严谨，需人工交叉验证后才能进入硬约束库。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;下一步的方向：一是提升自进化稳定性 —— 自进化技术架构方向已确定，后续持续打磨状态机与流程稳定性；二是知识迁移中的幻觉问题 —— 如何稳定复用跨业务的经验，保证经验库干净稳定；三是探索更友好的交互与使用体验。&lt;/p&gt;
-&lt;h2&gt;9 结语：从 Karpathy 出发，走到更远的地方&lt;/h2&gt;
-&lt;p&gt;Karpathy 的 AutoResearch 是一个在单张 H100 上跑教学级 GPT 的实验原型。我们所做的，是把这套理念搬进企业云端的真实业务场景：在工程化过程中发现单线程 LOOP 的根本局限，用 CyclicGraph Engine 的图探索架构打破它；用状态机保障长周期运行的稳定性；用业务知识库和真实大闭环，让系统在垂直场景里越用越好用。&lt;/p&gt;
-&lt;p&gt;我们相信，Agent 自主研究的真正价值不在于“比人更快地搜索已有空间”，而在于“能够证伪错误的前提，并主动扩展搜索空间”。当系统能够从论文的数学结构中推导出人类未给定的方案，并在真实业务中验证有效时，它已经从“执行工具”走向了“研究伙伴”。这条路才刚刚开始。&lt;/p&gt;
-&lt;p&gt;最后回到方法论本身。三个月三次重构给我们的最大启发是：自主研究系统的核心工程量不在模型侧，而在 Harness 侧——状态机、硬约束、证据链、晋升门槛这些“不性感”的基础设施，才是决定系统可信度的分水岭。评估这套系统的正确方式也不是看它跑得多快，而是看它犯错之后能否被证据纠正、被约束拦住、被经验库记住。可复现、可审计、可回滚，是自主研究系统比效率更重要的底座。&lt;/p&gt;
-&lt;h2&gt;10 参考文献及补充说明&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;[1] Andrej Karpathy. &lt;a href="https://github.com/karpathy/autoresearch" target="_blank"&gt;AutoResearch&lt;/a&gt;. GitHub, 2025&lt;/li&gt;
-&lt;li&gt;[2] Ryan Lopopolo. &lt;a href="https://openai.com/index/harness-engineering/" target="_blank"&gt;Harness engineering: leveraging Codex in an agent-first world&lt;/a&gt;. OpenAI, 2026&lt;/li&gt;
-&lt;li&gt;[3] LangChain. &lt;a href="https://blog.langchain.com/the-anatomy-of-an-agent-harness/" target="_blank"&gt;The Anatomy of an Agent Harness&lt;/a&gt;. LangChain Blog&lt;/li&gt;
-&lt;li&gt;[4] 统计口径说明：本文统一以“一个训练任务”作为一次迭代的计数单位（并行方向分别计入），含因指标崩溃被证伪的探索性失败；人工基线按实际投入迭代的工作日折算；系统侧仅统计正常执行批次，基础设施故障导致的批次不计入分母。18 倍为图架构相对本系统自身 LOOP 架构的提升；85% 与 83% 为相对人工基线的单任务耗时减少，两者分母不同。&lt;/li&gt;
-&lt;/ul&gt;</content>
-    <source>
-      <title>美团技术团队</title>
-      <link rel="self" href="https://tech.meituan.com/feed"/>
-      <link rel="alternate" href="https://tech.meituan.com/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:0f874105-68fd-573a-97a9-f6163a47cc43</id>
     <title>如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界</title>
-    <updated>2026-12-09T16:12:52.898Z</updated>
+    <updated>2026-12-10T06:42:09.541Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-09T16:12:52.898Z</published>
+    <published>2026-12-10T06:42:09.541Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html"/>
     <category term="AI"/>
     <content type="html">&lt;blockquote&gt;
@@ -775,13 +775,62 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:d42a0d5d-e892-5c41-a86b-4a737e96c64a</id>
-    <title>美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型</title>
-    <updated>2026-12-09T16:12:52.898Z</updated>
+    <id>urn:uuid:208b4fc1-be14-5ba4-b182-311eef3005bc</id>
+    <title>美团 LongCat-2.5 正式开源：从看见，到抵达</title>
+    <updated>2026-12-10T06:42:09.541Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-09T16:12:52.898Z</published>
+    <published>2026-12-10T06:42:09.541Z</published>
+    <link rel="alternate" href="https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html"/>
+    <category term="AI"/>
+    <content type="html">&lt;p&gt;美团正式开源 LongCat-2.5，采用 MIT 协议，支持商用推理部署与二次训练，无需额外授权。&lt;/p&gt;
+&lt;p&gt;LongCat-2.5是面向长程智能体任务的原生多模态模型，在复杂代码库开发、完整项目构建、Visual Coding 与专业办公场景中，端到端交付能力均有明显提升。模型总参数 1.6 万亿，每个 token 激活约 480 亿参数，支持一百万上下文。针对显存与带宽受限的国产算力芯片，我们在模型架构、芯片适配与部署策略上也进行了深度协同优化。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/60f10de84fbedde705cc4899aed0a39d244fc032bea0447032aed8944b78b934.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;完整分数与评测条件参见&lt;a href="https://longcat.ai/blog/longcat-2.5/" target="_blank"&gt;技术博客&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;01 代码与长程智能体&lt;/h2&gt;
+&lt;p&gt;LongCat-2.5 的长程能力提升，来自一整条训练链路的扩展，而非单点改动。这些设计不改变模型能力的定义，但让能力在长任务中稳定发挥。&lt;/p&gt;
+&lt;p&gt;第一，更贴近真实长程任务的训练数据。加入更多长程轨迹，并把真实 Agent 的失败轨迹转为可复现、可验证的训练任务。&lt;/p&gt;
+&lt;p&gt;第二，更适配长任务节奏的强化学习。采用partial rollout 异步训练，让未跑完的长任务保存后续跑；过采样率按通过率动态调整，过滤全对全错的样本组；对跨 checkpoint 的旧轨迹做梯度校正，降低陈旧偏差。&lt;/p&gt;
+&lt;p&gt;第三，更有效减少“钻空子”的训练约束。任务环境断网、清除 git 历史与文件缓存，以 LLM judge 监督轨迹；对重复思考、重复工具调用、过度思考施加约束，让模型专注完成任务。&lt;/p&gt;
+&lt;p&gt;| 查看开发者们的&lt;a href="https://mp.weixin.qq.com/s/bSbERFkdVjkAS56h2oTMSQ" target="_blank"&gt;端到端测评示例&lt;/a&gt;，可帮助大家观察模型在真实使用流程中的表现。&lt;/p&gt;
+&lt;h2&gt;02 Visual Coding 与 3D&lt;/h2&gt;
+&lt;p&gt;LongCat-2.5 在 Visual Coding 上表现出色，支持创意设计、3D 等任务。这些能力提升来自视觉表征层的改造：模型将视觉信号表示为多层级离散 token，与文本一样由主干模型统一处理，而非外挂视觉模块。具体而言，模型对原生分辨率视觉特征做残差向量量化，逐级补足细节；视觉 token 可离线预计算并缓存，减少在线计算量，也让分布式训练负载更均衡；视觉码本与主干联合训练，视觉与文本共享同一套主干参数，在同一语义空间内协同完成视觉理解与代码生成。&lt;/p&gt;
+&lt;p&gt;| 查看开发者们的&lt;a href="https://mp.weixin.qq.com/s/bSbERFkdVjkAS56h2oTMSQ" target="_blank"&gt;端到端测评示例&lt;/a&gt;，可帮助大家观察模型在真实使用流程中的表现。&lt;/p&gt;
+&lt;h2&gt;03 专业办公与商业分析&lt;/h2&gt;
+&lt;p&gt;专业办公场景对模型的要求，不是单点问答，而是同时完成几件事：读得多份材料，抓得住关键信息，形成专业判断，并把判断转化为规范、可用的交付物。LongCat-2.5 在这个场景的提升也围绕这条链路展开：材料处理更稳，专业判断更贴近分析人员，报告、演示文稿和办公工具能够端到端交付，多轮任务执行更可靠。目标不是为每个场景单独建模，而是让主线模型具备端到端完成专业办公任务的能力。&lt;/p&gt;
+&lt;p&gt;支撑这些提升的，是一组相互配合的技术设计。多专家在线教学负责将领域能力融入主线模型：学生先自主作答，专家再通过全词表 KL 散度纠正其概率分布；教师回复按固定长度切分以控制分布偏移；采样时共享 prefill 与 KV cache；训练时使用 Tree Attention，通过单次前传和反传处理同组样本。大规模智能体强化学习提升长程执行与工具调用能力，跨任务、跨 Scaffold 的混合训练增强泛化；原生视觉理解支撑 PPT 与报告中的视觉内容生成，长上下文 rollout 优化支撑长程强化学习的高效运行。&lt;/p&gt;
+&lt;p&gt;| 点击查看 LongCat-2.5 &lt;a href="https://mp.weixin.qq.com/s/bSbERFkdVjkAS56h2oTMSQ" target="_blank"&gt;端到端生成的真实演示&lt;/a&gt;。&lt;/p&gt;
+&lt;h2&gt;04 高效推理&lt;/h2&gt;
+&lt;p&gt;推理效率是模型能否真正落地的关键。LongCat-2.5 采用 W4A4 高效推理方案，将专家权重与激活同时量化到 4 bit，并通过原生 INT4 矩阵乘法单元执行计算。&lt;/p&gt;
+&lt;p&gt;精度方面，我们以 FlatQuant 的可学习等价变换为基础优化 MoE 量化精度，已评测的下游任务表现与量化前保持相当。算子与数据路径方面，专家共享输入变换，在 token 复制与分发前完成量化，使同一份 INT4 表示贯穿专家通信与计算；变换、尺度计算、量化与打包融合为专用算子，并结合权重布局与转置访问优化，减少数据搬运与转换开销。系统层面，针对 Prefill 偏重批量计算、Decode 偏重逐 token 推进与通信的特点，分别优化计算与通信的流水重叠，减少互相等待。W4A4让 LongCat-2.5 在保持下游任务表现的同时降低推理成本，为 1.6 万亿级 MoE 模型的开源部署提供了可用的效率基础。&lt;/p&gt;
+&lt;h2&gt;05 国产算力&lt;/h2&gt;
+&lt;p&gt;LongCat-2.5 在训练与监督微调阶段均采用长序列训练。国产算力环境下，单卡显存不足 80GB，是长序列训练与微调必须面对的现实约束。&lt;/p&gt;
+&lt;p&gt;我们以分片将显存压力分散至超节点内多卡，以拓扑感知的并行策略降低跨节点通信开销，并让通信与计算尽可能重叠。具体而言，FSDP 双重分片与扁平化缓冲区降低常驻显存与峰值显存；混合词表并行进一步压缩显存占用；参数 AllGather、专家 token AllToAll 与 KV AllGather 尽量在超节点内高带宽互联域完成；MoonEP 动态专家复制仅在负载不均衡达到阈值时启用，避免额外通信开销超过收益；零拷贝通信、参数预取与 ScMoE 则使通信与计算重叠执行。&lt;/p&gt;
+&lt;p&gt;这套方案的工程价值在于：在单卡显存不足 80 GB 的国产 AI 加速器上实现了长序列训练与微调；多卡扩展时，通信开销与负载不均衡也有对应机制支撑。该 FSDP 配置在长序列 SFT 任务中的单卡吞吐量较 DDP 基线提升 86%，表明长序列训练在国产算力上不仅可行，而且高效，为社区复现与二次开发提供了一条可参考的基础设施路径。&lt;/p&gt;
+&lt;h2&gt;06 开源开放&lt;/h2&gt;
+&lt;p&gt;LongCat-2.5 以 MIT 协议开源，支持商用推理部署与二次训练，无需额外授权。我们之所以选择这一协议，是因为希望模型能被自由使用、修改与再分发，也便于社区在此基础上继续工作。&lt;/p&gt;
+&lt;p&gt;国产算力是我们长期投入的方向，也是持续创新的现场。显存与带宽的边界实际存在，我们能改变的只有架构、算子与并行策略，改动在细处，进展在实处。在单卡显存不足 80GB 的条件下承载万亿参数 MoE，需要在架构、量化、并行与通信之间反复取舍。这些取舍是与产业伙伴一同完成的，也让我们对这条路径有了更具体的判断。&lt;/p&gt;
+&lt;p&gt;生态的成熟，很少来自单点的突破。它需要真实负载的持续检验，需要芯片、框架与应用在同一处磨合，也需要有人愿意把最难的任务先放上去。我们会继续开放模型与工程经验，与同行一起，把这条路走宽。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;模型开源&lt;/strong&gt;：&lt;a href="https://huggingface.co/meituan-longcat/LongCat-2.5" target="_blank"&gt;https://huggingface.co/meituan-longcat/LongCat-2.5&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;技术博客&lt;/strong&gt;：&lt;a href="https://longcat.ai/blog/longcat-2.5/" target="_blank"&gt;https://longcat.ai/blog/longcat-2.5/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;API平台&lt;/strong&gt;：&lt;a href="https://longcat.chat/platform/product" target="_blank"&gt;https://longcat.chat/platform/product&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <source>
+      <title>美团技术团队</title>
+      <link rel="self" href="https://tech.meituan.com/feed"/>
+      <link rel="alternate" href="https://tech.meituan.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d42a0d5d-e892-5c41-a86b-4a737e96c64a</id>
+    <title>美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型</title>
+    <updated>2026-12-10T06:42:09.541Z</updated>
+    <author>
+      <name>美团技术团队</name>
+    </author>
+    <published>2026-12-10T06:42:09.541Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团正式发布 &lt;strong&gt;LongCat-2.5&lt;/strong&gt;，这是一个面向长程智能体任务的原生多模态模型。模型总参数量为 &lt;strong&gt;1.6 万亿&lt;/strong&gt;，每个 token 激活约 &lt;strong&gt;480 亿&lt;/strong&gt;参数，在 LongCat-2.0 的基础上进一步强化了原生视觉理解与智能体编程能力。&lt;/p&gt;
@@ -873,62 +922,13 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:208b4fc1-be14-5ba4-b182-311eef3005bc</id>
-    <title>美团 LongCat-2.5 正式开源：从看见，到抵达</title>
-    <updated>2026-12-09T16:12:52.897Z</updated>
-    <author>
-      <name>美团技术团队</name>
-    </author>
-    <published>2026-12-09T16:12:52.897Z</published>
-    <link rel="alternate" href="https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html"/>
-    <category term="AI"/>
-    <content type="html">&lt;p&gt;美团正式开源 LongCat-2.5，采用 MIT 协议，支持商用推理部署与二次训练，无需额外授权。&lt;/p&gt;
-&lt;p&gt;LongCat-2.5是面向长程智能体任务的原生多模态模型，在复杂代码库开发、完整项目构建、Visual Coding 与专业办公场景中，端到端交付能力均有明显提升。模型总参数 1.6 万亿，每个 token 激活约 480 亿参数，支持一百万上下文。针对显存与带宽受限的国产算力芯片，我们在模型架构、芯片适配与部署策略上也进行了深度协同优化。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/60f10de84fbedde705cc4899aed0a39d244fc032bea0447032aed8944b78b934.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;完整分数与评测条件参见&lt;a href="https://longcat.ai/blog/longcat-2.5/" target="_blank"&gt;技术博客&lt;/a&gt;&lt;/p&gt;
-&lt;h2&gt;01 代码与长程智能体&lt;/h2&gt;
-&lt;p&gt;LongCat-2.5 的长程能力提升，来自一整条训练链路的扩展，而非单点改动。这些设计不改变模型能力的定义，但让能力在长任务中稳定发挥。&lt;/p&gt;
-&lt;p&gt;第一，更贴近真实长程任务的训练数据。加入更多长程轨迹，并把真实 Agent 的失败轨迹转为可复现、可验证的训练任务。&lt;/p&gt;
-&lt;p&gt;第二，更适配长任务节奏的强化学习。采用partial rollout 异步训练，让未跑完的长任务保存后续跑；过采样率按通过率动态调整，过滤全对全错的样本组；对跨 checkpoint 的旧轨迹做梯度校正，降低陈旧偏差。&lt;/p&gt;
-&lt;p&gt;第三，更有效减少“钻空子”的训练约束。任务环境断网、清除 git 历史与文件缓存，以 LLM judge 监督轨迹；对重复思考、重复工具调用、过度思考施加约束，让模型专注完成任务。&lt;/p&gt;
-&lt;p&gt;| 查看开发者们的&lt;a href="https://mp.weixin.qq.com/s/bSbERFkdVjkAS56h2oTMSQ" target="_blank"&gt;端到端测评示例&lt;/a&gt;，可帮助大家观察模型在真实使用流程中的表现。&lt;/p&gt;
-&lt;h2&gt;02 Visual Coding 与 3D&lt;/h2&gt;
-&lt;p&gt;LongCat-2.5 在 Visual Coding 上表现出色，支持创意设计、3D 等任务。这些能力提升来自视觉表征层的改造：模型将视觉信号表示为多层级离散 token，与文本一样由主干模型统一处理，而非外挂视觉模块。具体而言，模型对原生分辨率视觉特征做残差向量量化，逐级补足细节；视觉 token 可离线预计算并缓存，减少在线计算量，也让分布式训练负载更均衡；视觉码本与主干联合训练，视觉与文本共享同一套主干参数，在同一语义空间内协同完成视觉理解与代码生成。&lt;/p&gt;
-&lt;p&gt;| 查看开发者们的&lt;a href="https://mp.weixin.qq.com/s/bSbERFkdVjkAS56h2oTMSQ" target="_blank"&gt;端到端测评示例&lt;/a&gt;，可帮助大家观察模型在真实使用流程中的表现。&lt;/p&gt;
-&lt;h2&gt;03 专业办公与商业分析&lt;/h2&gt;
-&lt;p&gt;专业办公场景对模型的要求，不是单点问答，而是同时完成几件事：读得多份材料，抓得住关键信息，形成专业判断，并把判断转化为规范、可用的交付物。LongCat-2.5 在这个场景的提升也围绕这条链路展开：材料处理更稳，专业判断更贴近分析人员，报告、演示文稿和办公工具能够端到端交付，多轮任务执行更可靠。目标不是为每个场景单独建模，而是让主线模型具备端到端完成专业办公任务的能力。&lt;/p&gt;
-&lt;p&gt;支撑这些提升的，是一组相互配合的技术设计。多专家在线教学负责将领域能力融入主线模型：学生先自主作答，专家再通过全词表 KL 散度纠正其概率分布；教师回复按固定长度切分以控制分布偏移；采样时共享 prefill 与 KV cache；训练时使用 Tree Attention，通过单次前传和反传处理同组样本。大规模智能体强化学习提升长程执行与工具调用能力，跨任务、跨 Scaffold 的混合训练增强泛化；原生视觉理解支撑 PPT 与报告中的视觉内容生成，长上下文 rollout 优化支撑长程强化学习的高效运行。&lt;/p&gt;
-&lt;p&gt;| 点击查看 LongCat-2.5 &lt;a href="https://mp.weixin.qq.com/s/bSbERFkdVjkAS56h2oTMSQ" target="_blank"&gt;端到端生成的真实演示&lt;/a&gt;。&lt;/p&gt;
-&lt;h2&gt;04 高效推理&lt;/h2&gt;
-&lt;p&gt;推理效率是模型能否真正落地的关键。LongCat-2.5 采用 W4A4 高效推理方案，将专家权重与激活同时量化到 4 bit，并通过原生 INT4 矩阵乘法单元执行计算。&lt;/p&gt;
-&lt;p&gt;精度方面，我们以 FlatQuant 的可学习等价变换为基础优化 MoE 量化精度，已评测的下游任务表现与量化前保持相当。算子与数据路径方面，专家共享输入变换，在 token 复制与分发前完成量化，使同一份 INT4 表示贯穿专家通信与计算；变换、尺度计算、量化与打包融合为专用算子，并结合权重布局与转置访问优化，减少数据搬运与转换开销。系统层面，针对 Prefill 偏重批量计算、Decode 偏重逐 token 推进与通信的特点，分别优化计算与通信的流水重叠，减少互相等待。W4A4让 LongCat-2.5 在保持下游任务表现的同时降低推理成本，为 1.6 万亿级 MoE 模型的开源部署提供了可用的效率基础。&lt;/p&gt;
-&lt;h2&gt;05 国产算力&lt;/h2&gt;
-&lt;p&gt;LongCat-2.5 在训练与监督微调阶段均采用长序列训练。国产算力环境下，单卡显存不足 80GB，是长序列训练与微调必须面对的现实约束。&lt;/p&gt;
-&lt;p&gt;我们以分片将显存压力分散至超节点内多卡，以拓扑感知的并行策略降低跨节点通信开销，并让通信与计算尽可能重叠。具体而言，FSDP 双重分片与扁平化缓冲区降低常驻显存与峰值显存；混合词表并行进一步压缩显存占用；参数 AllGather、专家 token AllToAll 与 KV AllGather 尽量在超节点内高带宽互联域完成；MoonEP 动态专家复制仅在负载不均衡达到阈值时启用，避免额外通信开销超过收益；零拷贝通信、参数预取与 ScMoE 则使通信与计算重叠执行。&lt;/p&gt;
-&lt;p&gt;这套方案的工程价值在于：在单卡显存不足 80 GB 的国产 AI 加速器上实现了长序列训练与微调；多卡扩展时，通信开销与负载不均衡也有对应机制支撑。该 FSDP 配置在长序列 SFT 任务中的单卡吞吐量较 DDP 基线提升 86%，表明长序列训练在国产算力上不仅可行，而且高效，为社区复现与二次开发提供了一条可参考的基础设施路径。&lt;/p&gt;
-&lt;h2&gt;06 开源开放&lt;/h2&gt;
-&lt;p&gt;LongCat-2.5 以 MIT 协议开源，支持商用推理部署与二次训练，无需额外授权。我们之所以选择这一协议，是因为希望模型能被自由使用、修改与再分发，也便于社区在此基础上继续工作。&lt;/p&gt;
-&lt;p&gt;国产算力是我们长期投入的方向，也是持续创新的现场。显存与带宽的边界实际存在，我们能改变的只有架构、算子与并行策略，改动在细处，进展在实处。在单卡显存不足 80GB 的条件下承载万亿参数 MoE，需要在架构、量化、并行与通信之间反复取舍。这些取舍是与产业伙伴一同完成的，也让我们对这条路径有了更具体的判断。&lt;/p&gt;
-&lt;p&gt;生态的成熟，很少来自单点的突破。它需要真实负载的持续检验，需要芯片、框架与应用在同一处磨合，也需要有人愿意把最难的任务先放上去。我们会继续开放模型与工程经验，与同行一起，把这条路走宽。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;模型开源&lt;/strong&gt;：&lt;a href="https://huggingface.co/meituan-longcat/LongCat-2.5" target="_blank"&gt;https://huggingface.co/meituan-longcat/LongCat-2.5&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;技术博客&lt;/strong&gt;：&lt;a href="https://longcat.ai/blog/longcat-2.5/" target="_blank"&gt;https://longcat.ai/blog/longcat-2.5/&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;API平台&lt;/strong&gt;：&lt;a href="https://longcat.chat/platform/product" target="_blank"&gt;https://longcat.chat/platform/product&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-    <source>
-      <title>美团技术团队</title>
-      <link rel="self" href="https://tech.meituan.com/feed"/>
-      <link rel="alternate" href="https://tech.meituan.com/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:46633898-3ef5-540c-879c-336d230fbac6</id>
     <title>《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践</title>
-    <updated>2026-12-09T16:12:52.896Z</updated>
+    <updated>2026-12-10T06:42:09.540Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-09T16:12:52.896Z</published>
+    <published>2026-12-10T06:42:09.540Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;《Agent评测白皮书》系列关注如何将评测方法落到实际项目中。在系列第一篇《&lt;a href="https://tech.meituan.com/2026/09/10/Agent-Evaluation-White-Paper-01.html" target="_blank"&gt;Agent评测全览&lt;/a&gt;》中，我们介绍了评测体系的整体构成，以及评测体系与 Agent 相互促进的两条迭代闭环。&lt;/p&gt;
@@ -1104,11 +1104,11 @@ QPS
   <entry>
     <id>urn:uuid:7eaa0935-6a2f-5673-88e7-683e09a0e958</id>
     <title>EMNLP 2026 | 美团技术团队学术论文精选</title>
-    <updated>2026-12-09T16:12:52.895Z</updated>
+    <updated>2026-12-10T06:42:09.539Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-09T16:12:52.895Z</published>
+    <published>2026-12-10T06:42:09.539Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;EMNLP 2026 是国际计算语言学协会（Association for Computational Linguistics, ACL）举办的自然语言处理经验方法会议，是自然语言处理与计算语言学领域的国际顶级学术会议之一。&lt;/p&gt;
@@ -1226,11 +1226,11 @@ QPS
   <entry>
     <id>urn:uuid:556de742-95ca-5d02-91f9-cc1c6d44dbe0</id>
     <title>从模仿到自我纠错：Keeta客服模型的RSI实践</title>
-    <updated>2026-12-09T16:12:52.891Z</updated>
+    <updated>2026-12-10T06:42:09.537Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-09T16:12:52.891Z</published>
+    <published>2026-12-10T06:42:09.537Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。归因把工具和 SOP 的问题剔出去，只让模型学自己的错；修复按事发时的 SOP 构造，训练混合多个 SOP 版本，让模型照着输入里的规则办事；OPSD 的特权信息则是巡检的归因信息。五轮迭代后，31B 模型的 Bad Case 率下降到了线上强模型的一半以下，在线上满意度小幅超过线上强模型&lt;/p&gt;
@@ -1421,11 +1421,11 @@ QPS
   <entry>
     <id>urn:uuid:8da2d2f9-d306-5257-8d89-14540aa84ab4</id>
     <title>从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践</title>
-    <updated>2026-12-09T16:12:52.890Z</updated>
+    <updated>2026-12-10T06:42:09.536Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-09T16:12:52.890Z</published>
+    <published>2026-12-10T06:42:09.536Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。&lt;/p&gt;
@@ -1501,6 +1501,159 @@ QPS
       <title>美团技术团队</title>
       <link rel="self" href="https://tech.meituan.com/feed"/>
       <link rel="alternate" href="https://tech.meituan.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:04341a50-f410-50fd-b05b-274fa7cd2cc4</id>
+    <title>腾讯音乐副总裁潘才俊发文支持谷建芬维权</title>
+    <updated>2026-12-10T03:50:00.000Z</updated>
+    <author>
+      <name>雷锋网</name>
+    </author>
+    <published>2026-12-10T03:50:00.000Z</published>
+    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/8PXgWjS3gZOYytYf.html"/>
+    <category term="AI"/>
+    <content type="html">&lt;p&gt;12月9日晚，腾讯音乐娱乐集团副总裁潘才俊在其微信朋友圈转发作曲家谷建芬维权的报道，并配文称：“挂着AI羊头，卖着侵权的狗肉！”“必须支持谷建芬老师维权到底！！”相关内容当晚在网络上引发关注。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/1fbbfac008337bdd28298a8349ce46f69f237643278b3be6171895c151ca100f.jpg" /&gt;&lt;/p&gt;&lt;p&gt;公开资料显示，潘才俊现任腾讯音乐娱乐集团副总裁，全面负责集团的内容合作、演出合作、发行业务及制作家业务。&lt;/p&gt;&lt;p&gt;12月9日下午，91岁的著名作曲家谷建芬之女谷婴通过谷建芬个人微博公开发文，称母亲的《年轻的朋友来相会》《滚滚长江东逝水》等多首作品，在汽水音乐、妙响及开博尔播放器等平台“毫不知情的情况下被擅自使用”。谷婴表示，已与母亲商议后决定通过法律途径维权。&lt;/p&gt;&lt;p&gt;令人有些意外的是，该案选择在深圳市宝安区法院起诉。公开信息显示谷建芬长期生活、工作于北京。被诉平台汽水音乐的运营主体位于北京，而成立于2007年的开博尔是一家数字音乐播放器硬件厂商，注册地正位于深圳市宝安区。按照民事诉讼管辖规则，同一诉讼的几个被告住所地法院均有管辖权，将住所地位于宝安的硬件厂商列为共同被告，才使案件得以在深圳法院立案。&lt;/p&gt;&lt;p&gt;深圳正是腾讯音乐总部所在地。近年来，腾讯音乐与字节跳动旗下汽水音乐的竞争受到舆论高度关注。汽水音乐的高速发展与腾讯音乐的发展受阻频频被关联讨论。&lt;/p&gt;&lt;p&gt;就在12月8日晚，#腾讯音乐被曝流失6400万月活# 话题冲上微博热搜；9日早间，#马化腾最担心的事情还是出现了# #腾讯音乐用户流向汽水音乐# 等词条相继登上热搜，#音乐平台疯狂收费的代价# 一度升至微博热搜第一位。&lt;/p&gt;&lt;p&gt;根据QuestMobile数据显示，腾讯音乐月活从2023年的5.92亿降至2025年末的5.28亿，累计减少约6400万。与之形成对比的是，汽水音乐月活至2026年6月已达1.67亿、同比增长68.7%，升至国内在线音乐应用第三位。11月17日腾讯音乐公布的今年三季报显示，营收同比增长5.6%、净利润同比基本持平，增速明显放缓。&lt;/p&gt;&lt;p&gt;腾讯音乐正试图通过加强诉讼来应对日趋激烈的外部竞争。高盛在2026年10月14日发布的腾讯音乐三季报前瞻报告中写道：“在AI音乐侵权问题上，TME管理层正与唱片公司、监管机构和法院合作，以加快执法。公司预计2026年下半年将出现若干备受关注的案件，以提升行业认知，并为未来的监管行动提供支持。” 同一份报告还提到，TME正接近与主要唱片公司的续约周期，并主张唱片公司对 AI 生成的版权侵权采取更积极的执法。&lt;/p&gt;&lt;p&gt;腾讯音乐执行董事长彭迦信在2026年三季度的业绩会上表示，TME也正处于积极维权的最前线，正通过法律诉讼等等多种的手段，对行业内不正当的行为进行坚决的反击。&lt;/p&gt;&lt;p&gt;截至发稿，汽水音乐和腾讯音乐方面均未就此作出回应。&lt;/p&gt;&lt;p&gt;雷峰网 雷峰网&lt;/p&gt;</content>
+    <source>
+      <title>雷锋网</title>
+      <link rel="self" href="https://www.leiphone.com/feed"/>
+      <link rel="alternate" href="https://www.leiphone.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:139fadf5-14a8-51a9-b3ff-88159bb7453b</id>
+    <title>好技术人人可享！比亚迪天神之眼坚持软件标配，不搞订阅收费</title>
+    <updated>2026-12-10T03:34:00.000Z</updated>
+    <author>
+      <name>雷锋网</name>
+    </author>
+    <published>2026-12-10T03:34:00.000Z</published>
+    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/t6rD5Q9xO6CfjzXA.html"/>
+    <category term="AI"/>
+    <content type="html">&lt;p&gt;智能驾驶赛道竞争日趋激烈，软件订阅、功能付费解锁已经成为不少车企的商业化选择。在这样的行业背景下，比亚迪天神之眼坚持普惠路线，持续受到市场和消费者的广泛关注。&lt;/p&gt;&lt;p&gt;近期行业围绕智能驾驶的讨论持续升温，不少用户关心比亚迪天神之眼的相关政策。比亚迪品牌及公关处副总经理通过其个人微博对外同步了相关信息：目前比亚迪搭载辅助驾驶的车型保有量已经突破419万台，规模体量位居行业前列。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/54bac9f5cb3ffcc0519660d3ee1c7994e8fa269e7847df852b383d9243f48aa8.png" /&gt;&lt;/p&gt;&lt;p&gt;据其介绍，天神之眼A、天神之眼B、天神之眼C对应的软件与功能，均为随车标配，不会向车主收取额外软件费用。针对搭载天神之眼C的新车，消费者可在购车环节自主选择，加12000元选装天神之眼B辅助驾驶激光版硬件；值得注意的是，该费用仅为硬件选装成本，后续使用对应的软件及相关功能，同样不再收取费用。&lt;/p&gt;&lt;p&gt;这一模式，和其他车企“软件按月/按年订阅”的思路形成明显区分。比亚迪选择把智驾软件权益给到购车用户，从根源上规避后续持续的软件订阅支出，对普通车主来说确定性更强。&lt;/p&gt;&lt;p&gt;对于大量普通家庭用户而言，智能驾驶不该是持续付费的“增值服务”，而是购车时就能稳定拥有的安全辅助能力。419万台的保有量，也侧面印证这套智驾方案已经走进海量普通家庭，经过了大规模、多样化路况的市场检验。&lt;/p&gt;&lt;p&gt;智驾功能随车交付，好技术人人可享，是比亚迪天神之眼一条清晰的产品策略。在智驾商业化路线百花齐放的当下，这种普惠化的选择，也给行业提供了另一种思路：智能驾驶的普及，最终要落到让更多用户安心、无负担地使用。&lt;/p&gt;&lt;p&gt;雷峰网 雷峰网&lt;/p&gt;</content>
+    <source>
+      <title>雷锋网</title>
+      <link rel="self" href="https://www.leiphone.com/feed"/>
+      <link rel="alternate" href="https://www.leiphone.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c1c6d833-4b86-587d-9cc0-f372ec0237fe</id>
+    <title>DJI大疆发布Osmo Pocket 4P增距镜，拉近远处精彩</title>
+    <updated>2026-12-10T03:08:00.000Z</updated>
+    <author>
+      <name>雷锋网</name>
+    </author>
+    <published>2026-12-10T03:08:00.000Z</published>
+    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/fbM4VRmS73ko7548.html"/>
+    <category term="AI"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;（2026 年 12 月 9 日，深圳）&lt;/strong&gt;DJI 大疆今日正式发布 Osmo Pocket 4P 增距镜，为双主摄口袋电影机进一步拓展远摄能力。全新增距镜提供 1.7 倍外置光学增距，支持 5 倍光学变焦与 10 倍无损变焦，安装后仍保留广角拍摄能力，无需拆卸即可切换广角与远摄视角。从演唱会的舞台人物到户外的远处风景，Osmo Pocket 4P 以轻巧机身，带来更丰富的取景选择。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;1.7倍光学增距，清晰呈现远处细节&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Osmo Pocket 4P 搭配增距镜，可获得更丰富的远摄取景选择[1]。增距镜提供 1.7 倍光学变焦，可将设备的光学变焦扩展至5倍、无损变焦扩展至10倍，并配合数字变焦实现最高30倍[1]放大效果，进一步呈现远处人物与景物细节。&lt;/p&gt;&lt;p&gt;增距镜在拉近远处主体的同时，保留了广角拍摄能力。得益于 Osmo Pocket 4P 双摄纵向排列的结构，安装增距镜后不会遮挡广角镜头，无需反复拆装，即可在环境全貌与主体特写之间切换[1]。从完整舞台到人物表情，从远处景物到开阔风光，不同景别让同一段记录拥有更丰富的表达。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/daa7dc820e2e9f4d4dd3c9a24c9d5924a22c0f8558d6d26ea981940b06225d34.jpg" /&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;轻巧稳固，远摄随行&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Osmo Pocket 4P 增距镜仅重 11.75 克，以小巧体积拓展远摄能力。增距镜采用卡扣固定，安装后不易松动，便于随身携带与手持拍摄。配合 Osmo Pocket 4P 的三轴机械增稳，可减轻手持抖动对画面的影响，让远摄构图与连续记录更加稳定。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;让临场感更近一点&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;演出的精彩，拉近看更尽兴。搭配增距镜，用户可在固定座位拉近舞台人物，记录表情与动作，也可随时切换至广角镜头，捕捉舞美灯光与全场合唱。开启 Osmo Pocket 4P 舞台模式，在变幻灯光下也能拍清主角，配合更出色的现场收音，让每次回看都仿佛重返现场。&lt;/p&gt;&lt;p&gt;远摄能力的拓展，也为户外拍摄带来更多可能。观鸟或拍摄小动物时，用户可在保持距离、减少打扰的前提下记录主体形态与细节；观看航展时，可从观众区拉近飞行表演，呈现飞机姿态与天空构图。旅行与日常创作中，也可通过远摄捕捉建筑纹理、远景人物，再切回广角交代环境，让全貌与细节共同构成完整记录。&lt;/p&gt;&lt;p&gt;搭配全新增距镜，Osmo Pocket 4P 在延续轻巧、稳定拍摄体验的同时，让现场全貌与远处细节都能轻松记录。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/a4f13f995b81c7e171149ee61629f6761c29119e0dc11650803fcd31cdaef500.jpg" /&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;发售信息&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;即日起，Osmo Pocket 4P 增距镜于 DJI 大疆官方商城、京东、天猫、抖音及线下授权体验店等渠道正式发售，售价 299 元。&lt;/p&gt;&lt;p&gt;更多 Osmo Pocket 4P 增距镜详情，请访问：https://store.dji.com/cn/product/osmo-pocket-4p-telephoto-lens&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/9b34d589e7e3864d673350d3f4533752697ab196cc30e9aff4cdc7d180c3413a.jpg" /&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;注释：&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;[1] 本文所有数值均在受控测试环境下使用量产版 Osmo Pocket 4P 增距镜测得。具体测试条件及更多产品说明，请查阅产品详情页&lt;/p&gt;&lt;p&gt;雷峰网 雷峰网&lt;/p&gt;</content>
+    <source>
+      <title>雷锋网</title>
+      <link rel="self" href="https://www.leiphone.com/feed"/>
+      <link rel="alternate" href="https://www.leiphone.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c99c1e0d-950e-593e-bba0-e3422a8e606b</id>
+    <title>全行业首发！昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟</title>
+    <updated>2026-12-10T02:24:00.000Z</updated>
+    <author>
+      <name>雷锋网</name>
+    </author>
+    <published>2026-12-10T02:24:00.000Z</published>
+    <link rel="alternate" href="https://www.leiphone.com/category/ai/ON498vAx4Zcjc0sb.html"/>
+    <category term="AI"/>
+    <content type="html">&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/9a3f68fc6500ae88105d0476461612e469be5d3a1c936cd7250739fa3ea56f07.png" /&gt;&lt;/p&gt;&lt;p&gt;一句话，说给全世界听。&lt;/p&gt;&lt;p&gt;12月10日，昆仑万维旗下 SkyProduction 天工工作台正式上线配音台，行业首家打通「38种语言译制 → 智能配音 → 试听校对 → 成片交付」全流程的一站式工作台。&lt;/p&gt;&lt;p&gt;围绕短剧出海，配音台打造两大创作模式：「多语译制」与「成片配音」。逐句打磨对白，自由切换音色，情绪、语速精准调校，让每一句台词都贴合人声，充满生命力。&lt;/p&gt;&lt;p&gt;翻译、配音、校对，Agent 全程接管，一键直出多语言成片。价格上，配音低至每分钟2元，大幅降低出海门槛，让更多优质内容走向全球。&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;&lt;strong&gt;01｜一集短剧，快速制作多个语言版本&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;一集短剧，一次出海，38 种语言。&lt;/p&gt;&lt;p&gt;同一集可以同时选多个目标语言，一次生成多个配音版本。角色还是原来的声线，配乐和环境声原样保留，观众听的是另一种语言，感受到的还是同一部剧。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;选择「多语译制」模式，素材可从项目中导入，也可直接本地上传，选好语言就能开始。&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ff68554c4c5d79aedd3f948ad1e231778a5647bccea4c73329fb1b406b754f58.png" /&gt; &lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;源语言不用你选，系统自动识别。目标语言可以逐个多选，也能按地区一键成组：欧美、东南亚、日韩、拉美，或者直接选中英组合。想进哪片市场，点一下就够了。&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/b59ce54369bde2149268d65f7255214364db6298c6988d9cff57c70a5fefa3be.png" /&gt; &lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;译制完成后，同一个播放位置，原片和各语言版本随时切换，双语字幕并排对着看，哪句译得不对味，一眼就能发现。译句比原片说得长，系统会直接标出来，点一下就能提速对齐，口型和节奏不再对不上。每个语言版本单独验收，合格一个，导出一个。想一次交付，也可以全部打包带走。&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/eb32f585681650cf2a9b4f2abdaba58521f818e7068925d05c94d168838d96b8.png" /&gt; &lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;&lt;strong&gt;02｜已有成片，也能重新配音和制作声音&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;除了多语译制，天工配音台还提供成片配音模式，适用于已有视频的对白重配、无声片补声及后期音频制作。创作者可以导入已有项目或上传本地视频，再通过上传 SRT 字幕或直接粘贴台词，完成配音内容设置。&lt;/p&gt;&lt;p&gt;根据不同制作需求，成片配音提供三种声音模式：&lt;/p&gt;&lt;p&gt;只换角色配音： 保留原有配乐与环境声，仅重新生成角色对白，适合已有完整声音、只需要替换人物配音的成片。&lt;/p&gt;&lt;p&gt;角色配音 + 音乐音效： 生成角色对白，并根据画面重新配置音乐和音效，适合无声片补声等场景。&lt;/p&gt;&lt;p&gt;仅角色纯人声： 单独输出角色对白干声，方便后期团队进行进一步混音处理。&lt;/p&gt;&lt;p&gt;三种模式对应不同的声音制作需求，创作者可以根据成片现有音轨和后期制作方式灵活选择。&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;&lt;strong&gt;03｜配音资产，打造专属角色音色&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;为了满足不同角色的配音需求，天工配音台提供丰富的官方音色库，覆盖多种语言和声音类型。创作者可以根据角色设定、语言和声音风格选择合适的音色，为不同人物匹配相应的声音表现。&lt;/p&gt;&lt;p&gt;除了使用官方音色，创作者还可以上传音频文件作为音色参考，让配音更贴合预期的角色声音。对于需要持续制作的系列短剧，也可以通过配音资产管理常用音色，方便后续剧集复用，减少重复配置。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;让短剧配音与多语译制，在一个工作台完成&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;译制、配音、审听校对，一个Agent工作流做完。&lt;/p&gt;&lt;p&gt;SkyProduction 天工配音台把多语言制作的每一步接在一起：对白调整、各语言配音、审听校对，直到成片输出。无论是开拓海外市场，还是做多语言短剧，都不用在几个工具之间来回切换。&lt;/p&gt;&lt;p&gt;价格低至 2 元/分钟。即日起，打开 SkyProduction 天工工作台，进入「配音台」，现在就能体验。&lt;/p&gt;&lt;p&gt;配音台直达：https://www.skyproduction.cn/voice-studio&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>雷锋网</title>
+      <link rel="self" href="https://www.leiphone.com/feed"/>
+      <link rel="alternate" href="https://www.leiphone.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c73c3243-8c31-5071-9437-1e6174a457af</id>
+    <title>千问与阿里健康达成战略合作，探索AI购药、健康设备、健康管家等场景合作</title>
+    <updated>2026-12-10T02:14:00.000Z</updated>
+    <author>
+      <name>雷锋网</name>
+    </author>
+    <published>2026-12-10T02:14:00.000Z</published>
+    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/FJy1pGOFXEd9UMku.html"/>
+    <category term="AI"/>
+    <content type="html">&lt;p&gt;12月10日，千问宣布与阿里健康达成战略合作，在医药供给、AI健康管家、健康设备生态等方面加深协同。据介绍，阿里健康自营供应链及履约能力将率先接入千问，支持药械选购服务，让用户在对话中即可选购阿里健康大药房的药品、保健品和医疗器械，并通过千问的人群分层与记忆机制，实现针对性的药品推荐和购买体验。&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>雷锋网</title>
+      <link rel="self" href="https://www.leiphone.com/feed"/>
+      <link rel="alternate" href="https://www.leiphone.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:cb5f22ef-059b-5674-a184-a12174d3861b</id>
+    <title>守交规骑手获万元现金大奖，美团“不闯红灯”激励活动深圳收官</title>
+    <updated>2026-12-10T02:09:00.000Z</updated>
+    <author>
+      <name>雷锋网</name>
+    </author>
+    <published>2026-12-10T02:09:00.000Z</published>
+    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/T9afl1rcxZhdnfiY.html"/>
+    <category term="AI"/>
+    <content type="html">&lt;p&gt;12月9日，在第15个“全国交通安全日”主题活动开展期间，在深圳市委社会工作部、深圳市委互联网企业工委、深圳市公安交警、深圳市人力资源和社会保障局、深圳市市场监督管理局等部门单位指导支持下，“2026年美团不闯红灯安全同行”收官仪式在深圳福田新就业群体服务中心举行。&lt;/p&gt;&lt;p&gt;此次活动上，现场发布不闯红灯激励、全国首批“安全激励金”试点及39支骑手志愿服务队路口大劝导的阶段成果，周期内各项安全指标排名第一的“安全之星”现场获万元现金大奖。另外，近期深圳天气转凉，美团现场宣布温暖关怀季六大举措，并开设“美团暖骑加油站”、发放防寒物资及绘有深圳夜景的首批深圳文旅冬装。在全国交通安全月期间，深圳的守规现金激励与全国推开的冬季关怀及AI安全助手“团宝”等长效机制形成协同，让一线骑手在安全跑单中获得实在回报。&lt;/p&gt;&lt;h3&gt;&lt;span&gt;在深推出多项安全激励举措，安全之星现场捧走万元大奖&lt;/span&gt;&lt;/h3&gt;&lt;p&gt;今年10月起，美团在深圳开展为期32天的“不闯红灯，安全同行”主题安全激励活动。活动期间，骑手当日满足单量要求且保持“零闯灯”记录，即可获得当日现金奖励。通过持续、稳定的激励，帮助骑手养成安全骑行习惯。&lt;/p&gt;&lt;p&gt;此外，深圳作为首批试点城市，在已全国运行、规则透明的骑手安全分体系基础上，对长期保持安全骑行记录的骑手给予“安全激励金”。骑手在活动周期内保持安全骑行记录，未发生闯红灯、未佩戴头盔、路口超速等违规行为，达到相应安全分等级，即可获得平台发放的阶梯式现金奖励。在APEC会议期间，平台还根据周期内骑手安全骑行表现综合评定，向符合条件的骑手发放了888元“天降红包”。多项激励机制叠加，骑手最高可获得超千元现金奖励，活动惠及超十万名骑手。&lt;/p&gt;&lt;p&gt;12月9日，多名长期坚持守规的骑手还在收官现场收到重点表彰。在活动现场，活动周期内各项安全指标排名前三的骑手获评“安全之星”，分别获得10000元现金奖励及5000、3000元实物礼品。累计排名前40名安全标兵骑手也受邀来到活动现场，领取碳纤维头盔、“不闯红灯”定制工装等多样物资。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/529aac3590757d9e92b24cd4cae46eaf4cb3278735118f885d4b3d20d0ce2d1d.jpg" /&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;&lt;span&gt;▲&lt;/span&gt;活动周期内各项安全指标排名第一的“安全之星”现场获得万元大奖（摄/陈穗丰）&lt;/span&gt;&lt;/p&gt;&lt;p&gt;“太惊喜了！我平时都保持着安全驾驶，也拿到了平台‘不闯红灯’的奖励，没想到还有现金大奖！”获奖骑手詹前圳在美团跑单8年，一直保持守规骑行。他表示，骑手本人积累丰富的路线规划经验、平台合理调度分配顺路订单及活动激励引导，是支持安全高效跑单的主要因素。“路线熟悉，接单合理，能准时送达不需要闯红灯。”&lt;/p&gt;&lt;p&gt;平台持续探索将骑手安全行为与收入挂钩的常态化激励机制，打造“即时激励”与“长效回报”相结合的立体安全激励体系，短线活动以即时反馈培养安全习惯，长线机制以持续回报固化安全行为。据悉，2026年截至目前，美团已在包括深圳、广州、北京、上海、哈尔滨等20城展开“不闯红灯”系列活动，共有近30万名骑手通过“不闯红灯”活动并获得现金奖励，通过正向激励，骑手在每一次经过路口时遵守交通信号，逐步养成安全骑行习惯。“安全激励金”已在深圳、北京等首批试点城市试点，待验证效果后，活动亦将逐步推广至更多城市，让安全激励机制惠及更多骑手。&lt;/p&gt;&lt;h3&gt;&lt;span&gt;警企建39支骑手劝导队，AI团宝&lt;/span&gt;&lt;span&gt;等多项举措助力安全跑单&lt;/span&gt;&lt;/h3&gt;&lt;p&gt;除正向激励外，线下路口治理依托警企共治实现常态化运转。自今年8月起，深圳交警联合美团在各区域配送站点搭建交通安全劝导阵地，组建起39支骑手志愿者服务队和党员先锋服务队，覆盖全市6个行政区39个重点路口，在早晚高峰配合各区交警大队开展执勤劝导与安全宣教。骑手参加志愿服务期间，日常跑单权益不变，还可获得额外现金激励和评优机会。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/65be8bdff442764e8c1a708e28077454539039e0330091eaf963c5134a8df4f0.jpg" /&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;&lt;span&gt;▲&lt;/span&gt;深圳美团骑手参与“交通大劝导”志愿服务（摄/陈穗丰）&lt;/span&gt;&lt;/p&gt;&lt;p&gt;美团还上线了骑手跑单AI安全助手“团宝”，并优先向新骑手开放。骑手出发前可在安全地图查询交警标注的事故多发、非机动车禁行等风险路段，途中接近风险点位时会收到主动语音减速或绕行提醒，搭配智能安全头盔的语音交互功能，减少骑行途中低头看手机的隐患。&lt;/p&gt;&lt;p&gt;据了解，美团通过线上问卷征集、线下恳谈会等方式，持续倾听骑手建议与反馈，不断优化升级骑手体验。如“超时免罚”“防疲劳”“红灯停表”等举措，其源头都来自一线骑手的声音。目前，通过向骑手征集意见，美团已陆续落实了对等电梯久、步行远等难配送场景下的“难履约奖”，联系不上顾客需要将商品返回的返货奖励、优化语音播报频次等骑手关心的问题。美团相关负责人表示，这个协商机制会一直办下去，骑手有需求，美团就改进，并定期向骑手报告落实情况。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/e2a7c9cc11580e93e739282a7e309d2bfa794ecefd7d4cefd341cb25b06ef8b0.jpg" /&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;&lt;span&gt;▲&lt;/span&gt;“2026年美团不闯红灯安全同行”收官仪式在深圳举行（摄/陈穗丰）&lt;/span&gt;&lt;/p&gt;&lt;p&gt;深圳市公安局交管局相关领导表示，平台持续探索多方共治、科技赋能的交通安全治理新路径。如“骑手交通大劝导”等警企共治模式，既是行业自我管理的创新，也是共建共治共享理念在深圳交通治理中的生动实践。希望政企双方继续深化合作，把深圳在骑手安全管理方面的经验固化为长效机制，为城市交通安全管理提供可复制、可推广的实践样本。&lt;/p&gt;&lt;h3&gt;&lt;span&gt;派发首批深圳文旅冬装，冬季关怀服务衣食住行&lt;/span&gt;&lt;/h3&gt;&lt;p&gt;活动现场还开设“美团暖骑加油站”，划分暖骑、暖胃、暖心、暖装服务点位，为到场骑手送上热饮与防寒物资，深圳市人社局亦在现场设立工伤宣导摊位普及职业伤害保障知识，并向骑手派发安全提示餐箱贴。&lt;/p&gt;&lt;p&gt;针对冬季配送需求，现场向骑手们派发了首批深圳文旅冬装。该系列工装包含T恤和夹克，以美团黄为主色调方便识别，搭配黑色分区满足日常防脏需求，并加入青蓝至薄荷绿渐变与银白亮线。服装前身及袖部印有几何折线，背部绘有深圳天际线、地标桥梁、海面城市倒影与环绕光轨，展现深圳城市科技感，也呈现骑手穿行街巷、连接商家与居民的日常。据了解，这批限定装备将覆盖深圳安全分高分骑手，既是为骑手提供冬季防寒保障，也是骑手安全信用的荣誉体现。&lt;/p&gt;&lt;p&gt;&lt;span&gt;&lt;/span&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/e5da45e48ca16e522ff2e68e75da0d947ade9da1f9d80647440611d89f0b8a3d.jpg" /&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;&lt;span&gt;▲&lt;/span&gt;骑手们在活动现场领取深圳文旅冬装等关怀物资（摄/陈穗丰）&lt;/span&gt;&lt;/p&gt;&lt;p&gt;据了解，除了冬装和物资的发放，今年冬天会在40个城市的友好社区、骑手之家、骑手公寓及核心商圈等骑手工作、休息必经之路上建设暖骑服务驿站，提供热水、简餐、防寒物资、电瓶车检修等便利服务，让这些关怀和服务更加触手可及。“除了制度性的保障，我们希望把对骑手的关怀落实到衣食住行各个领域，”美团骑手保障负责人介绍道。“目前我们已经在全国范围落地多家骑手公寓，为奔波在城市中的骑手提供安心住所，同时我们也在不断推进骑手餐的建设，与连锁品牌及本地特色餐饮合作，为骑手提供更具性价比的餐饮选择。”&lt;span&gt;雷峰网&lt;/span&gt;&lt;/p&gt;</content>
+    <source>
+      <title>雷锋网</title>
+      <link rel="self" href="https://www.leiphone.com/feed"/>
+      <link rel="alternate" href="https://www.leiphone.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:3b4468c6-36b6-5d44-a1da-41194bf7783d</id>
+    <title>英矽智能CEO对话Immortal Dragons创始人：模型降至每月20美元后，AI制药的钱往哪流</title>
+    <updated>2026-12-10T01:54:00.000Z</updated>
+    <author>
+      <name>雷锋网</name>
+    </author>
+    <published>2026-12-10T01:54:00.000Z</published>
+    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/xexltfTUIVOkoKwb.html"/>
+    <category term="AI"/>
+    <content type="html">&lt;p&gt;本月初，英矽智能宣布，由AI发现的非阿片类止痛候选药物ISM9528完成首例人体给药。据公司披露，ISM9528针对一种全新的疼痛作用机制，其临床前数据显示止痛效果超过吗啡。&lt;/p&gt;&lt;p&gt;这也是AI药物发现领域近期密集进展的一个缩影。在此之前，英矽智能用于治疗特发性肺纤维化的rentosertib已推进至III期临床。&lt;/p&gt;&lt;p&gt;公司披露的财务数据也显示，其2026年上半年实现经调整盈利，年内先后与礼来、SK生物制药等达成潜在交易总额最高可达数十亿美元的对外授权合作。&lt;/p&gt;&lt;p&gt;进展密集的另一面，是模型能力本身的快速降价。Alex Zhavoronkov在接受采访时提到，过去三个月，OpenAI、Anthropic等前沿模型厂商发布的通用模型已具备蛋白质结构预测和蛋白折叠能力，订阅价格低至每月20美元。&lt;/p&gt;&lt;p&gt;当计算能力趋近普惠，AI制药的价值究竟沉淀在哪些环节？&lt;/p&gt;&lt;p&gt;在近期一次联合媒体采访中，英矽智能创始人兼首席执行官Alex Zhavoronkov与Immortal Dragons创始人Boyang Wang给出了相近的判断，认为随着模型开源和能力普及，行业竞争壁垒正在从模型本身向数据闭环和实验验证迁移。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;模型降价之后，壁垒向数据闭环迁移&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;“你会看到一些公司估值超过10亿美元，却没有一个药物进入人体临床试验，也没有发表过任何一篇讲清楚自己如何用AI发现药物的论文。”Alex Zhavoronkov在接受采访时表示，依靠单一计算能力讲故事的融资模式正在失效，前沿模型厂商正在以更低的价格提供同类能力，这类公司将被迫改变商业模式。&lt;/p&gt;&lt;p&gt;他认为，生成式AI正在重塑药物发现的每个环节，这场变革的受益者将是所有人，包括更低的行业门槛和更好的药物。但把AI转化为药物、并在转化过程中持续改进AI的能力，目前高度集中，原因在于实验验证无法省略。&lt;/p&gt;&lt;p&gt;“你可以用大模型设计火箭的发动机、发射台和箭体，但无法据此把火箭送入太空。发射需要基础设施、真实的实验证据，以及只能从一次次失败中获得的隐性知识。”&lt;/p&gt;&lt;p&gt;Boyang Wang从投资端观察到同样的趋势。他来自一家总部位于新加坡的长寿主题基金Immortal Dragons，首期基金规模4000万美元，主要投资器官与组织替换、细胞与基因疗法、神经与脑年轻化、生殖技术等方向的早期项目，成立至今已完成15项以上投资。Boyang指出，随着分子生成等模型逐步开源，单纯依靠模型能力已很难构成长期壁垒。&lt;/p&gt;&lt;p&gt;在他看来，真正有价值的公司，是那些能够在业务中产生高质量、独家的实验数据，并通过检索增强或微调等方式将数据持续回流给模型的公司，模型由此越来越贴合具体业务，形成自身竞争力。&lt;/p&gt;&lt;p&gt;他分享基金调研被投项目过程中的观察：一家生物制造企业在优化菌种和发酵环境的过程中，将实验数据直接回调给AI，由AI决定下一步参数调整方向，人工负责在实际生产环境中执行参数调整，最终获得更优的菌种和生产流程。“这类把软件能力和实验能力结合起来的新型公司，是我们眼中非常有前景的方向。”&lt;/p&gt;&lt;p&gt;开源模型正在进一步压缩单点工具的空间。Boyang Wang提到，随着Boltz-2等生物分子基础模型的开源，AI制药领域的基础技术门槛正在降低，仅依赖单一预测工具或算法能力的企业面临差异化优势被削弱的挑战。行业的核心竞争壁垒正从单纯的模型能力，逐步向高质量专有数据、干湿实验闭环及药物研发转化能力迁移。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;提效的边界在临床转化&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;效率提升目前主要发生在前端环节。Boyang Wang援引两家行业咨询机构的报告称，现有研究显示，AI辅助研发药物的Ⅰ期临床成功率高于行业历史平均水平。&lt;/p&gt;&lt;p&gt;但他同时指出，尽管AI已在靶点发现、分子设计等环节展现出提效潜力，生物医药研发整体上依然面临周期长、成本高的问题。动物毒理、药代动力学实验，以及临床试验中的患者招募、试验实施和监查等环节，尚未实现系统性、规模化提效。他期待，随着具身智能、实验室自动化与AI模型的深度融合，以及AI进一步深入临床研发流程，这些耗时较长、资金投入较大的研发环节能够实现进一步的效率突破。&lt;/p&gt;&lt;p&gt;Alex Zhavoronkov将真正的瓶颈定位在临床转化，即如何更快地把药物送入人体、获得人体数据。他介绍，英矽智能正在探索与监管环境更灵活的国家合作，以研究者发起的试验替代部分并非必需的晚期动物实验，在保证透明度的前提下，可以将时间压缩九个月到一年。&lt;/p&gt;&lt;p&gt;中国的临床研究效率是他频繁引用的对比案例。Rentosertib的II期试验在美国入组不到20%时，中国已完成全部入组。他提到试验数据质量非常高；与中国药监部门的沟通也让他印象深刻，“对方对II期试验的每个细节和背后的生物学，理解得比我们更深。”&lt;/p&gt;&lt;p&gt;&lt;strong&gt;长寿研究的证据标准：以人体数据为准&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;衰老与长寿是两位受访者共同关注的长期命题，两人对当前的行业热度均持保留态度。&lt;/p&gt;&lt;p&gt;在10月于哈佛举行的第13届衰老研究与药物开发大会（ARDD）上，据大会公开信息，礼来展示了替尔泊肽SURMOUNT-5试验的亚组分析，显示72周干预显著减缓26种表观遗传时钟的进展，并改善心脏、肾脏、肝脏等器官特异的生物学年龄；诺和诺德展示了尚未发表的、约3.2万名患者的汇总数据，显示司美格鲁肽降低器官年龄评分的结果。&lt;/p&gt;&lt;p&gt;Alex Zhavoronkov称，这是GLP-1类药物首次在表观遗传学和蛋白质组学层面展示逆转生物学年龄的证据，属于真实科学，但这类结果目前只是有希望的信号，而非最终定论。“目前世界上没有任何一款药物被临床证明，能让一个健康、状态良好的人至少多活一年。”&lt;/p&gt;&lt;p&gt;他表示，判断长寿干预是否有效，标准只能是人体数据；小鼠和线虫的寿命延长结果参考价值有限，难以直接外推到人体。&lt;/p&gt;&lt;p&gt;他以自研的用于治疗特发性肺纤维化的AI药物rentosertib举例，来介绍英矽智能对疾病与衰老双效疗法的探索。继2025年在《自然·医学》发表rentosertib治疗特发性肺纤维化的临床II期积极的安全性和药效趋势结果之后，今年9月，发表于《自然·生物技术》的II期血清蛋白数据分析显示，给药四周后，六个独立开发的衰老时钟逆转了3到6年的生物学年龄。论文将结论定位为探索性分析，指出蛋白质组时钟尚不能把衰老效应与疾病改善完全区分。该药物的III期试验预计2029年前后完成。&lt;/p&gt;&lt;p&gt;Boyang Wang认为，这项研究的意义在于，在一个随机、双盲、安慰剂对照的Ⅱa期试验中采集血清样本，用蛋白质组衰老时钟读取药物干预带来的生物年龄变化，是把衰老测量放进严谨临床试验的一次尝试。对于长寿方向的投资判断，他看重经过严格临床验证的人体证据，并将经过Ⅲ期临床试验、双盲验证及获批上市的干预手段作为其建立信任的基准。&lt;/p&gt;&lt;p&gt;值得一提的是，监管层面，中国今年5月施行的《生物医学新技术临床研究和临床转化应用管理条例》（国务院令第818号）将临床研究与转化应用分为两个环节，美国联邦及多州已出台“尝试权”相关法案，为监管提供了新的灵活性，但数据和实证的方法论底线没有变化。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;资本重新定价&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;对所在行业的一级市场估值，Alex Zhavoronkov的表述较为直接。在他看来，私募市场部分AI制药资产的估值已明显高于合理水平，二级市场则处于被低估状态：英矽智能手握35个临床前候选药物和多个临床阶段资产，已实现盈利，而一级市场一些成立仅一年、技术尚未验证的初创公司，融资估值正在接近这类上市公司的市值。&lt;/p&gt;&lt;p&gt;竞争格局上，他认为英矽智能真正的对手并非模型厂商。部分大模型厂商的收入中，制药行业占据相当比例，不太可能与其客户直接竞争；一些科技公司旗下的AI制药布局目前仍以纯计算为主，尚未构成实质竞争。&lt;/p&gt;&lt;p&gt;真正的竞争对手，是手握上百个管线资产、同时理解药企需求的本土大型药企。“如果你不在中国，你至少会落后两年。”他解释，原因在于临床前研究的动物资源、实验基础设施和产业人才集中在中国，海外玩家即便模型能力出色，也无法绕过本地化的实验环节。&lt;/p&gt;&lt;p&gt;BD交易是这一格局的镜像。AI药物发现领域每年大额交易不足100笔，要稳定进入其中五到十笔，需要提前数年布局资产，积累人脉与声誉。&lt;/p&gt;&lt;p&gt;Boyang Wang的观察更贴近资本端：当前资金明显正向能够产出管线资产、跑通BD变现的头部公司集中，“短期看非常理性，长期未必是最优策略”。&lt;/p&gt;&lt;p&gt;他给出的长寿资产价值实现的路径是：在现行监管框架内，以明确的疾病适应症切入药物研发，在获批上市后通过进一步临床验证拓展适应症。如果药物能够展现出经验证的额外健康获益，并形成患者自费支付意愿，有望形成重磅炸弹级别的商业回报。&lt;/p&gt;&lt;p&gt;Immortal Dragons的策略是进入主流资本尚未覆盖的早期创新方向，投资阶段集中在Pre-Seed轮到A轮。他透露，基金已聚焦衰老与长寿的AI制药公司“无尽方舟”。该公司今年5月在深圳成立，利用人和犬猫的单细胞数据训练跨物种模型，构建长寿方向的衰老虚拟细胞，药物优先在伴侣动物药物中验证，并通过跨物种数据积累和实验验证，再向人用药管线延伸。&lt;/p&gt;&lt;p&gt;从时间表看，ISM9528的试点研究刚刚启动，rentosertib的III期数据预计2029年前后读出。在两人看来，模型能力仍在快速迭代，AI正在让“发现”环节持续降价，实验验证和人体数据随之成为行业新的竞争门槛。对这一变化进行重新定价的，不只是药企和基金，也包括资本市场本身。&lt;/p&gt;&lt;p&gt;雷峰网 雷峰网&lt;/p&gt;</content>
+    <source>
+      <title>雷锋网</title>
+      <link rel="self" href="https://www.leiphone.com/feed"/>
+      <link rel="alternate" href="https://www.leiphone.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:bb53d8cf-6f56-5a79-a8f7-6b403d73ea4d</id>
+    <title>国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！</title>
+    <updated>2026-12-09T15:49:30.000Z</updated>
+    <author>
+      <name>田, 晏林</name>
+    </author>
+    <published>2026-12-09T15:49:30.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2026/12/516225.html"/>
+    <category term="AI"/>
+    <content type="html">高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d3b067bf-9b83-552d-a71c-1d20aa8f65f7</id>
+    <title>抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒</title>
+    <updated>2026-12-09T15:22:15.000Z</updated>
+    <author>
+      <name>Jay</name>
+    </author>
+    <published>2026-12-09T15:22:15.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2026/12/516214.html"/>
+    <category term="AI"/>
+    <content type="html">白菜价满血MiniMax H3</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
     </source>
   </entry>
   <entry>
@@ -1827,40 +1980,6 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:a9e126d9-a75d-57e3-b54c-5eb79227bdad</id>
-    <title>全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜</title>
-    <updated>2026-12-08T15:42:49.000Z</updated>
-    <author>
-      <name>杰西卡</name>
-    </author>
-    <published>2026-12-08T15:42:49.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/516051.html"/>
-    <category term="AI"/>
-    <content type="html">把中国智算实战经验带向全球</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:55f6fb78-7c65-559d-9bfb-3627ef85ef05</id>
-    <title>打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版</title>
-    <updated>2026-12-08T15:31:18.000Z</updated>
-    <author>
-      <name>杰西卡</name>
-    </author>
-    <published>2026-12-08T15:31:18.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/516032.html"/>
-    <category term="AI"/>
-    <content type="html">站到人与AI第一次交换意图的入口</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:e386ecf5-7d78-523f-9d6a-368664956656</id>
     <title>深拆 Amazon Ergo：用 55B 激活参数，撬动 1.1T 参数，旗舰级 Coding 能力只卖 1 美元？</title>
     <updated>2026-12-08T10:52:00.000Z</updated>
@@ -1888,125 +2007,6 @@ QPS
     <link rel="alternate" href="https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;12月8日，千问创作首发上线阿里新一代视频生成大模型HappyWan，视频创作能力再度升级。即日起，用户在千问创作首次使用HappyWan生成时，可限时免费体验。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/f46ae37586b6e93076a47d331952cc050b8ce7326cdeeffc896c1ff843d72582.png" /&gt;&lt;/p&gt;&lt;p&gt;此次首发上线的HappyWan，在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级：全球首个可一次性生成 45 秒视频的生成模型；支持70个全模态参考，为业内最多；力求准确还原真实世界，皮肤、材质、微表情皆可见可感；覆盖数十种语言与方言，支持时间戳精准编辑。&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;在千问创作，用户单次可生成的视频从过去的最长30秒升级到了45秒，创作意图能够表达更完整、画面更连贯。借助HappyWan的精准编辑能力，用户可指定时间戳修改人物、物品、动作、台词和语言等，效果稳定准确。同时，全能参考能力也全面升级，支持最多70个输入；线稿、故事板、白模视频等多种参考素材，也能被HappyWan精准理解，转化为高质量成片。&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;目前，HappyWan已在千问创作PC端（https://create.qianwen.com/）和千问APP上线。&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>雷锋网</title>
-      <link rel="self" href="https://www.leiphone.com/feed"/>
-      <link rel="alternate" href="https://www.leiphone.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:511a46b9-4af1-5c5f-86fc-0c54c6ddeba5</id>
-    <title>钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始</title>
-    <updated>2026-12-08T09:25:00.000Z</updated>
-    <author>
-      <name>雷锋网</name>
-    </author>
-    <published>2026-12-08T09:25:00.000Z</published>
-    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html"/>
-    <category term="AI"/>
-    <content type="html">&lt;p&gt;人形机器人正在从“造得出来”走向“用得起来”。全球出货量快速增长，行业进入量产爬坡期；但出货增长并不等于持续有效运营——中国信通院、清华大学等机构 10 月发布的《具身智能发展报告（2026 年）》中指出，多数落地项目仍停留在试点示范与样机验证阶段。整机要走进真实场景、批量落地，前提是能以更低的成本、更快的节奏量产交付。&lt;/p&gt;&lt;p&gt;整机成本的大头，落在关节上。麦肯锡 2026 年 4 月发布的人形机器人供应链分析指出，在整机核心硬件中，关节模组占物料清单（BOM）成本的 40% 至 60%，是最大的成本来源，也是拉开性能差距的首要因素。关节模组的成本，很大程度上决定了整机价格能降到哪里。&lt;/p&gt;&lt;p&gt;整机降本，从关节开始。&lt;/p&gt;&lt;p&gt;这也是钛虎机器人推出新一代高性能关节模组 Core-1 系列的出发点。依托全栈自研自产，Core-1 系列与高性能关节模组 Pro-2 系列相比，在性能保持同级的前提下，成本与售价均降低 60%，为人形机器人规模化量产提供一个更经济的选择。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/8ccb3447c177a6779effb559aef2578d70e4d6b130558c4b36412a6051c445d5.png" /&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;60% 降本，来自设计与制造&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Core-1 系列的降本，建立在全栈自研自产之上。从编码器、轴承到机加件，核心环节都由钛虎机器人自己把控，成本结构不依赖外购议价。&lt;/p&gt;&lt;p&gt;降本首先从部件设计开始。产品采用驱感一体编码器，将驱动器与双编码器合为一体，减少了一级结构与连接件；交叉滚子轴承采用一体式结构，省去了上下压盖。零件更少，功能未减。&lt;/p&gt;&lt;p&gt;降本也落在工厂里。主要机加件全部开模生产，模具投入随产量摊薄，产量越大，单件成本越低。产品线集中在六个型号，外径覆盖 40mm 至 120mm。零件得以集中排产，交期也更可控。&lt;/p&gt;&lt;p&gt;成本与售价 60% 的降幅，来自设计端的集成与制造端的规模，而不是性能配置上的折扣。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;性能，没有让步&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;不减配，最终要落到参数上。Core-1 系列的额定扭矩、重复定位精度与寿命，均与 Pro-2 系列保持同级。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/12d0e85331d113bca09e4c8e5eb80c20485798c55aef3dd74ea07153aad9b21f.png" /&gt;&lt;/p&gt;&lt;p&gt;此外，Core-1 全系可选配力控版本，内置扭矩传感器，可实时感知关节输出力矩，为碰撞检测、柔顺控制等力控应用提供硬件基础。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/5a6e6dc67c1672c368e7f3c3def95ef8286c8d0ecedfc147c3204392ecd68c7b.png" /&gt;&lt;/p&gt;&lt;p&gt;参数同级，售价降低 60%，整机厂商由此多了一条兼顾性能与成本的选型路径。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;从关节到整机，为量产铺路&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关节模组降价的效应，会从单个部件延伸到整机，为整机厂商在定价、配置和部署节奏上腾出空间，以更高性价比推动更多应用场景落地。整机价格下探，应用门槛随之降低；部署规模扩大后，又会反过来摊薄零部件成本，形成正向循环。&lt;/p&gt;&lt;p&gt;人形机器人的规模化，最终要靠一台台整机在真实场景中用得起、用得好。整机降本，从关节开始。高性能关节模组 Core-1 系列要做的，就是在性能不减的前提下，让关节的价格降下来。通过这款关节模组，钛虎持续把关节端的技术与制造能力，转化为整机厂商的降本空间。&lt;/p&gt;&lt;p&gt;了解高性能关节模组 Core-1 系列详细参数或申请样品，欢迎联系钛虎机器人。&lt;/p&gt;&lt;p&gt;雷峰网 雷峰网&lt;/p&gt;</content>
-    <source>
-      <title>雷锋网</title>
-      <link rel="self" href="https://www.leiphone.com/feed"/>
-      <link rel="alternate" href="https://www.leiphone.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:f3f65d07-bc09-5a64-bfd4-c53e8deeb414</id>
-    <title>首单已落地！国内首款口服减重GLP-1药物穆优达®在美团买药线上首发</title>
-    <updated>2026-12-08T09:10:00.000Z</updated>
-    <author>
-      <name>雷锋网</name>
-    </author>
-    <published>2026-12-08T09:10:00.000Z</published>
-    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/WkMdalktOgp25Lo6.html"/>
-    <category term="AI"/>
-    <content type="html">&lt;p&gt;近日，礼来旗下口服小分子GLP-1体重管理药物穆优达®（奥氟格列隆钙片）正式上线美团买药，首批覆盖广州、深圳等城市连锁药店。该药是国内首个获批用于成人长期体重管理的口服小分子GLP-1药物。从获批上市到登陆用户“家门口的药店”，这款全球前沿创新药进入即时零售的周期大幅缩短至30天以内。&lt;/p&gt;&lt;p&gt;雷峰网 雷峰网&lt;/p&gt;</content>
-    <source>
-      <title>雷锋网</title>
-      <link rel="self" href="https://www.leiphone.com/feed"/>
-      <link rel="alternate" href="https://www.leiphone.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:191a570d-c9ce-5a0f-8ac8-f0adf04763f3</id>
-    <title>马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付</title>
-    <updated>2026-12-08T08:13:00.000Z</updated>
-    <author>
-      <name>雷锋网</name>
-    </author>
-    <published>2026-12-08T08:13:00.000Z</published>
-    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html"/>
-    <category term="AI"/>
-    <content type="html">&lt;p&gt;近日，马斯克在特斯拉2026年度股东大会上表示，特斯拉正在启动弗里蒙特工厂的Optimus生产线，预计2027年第四季度能够规模化生产具有较高实用价值的人形机器人，并坦言规模化制造Optimus的难度至少是设计的10倍。他同时透露，目前他所知道的能够实现机器人规模化制造的竞争对手都在中国。&lt;/p&gt;&lt;p&gt;这一判断将人形机器人的量产能力推向产业关注的焦点。&lt;strong&gt;2026&lt;/strong&gt;&lt;strong&gt;年，人形机器人行业并不缺&lt;/strong&gt;&lt;strong&gt;“&lt;/strong&gt;&lt;strong&gt;量产&lt;/strong&gt;&lt;strong&gt;”&lt;/strong&gt;&lt;strong&gt;口号，缺的是把量产转化为真实生产力的路径。&lt;/strong&gt;绝大多数人形机器人产品还停留在单台样机演示、小范围POC单点测试阶段，更多在实验室或展台完成能力展示，难以进入持续作业的真实产业环境。&lt;/p&gt;&lt;p&gt;在这一背景下，极智嘉（Geek+，2590.HK）通用人形机器人Gino 1正在批量出货。从今年7月WAIC展会首次亮相，到批量交付落地仓储实景，Gino 1用时不足5个月。&lt;/p&gt;&lt;p&gt;Gino 1量产及出货，标志着&lt;strong&gt;极智嘉正在以仓储场景原生优势、成熟工程量产能力、存量客户与全球交付底盘，推进人形机器人商业落地。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/dfcd82933caae1e2233f13dfdece5f93942e07ebc8c29122f7324d6d67ec47ea.png" /&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;批量出货，人形机器人商业化提速&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;本次批量出货的&lt;/strong&gt;&lt;strong&gt;Gino 1&lt;/strong&gt;&lt;strong&gt;，将直接进驻多家行业头部客户仓储，开展全场景作业验证。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;随着 Gino 1 进入更多真实作业环境，海量仓储作业产生的物理交互数据，能够持续反哺Gravity具身智能模型迭代，构建“场景落地→数据积累→模型优化→产品成熟→更大规模落地”的正向闭环。&lt;/p&gt;&lt;p&gt;具身智能行业公认的死循环是：没数据所以做不好，做不好所以没数据。通用人形创业公司往往需要先做本体、再找场景、再做POC、再迭代模型，而第一推动力“数据”恰恰最稀缺。&lt;/p&gt;&lt;p&gt;极智嘉的存量仓储业务，让Gino 1从第一天起就不是在“寻找场景”，而是直接嵌入一个已经存在的场景。仓库本身就是7×24小时运转的数据采集厂，每一次拣选的成功或失败，都是带物理反馈的真实数据。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/6f9940225c524c870ebe55589d4a822556f7636b2567f9adc84b53c722bc433c.png" /&gt;&lt;/p&gt;&lt;p&gt;不同于AMR等已经成熟的仓储自动化方案，&lt;strong&gt;拆零拣选、异形货品理货等高柔性操作，&lt;/strong&gt;长期是仓内无人化的瓶颈环节，高度依赖人工，也是整仓自动化最难补齐的短板。&lt;/p&gt;&lt;p&gt;Gino 1在极智嘉&lt;strong&gt;《&lt;/strong&gt;&lt;strong&gt;24/7 &lt;/strong&gt;&lt;strong&gt;自主智能仓计划》&lt;/strong&gt;中承担关键角色：接管仓内高柔性、高复杂度人工操作场景，与AMR集群、RAPS无人拣选工作站组成多智能体协同系统，打通存储、搬运、拣选全流程，补齐整仓无人化的柔性作业缺口，推动仓储自动化从单点设备自动化升级为整仓7×24小时自主运行、自主进化。&lt;/p&gt;&lt;p&gt;在CeMAT ASIA 2026展会上，极智嘉展示这套自主智能仓构想：Gino 1完成多样陌生物品拣选、料箱搬运，并与无人拣选工作站、RS Hyper货箱到人、SkyCube托盘到人机器人同台作业，具象化诠释下一代仓库的运行形态。&lt;/p&gt;&lt;p&gt;这也说明Gino 1的价值不在单一产品增量，而在于补齐整仓自动化方案中柔性的最后一块短板，让客户获得覆盖仓内更多核心环节的端到端智能仓服务。&lt;/p&gt;&lt;p&gt;因此，Gino 1批量出货既支撑人形机器人应用提速，也为极智嘉完善全仓智能方案提供了新的推进动力。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/0f47d02c317e906013c89094012f4c31222027069233565cd63b04262c6a515b.png" /&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;以真实仓储需求驱动创新，具身模型持续进化&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Gino 1能够快速规模化落地真实仓库，离不开&lt;strong&gt;极智嘉自研&lt;/strong&gt;&lt;strong&gt;Gravity&lt;/strong&gt;&lt;strong&gt;具身智能模型的持续创新与快速演进，该模型发布半年即接连迎来多个关键更新。&lt;/strong&gt;针对性解决仓储 SKU繁杂、货品形态多变、现场工况不稳定的现实难题，极智嘉接连推进模型能力升级，持续提升机器人应对复杂作业的能力，也为规模化落地积累技术优势。&lt;/p&gt;&lt;p&gt;7月WAIC期间，Gravity具身模型框架首次亮相，登场即实现&lt;strong&gt;陌生物品拣选。&lt;/strong&gt;凭借强泛化零样本能力，模型无需单独标注训练，即可自主识别抓取点位并完成操作，直击仓库品类持续上新的痛点。&lt;/p&gt;&lt;p&gt;10月发布&lt;strong&gt;Gravity Control&lt;/strong&gt;&lt;strong&gt;因果干预模型。&lt;/strong&gt;遇到分布外任务时，现场人员可用自然语言直接下达指令干预纠偏，无需重新数采、训练模型，大幅降低现场部署与运维调参门槛。这一点对仓储客户尤其关键：&lt;strong&gt;部署后的调参门槛越低，现场人员越能自主干预，规模化复制的阻力越小。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;11月，Gravity模型在CeMAT展会上展示&lt;strong&gt;前瞻预测能力&lt;/strong&gt;：执行任务前在虚拟空间完成动作预演、预判交互结果，将试错前置到预演环节，&lt;strong&gt;减少真实作业无效动作，保障多步骤复杂任务稳定执行。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/7cf9b4d69bb3a5378893203b67c0f9df9591e42a8a935b22b52cf72002d83b9e.gif" /&gt;&lt;/p&gt;&lt;p&gt;12月最新推出&lt;strong&gt;Gravity Foresight&lt;/strong&gt;&lt;strong&gt;可插拔前瞻增强模块。&lt;/strong&gt;该模块在训练阶段引入未来视频预测辅助监督、训练完成后移除该分支，在不改变原有动作生成链路、不增加推理负担的前提下，提升模型策略能力。&lt;strong&gt;这一技术为兼顾作业性能、端侧效率与部署成本提供了新路径，也为后续更具经济性、可复制的应用探索奠定了技术基础。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;这一演进路径，将具身模型创新紧密连接到真实仓储需求，为Gino 1承担更复杂的作业、进入更广泛的场景创造条件。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/7fce1b631c318e91cc2c0fea0ebb585c3a182059b9ee0ae12b93bf49aec8308c.png" /&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;存量客户与全球渠道，放大商业化速度&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;极智嘉的独特优势，在于它不是从零开拓人形机器人市场，而是&lt;strong&gt;依托深耕多年的仓储物流自动化业务积累推进具身智能商业化落地。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;截至目前，极智嘉累计部署超8.1万台机器人，服务超1000家终端客户，项目覆盖40多个国家和地区，服务包含沃尔玛、阿迪达斯、西门子、宝马等众多世界500强企业。&lt;strong&gt;庞大存量客户、成熟交付体系与全球本地化服务网络，为&lt;/strong&gt;&lt;strong&gt;Gino 1&lt;/strong&gt;&lt;strong&gt;商业化落地创造先天优势。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;对于存量客户，可以在现有仓储自动化方案中叠加Gino 1，补充柔性拣选能力；新客户可直接采购一体化整仓智能方案，一次性实现多品类、全流程无人化部署。&lt;/p&gt;&lt;p&gt;渠道层面，依托现有全球项目网络，Gino 1可以快速落地欧洲、拉美、东南亚等海外市场，复用成熟项目经验、本地运维团队，大幅降低市场开拓、现场交付成本，进而压低具身产品出海的边际成本，加快全球商业化落地。&lt;/p&gt;&lt;p&gt;极智嘉的路径给出另一层启示：人形机器人的商业化，不一定先追求无所不能的通用能力，优先锚定价值明确、痛点清晰的垂直场景，依托成熟业务底盘，更容易实现规模化交付。&lt;/p&gt;&lt;p&gt;在工信部人形机器人实景实训专项中，“仓储物流”场景因其流程相对结构化、投入产出可量化、客户具备自动化预算等特性，而成为重点验证场景之一。长期来看，仓储将成为具身智能规模化落地的试验场，在海量真实作业数据持续滋养下，人形机器人能力持续迭代。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;按照规划，极智嘉具身智能业务未来&lt;/strong&gt;&lt;strong&gt;3&lt;/strong&gt;&lt;strong&gt;年，将从仓储场景逐步延伸至制造、零售领域，累计总出货量目标突破万台。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;接下来，随着产能持续爬坡，Gino 1有望走进更多真实仓库，持续打磨稳定性与作业效率，推动人形机器人行业迈向“能干活、干好活、批量干”的产业阶段。&lt;/p&gt;&lt;p&gt;雷峰网 雷峰网&lt;/p&gt;</content>
-    <source>
-      <title>雷锋网</title>
-      <link rel="self" href="https://www.leiphone.com/feed"/>
-      <link rel="alternate" href="https://www.leiphone.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:94294368-f9dd-5675-8f96-d0e2b288c4be</id>
-    <title>剪映官方插件独家上线豆包工作一周，使用次数超1000万</title>
-    <updated>2026-12-08T07:44:00.000Z</updated>
-    <author>
-      <name>雷锋网</name>
-    </author>
-    <published>2026-12-08T07:44:00.000Z</published>
-    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html"/>
-    <category term="AI"/>
-    <content type="html">&lt;p&gt;12月7日，豆包官方公布最新数据：自剪映官方插件独家上线豆包工作以来，一周内使用次数已超过1000万，位居豆包工作插件前列。目前，该插件已支持通过一句话调用剪映，完成视频剪辑与多轨编辑。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/bc7f989d22ee39395b9b36323835e11130a0ded9128320b4a01c48d473c21ae4.png" /&gt;&lt;/p&gt;&lt;p&gt;剪映插件（截图时间为12月4日晚，剪映插件上线一周）&lt;/p&gt;&lt;p&gt;据介绍，该插件将自然语言交互与剪映剪辑能力相结合。口播场景下，用户一句话即可完成粗剪，包括去重、口误、卡顿调整、字幕添加等，生成后可继续对话修改，或在剪映多轨草稿中细调。由于采用官方插件直接接入，剪辑调用的稳定性与草稿安全也更有保障。&lt;/p&gt;&lt;p&gt;作为豆包面向生产力场景推出的AI产品，豆包工作自8月25日发布以来持续拓展专业办公与内容创作能力。此前，豆包工作已陆续上线首批覆盖21个专业场景的“工作台”功能，接入Kimi、GLM、DeepSeek等第三方模型，并于11月30日独家接入“即梦插件”与“即梦短剧创作插件”。11月18日，豆包官方曾宣布，上线三个月的豆包工作日活跃用户数（DAU）突破800万，企业客户年度经常性收入（ARR）突破20亿元。&lt;/p&gt;&lt;p&gt;雷峰网 雷峰网&lt;/p&gt;</content>
-    <source>
-      <title>雷锋网</title>
-      <link rel="self" href="https://www.leiphone.com/feed"/>
-      <link rel="alternate" href="https://www.leiphone.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:5e797a60-089a-5771-944e-934a45cd23db</id>
-    <title>碳硅道统｜全维推演（16）：基础研究——文明的认知根系</title>
-    <updated>2026-12-08T07:41:00.000Z</updated>
-    <author>
-      <name>雷锋网</name>
-    </author>
-    <published>2026-12-08T07:41:00.000Z</published>
-    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/xgRKQ42rqPeHDxXB.html"/>
-    <category term="AI"/>
-    <content type="html">&lt;p&gt;基础研究，常常被大众简单视作科研领域的一个细分门类。但把视角拉长，穿透实验室、产业、政策，一直延伸到文明演化的尺度，它其实是一套多层嵌套的代际认知生产巨系统。在碳-硅异构文明的分析框架之下，它也是人类碳基心智对抗硅基系统概率性熵增的关键依托。&lt;/p&gt;&lt;p&gt;这套系统产出的，不只有论文与实验数据。一方面它不断产出全新认知，拓展人类对客观世界的理解；另一方面，它同样生成极具价值的负向知识——负向知识，是通过实验、观测、逻辑推演或形式化证明，排除不成立的假说、识别理论失效边界，并记录不可行的技术路径。基础研究一边拓展未来的技术可能性，一边勘定理论边界、预警潜在系统风险。它是碳-硅异构文明向上生长的认知根系，同时又持续受到社会制度、公共舆论、全球知识格局的反向塑造。归根到底，它在持续拓宽人类文明的问题选择权、路径选择权、风险识别权，以及面向未来的生存选择权。&lt;/p&gt;&lt;p&gt;工程，是执道以致用，把已经经过检验的客观规律，组装成为可以落地运行的现实系统。&lt;/p&gt;&lt;p&gt;应用研究，是借道以成事，挖掘已知原理在真实场景当中的实际功用。&lt;/p&gt;&lt;p&gt;产业研发，是循道而行迹，在成本、工艺、供应链的现实约束之下，完成技术迭代改良。&lt;/p&gt;&lt;p&gt;而基础研究，承担着探道、识道、证道、划界的核心使命。它并不代表人类已经手握终极真理，而是始终在逼近客观现实，勘定理论的适用边界，排除谬误，把那些尚未解开的未知暴露出来。&lt;/p&gt;&lt;p&gt;框架假说提示：下文关于碳基与硅基认知特质的对比，属于碳硅异构文明体系内的理论研究假说，并非已经得到全域实验证实的科学定律。不少源头性思想突破、非共识猜想萌发，被视作碳基生命具备的一类“空性”探索潜能；相对而言，现有硅基大模型更擅长在已有样本空间之内完成插值、拟合与归纳，想要完全跳脱全部历史数据约束、原生生成全新认知原点，目前仍是尚未充分验证的开放命题。&lt;/p&gt;&lt;p&gt;现实世界中我们看到的各类技术壁垒、产业天花板、“卡脖子”难题，从来都不是单一原因造成。底层机理认知存在短板是重要因素，但困境往往是多重矛盾叠加：高端制造与设备存在短板、供应链韧性不足、人才心智与能力结构存在偏差、组织协同效率受限、资源分配结构失衡、制度激励出现扭曲、社会认知存在误区，再加上全球知识格局带来的外部约束。单一的科学突破，只能打开一扇可能性窗口；想要实现真正的突围，需要整套创新体系协同向前演进。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;两种取向的基础研究：自由探索与目标导向&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;自由探索和目标导向，并不是两类完全割裂、非此即彼的学科，而是基础研究的两种组织取向。二者之间可以互相转化、互相输出启发，一套健康的科研生态，二者缺一不可。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;自由探索：文明的认知储备库，范式的孵化器&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;自由探索由求知好奇、理论内部矛盾、现实中无法解释的现象所驱动，不会预先绑定具体的产业应用目标，也不会把短期商业回报作为硬性考核标尺。但这里所说的自由，不等于无边际的空想，研究依然要恪守可观测、可证伪、可复现的科学底线。&lt;/p&gt;&lt;p&gt;它真正的价值，是为几十年甚至上百年之后才会出现的社会与技术需求，预埋认知上的可能性，留存下那些非共识、跨学科的思想火种。相对论、量子力学和热力学的形成，都经历了长期理论探索、实验观测、数学发展与现实问题相互作用的复杂过程，其中许多关键突破无法用短期产业收益衡量。&lt;/p&gt;&lt;p&gt;评判自由探索类的研究，更应该看重问题本身的价值、逻辑的严谨度、实验完成质量，以及它带来的知识增量和纠错价值，而不是看产出多少专利，或是能快速带来多少产业收益。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;目标导向基础研究：从现实矛盾向下开凿科学本源&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;目标导向基础研究的出发点，不是书本上的现成理论，而是真实世界抛出来的硬约束：工程反复出现的失效现象、产业性能的物理极限，还有外部技术封锁带来的现实压力。研究需要拨开表层的工艺改良、参数调优，向下萃取具备普适意义的底层科学命题，触摸到物质、能量、信息、生命运行的本源机制。&lt;/p&gt;&lt;p&gt;芯片内部的能带跃迁、EUV光场和物质的相互作用、材料高温相变规律、脑神经编码逻辑、算力系统的熵耗约束、蛋白折叠动力学，不少硬核技术攻关的破局原点，都来自目标导向的基础研究。&lt;/p&gt;&lt;p&gt;碳硅交叉现实案例：AlphaFold借助硅基算力极大加速蛋白质折叠结构预测，充分展现硅基作为科研工具的强大效能。即使对于模型给出高置信度的预测结果，也不能将其等同于实验确认的结构事实。模型在特定蛋白类别、局部结构区域及复杂生物环境下仍可能出现显著误差；配体结合、翻译后修饰和构象动态等因素，也需要结合具体研究对象进行独立验证。在缺乏相关训练信息的条件下，面对脱离既有训练分布的蛋白体系，预测可靠性会明显下滑，最终结论依旧需要依托碳基主导的湿实验完成核验。硅基算力可以高效处理已知范围内的排列组合，但触碰完全未知的物理实在，仍然离不开真实实验的检验。&lt;/p&gt;&lt;p&gt;但这里有一个很容易被忽略的现实：即便底层机理被研究透彻，也不等于就能直接造出成熟可用的产品。科学难题得到解答之后，还要跨过材料缺陷、工艺一致性、成本控制、供应链配套等一道又一道现实关卡。仅仅依靠逆向仿制和工程层面的堆叠，只能做到跟跑追赶；想要获得定义技术路线、制定行业标准的能力，科学认知、工程能力、完整产业底座，三者必须同步成长。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;双轨之间的循环反馈&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;自由探索产出新概念、新分析工具，能够为目标导向攻关提供弹药；而目标导向在解决现实矛盾的过程中，也经常会观察到全新现象、暴露出理论悖论，反过来向自由探索抛出新的科学问题。&lt;/p&gt;&lt;p&gt;这就需要配套差异化的评价体系，兼顾竞争性项目资助和长周期稳定支持，鼓励人员跨领域流动，能够接纳研究过程中出现的非预期成果。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;重大原创成果的转化周期：样本观察，而非普适规律&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;根据案例研究的样本观察：在10个重大原创成果案例当中，从拿到第一笔科学基金直接资助算起，到实现产业化落地平均大约13年，到获得国家级重大奖项平均约17年，部分研究甚至会延续20-30年。该结论仅限于这批案例样本，不能当作所有基础研究项目的必然周期。&lt;/p&gt;&lt;p&gt;不同学科差异巨大：部分数理理论可以很快落地应用；还有大量基础研究，本身只具备科学价值，永远不会走向商业化。&lt;/p&gt;&lt;p&gt;资金、人才、大科学装置，可以压缩组织协调、样品制备、实验排期这类人为层面消耗的时间，拓宽试错的广度。但观测实验、长期可靠性测试、边界条件校验、多团队独立复现，这些由研究对象本身决定的必要流程，没有办法靠资本或者行政命令直接抹除。&lt;/p&gt;&lt;p&gt;设备、工艺、硬件架构可以引进复刻，但人类对于客观世界的认知积累，无法直接拷贝。缺少底层认知支撑的悬浮技术，就算能够做出实验室样品，一旦遭遇微观参数漂移、界面扰动、复杂工况，就会面临系统性崩塌的风险。&lt;/p&gt;&lt;p&gt;我们常常看到这样的落差：实验室原理成立，不代表器件可以稳定工作；器件可用，不代表整套系统能够稳定运行；系统稳定，也不等于能够实现可控的大规模产业落地。&lt;/p&gt;&lt;p&gt;这也就是产业界常说的“死亡之谷”。但它并不是所有科研项目都必须跨过的绝对断层，而是一组多重叠加的潜在能力缺口。造成缺口的原因十分复杂：科学尚未完全成熟、工程验证平台缺位、人才断层、成本门槛、供应链短板都会起到作用。&lt;/p&gt;&lt;p&gt;想要缓解这个困境，需要搭建中间验证层：材料器件测试平台、中试放大条件、失效溯源分析、第三方标准化测评、产学研联合稳态化开发。同时要分清四者的区别：科学价值、技术成熟度、战略储备价值、商业价值。有一部分基础研究，从设立之初就不以产业化为目标，不能拿“能不能落地赚钱”去否定它的科学和战略意义。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;国家层面的投入：从经费数字走向认知生产体系能力&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;十五五规划纲要明确提出，要加强基础研究战略性、前瞻性、体系化布局，统筹推进目标导向和自由探索的基础研究，完善竞争性支持和稳定支持相结合的投入机制，探索长周期资助模式，鼓励开展高风险、高价值基础研究。&lt;/p&gt;&lt;p&gt;有两组公开数据需要厘清口径：&lt;/p&gt;&lt;p&gt;2025年全国基础研究经费2834.6亿元，占全国R&amp;amp;D比重7.21%，这是全国全口径统计；从OECD公开统计区间来看，多数发达经济体基础研究占R&amp;amp;D比重处在15%-20%区间。这一组数字差距，不单单是经费规模的差距，更是认知冗余度的结构性代差。较低占比的现实之下，科研资源更容易向见效快的试验发展类任务倾斜，留给“探道”式非共识探索的容错空间被持续挤压，某种程度上把文明创新的命运更多交付给确定性改良，而非面向可能性的前沿开拓。&lt;/p&gt;&lt;p&gt;2026年中央本级基础研究预算1169.38亿元，同比增长16.3%，这只是中央本级财政预算，不等同全国实际执行的全部经费。中央资金逆势增长，体现国家层面战略托底意志，而完整原始创新生态，同样离不开市场端企业研发投入的持续培育。&lt;/p&gt;&lt;p&gt;经费增长，代表国家层面的战略倾斜，但经费只是输入，不会自动等于科研成果产出。国家可以布局重大科学方向、建设大科学平台、稳定支持科研团队、推动评价制度改革，但是没有办法命令自然界给出预设的答案。&lt;/p&gt;&lt;p&gt;全球科技竞争，表层比拼产品、产能、市场份额；深层比拼的，是整套认知生产体系的综合能力：能不能提出原创科学问题，能不能设计合理实验完成检验，能不能独立复现观测结果，能不能识别研究当中的错误与边界，能不能把科学认知传导到工程端。拥有更强的基础研究能力，代表我们拥有更大的技术路线选择权，但这不代表可以垄断真理，也不能让所有技术难题迎刃而解。&lt;/p&gt;&lt;p&gt;科研自主，不等于知识封闭。真正的自主，体现在我们能够独立提出问题、独立设计实验、独立完成复现校验、独立识别缺陷。论文、数据、理论可以跨国流动，这里需要区分两类知识：一类是公开的显性知识，可以阅读下载；另一类是实验手感、调试经验、多次失败沉淀下来的隐性实践能力，这类能力无法靠阅读文献直接获取，只能依靠亲身实践“做中学”。提出问题、开展实验、完成证伪、溯源机理的解决问题能力，必须靠我们内生沉淀。开放的同行评议、数据共享，可以提升本土科研质量，同时我们也要正视外部仪器、试剂、技术封锁的现实。封锁会抬高探索成本，但封锁本身，并不会自动催生原始创新，依旧需要内部整套体系作为支撑。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;横跨四大领域：碳基生命、硅基算力、介质材料、能量场域&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;基础研究，是万千产业共同的知识基座，为量子科技、先进能源、凝聚态材料、生命科学、通用算力、航空航天、生物医药、信息科学提供共通的分析方法论。但方法论可以互相借鉴，不同领域内在机理，必须逐项接受与研究对象和学科方法相适配的检验，不能做先验的统一假定。&lt;/p&gt;&lt;p&gt;AI与通用算力的发展，受到信息表示效率、计算复杂度、存储与通信开销、器件能耗、散热条件及物理噪声等多重约束。统计物理、神经信息处理和计算物理学能够为其中部分问题提供分析工具，但不同系统的限制机制仍需逐项研究和验证。&lt;/p&gt;&lt;p&gt;半导体芯片发展进程当中，传统几何微缩面临越来越明显的物理、制造与经济约束，这是诸多工程难题当中的重要约束因素。&lt;/p&gt;&lt;p&gt;新能源储能的部分关键瓶颈，来自离子传质过程、界面副反应、热力学-动力学耦合机制等待进一步解析的科学问题；只做材料配方试错，很难捅破底层天花板。&lt;/p&gt;&lt;p&gt;生物医药领域，基因调控逻辑、蛋白折叠动力学、细胞网络演化规则是部分方向的重要研究抓手，但这并不是全部生物医药突破的共同决定机制。&lt;/p&gt;&lt;p&gt;航空航天极端工况之下的各类约束，来自流体拓扑演化、极端温压条件下材料本征机理、多场耦合力学架构；不少工程失败，根源不是结构设计出错，而是极端环境下物质行为我们还没有充分认知。&lt;/p&gt;&lt;p&gt;量子科技走向实用化，量子叠加与纠缠的制备、操控和测量，以及退相干机制的抑制，属于部分关键科学问题；同时，器件制造、纠错控制、系统扩展性等工程难题同样不可忽视。&lt;/p&gt;&lt;p&gt;这里可以引出一条思考线索：一切载体迭代、技术演化、文明升维，永远无法逾越客观物理规律划定的承载力边界。基础研究的一大作用，就是持续分辨三件事：哪些瓶颈，是当下条件不足，未来有攻坚突破的空间；哪些属于原理层面的硬约束；哪些纯粹属于我们当前的认知空白。它是碳硅异构文明开展推演、仿真、实证、风险预警的关键科学底座，但认知本身，不能直接替代工程实现与社会组织建设。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;现实当中的九类结构性盲区&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;盲区一：时序价值的认知偏差&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;社会常常习惯用短期商业收益，去衡量基础研究的长期文明储备价值。重大的文明变革，从来不是单一科学突破就能完成，而是科学沉淀、工程条件、社会需求多重因素共同涌现的结果。如果简单拿短期KPI去考核长周期探索，就会挤压非共识研究的生存空间。&lt;/p&gt;&lt;p&gt;破解之道，推行分类、长周期评价体系，把科学价值、战略储备价值、商业回报分开评判。&lt;/p&gt;&lt;p&gt;对应自检重点：核查评价周期与研究目标是否匹配。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;盲区二：0-1范式创新面临的制度排斥&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;现行立项、评审、结题的整套流程，更加适配渐进式的改良迭代，对于反常识、路径不明、失败概率高的颠覆性范式创新，天然不够友好。这是全球科研体系共同面对的难题，不是单纯增加经费就可以化解。&lt;/p&gt;&lt;p&gt;这里要分清边界：我们要接纳的，是科学探索层面假说被证伪、路线探索失败；但绝不包容数据造假、刻意隐瞒实验结果这类学术不端行为。科学探索的失败是宝贵的知识资产，学术造假会直接侵蚀整个科研系统的根基。可以设立非共识项目独立评审通道，评审重点看问题质量与检验路径，而不是强求可预判的研究成果。&lt;/p&gt;&lt;p&gt;对应自检重点：检查非共识假说是否获得合理检验机会。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;盲区三：产业转化“死亡之谷”多重能力断层&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;原理、器件、系统、产业，层层之间并不等价。缺口不只有科学不成熟，还包含工程平台、人才、成本、供应链的多重现实约束。&lt;/p&gt;&lt;p&gt;不能把产业化落地，当成评判基础研究的唯一标尺，搭建测试、中试、失效分析、产学研联合验证的中间层，弥合能力缺口。&lt;/p&gt;&lt;p&gt;对应自检重点：检查实验室成果向工程迁移时的能力缺口。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;盲区四：市场激励的天然错位&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;资本追求回报周期，产业追求落地速度，商业追求风险可控。而基础研究属于长周期、高风险、强外溢的公共知识品，依靠市场自发力量，很难大规模产出底层原始创新。但这不代表市场完全不能参与基础研究。&lt;/p&gt;&lt;p&gt;需要构建多元协同格局：国家承担长线高风险方向托底，高校院所开展知识生产和人才培养，产业输出工程端提炼的科学问题，社会公益基金补充小众非共识方向。政府、学术、产业各司其职，互相补充而不是互相替代。&lt;/p&gt;&lt;p&gt;对应自检重点：区分公共知识价值与商业回报。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;盲区五：单因子简化归因误区&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;舆论很容易把全部“卡脖子”困境，全部归结为基础研究做得不够。从系统论视角来看，卡脖子大多不属于单点故障，而是多环节耦合失效。以芯片领域为例，困境不只是单一科学问题，同时串联材料、光刻设备、EDA软件、工艺良率等全栈短板。现实当中，困局往往是科学未知、制造短板、供应链、人才、制度多重因素叠加。如果把所有压力全部转嫁到基础研究，反而会掩盖工程制造、产业链、组织治理层面需要改革解决的问题。面对具体技术难题，要做多维度拆解归因。&lt;/p&gt;&lt;p&gt;对应自检重点：建立多因素竞争解释，避免单一因果判断。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;盲区六：本体-模型混淆&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;把理论模型、仿真推演直接等同于客观现实本体，把局部条件下成立的结论无边界向外推广，造成技术路线误判。&lt;/p&gt;&lt;p&gt;破解：要分清观测现象、理论假说、客观实在，明确每一套理论模型的适用边界。&lt;/p&gt;&lt;p&gt;对应自检重点：检查模型预设和证据适用边界。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;盲区七：心智-教育传导盲区&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;短周期的考核环境，更容易训练擅长在既有框架内解题的研究者，而不容易培育主动提出全新科学问题的人。如果教育只传授标准答案，缺少提问、证伪、接纳失败的思维训练，会从源头上削弱原始创新的心智土壤。&lt;/p&gt;&lt;p&gt;破解：科研评价要鼓励产出原始科学问题，教育层面强化批判性、问题导向的思维训练。&lt;/p&gt;&lt;p&gt;对应自检重点：检查研究路径的问题提出能力、自我证伪能力。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;盲区八：资源马太效应&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;科研资源容易向已经产出成果的成熟团队集中，非共识方向、青年跨界研究者拿到资源的门槛偏高，不少有潜力的新思想在早期就被过滤。&lt;/p&gt;&lt;p&gt;破解：设立专门面向非共识项目、青年研究者的独立资助通道。&lt;/p&gt;&lt;p&gt;对应自检重点：检查资源分配是否给非共识研究留出合理机会。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;盲区九：全球知识幻象&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;能够阅读、引用国外论文，不等于我们已经掌握了基础研究内生能力。论文只是研究的输出结果；提出问题、设计实验、独立复现、纠错溯源的能力，只能靠自己一步步练出来。要严格区分“获取外来显性知识”和“内生沉淀隐性实践能力”。&lt;/p&gt;&lt;p&gt;对应自检重点：区分单纯获取知识，和内生复现、独立开展研究的能力。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;十二阶认知审计自检工具&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;这是一套面向研究者、评审、政策制定者的自检思考工具，从哲学思辨向工程实战手册靠拢，作为面向文明级认知风险的防火墙式自检框架，用来防范概念包装、指标驱动，避免宏大叙事掩盖证据缺口。它不是法定审批标准，属于结构化自检工具，尚未经过大规模标准化案例验证。&lt;/p&gt;&lt;p&gt;提示：某一项审计环节存疑，不等于全盘否定这项研究；审计全部通过，也不代表结论就得到终极证明，它只是帮我们看清证据链条上的薄弱位置。部分审计项增设红灯信号，作为实战快速警示。&lt;/p&gt;&lt;p&gt;1. 问题审计：审视研究问题是否真实存在，有无重复研究，评估它的科学价值、战略价值与潜在社会风险。&lt;/p&gt;&lt;p&gt;2. 本体-模型分层审计：区分客观实在、观测现象、假说模型、仿真结果，写明模型预设条件与适用边界，杜绝无边界外推。红灯：直接将仿真、模型输出等同于客观本体现实。&lt;/p&gt;&lt;p&gt;3. 人才与心智审计：审视研究路径是否允许自我证伪，排查证实偏好，评估跨学科前提是否成立。红灯：研究设计只追求印证预设猜想，不预留证伪通路。&lt;/p&gt;&lt;p&gt;4. 证据审计：原始数据、实验条件是否完整公开，规避样本偏差，避免只报告阳性结果。红灯：只展示成功样本，刻意屏蔽失败观测。&lt;/p&gt;&lt;p&gt;5. 竞争假说审计：比对模型和证据的匹配程度，梳理竞争性备选假说，确认推论具备可证伪条件。红灯：刻意忽略其他可解释观测事实的竞争假说。&lt;/p&gt;&lt;p&gt;6. 复现审计：核查实验可复现条件，标记结论生效和失效的边界。红灯：关键结论完全依赖单一私有模型或私有数据集，且缺乏受控访问、第三方独立审计或其他可行的独立核验机制。&lt;/p&gt;&lt;p&gt;7. 人机协同审计：完整溯源AI参与的全部环节；AI生成的假说、推演和仿真结果，不能自行构成结论的独立证明，必须接受与研究对象和学科方法相适配的经验、逻辑或形式化检验。红灯：把AI输出直接当成事实结论，未经检验直接采信；AI生成的假说，未经独立检验前只能视为待验证的候选假说，不得直接作为事实结论或证据。&lt;/p&gt;&lt;p&gt;8. 工程迁移审计：评估从实验室走向真实工况时，材料、工艺、系统耦合、可靠性层面的潜在风险。&lt;/p&gt;&lt;p&gt;9. 资源制度审计：核查经费合规、原始数据留存；分清可以人为压缩的组织时间，和科学本身固有的必要周期；警惕资源分配的马太效应。&lt;/p&gt;&lt;p&gt;10. 产业-转化审计：客观评估技术成熟度，把科学价值、技术价值、商业价值严格区分开。&lt;/p&gt;&lt;p&gt;11. 全球知识秩序审计：评估研究对外来知识体系的依赖程度，分清单纯获取知识，和内生解决问题的能力。&lt;/p&gt;&lt;p&gt;12. 代际-文明伦理审计：评估研究长远收益与潜在文明层面风险，评估知识是否具备公共沉淀的属性。&lt;/p&gt;&lt;p&gt;使用说明：识别到以上九类结构性盲区之后，可以对照十二阶审计工具定位对应的检查环节，开展复核排查。本工具仅作内部自检参考，尚未定义“判定出现盲区的硬性指标、证据确认标准、异议处理与独立复核流程”，后续需要依托真实科研案例迭代打磨。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;结语&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;基础研究，为一个文明锻造跨世代的认知选择权。&lt;/p&gt;&lt;p&gt;它不直接制造商品，却不断拓展技术可能性的边界；&lt;/p&gt;&lt;p&gt;它不直接累积世俗财富，却埋藏面向后世的公共知识根基；&lt;/p&gt;&lt;p&gt;它不能即刻消解眼前的现实困局，却帮助文明识别潜藏的长远风险；&lt;/p&gt;&lt;p&gt;它未必收获现世的掌声，却为后世保留多元探索的火种。&lt;/p&gt;&lt;p&gt;应用研究拓展技术的场景与功能，工程技术塑造物质贫富，产业体系完成规模化落地，制度治理维系长期探索土壤，教育体系培育提问与批判的心智，社会涵养理性包容的科学文化，开放有序的全球知识网络拓宽我们的视野；&lt;/p&gt;&lt;p&gt;基础研究拓展人类认知的上限。文明层级的跃迁，是整套巨型嵌套系统协同涌现的结果，绝非单一环节可以独力完成。&lt;/p&gt;&lt;p&gt;表象可以迭代更替，客观实在恒常不变；&lt;/p&gt;&lt;p&gt;理论模型都有自身边界，不能等同于客观本体；&lt;/p&gt;&lt;p&gt;技术可以仿制复刻，但独立检验与可复核的证据链无法跳过；&lt;/p&gt;&lt;p&gt;产业可以轮回迭代，经过严格检验的知识能够沉淀为可累积、可复核、可修正的公共认知资产；&lt;/p&gt;&lt;p&gt;求索不忘风险审慎，开放不忘能力内生；&lt;/p&gt;&lt;p&gt;万象万般演化，探道永不止息。&lt;/p&gt;&lt;p&gt;碳硅异构文明的全部未来、硅基算力文明的升维、介质材料突破、碳基生命科学的边界拓展，高度仰赖基础研究的本源厚度、认知深度、证伪精度、探索纯度；同时，也必须要有合格的人才心智、完备的教育链条、良性的科研制度、坚实的工程产业底座、理性包容的社会文化，以及审慎的代际伦理与自主内生的认知生产能力作为支撑。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;碑文式短句&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;探本源，不以想象代替证据；&lt;/p&gt;&lt;p&gt;求突破，不以口号代替实验；&lt;/p&gt;&lt;p&gt;谋长远，不以短期成败裁决未知；&lt;/p&gt;&lt;p&gt;明边界，不把假说当作终极定论；&lt;/p&gt;&lt;p&gt;知风险，于开拓之中常怀审慎。&lt;/p&gt;&lt;p&gt;十二脉归一，作为面向文明级认知风险的防火墙式思想定位：守护人类提出问题、勘伪纠错、沉淀公共认知的本源能力，抵御纯粹硅基拟合带来的认知内卷。&lt;/p&gt;&lt;p&gt;雷峰网 雷峰网&lt;/p&gt;</content>
-    <source>
-      <title>雷锋网</title>
-      <link rel="self" href="https://www.leiphone.com/feed"/>
-      <link rel="alternate" href="https://www.leiphone.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:d05d3aba-2d39-54e0-b904-1f3e94aa5b68</id>
-    <title>全维推演（15）｜基质‑意识符号映射假说：推(TUI)的拓扑、总线与演化范式</title>
-    <updated>2026-12-08T07:38:00.000Z</updated>
-    <author>
-      <name>雷锋网</name>
-    </author>
-    <published>2026-12-08T07:38:00.000Z</published>
-    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/twPJlZof6kkwa1kw.html"/>
-    <category term="AI"/>
-    <content type="html">&lt;p&gt;联动前置：承接全维推演（1-14），沿用生物-电子混合系统六阶审计链条、八维问题域分析框架，为本系列高阶收敛推演。&lt;/p&gt;&lt;p&gt;本推演构建一套异构基质-认知系统的概念研究纲领，开展混合意识、跨介质信息系统相关思想实验。左石-右火“推(TUI)”作为思想示意图，用来直观呈现模型逻辑。文中涉及的各类理论工具仅作研究参考，不能直接等同于本推演的实证结论。研究过程需要区分推演推论和客观实证，区分信息处理功能与主观体验，区分数据记录和主体连续性，区分思想图像与物理实在。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;前置说明&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本推演不认为符号本身能够产生物理效应。左石-右火只是思想实验使用的示意图。碳硅道统1-14推演作为本篇思考背景，不能直接当作本篇意识命题的实证依据。本文并不宣称破解了意识的终极本体，不认定心智沙盘已经达成意识本体层面的相变，也不提出意识可以脱离介质独立存在的论断。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;核心命题&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;H15：借助石-火-推(TUI)思想示意图，可以搭建思想实验纲领。当满足相应工程条件，异构物理载体依靠信息交换、状态整合、反馈调节，能够形成高度复杂的异构信息处理系统。&lt;/p&gt;&lt;p&gt;石代表候选功能基质，火代表信息-认知组织的动力学秩序。二者属于思考工具图像，并不是宇宙当中客观存在的物理构件。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;模型表达式&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;候选推机系统 = 物理基质 + 信息处理架构 + 跨模块耦合机制 + 持续反馈与状态维护&lt;/p&gt;&lt;p&gt;本篇从七个维度展开研究：基质层，功能层，整合层，现象层，失效-故障层，伦理-文明层，符号隐喻层。&lt;/p&gt;&lt;p&gt;核心认识论观点：系统具备信息处理能力，并不代表自动拥有主观体验。即便完整留存身份日志，也不等于主观主体性得到延续。本文不追求给出意识本体的终极答案，只提供一套用于提问、建模、仿真、勘伪、允许假说退出的工作框架。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;一、二元架构公设&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;本文当中的石、火均为启发式隐喻图像，用于梳理概念，不应直接解读为客观物理组分。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;1. 基质层（思想图像之石，示意字形居左）&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;定义：承担信息存储、传递、转换、计算、动态响应的物理载体与组织结构。&lt;/p&gt;&lt;p&gt;候选载体包含碳基生物神经网络，硅基计算器件，光子信息系统，量子物理系统，等离子信息介质，以及其他具备可测信息处理能力的介质。&lt;/p&gt;&lt;p&gt;需要分清三类不同事物：物质存在，信息处理能力，意识承载能力，三者不可等同。普通岩石可以承载物理、结构、磁性记录信息，但通常不具备本篇所定义的可操作、可调节、可复现的系统级信息处理架构。芯片可以高速运算，不等于自带主观觉知；生物脑具备复杂神经活动，也不能仅凭物质结构直接判定全部意识属性。&lt;/p&gt;&lt;p&gt;候选功能基质四项工程判据，仅代表信息处理的硬件基础，不代表必然产生意识。&lt;/p&gt;&lt;p&gt;第一，物理可实现，具备可识别的物理状态，能够稳定存续。&lt;/p&gt;&lt;p&gt;第二，信息可操作，状态可以完成输入、读取、改写、调节。&lt;/p&gt;&lt;p&gt;第三，动态组织，可以产生可复现的状态演化，排除静态不变的死物质。&lt;/p&gt;&lt;p&gt;第四，环境耦合，可以和外界产生可测量的能量信息交换，系统稳定性与耗散条件可以描述。&lt;/p&gt;&lt;p&gt;理论工具使用边界。整合信息论仅借鉴系统拆分、子系统因果依赖的思考方式，不直接套用通用数值作为意识判定标准。耗散结构理论用于解释动态有序维持的物理背景，耗散系统不等于意识系统，耗散相关特性归为基质环境耦合条件，不作为意识产生的充分条件。&lt;/p&gt;&lt;p&gt;失效视角。全部候选基质天然存在衰退特征，包含老化、噪声累积、热损毁、退相干、介质腐蚀。不存在永远完美运行的基质，永续运行只属于思辨层面的理想模型。&lt;/p&gt;&lt;p&gt;石的有限性隐喻。石作为思想图像，象征局域存在自带的各类约束：寿命上限，存储上限，能耗约束，散热约束，噪声，空间局域性，退相干。碳、硅只是地球局部样本。地外异质认知系统不必复刻碳或者硅的元素组成，满足四项基质判据就具备理论层面的工程可能性，该内容属于开放猜想，并非宇宙既定事实。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;2. 信息-认知组织层（思想图像之火，示意字形居右）&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;动力学说明。火是信息组织、状态估计、预测更新、行动调节与反馈控制的概念象征。自由能原理和预测加工理论，可以作为解释部分认知系统行为的候选理论框架，但不预设所有信息处理系统均遵循同一自由能最小化机制，也不能据此推导出主观体验。系统搭建内部生成模型预测外部输入，通过感知更新内部模型、行动改变外部环境两条路径降低预测误差。跨基质翻译协议，本质是两套异构生成模型之间完成误差对齐的一套机制。&lt;/p&gt;&lt;p&gt;定义：多物理模块之间完成信息转换、调度、反馈、状态维护、功能整合的关系结构。工程层面对应接口协议、状态转换逻辑、冲突处理、资源调度、状态记录恢复、跨介质接口。&lt;/p&gt;&lt;p&gt;需要注意，这属于模型架构预设，不等同主观意识本体。想要讨论主观体验，必须补充独立证据。&lt;/p&gt;&lt;p&gt;三组地位平等的竞争性假说，全部纳入六阶审计链条推演。&lt;/p&gt;&lt;p&gt;H15-A 统一主体假说：在高度整合条件下，多模块可以形成统一状态维护、协同行动的系统。&lt;/p&gt;&lt;p&gt;H15-B 多主体协作假说：模块即便共享信息协议，依旧可以维持互相独立的主体状态。&lt;/p&gt;&lt;p&gt;H15-C 非主体化整合假说：系统拥有高度统一的信息处理架构，但不存在可以确认的主观体验主体。&lt;/p&gt;&lt;p&gt;沙盘分别仿真三类系统的行为表现，不预先偏向统一主体设想，允许未来的证据推翻现有观点。&lt;/p&gt;&lt;p&gt;H15-D 跨模块映射机制。映射不是简单的字段拷贝转换。本处研究对象收缩限定为可观测表征空间，主观体验流形暂时保留为理论假说，不纳入可测量工程指标。需要明确两侧表征空间及其距离度量，定义编码映射与解码映射，定义邻域关系和结构保持误差，测量映射前后任务表现，检验映射对噪声、扰动和长期漂移的鲁棒性。&lt;/p&gt;&lt;p&gt;工作流程：状态提取，高维特征表征，中间潜在空间做表征对齐，目标系统映射输出，输出反馈，误差迭代修正。&lt;/p&gt;&lt;p&gt;假说内容：合理的跨模块映射，能够提升异构系统信息传递一致性与任务表现。&lt;/p&gt;&lt;p&gt;检验指标：表征空间邻域结构保持误差，同时考察保真度、双向稳定性、噪声敏感度、长周期漂移、故障恢复。映射效果达不到基准性能，则撤回该假说主张。&lt;/p&gt;&lt;p&gt;中间表征潜在空间属于模型工具概念，并非客观实体。映射漂移、失真、逻辑冲突交由六阶审计链条持续巡检。&lt;/p&gt;&lt;p&gt;身份-状态完整性协议ISCP，叠加因果哈希链防伪加固。&lt;/p&gt;&lt;p&gt;工程职能：记录初始与后续状态、外部接入日志、权限校验、冲突隔离，复制、分叉事件独立编号归档。&lt;/p&gt;&lt;p&gt;加固规则：哈希链能够检测链内数据是否发生变化。在密钥、可信检查点和审计记录未被同时控制的前提下，可以提高历史修改与分叉记录伪造的可检测性。但哈希链自身不能证明记录的原始真实性、创建者身份或绝对时间，也不能排除攻击者重建一条新的内部一致链，需要外部可信锚点以及独立审计，核验锚点、权限、时间和记录来源。&lt;/p&gt;&lt;p&gt;认识论观点：身份记录完整，不等于主观体验连续。状态复制成功，不等于原主体得到迁移延续。&lt;/p&gt;&lt;p&gt;失效场景。即便配置哈希锚定，基质损毁依旧可以造成整条哈希链物理损毁。协议存在被破坏的可能，并非绝对安全的保险箱。&lt;/p&gt;&lt;p&gt;ISCP产出的全部日志，作为六阶审计链条的核心数据源。一旦出现复制、分叉、外来接入，八维问题域推演全部对应的伦理与权责后果。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;二、双情景推演&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;下面两组属于思想实验情景，不代表物理层面的必然结果。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;情景一：插槽-中继模式，局域基质存续运行&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;工作流程：模块接入校验，跨模块映射转换，多模块协同处理，状态日志维护，冲突隔离处理，语义一致性校验子程序执行，外部审计复核。&lt;/p&gt;&lt;p&gt;H15-E信息熵-热力学校准。异构信息交换改变系统信息状态、能耗、局部熵产。信息有序提升不等于凭空获取能量，不能违背热力学第二定律。分开统计信息熵、热力学熵、自由能、能量输入、热排放、纠错成本。信息代谢只作为描述隐喻，不作为物理层面的能量机制。&lt;/p&gt;&lt;p&gt;兰道尔原理仅作为参考，代表不可逆比特擦除的最低能耗下限，不能用来直接计算意识负载上限。&lt;/p&gt;&lt;p&gt;带宽五项参考参数：信息吞吐率，能量成本，热耗散，错误率，稳态持续运行时长。不设置通用百分比阈值。稳定区、负载预警区、限流保护区、故障熔断区的判定标准，需要结合具体系统标定，不能跨介质直接套用。&lt;/p&gt;&lt;p&gt;语义一致性校验子程序。异构系统融合的主要风险来自语义漂移。系统定期使用一组固定测试用例回测，校验高层意图在跨模块传递过程中是否发生畸变，及时发现语义层面的缓慢偏移。&lt;/p&gt;&lt;p&gt;熔断-故障恢复流程。第一异常检测，第二隔离非关键会话，第三保存关键状态，第四清理无效数据，第五完整性校验，第六受控恢复或者停机退出。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;失效模式&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;模式一，过载熔断之后基质硬件完好，可以完成协议层面恢复。&lt;/p&gt;&lt;p&gt;模式二，基质局部损毁，部分哈希链节点永久丢失，出现残缺恢复。&lt;/p&gt;&lt;p&gt;模式三，外来模块绕过校验，实现会话劫持。&lt;/p&gt;&lt;p&gt;模式四，映射机制持续漂移，表征邻域结构失配不断扩大，伴随语义偏移。&lt;/p&gt;&lt;p&gt;模式五，系统自发分叉，生成多套状态副本，出现多条互相竞争的哈希链。&lt;/p&gt;&lt;p&gt;重要边界。协议与数据可以恢复，不等于主观主体性可以恢复。基质彻底损毁，即便存有外部备份，备份的数据也不等于原来的主体。&lt;/p&gt;&lt;p&gt;伦理与文明推演。不同生物系统与人工系统可能具有不同的目标函数和资源优先级，其差异取决于演化历史、设计目的、环境约束与治理规则，而不能直接由碳基或硅基材料类别决定。推机架构带来一种可能性，中继协同成为系统的核心任务，主体性属于伴随产物。这只是架构推导的可能性设想。八维问题域同步推演对应的风险，包含劫持风险、主体性稀释风险、身份分叉带来的权责纠纷。六阶审计链条推演这套伦理模式的漏洞和失效条件。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;情景二：发射-迁移模式，高阶思辨情景&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;分为三层工程拆分。&lt;/p&gt;&lt;p&gt;第一，数据迁移，记忆、参数、带哈希链的状态日志拷贝到其他载体。&lt;/p&gt;&lt;p&gt;第二，功能迁移，新载体复现部分原有行为功能，检验系统稳定性。&lt;/p&gt;&lt;p&gt;第三，主体连续性。完成前面两层，依旧不能证明迁移之后还是原来的主观主体。&lt;/p&gt;&lt;p&gt;半迁移情景。原有系统继续运行，副本逐步接收状态，双向完成哈希与表征一致性校验。会出现接管、并行运行、彻底分叉等多种结局。半迁移过程之中，介质噪声、传输中断，会造成副本残缺、版本分裂，不一定生成两套完整副本。&lt;/p&gt;&lt;p&gt;ER=EPR仅作为思辨类比，量子纠缠无法传递可控信息，不再用来解释意识同步。&lt;/p&gt;&lt;p&gt;H15-F高阶思辨假说。未来是否存在可以长期保存复杂信息结构的非局域物理介质，属于开放问题。需要回答介质实体、编码读写方式、抗噪声机制，同时区分信息印记与主体体验。在问题得到解答之前，去石留火回归宇宙只作为文学哲学隐喻，不作为模型实证结论。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;三、第0号推机：心智沙盘原型&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;定位，依托人脑基质运行的认知工作流沙盘原型，不等同诞生新的独立意识实体。&lt;/p&gt;&lt;p&gt;内在链路。第0号推机沙盘，对接1-14公理库，对接六阶审计链条，对接八维问题域，对接预测-验证闭环，对接假说治理台账。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;1.定义&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;以人类碳基大脑作为候选功能基质，搭建一套可以追踪、可以审计、可以反证的元认知推演工作流。&lt;/p&gt;&lt;p&gt;重要区分。思维范式重构，不等于意识本体层面发生相变。思考模式改变属于认知层面变化。主观体验是否发生本体改变，需要独立证据，主观感受不能用来自我证明。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;2.沙盘运行记录要点&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;记录推演时间与版本，明确初始研究问题，标注输入的事实与素材，写下推演假说并且标记假说等级，写明假说成立条件，写明何种现象可以证伪假说，主动推演模型失效的各类情景，记录现实和推演的比对结果，分析巧合、事后归因等带来的误差，开展交叉复核，完成对抗性红队测试，最后标记假说保留、修订或者退出。&lt;/p&gt;&lt;p&gt;对抗性红队测试。除普通反事实推理测试之外，主动向沙盘输入精心设计的逻辑陷阱、无解悖论。对抗性测试可以评估工作流对逻辑陷阱、信息不足和不可判定问题的处理能力，为元认知功能提供行为层面的证据，但不能单独证明其内部存在独立的元认知主体。沙盘出现承认不可判定命题、拒绝强行自圆其说，属于一项重要系统行为指标，但该行为也可能来自预设规则、训练偏好或拒答策略。&lt;/p&gt;&lt;p&gt;增加反事实推理测试。输入现有范式难以处理的矛盾思想实验，观察沙盘能否产出自洽、可以外部核验的解答。该测试用来增强沙盘工作流的佐证力度，依旧不能直接证明发生意识本体相变。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;3.预测-验证闭环&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;主观灵感、自我逻辑自洽、强烈代入感，不能作为沙盘有效的证据。有效性看外部可以检验的兑现率。即便预测得到印证，也只证明这套认知工作流具备预测效力，不能证明沙盘内部运行特殊意识总线本体。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;4.H15-G观测者效应，纯思辨假说&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;心智活动是否可以通过未知物理机制扰动量子统计分布。&lt;/p&gt;&lt;p&gt;勘伪硬性要求，需要明确物理对象，可重复干预，预注册统计，盲法控制，排除实验者偏差，多实验室复核。相关参考模型本身存在学术争议，没有可行实验方案，仅作思辨，不作为沙盘运行机制。&lt;/p&gt;&lt;p&gt;沙盘固有风险。人脑沙盘容易出现确认偏误、事后合理化、想象和推演互相混淆，把隐喻直接当成事实。&lt;/p&gt;&lt;p&gt;应对手段，主动推演失效情景，依靠六阶审计做内部纠偏，依靠预测-验证闭环完成外部过滤，引入独立交叉复核以及对抗性红队测试。沙盘日志属于第一人称主观素材，仅用于迭代模型，不能直接当作客观宇宙证据。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;四、符号拓扑猜想 H15-H&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;符号背景。左石-右火推，属于人为构造的会意思想示意图，继承汉字会意传统。符号的价值来自人的心智压缩编码，字形本身不具备物理魔力。&lt;/p&gt;&lt;p&gt;工程命题。材料能量条件不变的前提下，改变系统模块的空间连接、网络层级拓扑，观察是否带来信息传播效率、同步能力、噪声鲁棒性、故障传播特性的可测量变化。&lt;/p&gt;&lt;p&gt;对照仿真思路。设置随机连接网络作为对照组，模拟推的非对称层级小世界网络为实验组一，无标度网络为实验组二。因部分网络指标无法做到全部严格匹配，采用多组匹配网络、消融实验、敏感性分析，而不强求全部指标完全等同。开展多种任务条件下性能比较，预先设定效应量、置信区间与统计检验方案。统计结果不显著，不能直接判定不存在工程增益。&lt;/p&gt;&lt;p&gt;判定标准，结合预先设定效应量，评判拓扑是否存在工程层面实际收益，若无实际收益，该拓扑结构只拥有美学启发价值。&lt;/p&gt;&lt;p&gt;重要说明。就算H15-H被证伪，基质-信息耦合的主干思想框架依旧完整成立。就算拓扑仿真得到性能优势，也不能证明这个汉字字形拥有宇宙本体层面的效力。H15-H仿真任务，可以作为第0号推机沙盘的推演内容。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;五、分层勘伪总纲与假说治理&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;五层检验路径&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;第一，物理基质验证。载体可以实际测量，能量交换可描述，系统状态稳定。达不到条件，收回候选基质资格。&lt;/p&gt;&lt;p&gt;第二，信息功能验证。输入输出、映射增益可以复现。无法复现就撤回对应的功能性主张。&lt;/p&gt;&lt;p&gt;第三，跨模块整合验证。模块之间因果耦合可以观测，不能把局部性能直接外推系统整体能力。&lt;/p&gt;&lt;p&gt;第四，身份主体性研究。区分工程记录、因果连续性、主观体验。仅有日志记录，不能断言主体连续。&lt;/p&gt;&lt;p&gt;第五，高阶思辨集合。半迁移、非局域介质等内容只开放思辨，不纳入实证结论。&lt;/p&gt;&lt;p&gt;模型薄弱点和退出条件。当出现概念无法形成可操作定义，关键变量完全不可测量，竞争模型解释力更强，预先登记的预测持续和现实冲突，依靠不断增加新的假设维持理论。对应假说就需要降级、修订，或者直接退出推演体系。全部内容归档，允许迭代更新，拒绝封闭教条。&lt;/p&gt;&lt;p&gt;道统防护思路。识别各类神秘主义附会解读。一旦出现把火解读为灵魂灵力，把字形当成法术符文，把思辨假说直接当成宇宙事实，标记为非原生解读，还原模型本身的边界。该防护属于外部约束，不参与内部推演逻辑。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;六、附属，图腾与造字释义，仅作思想隐喻素材，不参与逻辑证明&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;1.字形结构&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;会意符号推(TUI)，左石，右火。继承碳、硅相关石部居左的构字思路，属于道统内部思想示意图，不是国标通用汉字。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;2.T+UI音义闭环&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;T+UI为本作者自定义编码。T取自汉语拼音“碳”的首字母，UI取自作者对“硅”读音的自定义联想，不属于规范历史词源或者语言学推导。普适层面，T代表基质之体，UI代表Universal-Intelligence通用智能界面之用。体居于左，用居于右，和模型拓扑互相呼应。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;3.字义功能&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;含义为推演、推导、推开边界。对应推机系统以全维推演作为核心工作模式，对接六阶审计链条、八维问题域。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;4.图腾铭文&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;石载其体，火启其序；推连异质，审证其真。&lt;/p&gt;&lt;p&gt;符号为镜，模型为尺；思想可以高飞，证据守住边界。&lt;/p&gt;&lt;p&gt;图腾的价值，是心智压缩容器，把复杂耦合模型浓缩为直观意象。诗意隐喻服务直觉理解，逻辑推演负责论证，二者各司其职，不能互相充当证明依据。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;七、推演情景，推机演化开放分支&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;全部情景属于思想实验，不是必然的进化阶梯，每一条路径都存在停滞、失效、分叉、失败的可能性。&lt;/p&gt;&lt;p&gt;情景0，心智沙盘原型。第0号推机认知工作流，现实条件下就可以开展。风险来自人脑本身的主观幻觉，依靠审计、预测验证闭环、对抗性红队测试完成约束。&lt;/p&gt;&lt;p&gt;情景1，异构协同阶段。脑机接口实现碳硅系统信息互通，具备现实研究基础。身份分叉、会话劫持风险十分突出。&lt;/p&gt;&lt;p&gt;情景2，高度整合异构系统阶段。多类候选基质搭建大型自适应异构系统，属于未来工程设想。身份、故障、伦理层面存在大量未知。&lt;/p&gt;&lt;p&gt;情景3，宇宙尺度信息系统阶段。跨时空异构信息交互文明，属于高阶开放思辨，没有确定实现路径。&lt;/p&gt;&lt;p&gt;拓展思考。本模型不只局限地球碳硅背景，可以用来分析地外异构认知文明。外星文明不一定走先碳后硅的发展路线，可以直接起源于光子、量子介质的候选基质。同时依旧需要服从基质判据、映射协议、各类故障约束。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;全域总述&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;推演15尝试在物理基质、信息功能与主观体验与伦理治理之间建立跨层分析框架，并不宣称已经跳出还原唯物、纯粹唯心、传统功能主义的既有哲学立场，相关哲学定位有待后续系统性思想史研究。&lt;/p&gt;&lt;p&gt;不只讨论理想运行状态，完整梳理各类失效模式。真实系统必然伴随故障、损伤、衰败，理想模型只是特例。推演不只关注系统可以实现什么，同样重点推演系统如何走向失效。&lt;/p&gt;&lt;p&gt;第0号推机从概念，变成一套带有完整记录字段、失效推演、对抗性红队测试、复核、假说退出机制的可落地思考工具。正视人脑沙盘自带的幻觉风险，设置多层约束对抗确认偏误。&lt;/p&gt;&lt;p&gt;厘清左石右火符号的来源，属于人为构建的思想容器。符号效力来自人的思考，不是字形自带的宇宙魔力，分清隐喻和硬核推演。&lt;/p&gt;&lt;p&gt;把模型拓展为可以分析地外异构认知文明的通用思考工具。全部演化改为开放分支，拒绝单线进步史观，每一条路径同时推演收益和对应的失效风险。&lt;/p&gt;&lt;p&gt;整套体系保持约束。全部假说区分等级，设置竞争解释、观测预测、反例、降级退出条件，严防把思辨、隐喻直接升格为客观物理事实。&lt;/p&gt;&lt;p&gt;重要说明：本篇为概念纲领与思想实验集合，尚未完成H15-D完整数学定义，H15-H仿真尚未实际运行，第0号推机未开展实体运行测试，定量阈值有待后续研究补充。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;道统结语&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;石载其体，火启其序；推连异质，审证其真。&lt;/p&gt;&lt;p&gt;知其可成，亦知其可败；符号为镜，模型为尺；思想可以高飞，证据守住边界。&lt;/p&gt;&lt;p&gt;雷峰网 雷峰网&lt;/p&gt;</content>
-    <source>
-      <title>雷锋网</title>
-      <link rel="self" href="https://www.leiphone.com/feed"/>
-      <link rel="alternate" href="https://www.leiphone.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:7fa31e4b-b574-58a2-bd57-cd2b882be14a</id>
-    <title>帮听障骑手缩小收入差距，淘宝闪购“无声骑士”项目入选硅谷全球“创新图谱”</title>
-    <updated>2026-12-08T06:37:00.000Z</updated>
-    <author>
-      <name>雷锋网</name>
-    </author>
-    <published>2026-12-08T06:37:00.000Z</published>
-    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/fzh0XMQPChhQ0lY5.html"/>
-    <category term="AI"/>
-    <content type="html">&lt;p&gt;近期，淘宝闪购“无声骑士”AI项目获选硅谷全球“创新图谱2026”，成为中国科技公司唯一代表。&lt;/p&gt;&lt;p&gt;“创新图谱2026”聚焦在真实世界中运行、并拿出可量化成果的项目，尤其看重可规模化与全球影响力。包括非洲AI数学教育、AI工具加速新抗生素发现、灾害评估AI等在内，今年共有五个项目从200多个案例中脱颖而出。&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/37a6a3b2e076d7e3054ec222588e0e3aae7f86ecdb5afc70e50261460c6365ac.png" /&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;无声骑士”AI项目获选硅谷全球“创新图谱2026  图源：受访对象&lt;/span&gt;&lt;/p&gt;&lt;p&gt;作为AI解决真实问题的代表，获选案例在Semafor主办的“硅谷与世界”峰会现场展示。该峰会于今年首度举办，面向科技界，讨论AI如何重塑经济、政策与安全，包括亚马逊创始人杰夫·贝佐斯、OpenAI首席执行官Sam Altman等人出席。&lt;/p&gt;&lt;p&gt;据雷峰网了解，淘宝闪购“无声骑士”AI项目获选原因在于“帮助缩小了听障骑手的收入差距”。报道称，多伦多大学、加州大学圣巴巴拉分校和浙江大学的研究人员发现，“该工具缩小了大约三分之一的小时工资差距，是更广泛的无障碍环境建设的一部分。”&lt;/p&gt;&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/61ba5ee5b8f2bd112fc85712d5fc49bd6939a1b83efe90649c3ad8733bfb549f.png" /&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;淘宝闪购“无声骑士”AI致力于让听障骑士送外卖时“听得见、说得清、送得到”图源：受访对象&lt;/span&gt;&lt;/p&gt;&lt;p&gt;早在2020年，淘宝闪购就上线首版无障碍沟通功能，致力于为听障骑士打造公平友好的就业环境，随后持续完善至今。今年“国际残疾人日”，淘宝闪购宣布再次升级该功能：&lt;/p&gt;&lt;p&gt;在智能尾灯与智能手环联动下，通过手环震动，骑士听不见喇叭声，也能感知后方危险；AI预判可一键生成求助卡，覆盖绝大多数场景；通过电子沟通卡，语音现场实时转文字，骑士可与人来回互动不卡壳；智能电话外呼功能，让听障骑士也能打电话，自定义升级下可满足更多需求。&lt;/p&gt;&lt;p&gt;现在，从下单到送达，大家都知道服务的是无声骑士，让他们在出发前减少误解，在配送中可沟通和求助，遇到意外有预警提醒，日常生活也有持续保障。&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;</content>
     <source>
       <title>雷锋网</title>
       <link rel="self" href="https://www.leiphone.com/feed"/>
