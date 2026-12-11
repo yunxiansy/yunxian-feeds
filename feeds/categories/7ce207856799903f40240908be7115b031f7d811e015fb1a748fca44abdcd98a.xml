@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:90db934a-45fa-5688-9a58-5848b5bb7d29</id>
   <title>财经 — Feeds</title>
-  <updated>2026-12-09T16:00:00.000Z</updated>
+  <updated>2026-12-10T16:00:00.000Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -10,6 +10,159 @@
   <link rel="self" type="application/atom+xml" href="https://yunxiansy.github.io/yunxian-feeds/feeds/categories/7ce207856799903f40240908be7115b031f7d811e015fb1a748fca44abdcd98a.xml"/>
   <link rel="alternate" type="text/html" href="https://yunxiansy.github.io/yunxian-feeds/"/>
   <subtitle>Distinct stored items belonging to 财经</subtitle>
+  <entry>
+    <id>urn:uuid:28fc320a-81c8-5f75-8277-53c568e50f04</id>
+    <title>《一切如你所见》：当你可以看见一切，却为何远离了真相？</title>
+    <updated>2026-12-10T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-10T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/7a50383f-aa35-4949-8ce7-ceb208213ff4"/>
+    <category term="财经"/>
+    <content type="html">这部意在深入探察硅谷著名欺诈案件的纪录片，试图逼近真相、看穿真相，最终却让每一位观看者对“真相”产生了犹疑和困惑。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2f146dcb-5c0e-5c66-b237-8b08e098e7f4</id>
+    <title>《悲惨世界》：当欧洲人试图理解沙威</title>
+    <updated>2026-12-10T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-10T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/844403a4-825f-44b7-a624-9913683085e2"/>
+    <category term="财经"/>
+    <content type="html">影片中冉·阿让对沙威说：“一味追求秩序，就只会制造混乱”，此话显然另有指涉，然而对于许多欧洲人而言，秩序与混乱的讨论恐怕比这更复杂：如今欧洲的问题，是沙威太多，还是沙威太少了？</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:69464894-a96e-5ba7-aa0c-429112e92f42</id>
+    <title>风味因何而流传？</title>
+    <updated>2026-12-10T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-10T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/f9b7889f-d1e1-4ed5-9051-28a6fd3b50fb"/>
+    <category term="财经"/>
+    <content type="html">各地的饮食文化，归根结底都沉淀在细碎的一日三餐里。它也是一种朴素的生活信念，只要有人在意、有人惦念，就会一直传承。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:72ef6b7e-9ae6-5f98-a748-4622822a0c0d</id>
+    <title>从黄仁勋到梁杰财：美中博弈下华人的额外身份成本</title>
+    <updated>2026-12-10T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-10T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/8050d0c9-51bb-4d60-b4ec-a2765af9ec13"/>
+    <category term="财经"/>
+    <content type="html">邓聿文：一个华裔富豪的私生活成了美国的国家安全议题，一个普通中国移民的死亡却可能最终只是一条社会新闻，这一热一冷，放在目前美中关系的背景下，反映出华裔在美国社会可能面临的双重困境。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:78ea3674-83cc-5f66-b09c-02702085b669</id>
+    <title>慢热的品牌播客能为中国企业带来什么？</title>
+    <updated>2026-12-10T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-10T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/af729c88-1a01-447a-81ff-b004f9ada543"/>
+    <category term="财经"/>
+    <content type="html">黄磊：播客考验的不是企业追逐流行的速度，而是流量红利退去后，品牌是否具备持续、清晰地表达自身价值的能力。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:78effa55-885e-5110-a4fe-9831a1376711</id>
+    <title>从纽约到伦敦：梁杰财遇害事件与第一代华人的公民参与</title>
+    <updated>2026-12-10T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-10T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/6ebad436-7f32-4287-96bb-24fe475db173"/>
+    <category term="财经"/>
+    <content type="html">何越：纽约让我们看到了第一代华人经过多年公民实践所积累的社会组织能力，而即将在英国举行的声援活动，则可能让我们观察到部分大陆留学生与第一代华人如何迈出公民参与的第一步。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:a1731ae3-44aa-5c90-899a-bcba7631892d</id>
+    <title>存储股风浪正急，晶存科技逆风招股</title>
+    <updated>2026-12-10T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-10T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/bafb5ffc-933e-4ad5-9a05-4d612fc7d06b"/>
+    <category term="财经"/>
+    <content type="html">多家同业股票近期遭大举抛售，嵌入式存储产品制造商晶存科技下周挂牌时，股价或面临压力。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b5e1dfee-cd5a-5894-a837-22f18d7073bf</id>
+    <title>张颂仁：中国当代艺术应该向历史取经</title>
+    <updated>2026-12-10T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-10T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/3df8581b-1aa2-44eb-bdf9-df5b650a2e86"/>
+    <category term="财经"/>
+    <content type="html">他是中国当代艺术早期最重要的推手之一。他说，西方走出了对中国的好奇。中国艺术想找到主导地位，应该向历史取经。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f15430d8-60de-5833-b39e-3e0439f53b16</id>
+    <title>指挥家叶咏诗：让音乐走入更多人生</title>
+    <updated>2026-12-10T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-10T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/ddd0b310-6ebc-4afa-b25c-e54be7202236"/>
+    <category term="财经"/>
+    <content type="html">从年轻时在欧洲比赛崭露头角，到返回香港与本地乐团一起成长，几十年来，叶咏诗一直在探寻她自己的音乐道路。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
   <entry>
     <id>urn:uuid:37546803-590b-52dc-b107-028fe61b833f</id>
     <title>投资者爱上酸枣滋味 齐云山股价飙升</title>
@@ -113,23 +266,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:28d698f5-e3bc-5c9c-aaa8-699d42088c68</id>
-    <title>2027年中央经济工作会议和政策展望</title>
-    <updated>2026-12-08T16:00:00.000Z</updated>
-    <author>
-      <name>FT中文网</name>
-    </author>
-    <published>2026-12-08T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.ftchinese.com/story/fd44ed37-6c44-46de-8dbc-0c4e1b5ae7a3"/>
-    <category term="财经"/>
-    <content type="html">沈建光：展望2027年，需要特别关注的是外部形势更加严峻，出口能否持续增长的风险不容忽视，这也要求政策支持内需的措施更加迫切。</content>
-    <source>
-      <title>FT中文网</title>
-      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
-      <link rel="alternate" href="https://www.ftchinese.com/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:4171f9b0-2729-5dc9-ac11-cf48b881255b</id>
     <title>选后谈蓝白分合、胜败：新竹县与台北市</title>
     <updated>2026-12-08T16:00:00.000Z</updated>
@@ -140,74 +276,6 @@
     <link rel="alternate" href="https://www.ftchinese.com/story/c1f4e247-19ef-4d2a-9e7a-9068ecde3e90"/>
     <category term="财经"/>
     <content type="html">林原：国民党此次在经受“洋流”冲击后仍能保住北台湾的台北、新北与基隆，自有其策略成功之处。而其策略最不成功之处，则发生在新竹县。</content>
-    <source>
-      <title>FT中文网</title>
-      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
-      <link rel="alternate" href="https://www.ftchinese.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:4770d94a-3c5a-5a68-8c72-5b4d7a2ab161</id>
-    <title>扩大内需，首先要创造收入</title>
-    <updated>2026-12-08T16:00:00.000Z</updated>
-    <author>
-      <name>FT中文网</name>
-    </author>
-    <published>2026-12-08T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.ftchinese.com/story/0c7782dd-8a6e-4e07-81f3-3b657036b013"/>
-    <category term="财经"/>
-    <content type="html">刘海影：此次政治局会议提高了就业优先的政策地位，是值得欢迎的变化。但要从根本上解决内需不足问题，仍需要更深刻的经济政策转向。</content>
-    <source>
-      <title>FT中文网</title>
-      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
-      <link rel="alternate" href="https://www.ftchinese.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:4c1f156e-6cc5-52a4-a981-b07ae0a82ec5</id>
-    <title>重新审视2%的通胀目标</title>
-    <updated>2026-12-08T16:00:00.000Z</updated>
-    <author>
-      <name>FT中文网</name>
-    </author>
-    <published>2026-12-08T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.ftchinese.com/story/87557384-2bf4-4cea-bdcc-a7003cbbae4e"/>
-    <category term="财经"/>
-    <content type="html">孙丰伟：货币政策的智慧，不仅在于知道应当将通胀降至何处，更在于知道应当以怎样的速度、付出怎样的代价抵达那里。</content>
-    <source>
-      <title>FT中文网</title>
-      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
-      <link rel="alternate" href="https://www.ftchinese.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:9c1545d2-4ae4-507a-a3a5-81a3aada5be0</id>
-    <title>零元面馆争议：慈善、市场与公共治理的边界</title>
-    <updated>2026-12-08T16:00:00.000Z</updated>
-    <author>
-      <name>FT中文网</name>
-    </author>
-    <published>2026-12-08T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.ftchinese.com/story/598eafae-29ae-4482-a768-d00f0ae3b0fd"/>
-    <category term="财经"/>
-    <content type="html">周健：当一项公益活动可能影响周边商户的商业利益时，公共部门应当如何介入？慈善服务的对象又应当由谁来界定？</content>
-    <source>
-      <title>FT中文网</title>
-      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
-      <link rel="alternate" href="https://www.ftchinese.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:b73986e4-21cb-5c1c-ab64-1810c10e130d</id>
-    <title>从Minimax说起：不存在的AGI梦想</title>
-    <updated>2026-12-08T16:00:00.000Z</updated>
-    <author>
-      <name>FT中文网</name>
-    </author>
-    <published>2026-12-08T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.ftchinese.com/story/80e4d32a-f5bb-4aab-b004-181e54818348"/>
-    <category term="财经"/>
-    <content type="html">陈白：行业对于人工智能的技术讨论已经极为丰富，但人工智能究竟应该实现什么，还是一个非常模糊的命题。</content>
     <source>
       <title>FT中文网</title>
       <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
@@ -276,74 +344,6 @@
     <link rel="alternate" href="https://www.ftchinese.com/story/1f370a87-551c-4f89-9aee-f7912f85e559"/>
     <category term="财经"/>
     <content type="html">常红晓：目前公职人员的养老金标准远高于企业职工，更远高于包括农民在内的缺乏稳定就业的城乡居民。这不仅造成了巨大的财政负担，而且加剧了社保体系的阶层分割。</content>
-    <source>
-      <title>FT中文网</title>
-      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
-      <link rel="alternate" href="https://www.ftchinese.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:37bf5dc1-2fb1-58c8-97ee-8a1cd4dc4de2</id>
-    <title>2026年德国对华政策：“中等强国”心态贯穿始终的一年</title>
-    <updated>2026-12-07T16:00:00.000Z</updated>
-    <author>
-      <name>FT中文网</name>
-    </author>
-    <published>2026-12-07T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.ftchinese.com/story/1d5e140d-ecd0-4d78-aa43-b3aae7e94176"/>
-    <category term="财经"/>
-    <content type="html">张冬方：回顾2026年，默茨在调整对华政策时，面对“大国”如中国，德国一边保持对话，一边开始借助欧盟作为整体的力量，以强硬博取主动权。</content>
-    <source>
-      <title>FT中文网</title>
-      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
-      <link rel="alternate" href="https://www.ftchinese.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:92cd7bc0-0f77-5746-a69d-ed49cb709d4f</id>
-    <title>从自由贸易到管理型贸易（二）</title>
-    <updated>2026-12-07T16:00:00.000Z</updated>
-    <author>
-      <name>FT中文网</name>
-    </author>
-    <published>2026-12-07T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.ftchinese.com/story/3d771749-698b-463b-8246-bed4d684d576"/>
-    <category term="财经"/>
-    <content type="html">马晓野：各国二战后实践说明，一些政策手段与自由贸易理论在理念上或不兼容，但有助于克服缓解摩擦，使各国才可以迂回地向自由贸易理想目标逼进。</content>
-    <source>
-      <title>FT中文网</title>
-      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
-      <link rel="alternate" href="https://www.ftchinese.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:e734ea6f-049e-5959-93b9-8cc45ea5c629</id>
-    <title>“集中统一”还是“各显神通”？“一带一路”所展现的中国战略协调能力</title>
-    <updated>2026-12-07T16:00:00.000Z</updated>
-    <author>
-      <name>FT中文网</name>
-    </author>
-    <published>2026-12-07T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.ftchinese.com/story/d8ae4fbd-7915-4e6e-91b6-3187a7f2bd42"/>
-    <category term="财经"/>
-    <content type="html">成朝庭：在“一带一路”推进过程中，最高领导层能够制定宏伟的政治目标并实施大规模政策动员，但具体执行仍然依赖地方政府、企业、金融机构及其他行为体。</content>
-    <source>
-      <title>FT中文网</title>
-      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
-      <link rel="alternate" href="https://www.ftchinese.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:f04790db-deff-5f6b-b4eb-1032704e5528</id>
-    <title>宏力集团押注美国电池商 谋从钢材转型</title>
-    <updated>2026-12-07T16:00:00.000Z</updated>
-    <author>
-      <name>FT中文网</name>
-    </author>
-    <published>2026-12-07T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.ftchinese.com/story/a5d91378-3de1-4cd5-9f60-4e9e6f17f15d"/>
-    <category term="财经"/>
-    <content type="html">冷轧钢制品制造商宏力集团已同意以现金及股份支付8000万美元，收购美国高能量密度电池制造商Xell Energy的20%股权。</content>
     <source>
       <title>FT中文网</title>
       <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
