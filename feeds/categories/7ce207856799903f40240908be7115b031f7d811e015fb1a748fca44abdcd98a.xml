@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>urn:uuid:90db934a-45fa-5688-9a58-5848b5bb7d29</id>
+  <title>财经 — Feeds</title>
+  <updated>2026-12-17T16:00:00.000Z</updated>
+  <author>
+    <name>Feeds</name>
+  </author>
+  <generator uri="https://github.com/llun/feeds">FeedsFetcher</generator>
+  <link rel="self" type="application/atom+xml" href="https://yunxiansy.github.io/yunxian-feeds/feeds/categories/7ce207856799903f40240908be7115b031f7d811e015fb1a748fca44abdcd98a.xml"/>
+  <link rel="alternate" type="text/html" href="https://yunxiansy.github.io/yunxian-feeds/"/>
+  <subtitle>Distinct stored items belonging to 财经</subtitle>
+  <entry>
+    <id>urn:uuid:323ee368-b292-5726-ae46-da3233ac37ab</id>
+    <title>金正恩外交策略：哄中、诱美、亲俄、反韩、敲日</title>
+    <updated>2026-12-17T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-17T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/c960393b-ab32-4649-bc0d-1e5f4a0e35e8"/>
+    <category term="财经"/>
+    <content type="html">叶胜舟：金正恩执政以来，将朝中、朝俄、朝古的关系分别定位于历史传统、现实需求、长期价值，用一手硬、一手软对待美国，对特朗普第二个任期实现美朝关系历史性突破冷静对待。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:480224cb-b514-5e7f-92e8-fe5ebec6e0bc</id>
+    <title>殡葬业的超额利润从何而来？</title>
+    <updated>2026-12-17T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-17T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/b786b194-242f-41ab-8a2e-7c82f47d7330"/>
+    <category term="财经"/>
+    <content type="html">周健：福寿园事件，舆论的注意力大多落在“内斗”和“天价墓”上。但更值得追问的是一个结构性问题：与每个人息息相关的殡葬行业，为什么会变成暴利行业？</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:6078df12-f377-5c77-8a41-20f72aa42d8b</id>
+    <title>收入骤降，亿航智能寻求多元化突围</title>
+    <updated>2026-12-17T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-17T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/bb64b3d9-c8c7-4400-993c-10cc3cbc1aa8"/>
+    <category term="财经"/>
+    <content type="html">中国低空经济发展急刹车，亿航智能第三季度仅交付三架旗舰电动垂直起降飞行器（eVTOL）。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:a221bd37-0811-59c3-b01e-9d82e9121324</id>
+    <title>征伐与撤退：罗马帝国在苏格兰留下了什么？</title>
+    <updated>2026-12-17T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-17T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/a68f36d9-7257-477f-8588-63c9054c7144"/>
+    <category term="财经"/>
+    <content type="html">苏格兰国家博物馆的特展试图追问一个尚无定论的问题：罗马帝国的军队曾经一次又一次对苏格兰发起军事推进，却为何没能将其转化为长久统治。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:a23d3303-2d14-50c8-9b57-ebc6bcbb3833</id>
+    <title>首届卡塔尔四年展重新打捞季风与水域的记忆</title>
+    <updated>2026-12-17T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-17T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/1f1f1982-f67d-4e49-8e2e-e41f2c2e0bdc"/>
+    <category term="财经"/>
+    <content type="html">从霍尔木兹海峡因战火而骤然降临的寂静，到跨越印度洋的季风航线，首届卡塔尔四年展有意识地跳出了欧美中心主义的策展框架，多哈的野心显然不止于收藏欧美艺术大师们的纪念碑。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:aba8a021-22e2-50ca-92b9-5b7e6ca095ad</id>
+    <title>从流量到信任：2026年全球传播的三个关键词</title>
+    <updated>2026-12-17T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-17T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/c1bc95af-813a-4417-af2d-bcdf7748df25"/>
+    <category term="财经"/>
+    <content type="html">赵莹：人工智能让信息生产和分发变得更容易，企业却越来越难以获得公众信任。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c1de4aff-d293-5b5c-89b3-061e1c8e9e40</id>
+    <title>刘晓禹：音乐没有固定且完美的诠释方式</title>
+    <updated>2026-12-17T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-17T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/8b6cf444-5dc8-4905-9c0d-28539149732c"/>
+    <category term="财经"/>
+    <content type="html">在这位钢琴家的眼中，音乐是一种能与人交谈的艺术，相比于能否达到某种标准或者演奏是否完美，更重要的是它带来了什么样的情感体验。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d90578d2-4c94-59dc-8bb3-88ddefa447a7</id>
+    <title>对话刘建华：窑火烧灼，泥土生长</title>
+    <updated>2026-12-17T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-17T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/ed85de64-54fc-4dac-b5f3-e64d77906651"/>
+    <category term="财经"/>
+    <content type="html">这位艺术家表示，与泥土和窑火经年累月地打交道，让他的创作不断积蓄着新的可能，在“瑕疵”与“不可测”之中，持续发现丰富的质感。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:dfea8a4e-bfe9-588d-8d00-38ccf9146995</id>
+    <title>梁杰财遇害，讨回公道为什么这么难？</title>
+    <updated>2026-12-17T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-17T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/41050e97-49d7-4bcd-90f2-2a521dcf0e01"/>
+    <category term="财经"/>
+    <content type="html">董一夫：梁杰财遇害，凸显了亚裔在当下美国种族政治中的两难境地。但此次美国亚裔群体展开的规模空前的动员和踊跃的发声，在追求正义和争取亚裔平等权利的道路上迈出了有历史意义的一步。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:3e6418e0-8ebb-5994-b117-8331567cd5fb</id>
+    <title>每周时事分析：中美在缓和经济竞争中博弈</title>
+    <updated>2026-12-16T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-16T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/9cbcb970-d826-43aa-b3ca-dea9bc12efb2"/>
+    <category term="财经"/>
+    <content type="html">曹辛：G20峰会中最重要的中美两国在试图缓和与管理两国间的经济和高科技领域竞争，但目前尚未见到实质性成果，这可能需要进一步博弈。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:6f069864-20cf-5a6d-b752-526ab8d7bb41</id>
+    <title>2027年的公关，要从被报道转向被喜欢</title>
+    <updated>2026-12-16T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-16T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/cfbf354f-81b3-499f-8b88-02b3d2072ef5"/>
+    <category term="财经"/>
+    <content type="html">杨方曦：“被喜欢”包含三层含义——公司提供的信息对别人有价值，公司的存在让所在行业变得更有意思，公司身上还有外界希望了解的东西。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7dd2e78a-b0b1-5d23-9a28-2c54e43017f2</id>
+    <title>G20透视：三种治理模式，一场全球竞争，谁将塑造人工智能的未来规则？</title>
+    <updated>2026-12-16T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-16T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/ebab797c-6f22-45d7-83ed-b031f23abdfa"/>
+    <category term="财经"/>
+    <content type="html">杜毓斌：从佛罗里达的多拉尔到明年冬天的曼彻斯特，英国能否凭借“自愿护栏”与“务实斡旋”弥合中美欧之间的深层裂痕，仍是巨大的未知数。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:91b17d37-a92a-5e95-b7f6-62ba6e003a86</id>
+    <title>善用互联互通机制和离岸市场稳慎推进资本项目开放</title>
+    <updated>2026-12-16T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-16T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/66dc287b-0f16-4039-99e4-56a7ff666888"/>
+    <category term="财经"/>
+    <content type="html">方翔、刘洋：多年来，资本账户政策是学界、业界和政策界经久不衰的议题，中国对资本项目的开放始终保持审慎。这其中有何理据，又当如何看待？</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:9e880771-3715-5293-af53-a308f1761bb9</id>
+    <title>中国企业“走出去”，舆情风险不可忽视</title>
+    <updated>2026-12-16T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-16T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/5ffeb84b-bff7-4c57-acc9-242f088959ab"/>
+    <category term="财经"/>
+    <content type="html">刘远举：当今全球信息流动已经超越了国界。发生在中国境内的负面新闻，会影响到在国外上市的中国企业。反之，企业在海外的声誉危机也可能蔓延到国内。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:aa7ecbad-8e00-5f78-b78e-b6ca7dd1193a</id>
+    <title>纽约地铁命案会怎样影响美国留学？</title>
+    <updated>2026-12-16T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-16T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/27cdc818-1bd2-41fe-915e-797bf1700bad"/>
+    <category term="财经"/>
+    <content type="html">窦文宇：梁案对中国家庭留学决策的影响，来自两种变化的叠加。对美国高校而言，化解安全焦虑靠的不是公关措辞，而是看得见、可验证的保障。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:dea2d599-ac27-5755-91ed-b08a208bf49b</id>
+    <title>展望中美关系：迈向大国功能型相互依赖</title>
+    <updated>2026-12-16T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-16T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/38f49df7-0f38-46e8-ab56-b0b19169b26b"/>
+    <category term="财经"/>
+    <content type="html">王英良：今年，中美关税摩擦与双向直接投资议题热度下降，然而在需要双方共同行动的领域上的合作与对话却显著升温，</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:fa93c0d3-545f-562e-9c7e-a35ccfb64494</id>
+    <title>杀害梁杰财的黑人青年应该被判死刑吗？</title>
+    <updated>2026-12-16T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-16T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/805c7706-0373-4476-a573-272bd37f4368"/>
+    <category term="财经"/>
+    <content type="html">张千帆：梁杰财的生命已不可挽回，但除非能证明肇事的黑人青年生命没有任何内在价值，或尽管这么年轻，已经不可能通过教育、感化、矫治等各种手段变好，那么动用死刑只是让国家再杀一个人而已。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:6f7a7828-24fb-5896-bb23-a7b67efda298</id>
+    <title>二手车贷急跳水 易鑫全年利润料大跌</title>
+    <updated>2026-12-15T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-15T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/c170cab6-320a-44aa-aca5-331ba85530a0"/>
+    <category term="财经"/>
+    <content type="html">易鑫上半年盈利增近三成，年底却发出盈警。二手车融资急缩，加上集团信用拨备增加，令全年盈利承压。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d677de57-b206-5a41-a2f6-f59e03475aba</id>
+    <title>逾万人走上伦敦街头： 拒绝暴力， 不再沉默！——亲历伦敦“与Jacky同行”和平悼念大游行</title>
+    <updated>2026-12-15T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-15T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/6fc4fe37-7d48-4f88-bc76-b7493bfad7b2"/>
+    <category term="财经"/>
+    <content type="html">静楠：超过1.2万人走上伦敦街头，悼念梁杰财，呼吁司法公正，也为亚裔社区的安全与尊严发声。这场由民众自发组织、主要通过社交媒体协调的草根行动，在伦敦亚裔社区中实属罕见。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f375c67b-4fd7-55de-bbd4-303be7bd0006</id>
+    <title>梁杰财案会导致海外华人右转吗？</title>
+    <updated>2026-12-15T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-15T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/47978dc8-934c-4187-8545-c65ee2732aac"/>
+    <category term="财经"/>
+    <content type="html">魏城：针对梁杰财的惨死，美国民主党某些大佬表态迟缓，甚至一直沉默，与特朗普的高调介入形成鲜明对照。这会不会影响海外华人的政治取向？</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+</feed>
