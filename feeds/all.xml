@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:ae35d530-0f0b-5ed4-9b36-4bc049ef4fcc</id>
   <title>All Items — Feeds</title>
-  <updated>2026-12-18T16:46:50.340Z</updated>
+  <updated>2026-12-18T21:08:38.183Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -13,11 +13,11 @@
   <entry>
     <id>urn:uuid:bc2337d6-e6f5-5306-b1d5-4bc14ddd4567</id>
     <title>SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化</title>
-    <updated>2026-12-18T16:46:50.340Z</updated>
+    <updated>2026-12-18T21:08:38.183Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.340Z</published>
+    <published>2026-12-18T21:08:38.183Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;blockquote&gt;
@@ -371,11 +371,11 @@ QPS
   <entry>
     <id>urn:uuid:0f874105-68fd-573a-97a9-f6163a47cc43</id>
     <title>如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界</title>
-    <updated>2026-12-18T16:46:50.339Z</updated>
+    <updated>2026-12-18T21:08:38.182Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.339Z</published>
+    <published>2026-12-18T21:08:38.182Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html"/>
     <category term="AI"/>
     <content type="html">&lt;blockquote&gt;
@@ -482,11 +482,11 @@ QPS
   <entry>
     <id>urn:uuid:64ff4492-b697-5bbb-ad9f-48b69293e53c</id>
     <title>从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路</title>
-    <updated>2026-12-18T16:46:50.339Z</updated>
+    <updated>2026-12-18T21:08:38.182Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.339Z</published>
+    <published>2026-12-18T21:08:38.182Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;算法工程师的一天是“改代码—提交训练—等待—看日志—决定下一步”，过程中还经常被打断。我们团队从 Karpathy 的 AutoResearch 出发，经过三次架构重构，搭建出一套可在企业云端训练平台使用的算法研究自进化系统：系统从单线程 LOOP 探索升级为 CyclicGraph Engine 图探索架构，用状态机保证长周期运行的稳定性，并通过“业务知识库 + 真实大闭环 + 经验自动沉淀”实现系统自进化、越用越好用。&lt;/p&gt;
@@ -611,11 +611,11 @@ QPS
   <entry>
     <id>urn:uuid:208b4fc1-be14-5ba4-b182-311eef3005bc</id>
     <title>美团 LongCat-2.5 正式开源：从看见，到抵达</title>
-    <updated>2026-12-18T16:46:50.338Z</updated>
+    <updated>2026-12-18T21:08:38.181Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.338Z</published>
+    <published>2026-12-18T21:08:38.181Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团正式开源 LongCat-2.5，采用 MIT 协议，支持商用推理部署与二次训练，无需额外授权。&lt;/p&gt;
@@ -660,11 +660,11 @@ QPS
   <entry>
     <id>urn:uuid:d42a0d5d-e892-5c41-a86b-4a737e96c64a</id>
     <title>美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型</title>
-    <updated>2026-12-18T16:46:50.338Z</updated>
+    <updated>2026-12-18T21:08:38.181Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.338Z</published>
+    <published>2026-12-18T21:08:38.181Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团正式发布 &lt;strong&gt;LongCat-2.5&lt;/strong&gt;，这是一个面向长程智能体任务的原生多模态模型。模型总参数量为 &lt;strong&gt;1.6 万亿&lt;/strong&gt;，每个 token 激活约 &lt;strong&gt;480 亿&lt;/strong&gt;参数，在 LongCat-2.0 的基础上进一步强化了原生视觉理解与智能体编程能力。&lt;/p&gt;
@@ -758,11 +758,11 @@ QPS
   <entry>
     <id>urn:uuid:46633898-3ef5-540c-879c-336d230fbac6</id>
     <title>《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践</title>
-    <updated>2026-12-18T16:46:50.337Z</updated>
+    <updated>2026-12-18T21:08:38.180Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.337Z</published>
+    <published>2026-12-18T21:08:38.180Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;《Agent评测白皮书》系列关注如何将评测方法落到实际项目中。在系列第一篇《&lt;a href="https://tech.meituan.com/2026/09/10/Agent-Evaluation-White-Paper-01.html" target="_blank"&gt;Agent评测全览&lt;/a&gt;》中，我们介绍了评测体系的整体构成，以及评测体系与 Agent 相互促进的两条迭代闭环。&lt;/p&gt;
@@ -938,11 +938,11 @@ QPS
   <entry>
     <id>urn:uuid:7eaa0935-6a2f-5673-88e7-683e09a0e958</id>
     <title>EMNLP 2026 | 美团技术团队学术论文精选</title>
-    <updated>2026-12-18T16:46:50.336Z</updated>
+    <updated>2026-12-18T21:08:38.180Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.336Z</published>
+    <published>2026-12-18T21:08:38.180Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;EMNLP 2026 是国际计算语言学协会（Association for Computational Linguistics, ACL）举办的自然语言处理经验方法会议，是自然语言处理与计算语言学领域的国际顶级学术会议之一。&lt;/p&gt;
@@ -1060,11 +1060,11 @@ QPS
   <entry>
     <id>urn:uuid:556de742-95ca-5d02-91f9-cc1c6d44dbe0</id>
     <title>从模仿到自我纠错：Keeta客服模型的RSI实践</title>
-    <updated>2026-12-18T16:46:50.333Z</updated>
+    <updated>2026-12-18T21:08:38.177Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.333Z</published>
+    <published>2026-12-18T21:08:38.177Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。归因把工具和 SOP 的问题剔出去，只让模型学自己的错；修复按事发时的 SOP 构造，训练混合多个 SOP 版本，让模型照着输入里的规则办事；OPSD 的特权信息则是巡检的归因信息。五轮迭代后，31B 模型的 Bad Case 率下降到了线上强模型的一半以下，在线上满意度小幅超过线上强模型&lt;/p&gt;
@@ -1255,11 +1255,11 @@ QPS
   <entry>
     <id>urn:uuid:8da2d2f9-d306-5257-8d89-14540aa84ab4</id>
     <title>从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践</title>
-    <updated>2026-12-18T16:46:50.333Z</updated>
+    <updated>2026-12-18T21:08:38.176Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.333Z</published>
+    <published>2026-12-18T21:08:38.176Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。&lt;/p&gt;
@@ -1340,11 +1340,11 @@ QPS
   <entry>
     <id>urn:uuid:52179204-e81e-5929-962c-5420cabeb7d1</id>
     <title>让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践</title>
-    <updated>2026-12-18T16:46:50.332Z</updated>
+    <updated>2026-12-18T21:08:38.175Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.332Z</published>
+    <published>2026-12-18T21:08:38.175Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;本文分享美团在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。&lt;/p&gt;
@@ -1442,216 +1442,27 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:e486c8bd-e9e4-5efa-8999-089f63980d92</id>
-    <title>谷歌官宣Helium</title>
-    <updated>2026-12-18T16:45:02.000Z</updated>
+    <id>urn:uuid:1dea39de-f8e2-50ea-8515-a6ce35ef8b36</id>
+    <title>一加15海外版免费领取3个月gemini pro有大佬研究吗</title>
+    <updated>2026-12-18T21:07:10.000Z</updated>
     <author>
-      <name>Minax</name>
+      <name>cznorth</name>
     </author>
-    <published>2026-12-18T16:45:02.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387926"/>
+    <published>2026-12-18T21:07:10.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388288"/>
     <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;并且附上了官方的对比表，是Hydrogen的替代者无疑了&lt;br /&gt;
-&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/4/5/5/45531aa06daa067f4eef822e69157f63805c2d1c.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/9c08e3965b9418e6ae6c16b7379fbd4cb01f26eab18d7d3c73ca145509ef947a.jpg" alt="IMG_3543" width="293" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/9c08e3965b9418e6ae6c16b7379fbd4cb01f26eab18d7d3c73ca145509ef947a.jpg, https://yunxiansy.github.io/yunxian-feeds/media/a8051a5214d60afdca4e0cdda52ace233429e7b8cb2a5531c4284a6b42496824.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/f952874b6b41979aa215c25205f2aa9a8bec97a6e27a8356949abbe227ba7bfc.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;
-&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/f/7/5/f75533ff3a214c8133e26fa0ae8471701224e5dc.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/f97333a0b2ed327692e9baed8612c719f8820228392b8e4cb1b0d8318ef70c41.png" alt="HZ1RDWjbAAE1u3r" width="690" height="382" srcset="https://yunxiansy.github.io/yunxian-feeds/media/f97333a0b2ed327692e9baed8612c719f8820228392b8e4cb1b0d8318ef70c41.png, https://yunxiansy.github.io/yunxian-feeds/media/bb43b07a8dde8be78d4aa1c42f59399677f5b5e00d2306647f2b9cf10cbed5c4.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/55295fccdde2548aef96509b2110f01576d34a5e5c03c2c9e66a0366d8f5c8de.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387926"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:01b3625a-2bd4-548d-8261-49e08ce2b35c</id>
-    <title>CPA只登了3个日抛号，用一会被降智了，鹈鹕蹬单车变得非常抽象</title>
-    <updated>2026-12-18T16:43:55.000Z</updated>
-    <author>
-      <name>neri</name>
-    </author>
-    <published>2026-12-18T16:43:55.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387920"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;晚上蹬了一会一直弹 Selected model is at capacity. Please try a different model. 529错误，什么活都没干。跑了个鹈鹕没绷住 &lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/fc2ef8812c69547a675ba64cbf3afa19bf8932a85045640c5ec5473ec3ece213.png" title=":rofl:" alt=":rofl:" loading="lazy" width="20" height="20" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/2c168a45674845aa4f2374c84d9cde3fd523f28e676b5892edd5729d506e5e7d.webp" alt="PixPin_2026-12-19_00-41-29" width="656" height="462" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://yunxiansy.github.io/yunxian-feeds/media/0abbcb4e83bf09a097544d034b6b988d122d2e46fac5d254a12028ca8768dd14.jpg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/6655ca6889806ed5ef303573adba41e0367b67bc1c8b050ed822c1a4736109f6.jpg" alt="image" width="671" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/6655ca6889806ed5ef303573adba41e0367b67bc1c8b050ed822c1a4736109f6.jpg, https://yunxiansy.github.io/yunxian-feeds/media/4429101caa35f5bc21091fe150bd3cbc891189892cea677b7cde8cecdae46d7c.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/0abbcb4e83bf09a097544d034b6b988d122d2e46fac5d254a12028ca8768dd14.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387920"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:3aace72c-ca0d-55db-b19a-d50e0a3c4949</id>
-    <title>web端的hydrogen已经下了</title>
-    <updated>2026-12-18T16:41:16.000Z</updated>
-    <author>
-      <name>⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣔⣲⣒⢢⡀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⡡⠤⠖⠉⣻⣉⣀⢈⠒⠀⢢⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠠⠚⢀⡴⢚⣽⠇⠀⠲⣭⠑⢦⡈⠈⣆⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⡠⠓⠔⠋⢠⡞⡁⠀⠀⢠⡌⢳⡄⢹⠒⢽⠖⠆⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⣠⣴⢿⡎⠀⠀⡟⡴⣇⠀⠀⣼⠉⢦⣻⠘⢧⣾⣶⣾⣦⡀⠀⠀⠀⠀ ⠀⠀⠀⠘⠢⠤⣤⣧⡆⠀⡟⣤⢼⡶⠴⠟⢐⣲⣻⡆⢀⡿⣤⣤⠤⠜⠀⠀⠀⠀ ⠀⠀⠀⠀⢠⢶⡽⣹⡿⣦⣹⠘⠛⠇⢀⢀⠘⠙⣽⣀⡾⢥⡹⣻⣳⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠈⠫⠴⠯⢴⣃⡨⠦⠤⠤⠤⠬⠤⠲⣉⣰⢧⡬⠷⠬⠃⠀⠀⠀⠀⠀</name>
-    </author>
-    <published>2026-12-18T16:41:16.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387916"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://yunxiansy.github.io/yunxian-feeds/media/2ecfb7a23ed5591c0971d47827d2bc20b3bb0addc9f37d30584e23819f485a28.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/f82704d81de65c86ed0e87a0aa9c6c7d5beed312eefa245c568423abf01e260d.png" alt="image" width="690" height="444" srcset="https://yunxiansy.github.io/yunxian-feeds/media/f82704d81de65c86ed0e87a0aa9c6c7d5beed312eefa245c568423abf01e260d.png, https://yunxiansy.github.io/yunxian-feeds/media/2ecfb7a23ed5591c0971d47827d2bc20b3bb0addc9f37d30584e23819f485a28.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/2ecfb7a23ed5591c0971d47827d2bc20b3bb0addc9f37d30584e23819f485a28.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;
-被helium替代了&lt;br /&gt;
-所以官方对helium的定位就是更好的hydrogen吗&lt;br /&gt;
-听说token效率暴涨，大家体验如何&lt;p&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;4 posts - 3 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387916"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:48122ae3-ffeb-5505-bbe8-d42d6e99afab</id>
-    <title>gemini命名</title>
-    <updated>2026-12-18T16:40:44.000Z</updated>
-    <author>
-      <name>kyogrei</name>
-    </author>
-    <published>2026-12-18T16:40:44.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387913"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;哈基米新出的氦模型居然没有4了，直接就是Gemini Helium，谷歌要在元素周期表的路上一去不返了吗&lt;br /&gt;
-元素→同位素→单质→化合物→有机化合物，用不完，根本用不完&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;2 posts - 2 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387913"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:4d1c78e8-a83d-5f4b-b016-828dad53b72e</id>
-    <title>谷歌新模型Helium发布了，web和Antigravity都可以用了。</title>
-    <updated>2026-12-18T16:40:40.000Z</updated>
-    <author>
-      <name>SamAltman1</name>
-    </author>
-    <published>2026-12-18T16:40:40.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387912"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;蹲一下大佬测试，对齐的4 Hydrogen，希望能有较大提升。&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387912"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:e4852c0b-7f32-502c-baf1-d5db935074b9</id>
-    <title>gemini helium 雨夜便利店 &amp; 渔港测试</title>
-    <updated>2026-12-18T16:38:00.000Z</updated>
-    <author>
-      <name>LoveForever</name>
-    </author>
-    <published>2026-12-18T16:38:00.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387904"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;antigravity + helium high，跑了30分钟左右，看前端效果来说中规中矩，可能是没拉到xigh？&lt;br /&gt;
-额度倒是耐用，5小时只用了17%&lt;/p&gt;
-&lt;p&gt;便利店&lt;br /&gt;
-&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/5/8/1/581e3446e11f1194b45c8d7e76396bde2c8b82cf.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/74bdf1c028cc4ff7213816c7f46b371107ed0ad2fb16ef72bfdb2789793c729a.jpg" alt="image" width="642" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/74bdf1c028cc4ff7213816c7f46b371107ed0ad2fb16ef72bfdb2789793c729a.jpg, https://yunxiansy.github.io/yunxian-feeds/media/39711933a985c341d097635aa389ec7d70c5a6298dd32559edf7caa8aa23c91d.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/ff631a41caec6bf8e5bd2b36b2ef23dccad324fbbb46424547f187072b3c0065.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;渔港：&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/a/e/3/ae3797d6bf480228f5c7f5d79d4269c85322fe98.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/975c7f0fabdde560aad70f13d5697a475058421c441de91d920e2cde4fca886a.jpg" alt="image" width="586" height="499" srcset="https://yunxiansy.github.io/yunxian-feeds/media/975c7f0fabdde560aad70f13d5697a475058421c441de91d920e2cde4fca886a.jpg, https://yunxiansy.github.io/yunxian-feeds/media/f9ef94b2de940bf715e6be5b876ecb04ef45de0909d5d450beb50e7b84340634.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/2a16cb9601f3d7a125c7e12451a05cf5a1489d257de34bcbec7fd31c3f1574d3.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;之前ds-4.1-1214 high的：&lt;/p&gt;&lt;aside&gt;
-  &lt;div&gt;
-    &lt;div&gt;&lt;/div&gt;
-    &lt;img alt="" width="24" height="24" src="https://yunxiansy.github.io/yunxian-feeds/media/d7d9d5a2ddbb7c8006431a6f16ad331c6c2d93edd7905002516d62e33fe348d7.png" /&gt;
-    &lt;div&gt;
-      &lt;a href="https://linux.do/t/topic/3361272"&gt;deepseek-v4.1-flash-1214 雨夜便利店 &amp;amp; 渔港测试&lt;/a&gt; &lt;a href="https://linux.do/c/domestic/98"&gt;&lt;span&gt;
-  
-
-&lt;span&gt;国产替代&lt;/span&gt;&lt;/span&gt;&lt;/a&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
-  &lt;blockquote&gt;
-    deepseek harness + 官方api，试了下，挺不错的，不过还是贵，花了近30块 
- &lt;a href="https://cdn3.ldstatic.com/original/4X/3/c/8/3c8d3bb80176f22dc748a0d76bd1cfbe9a46daac.png"&gt;[image]&lt;/a&gt; 
-渔港 
- &lt;a href="https://cdn3.ldstatic.com/original/4X/3/b/9/3b9b2856e8f911be427b0f4ae2744bd54fb2d32b.jpeg"&gt;[image]&lt;/a&gt; 
-雨夜便利店 
- &lt;a href="https://cdn3.ldstatic.com/original/4X/9/1/e/91eb30db684c18ec60d59d7e8133b64d12871207.jpeg"&gt;[image]&lt;/a&gt;
-  &lt;/blockquote&gt;
-&lt;/aside&gt;
-
-            &lt;p&gt;&lt;small&gt;5 posts - 5 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387904"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:620fa36f-8dcc-52e1-84df-e5fd3c6b22ff</id>
-    <title>clash party最近体验有点差</title>
-    <updated>2026-12-18T16:37:59.000Z</updated>
-    <author>
-      <name>NICAI</name>
-    </author>
-    <published>2026-12-18T16:37:59.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387903"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/617fa7cedc5817351b31ab10c643371cdb55c4d1fdf57de9a3b0a246f95232a0.gif" alt="converted" width="690" height="369" /&gt;&lt;br /&gt;
-比如这个订阅无法点击问题，都&lt;a href="https://github.com/mihomo-party-org/clash-party/issues/2306?utm_source=chatgpt.com"&gt;一个月之前的issue&lt;/a&gt;了，预览版倒是早推送了，但怎么现在还没推送正式版，懒得重装个预览版结果现在还没等到正式修复&lt;/p&gt;
-&lt;p&gt;另外之前还能可视化编辑规则，这功能居然还取消了&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;5 posts - 5 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387903"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:21707836-20bf-5e14-b758-0588952912a0</id>
-    <title>Helium 跑分</title>
-    <updated>2026-12-18T16:37:40.000Z</updated>
-    <author>
-      <name>Angelic layer</name>
-    </author>
-    <published>2026-12-18T16:37:40.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387901"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/f/7/5/f75533ff3a214c8133e26fa0ae8471701224e5dc.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/f97333a0b2ed327692e9baed8612c719f8820228392b8e4cb1b0d8318ef70c41.png" alt="HZ1RDWjbAAE1u3r" width="690" height="382" srcset="https://yunxiansy.github.io/yunxian-feeds/media/f97333a0b2ed327692e9baed8612c719f8820228392b8e4cb1b0d8318ef70c41.png, https://yunxiansy.github.io/yunxian-feeds/media/bb43b07a8dde8be78d4aa1c42f59399677f5b5e00d2306647f2b9cf10cbed5c4.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/55295fccdde2548aef96509b2110f01576d34a5e5c03c2c9e66a0366d8f5c8de.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;8 posts - 8 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387901"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:3b56a345-392b-5ec5-b6e0-aa9a29be5d0c</id>
-    <title>Gemini Helium 模型卡与跑分</title>
-    <updated>2026-12-18T16:35:19.000Z</updated>
-    <author>
-      <name>残滓</name>
-    </author>
-    <published>2026-12-18T16:35:19.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387894"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;aside&gt;
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/3/c/d/3cd1a7e33d013d6a1dab3ed90a1cec1c0cab0b0a.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/63f8c7f745f49daf992041e35d15e89f50c23818f9f7737ccec1d58e5546ad65.jpg" alt="Screenshot_2026-12-19-05-02-35-85_96b26121e545231a3c569311a54cda96" width="229" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/63f8c7f745f49daf992041e35d15e89f50c23818f9f7737ccec1d58e5546ad65.jpg, https://yunxiansy.github.io/yunxian-feeds/media/55cbb8881b98577b60aa28b1cd3a04c90198391bdefb89c9898626e314b2530f.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/5b90098d24fb753c628eb67a18c199344f6962098cf388ebd854d600a69b0ddd.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;aside&gt;
   &lt;header&gt;
-      &lt;img src="https://blog.google/static/blogv2/images/favicon.ico?version=pr20261214-1839" alt="" width="32" height="32" /&gt;
+      &lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/efd00eb8e71de941c46978adf5f9c2e5c926fc2297c87bb3fa8134cea18749e2.png" alt="" width="64" height="64" /&gt;
 
-      &lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" target="_blank"&gt;Google – 18 Dec 26&lt;/a&gt;
+      &lt;a href="https://one.google.com/offer/terms-and-conditions/oneplus_3month_trial_2025?g1_landing_page=0" target="_blank"&gt;one.google.com&lt;/a&gt;
   &lt;/header&gt;
 
   &lt;article&gt;
-    &lt;div&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/54469fa11ba9501906b803be9a817a0cb76767497b75f158efc7c8cb18e6730d.jpg" alt="" width="690" height="387" /&gt;&lt;/div&gt;
+    
 
-&lt;h3&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" target="_blank"&gt;Introducing Gemini Helium&lt;/a&gt;&lt;/h3&gt;
+&lt;h3&gt;&lt;a href="https://one.google.com/offer/terms-and-conditions/oneplus_3month_trial_2025?g1_landing_page=0" target="_blank"&gt;Google One 会员资格优惠条款&lt;/a&gt;&lt;/h3&gt;
 
-  &lt;p&gt;Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.&lt;/p&gt;
 
 
   &lt;/article&gt;
@@ -1663,54 +1474,10 @@ QPS
 
   &lt;div&gt;&lt;/div&gt;
 &lt;/aside&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/a/5/6/a56e2abcad3c32a67f84f3985215bd024cf28457.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ce22d12688cb1aae760a67ad3c546df8eb432800a0487d7342d8215258c6203b.png" alt="image" width="690" height="382" srcset="https://yunxiansy.github.io/yunxian-feeds/media/ce22d12688cb1aae760a67ad3c546df8eb432800a0487d7342d8215258c6203b.png, https://yunxiansy.github.io/yunxian-feeds/media/3c08a0494c0ddc25f65ea5ddebf078a812368e17bbb5b1b8af2a9b0160387294.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/8efcd1656d516a6575c6910af6f641a6595ee593104cd8ed95fb6d287d3f66db.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;5 posts - 3 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387894"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:8bea89b8-07d1-5c67-8480-0926ad301904</id>
-    <title>厚礼蟹，好不容易通过了龟壳还有下一关？</title>
-    <updated>2026-12-18T16:34:48.000Z</updated>
-    <author>
-      <name>王德法</name>
-    </author>
-    <published>2026-12-18T16:34:48.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387892"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;就在刚刚也是走了狗运成功通过甲骨云 &lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/3c53c0a239275aca44d14fc4db09838c568689119032f0a9c69f6c5dbc499018.png" title=":star_struck:" alt=":star_struck:" loading="lazy" width="20" height="20" /&gt;，但要登陆的时候傻眼了，由于不太清楚流程，通过是通过了但下一步登录的时候需要账号名，注册的时候根本没想着能通过所以根本没注意账号名怎么办啊佬们&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;4 posts - 4 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387892"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:93bda035-7595-56a3-9428-c7116a18ac48</id>
-    <title>大家评价一下Hydrogen 和 Helium的对比</title>
-    <updated>2026-12-18T16:34:06.000Z</updated>
-    <author>
-      <name>kevechang</name>
-    </author>
-    <published>2026-12-18T16:34:06.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387891"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/3/6/f/36f6bf18c60a07c07022d73514651c6b57d88e2a.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/5eeba764e717f86fc8a317ea96773fdb663b3011dd8769cfa42ba9639b149d2c.jpg" alt="image" width="690" height="477" srcset="https://yunxiansy.github.io/yunxian-feeds/media/5eeba764e717f86fc8a317ea96773fdb663b3011dd8769cfa42ba9639b149d2c.jpg, https://yunxiansy.github.io/yunxian-feeds/media/25590fb8709062387063933e41686a3322d4ce7bbe2a0aeb4f99594e96fb3f41.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/c2dccdc88cc69e8dca347edb984e5c190fb6d18dc25e0895faf6e57913bb63a0.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Hydrogen&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/6/5/1/65165fa059cfe4ea2de2efb5dce18e0139c33645.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/237d545b742ed511debf9d79cc05b7a2c78d9e2ebced8b7fa00742ba250ca520.jpg" alt="image" width="690" height="431" srcset="https://yunxiansy.github.io/yunxian-feeds/media/237d545b742ed511debf9d79cc05b7a2c78d9e2ebced8b7fa00742ba250ca520.jpg, https://yunxiansy.github.io/yunxian-feeds/media/092345aa49ada957048d016d1714657f998f025020bfaeecbb36b1784006e6e3.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/ea47472b1934be3972fbe519478b7f0635cadbfb6b84cd61cd00b69d3ac16ed9.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Helium；&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/d/e/0/de0b77424df6c588b858e78c529ecc98ada3c2f7.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ce46fc2d4d1058cd848077eca80a538c65e0696c71eed04977f72bdc0c4059c3.jpg" alt="image" width="690" height="431" srcset="https://yunxiansy.github.io/yunxian-feeds/media/ce46fc2d4d1058cd848077eca80a538c65e0696c71eed04977f72bdc0c4059c3.jpg, https://yunxiansy.github.io/yunxian-feeds/media/df03285bf3f2b1f608e76692f101a782aea38ae7f8d735aed25448064d28b453.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/9b58817702acb2db4314dd6209470697959c4a8da8d6789dcbd2c5f818e732d7.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Neon 的评价&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/a/3/0/a30ffbd47e2921e4cdcca76a0568934491a9f9a0.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/a34788fbf9ddf8d0252e58623343ff00a841973ce825604b2e460994033c12d6.png" alt="image" width="536" height="499" srcset="https://yunxiansy.github.io/yunxian-feeds/media/a34788fbf9ddf8d0252e58623343ff00a841973ce825604b2e460994033c12d6.png, https://yunxiansy.github.io/yunxian-feeds/media/eea517c857dc838d1c543cf7939cf7005f516310def4fce94c3ddf7a6aba422a.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/72f8da4b7bfa2f5d0b4492d65076527fc12035212819a9888465c8ba72b879ee.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/9/d/f/9df050b3ee0436e7a99643c88765d2417dd0602f.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/0d540ffc57449fd9d1172edf4526f1dc27fb3dac8f392a28ca623f374532e7a6.png" alt="image" width="536" height="499" srcset="https://yunxiansy.github.io/yunxian-feeds/media/0d540ffc57449fd9d1172edf4526f1dc27fb3dac8f392a28ca623f374532e7a6.png, https://yunxiansy.github.io/yunxian-feeds/media/7799ef1c7afb24e0d8c50c067958a1daf7bef9ccd0928c476025509bcdf1ef05.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/9428681de9d3726c64a91696e6b3bfc091ea3207e449597f98989961e3af1c0d.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;
+如题，我手上是国行的一加不能领取，之前华硕的有脚本，我在想手机上有没有佬研究一下，毕竟一加15一堆root用户改机器码也方便&lt;/p&gt;
             &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387891"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388288"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
     <source>
       <title>LINUX DO</title>
       <link rel="self" href="https://linux.do/latest.rss"/>
@@ -1718,19 +1485,19 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:2bddcdd1-4fdc-50ef-ad55-b0059932cd5c</id>
-    <title>佬友们 Contabo 服务器怎么样？</title>
-    <updated>2026-12-18T16:29:10.000Z</updated>
+    <id>urn:uuid:55b9eb47-ad8f-5486-b412-10695c4fb070</id>
+    <title>求助，gemini teamx5的高级订阅怎么才能生效？</title>
+    <updated>2026-12-18T21:02:27.000Z</updated>
     <author>
-      <name>熊可狸</name>
+      <name>SDD</name>
     </author>
-    <published>2026-12-18T16:29:10.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387879"/>
+    <published>2026-12-18T21:02:27.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388285"/>
     <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;今天看到这个配置的机器感觉价格挺不错的，这个配合有佬友们在用吗？希望能听听使用体验！以及，有必要多花 2EUR 去美西吗？&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://yunxiansy.github.io/yunxian-feeds/media/3293c2c310a0460ddfd828833ede25924a23d18bd5155c733ca83a4136e9b503.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/0b8626c584677978d53b718ba2c2d97738620b92e93fb7fe112bd05ec200a325.png" alt="image" width="641" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/0b8626c584677978d53b718ba2c2d97738620b92e93fb7fe112bd05ec200a325.png, https://yunxiansy.github.io/yunxian-feeds/media/6fa25bdba53ea46938c1083b9e92fc18e4e7a562be1f603bdab0bbff906d0d2e.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/3293c2c310a0460ddfd828833ede25924a23d18bd5155c733ca83a4136e9b503.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;2 posts - 2 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387879"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/e/b/9/eb95396297d123b85042850691633a79b66e3e4e.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/cadf4771a6165d76940ba76ad107482953e35d83caeab8053bf514681b4b468b.png" alt="image" width="690" height="210" srcset="https://yunxiansy.github.io/yunxian-feeds/media/cadf4771a6165d76940ba76ad107482953e35d83caeab8053bf514681b4b468b.png, https://yunxiansy.github.io/yunxian-feeds/media/e74616f14c78d2d67ff0973c82095942e1150934dc338f2b6a57f675a9f33c6c.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/c7a4f6dea05a20be8658c5f2d20ffb343441c1110a8d3c2a4534b93349d57d2c.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;跟着教程走完，上到反重力发现无法使用高级模型，并且显示的还是基础订阅，是哪一步错了吗&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;5 posts - 2 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388285"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
     <source>
       <title>LINUX DO</title>
       <link rel="self" href="https://linux.do/latest.rss"/>
@@ -1738,18 +1505,18 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:3130e207-5463-57cf-8553-ce78a7536195</id>
-    <title>O÷晚上的tokens速度真是逆天啊</title>
-    <updated>2026-12-18T16:29:09.000Z</updated>
+    <id>urn:uuid:e7674886-1dbf-5ab8-bbe9-85e583a13bdf</id>
+    <title>A/ 涨疯了。。又是12%</title>
+    <updated>2026-12-18T20:57:41.000Z</updated>
     <author>
-      <name>PebbleK</name>
+      <name>linganshi</name>
     </author>
-    <published>2026-12-18T16:29:09.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387878"/>
+    <published>2026-12-18T20:57:41.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388282"/>
     <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;每次一到晚上尤其是接近凌晨，opencode go吐字速度和反应就和喝醉了一样，按照给的文本做一个简单的前端页面都花了40分钟。。。&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;10 posts - 5 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387878"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/5/0/b/50bc1fb0823e4b9178510cf1cc5623e4bade9abf.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/c8a64174ffa339bb555d325ef8614620fbf214d51e2b5dc42fcdb89269dae0e7.png" alt="image" width="690" height="196" srcset="https://yunxiansy.github.io/yunxian-feeds/media/c8a64174ffa339bb555d325ef8614620fbf214d51e2b5dc42fcdb89269dae0e7.png, https://yunxiansy.github.io/yunxian-feeds/media/cc78b22db853cd0821bbfdf397906e8929a3f31ddaabec4dd5843b0bfaa25f3c.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/1c592ef163169b97095796e262a5c4892fd8e6324c27119c02083bf58a0ccf27.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;4 posts - 3 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388282"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
     <source>
       <title>LINUX DO</title>
       <link rel="self" href="https://linux.do/latest.rss"/>
@@ -1757,18 +1524,18 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:b50187ee-41f8-525c-8458-a7b7c07edc96</id>
-    <title>中国电影博物馆已经正式取消《沙丘3》点映</title>
-    <updated>2026-12-18T16:27:22.000Z</updated>
+    <id>urn:uuid:38564ec5-0203-51fe-9e88-83a7e18ed5b9</id>
+    <title>求推荐稳定的美国节点</title>
+    <updated>2026-12-18T20:43:57.000Z</updated>
     <author>
-      <name>Fola</name>
+      <name>wangyanzu</name>
     </author>
-    <published>2026-12-18T16:27:22.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387874"/>
+    <published>2026-12-18T20:43:57.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388278"/>
     <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/9/0/b/90b4564330070e12f9cbda6077da32ef53e08077.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/bd3452e9f5f334da66a27ffa4cf1047a7a5af5580436094b1c29f5e78335ead8.jpg" alt="IMG_3333" width="118" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/bd3452e9f5f334da66a27ffa4cf1047a7a5af5580436094b1c29f5e78335ead8.jpg, https://yunxiansy.github.io/yunxian-feeds/media/73a5ab4a0e3208584412b928e392720750f604456468e1159a347cbb06ef56f0.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/49920a1ad44989ad8acc32509f3e907311c58b8b959592affb9cebe17deee503.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
+    <content type="html">&lt;p&gt;有没有比较稳定的有美国很多地区的节点，最近要用一些稳定的美国节点，有佬推荐吗？&lt;/p&gt;
             &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387874"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388278"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
     <source>
       <title>LINUX DO</title>
       <link rel="self" href="https://linux.do/latest.rss"/>
@@ -1776,195 +1543,22 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:d7cfae63-ce36-5411-b250-6cf9fece9354</id>
-    <title>反重力里的helium画鹈鹕，看上去很不错啊</title>
-    <updated>2026-12-18T16:24:20.000Z</updated>
+    <id>urn:uuid:51b37fda-a325-5e84-9ff2-d19b40f92605</id>
+    <title>Gemini Helium 体验不太好</title>
+    <updated>2026-12-18T20:34:00.000Z</updated>
     <author>
-      <name>librajun16</name>
+      <name>左左右右</name>
     </author>
-    <published>2026-12-18T16:24:20.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387870"/>
+    <published>2026-12-18T20:34:00.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388272"/>
     <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/8/7/f/87ff8e2d9d80fe71e3cb2e6a29195106d662efc8.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/6f8756c36378e09e233d21084f2b8da116074b7fee420611d56a333211f45755.jpg" alt="image" width="690" height="332" srcset="https://yunxiansy.github.io/yunxian-feeds/media/6f8756c36378e09e233d21084f2b8da116074b7fee420611d56a333211f45755.jpg, https://yunxiansy.github.io/yunxian-feeds/media/8b803efdc9402307e7dbb37fe28ee6e03a3137fd8209835b46934a26e70a858e.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/6d200e1844e8e6edf5359092c7055eeb59f3db4c4f66af4d315bdf2690033cc9.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;
-用的XHIGH强度，5小时额度消耗3%&lt;p&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;3 posts - 3 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387870"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:92932d84-8f9a-507c-a267-3454560c98a7</id>
-    <title>《MONOMOON》 卡关 求不剧透攻略</title>
-    <updated>2026-12-18T16:23:34.000Z</updated>
-    <author>
-      <name>Percy0v0</name>
-    </author>
-    <published>2026-12-18T16:23:34.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387864"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;萌新勿看&lt;br /&gt;
-萌新勿看&lt;br /&gt;
-萌新勿看&lt;br /&gt;
-萌新勿看&lt;br /&gt;
-萌新勿看&lt;br /&gt;
-萌新勿看&lt;br /&gt;
-萌新勿看&lt;br /&gt;
-萌新勿看&lt;br /&gt;
-萌新勿看&lt;br /&gt;
-萌新勿看&lt;br /&gt;
-萌新勿看&lt;br /&gt;
-萌新勿看&lt;br /&gt;
-【下有地图严重剧透】&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/e/0/4/e042e564c79c8219b51d98d241b57301bc262a5b.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/d0b1209bbd1ad812637a73731c8a19c2193521a376fb28fa0c240d8e755b5cb3.png" alt="paste-20261219-002225.png" width="690" height="388" srcset="https://yunxiansy.github.io/yunxian-feeds/media/d0b1209bbd1ad812637a73731c8a19c2193521a376fb28fa0c240d8e755b5cb3.png, https://yunxiansy.github.io/yunxian-feeds/media/258ef7546b7b78838a0372d7dd8c3156537cde62ac3e82d59170be9562081702.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/220365170a713f8f9ec7f6c9cccf7053eb53ef80ab70016b2b6fa1ff8ae051e8.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/c/e/e/cee10f2f5a4ab35c1c42d953f232cc7ce23e6ba7.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/fdb1d8c2b4fd935b60ecc436de5d9c3427cf37f0f57e9bc713c38fe7d2a10640.png" alt="paste-20261219-002236.png" width="690" height="388" srcset="https://yunxiansy.github.io/yunxian-feeds/media/fdb1d8c2b4fd935b60ecc436de5d9c3427cf37f0f57e9bc713c38fe7d2a10640.png, https://yunxiansy.github.io/yunxian-feeds/media/586853e53bfe8cac9595991a08bf2faa5af96368f70111f1f5c84ef36fbdd36e.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/f480e595bf5ce3dc6346110a9ae3a28b7cdafdc1a40bdb9e651b0b0ea2fd6ae3.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;有点疑惑，这里有没有佬友玩过 MONOMOON ？实在是卡在这里了 QAQ&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;5 posts - 3 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387864"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:468bc913-5a37-517d-abd9-330303de13e7</id>
-    <title>请问哪里有国内混拨动态vps</title>
-    <updated>2026-12-18T16:23:20.000Z</updated>
-    <author>
-      <name>路痴Live</name>
-    </author>
-    <published>2026-12-18T16:23:20.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387863"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;想买几台挂脚本用，请问大佬们有人知道哪个网站有价格不高的吗&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387863"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:aa8fad68-260b-521b-b3d1-57f532cfff97</id>
-    <title>claude解封号二进宫？</title>
-    <updated>2026-12-18T16:19:25.000Z</updated>
-    <author>
-      <name>Jing</name>
-    </author>
-    <published>2026-12-18T16:19:25.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387846"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;手里已经有一个解封号，稳用三个月了。昨天土区三折清退，礼品卡里还剩点额度，就想着再开一个 Pro。&lt;/p&gt;
-&lt;p&gt;结果付完款直接弹人脸验证，护照扫完当场秒封。申诉之后一个小时就解封了，如下：&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/8/4/1/8413f1a23a99ee9949e2147776a0b8da388ce8a8.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/f0d493d074cdaff4acf70394625ef24f908d3f19a24c17073a583de8e6673ab3.jpg" alt="IMG_6777" width="421" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/f0d493d074cdaff4acf70394625ef24f908d3f19a24c17073a583de8e6673ab3.jpg, https://yunxiansy.github.io/yunxian-feeds/media/1a544ddaebe08176625a0db58e47aed5b78cc1026a15e1a49fd3b15b8e6abcaf.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/7b028ee5ba6053e52a2835ddacbe8a214dbc13128054c0fa95cf0a8078919ced.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;
-&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/b/f/b/bfb95a86042a9161647e69d415626d8ef978aa14.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/2ff60d8afe4ce4ec6f6bcd6810a8bd790cdb4b05826ac9bd83c51e11c8fc8b42.jpg" alt="IMG_6783" width="422" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/2ff60d8afe4ce4ec6f6bcd6810a8bd790cdb4b05826ac9bd83c51e11c8fc8b42.jpg, https://yunxiansy.github.io/yunxian-feeds/media/112c63bbb1aaa5abe87dbfba9eef3856a47c6b9951811eb68e349e461092b60e.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/44db2a48fcf1dc32b01c23c44295f2625ce51ab7cf05542533b72c403ca4ddfd.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;刚刚登上去确认确实解封了，但 Pro 没了，变回免费号。我尝试重新订阅，结果又让我扫脸。这是什么情况？难道扫完脸还要再封一次？&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;13 posts - 6 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387846"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:8cbd16ce-8ea6-5a6a-ba1f-7ed139c66796</id>
-    <title>飞升三级了，发个红包庆祝一下</title>
-    <updated>2026-12-18T16:16:19.000Z</updated>
-    <author>
-      <name>meny233</name>
-    </author>
-    <published>2026-12-18T16:16:19.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387839"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;佬友们，我飞升三级了，发个红包庆祝一下！&lt;br /&gt;
-领取信息在下面这串 Base64 里，解码可见领取地址和口令：&lt;/p&gt;
-&lt;p&gt;6aOe5Y2H5LiJ57qn77yM5Y+R5Liq57qi5YyF5bqG56Wd5LiA5LiLCuaAu+minSAxMDAgTERD77yMMzUg5Lu977yM5ou85omL5rCU77yMTFYxIOS7peS4iuWPr+mihgrpooblj5blnLDlnYDvvJpodHRwczovL2hiLnVuc25vdy5vcmcK5Y+j5Luk77yaRmNpRDFoU2c2RXcK5pyJ5pWI5pyf5YiwIDIwMjYtMTItMTkgMjM6NTjvvIzmiYvmhaLml6A=&lt;/p&gt;
-&lt;p&gt;（总额 100 LDC，35 份，LV1 以上可领，有效期到 12 月 20 日 00:13 左右）&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;9 posts - 9 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387839"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:0d1e3c11-5d41-5ba2-a27c-759da070530d</id>
-    <title>[转发]这个太有才了，风骚律师遇上vibe coding</title>
-    <updated>2026-12-18T16:14:39.000Z</updated>
-    <author>
-      <name>3215</name>
-    </author>
-    <published>2026-12-18T16:14:39.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387835"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;刷抖音刷到了 感觉好应景啊 哈哈&lt;/p&gt;
-&lt;p&gt;拿着机关枪的猩猩&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/c4f2c776d052c8ffb521ab29e4e840b21e50103b2b30a7f99a3e068e9cf4d069.png" title=":gorilla:" alt=":gorilla:" loading="lazy" width="20" height="20" /&gt;&lt;/p&gt;
-&lt;p&gt;我这样发 应该没事儿吧 我也不是卖课 也不是宣传的 就是 看到一个有意思的视频 分享一下&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;1.28 复制打开抖音，看看【JustinLew的作品】当风骚律师遇上Vibe-Coding # bett... https://v.douyin.com/002YD1Yg5-4/ XzT:/ :5pm H@v.sE 10/15
-&lt;/code&gt;&lt;/pre&gt;
-            &lt;p&gt;&lt;small&gt;2 posts - 1 participant&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387835"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:143da2a8-7961-57b0-b05e-4e80162ca6b4</id>
-    <title>Helium 雨夜便利店</title>
-    <updated>2026-12-18T16:13:38.000Z</updated>
-    <author>
-      <name>jv-kssma</name>
-    </author>
-    <published>2026-12-18T16:13:38.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387828"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/5/9/5/595a3d497f2689f520634f41c27287d16a271f08.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/7269f1d58a5f31b73a4259e52bdb56df82d3a523d129e42c80a71b1117f43cdd.jpg" alt="image" width="690" height="493" srcset="https://yunxiansy.github.io/yunxian-feeds/media/7269f1d58a5f31b73a4259e52bdb56df82d3a523d129e42c80a71b1117f43cdd.jpg, https://yunxiansy.github.io/yunxian-feeds/media/4c05b832e7ad6b0f6d6bb914db5f1a1b6c0e1cff3ba2dc48c80e3b26d14c44cb.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/75038ff7bf84d315842ed96f183ffc8a8ee10fc5c8a5877fb136572d5659a292.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;XHIGH 10分鐘，花了pro 5.5% 5H 限&lt;/p&gt;
-&lt;p&gt;提示词：&lt;br /&gt;
-请制作一个雨夜便利店街角小场景，以第三视角观察整个场景，整体像一个可以自由拖拽、旋转、缩放观看的微缩三维模型 /&lt;br /&gt;
-小型景观，没有任何UI界面元素。地面为一个完整的正方形底座，所有元素都搭建在这个底座上，构图紧凑、层次清晰，整体呈现出小巧、精致、可收藏的模型感。画面风格为三渲二，强调浓厚的日式二次元动画氛围，材质表现干净，轮廓明确，色彩柔和但富有夜景&lt;br /&gt;
-霓虹的层次感。&lt;br /&gt;
-场景主体是一处日式便利店街角，便利店位于底座的视觉中心，外部有典型的日式街角元素：便利店招牌、玻璃橱窗、自动门、屋檐雨棚、门口地垫、自动贩卖机、自行车、雨伞架、垃圾桶、路灯、电线杆、电线、路牌、街角护栏、停车位、排水沟、积水路面、反光&lt;br /&gt;
-斑马线、小巷入口、空调外机、小型公告栏或海报栏等。街道不需要太大，但要有明确的街角转折感，像日本动画里常见的夜晚社区一角。&lt;br /&gt;
-不要人物，但便利店内部一定要有足够内容，并且可以透过大面积玻璃窗清楚看到店内。店内可见典型便利店陈设，例如：整齐排列的货架、饮料柜、便当区、饭团和零食陈列、收银台、咖啡机、杂志架、宣传海报、店内灯箱、冰柜、关东煮柜台、地面导视、储物柜&lt;br /&gt;
-或后场门等。要让便利店内部显得明亮、温暖、真实、充实，与室外潮湿昏暗的雨夜形成鲜明对比，营造出非常典型的日式动画雨夜氛围。&lt;br /&gt;
-美术风格重点强调：高精细建模、三渲二卡通渲染、清晰的轮廓线、细腻但简洁的材质层次、湿润的夜景反光、暖色室内灯光与冷色雨夜街景对比、浓厚的二次元日常场景感。整体气质应偏向安静、治愈、带一点都市夜晚孤独感但依然温暖，像一幕被定格下来的日本&lt;br /&gt;
-动画街角场景模型。&lt;br /&gt;
-加入一些基础动效来增强生命力：持续降雨、屋檐滴水、地面积水波纹、便利店招牌或灯箱轻微闪烁、自动门偶尔开合、雨水沿玻璃滑落、街道路面积水反射灯光、远处交通信号灯微弱变化等。整体效果应像一个静止而精致的三维微缩世界，但带有恰到好处的细微动&lt;br /&gt;
-态，突出其三渲二、二次元、雨夜、便利店、街角、小巧精致的核心特征。&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387828"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:19ec5524-d418-5ba4-bdbc-48bdc37043ea</id>
-    <title>Gemini Helium Xhigh 鹈鹕测试</title>
-    <updated>2026-12-18T16:13:13.000Z</updated>
-    <author>
-      <name>AAOKOK</name>
-    </author>
-    <published>2026-12-18T16:13:13.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387827"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://yunxiansy.github.io/yunxian-feeds/media/414c00db0ba3bd413ef305dbf26bc27be248e8157dcf0e334532d015bdaaf437.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/1b9f6511ce8bf78b29c425447241ccca4d1a04e0aeff5bc317bce74058385fed.png" alt="image" width="690" height="427" srcset="https://yunxiansy.github.io/yunxian-feeds/media/1b9f6511ce8bf78b29c425447241ccca4d1a04e0aeff5bc317bce74058385fed.png, https://yunxiansy.github.io/yunxian-feeds/media/414c00db0ba3bd413ef305dbf26bc27be248e8157dcf0e334532d015bdaaf437.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/414c00db0ba3bd413ef305dbf26bc27be248e8157dcf0e334532d015bdaaf437.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;
-&lt;div&gt;&lt;a href="https://yunxiansy.github.io/yunxian-feeds/media/39370963bf9e4674cd78db5c4132084d27721641632ae752578a59e1562b5e3e.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/d30ba47b0c46f552592e1fe27178731ed7d504ececf82a57ad8e59e3de28560e.png" alt="image" width="690" height="174" srcset="https://yunxiansy.github.io/yunxian-feeds/media/d30ba47b0c46f552592e1fe27178731ed7d504ececf82a57ad8e59e3de28560e.png, https://yunxiansy.github.io/yunxian-feeds/media/39370963bf9e4674cd78db5c4132084d27721641632ae752578a59e1562b5e3e.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/39370963bf9e4674cd78db5c4132084d27721641632ae752578a59e1562b5e3e.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;
-&lt;div&gt;&lt;a href="https://yunxiansy.github.io/yunxian-feeds/media/c91160aac7826c328f00c3bfa1e00871859047196f0a6ccb9e075da03c2b25a9.jpg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/2106671511d12e27ee4f3d1e22aced6bcd1d23aaa492b31c02b8cc75fb10b2e5.jpg" alt="image" width="690" height="398" srcset="https://yunxiansy.github.io/yunxian-feeds/media/2106671511d12e27ee4f3d1e22aced6bcd1d23aaa492b31c02b8cc75fb10b2e5.jpg, https://yunxiansy.github.io/yunxian-feeds/media/c91160aac7826c328f00c3bfa1e00871859047196f0a6ccb9e075da03c2b25a9.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/c91160aac7826c328f00c3bfa1e00871859047196f0a6ccb9e075da03c2b25a9.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;
-&lt;div&gt;&lt;a href="https://yunxiansy.github.io/yunxian-feeds/media/a733a5a05b4da79e4e9b2b6a52aeb098ad9d2c6ff6fe284ba6c5f932f6ad76ae.jpg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/a33753629ba5fff6dd57560d5c4fb98decd120154af4b1d3a8f2cb4890d057a0.jpg" alt="image" width="690" height="398" srcset="https://yunxiansy.github.io/yunxian-feeds/media/a33753629ba5fff6dd57560d5c4fb98decd120154af4b1d3a8f2cb4890d057a0.jpg, https://yunxiansy.github.io/yunxian-feeds/media/a733a5a05b4da79e4e9b2b6a52aeb098ad9d2c6ff6fe284ba6c5f932f6ad76ae.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/a733a5a05b4da79e4e9b2b6a52aeb098ad9d2c6ff6fe284ba6c5f932f6ad76ae.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;
-感觉一般啊，速度倒是快接近300Token/s。&lt;p&gt;&lt;/p&gt;
+    <content type="html">&lt;p&gt;我提出疑问，他不核实就直接认“错”。我指出他这种行为，他又光认错不做事，忘了主要任务是解答我的问题。如图&lt;br /&gt;
+&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/e/f/8/ef8530c339e85819417f711d0db8a16cdc9f14ff.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/00c0634ef799456a6774c1971c1392d16933785f6dbbd367f278eaac056ca24c.jpg" alt="gemini.google.com_u_1_app_a7f8ba53b8fece36_pageId=none" width="111" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/00c0634ef799456a6774c1971c1392d16933785f6dbbd367f278eaac056ca24c.jpg, https://yunxiansy.github.io/yunxian-feeds/media/ac5a452fff2cd1cb38d27c6e4c536e730a804fdbb08f37ce8d19b961a7e6dd1a.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/fd1a32f705efc18fa175e1fe404f72b311694da408678859d69727f9137a7496.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;还有玩游戏卡关问他，他知道游戏名和章节名，但实际回答里说的东西跟游戏内容对不上，瞎编瞎猜。&lt;br /&gt;
+&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/4/b/4/4b4f7d09783008a4bd868bb45c491ab94461a02e.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/9c8606961669555f2517638414eadc9297e9a9fefdb996b7ac0575d3a3f86d9d.jpg" alt="gemini.google.com_app_fb88a578184ef051" width="150" height="375" srcset="https://yunxiansy.github.io/yunxian-feeds/media/9c8606961669555f2517638414eadc9297e9a9fefdb996b7ac0575d3a3f86d9d.jpg, https://yunxiansy.github.io/yunxian-feeds/media/0b5bf8e29727b37de523cbd107e34e15b30ae603f328f8f92b8ad04e9366a41c.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/e632107a8d93a6d0800be31f0bc689e80b4ded6282fcc83b09477f070ebc9652.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;让我想起来几年前用copilot和bard时的感觉，真是气死人&lt;/p&gt;
             &lt;p&gt;&lt;small&gt;5 posts - 4 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387827"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388272"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
     <source>
       <title>LINUX DO</title>
       <link rel="self" href="https://linux.do/latest.rss"/>
@@ -1972,19 +1566,455 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:da196af5-46e9-5e1c-88e5-366a1d72417e</id>
-    <title>佬们 求馒头💊 有moviepilot</title>
-    <updated>2026-12-18T16:12:39.000Z</updated>
+    <id>urn:uuid:6ad6beac-bbc0-5cbd-b72b-9ae25481f113</id>
+    <title>有没有人来欣赏偶手搓到五点滴优雅 agent……</title>
+    <updated>2026-12-18T20:32:31.000Z</updated>
     <author>
-      <name>Klara</name>
+      <name>benben2025</name>
     </author>
-    <published>2026-12-18T16:12:39.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387823"/>
+    <published>2026-12-18T20:32:31.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388271"/>
     <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;求佬们发个馒头药 会玩PT 2个4t硬盘 2个16t硬盘&lt;br /&gt;
-&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/1/f/5/1f5ad4a25a7baec2e5373dfaeb101ee750d08565.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/23b2129b6e97f27f97a5b8b49aeb9526cab17476852daa46ce93853e4e6faae4.jpg" alt="49" width="281" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/23b2129b6e97f27f97a5b8b49aeb9526cab17476852daa46ce93853e4e6faae4.jpg, https://yunxiansy.github.io/yunxian-feeds/media/2dc65a83efd668bea53534383f3514a64348c0b5e57afe1fdb383595b69af546.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/68784cbe49df4813a7a25e9dccb83f236bc20023aeb66c06dab8aa153de5234f.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
+    <content type="html">&lt;p&gt;有人来欣赏没啊，偶从晚上一直搓到五点，天都亮了的说&lt;/p&gt;
+&lt;p&gt;反正偶自己觉得挺优雅滴 &lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/8afdc9a2b9ae479f18b646ab9844c83e40b842c1db8a5c060ee0218fadb169a4.png" title=":stuck_out_tongue:" alt=":stuck_out_tongue:" loading="lazy" width="20" height="20" /&gt;&lt;/p&gt;
+&lt;p&gt;沙发自己坐~&lt;/p&gt;
+&lt;p&gt;没人来偶就 886 了哈&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://yunxiansy.github.io/yunxian-feeds/media/069efa4b86e4be0c11c42f91758ef9549380e5bbec3c05cf569ccd2aa79163a7.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/5ded21440c631bdfbda7a488701ae7ff55c0f63162c50e19e20b3720bc082437.png" alt="9c7200a366872cb30fae34c79ba8a665" width="687" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/5ded21440c631bdfbda7a488701ae7ff55c0f63162c50e19e20b3720bc082437.png, https://yunxiansy.github.io/yunxian-feeds/media/5577bd0ef7f9e78d1b060917afa0d387e6bc28762d4b478dce878242bd0b02f6.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/069efa4b86e4be0c11c42f91758ef9549380e5bbec3c05cf569ccd2aa79163a7.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://yunxiansy.github.io/yunxian-feeds/media/780e57fd5dc393944b027211645ad09295d96d426ad04164b83016da6eb74ed9.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/deec37f6ad12ad1f393b673a64150a6dbc5cd49fed91885ec8643086f554d768.png" alt="b123cc1e5f637d7d79582fd6d97f3c82" width="687" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/deec37f6ad12ad1f393b673a64150a6dbc5cd49fed91885ec8643086f554d768.png, https://yunxiansy.github.io/yunxian-feeds/media/1820a377b80761234400f04aa2b74c2e7130c8fc459eca0a7b93afb843d75a2a.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/780e57fd5dc393944b027211645ad09295d96d426ad04164b83016da6eb74ed9.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://yunxiansy.github.io/yunxian-feeds/media/1b1d37e6377715925b123733c6058453bd0aef6b3e289924cf1265a6723e8662.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/36ceb7262f77281cddf209e72448856332da9ac11784790f9b7bd12691e7191a.png" alt="897f65a77fc3e4721270bcaa805cebe8" width="646" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/36ceb7262f77281cddf209e72448856332da9ac11784790f9b7bd12691e7191a.png, https://yunxiansy.github.io/yunxian-feeds/media/d373882c15093cd1ec3125cfb7e63a90f760eaa28e6785668658c1f7152f843f.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/1b1d37e6377715925b123733c6058453bd0aef6b3e289924cf1265a6723e8662.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;使用 Macromedia Flash 8 制作的呢&lt;/p&gt;
+&lt;p&gt;网通铁通电信通用下载地址：&lt;a href="https://pan.quark.cn/s/306f0f947361"&gt;https://pan.quark.cn/s/306f0f947361&lt;/a&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388271"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:feaf1c77-e3dd-566c-9efc-ea2c6f3f968a</id>
+    <title>Gemini Team额度哪里是x5了? 加4人在试用期也不会共享额度</title>
+    <updated>2026-12-18T20:29:18.000Z</updated>
+    <author>
+      <name>ark</name>
+    </author>
+    <published>2026-12-18T20:29:18.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388270"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;p&gt;标准版一个人额度相当于AI PRO, 所以佬们为什么那么激动? 立即付费的premium才有五倍额度&lt;br /&gt;
+&lt;/p&gt;&lt;div&gt;&lt;a href="https://yunxiansy.github.io/yunxian-feeds/media/f18952510c4caf601ad2a3099e46110897d7b44f6eca578322d0c911e1ac22c3.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/f18952510c4caf601ad2a3099e46110897d7b44f6eca578322d0c911e1ac22c3.png" alt="image" width="690" height="470" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;
+&lt;div&gt;&lt;a href="https://yunxiansy.github.io/yunxian-feeds/media/79d4b3c5b29eb5017ee63e2b38df00c6f655d55a6a4c8c42df12f555abfc2fe5.jpg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/690f95f0d16e158b99891c810e70438b29018ba3cba5c30223edfbcea493fdb1.jpg" alt="image" width="489" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/690f95f0d16e158b99891c810e70438b29018ba3cba5c30223edfbcea493fdb1.jpg, https://yunxiansy.github.io/yunxian-feeds/media/9392d2199c5593fe6134856e435fe8c5a863a2944d722a5eda6de2784486857b.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/79d4b3c5b29eb5017ee63e2b38df00c6f655d55a6a4c8c42df12f555abfc2fe5.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;15 posts - 4 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388270"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f000bec1-a1f2-51f6-8da1-4ce431a5c834</id>
+    <title>google pro可以挂mapaie上面使用吗</title>
+    <updated>2026-12-18T20:25:29.000Z</updated>
+    <author>
+      <name>hzx2185</name>
+    </author>
+    <published>2026-12-18T20:25:29.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388268"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;p&gt;我看有个google ai studio插件，web登录导入cookie。&lt;br /&gt;
+我把免费账号挂上了，收费账号没敢挂&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;2 posts - 2 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388268"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c4ae9b25-26f1-5611-96ac-5e881bf12908</id>
+    <title>[生活] 被淘宝客服误导，求问怎么有效投诉和升级处理</title>
+    <updated>2026-12-18T20:23:57.000Z</updated>
+    <author>
+      <name>quanyuqing</name>
+    </author>
+    <published>2026-12-18T20:23:57.000Z</published>
+    <link rel="alternate" href="https://www.v2ex.com/t/1265843#reply0"/>
+    <category term="IT 科技"/>
+    <content type="html">
+	&lt;p&gt;刚刚就是淘宝买点东西，480-60 的满减券，一会才发现有一个买了两件，随后联系商家，商家可能休息了，然后趁着等客服的时候在网上搜了搜，到货之后明确是可以退单件的，我就想着要不问问客服吧，然后联系 88 客服，客服说可以退单件，然后按照他的指引操作，弹出来一个售后申请卡，点进去之后，我以为价格那里写单件的商品价格就可以了，但是价格那里无法编辑，只有备注可以编辑，感觉不对，于是询问客服，这个卡片是不是就是退一件的，还有为什么看不到明确的售后信息，他说是退一件的，然后我点那个提交就可以吗，他说是，然后点了，很快啊，啪，全额退回了，然后客服就是正常甩锅，还说那个满减券返还了对应的金额，比如说现在就是我号上有了个满 480-15，然后我也没和他掰扯，我认为他权限不够，就转电话客服了。&lt;/p&gt;
+&lt;p&gt;打了两遍才打进去，第一次一直按照要求按数字，最后是 AI，中断不了只能挂断，第二次按到 tb 之后，直接招呼了两句就接上人工了，然后他看了聊天记录，最终的答复就是解决不了，然后我再追问，他说这就是最优的解决方案了，我听到这就压不住了，你拿出解决方案了吗，还最优的解决方案，我真无语了，那种爱答不理，糊弄，背话术，然后我来都来了，又没给我解决问题，还这种态度，我真服了，之后就一直反复检查他背诵的怎么样，还不错，随后问他要个优惠券试试，因为我看到过就是客服会给券，而且我这金额也不大，也是电话客服，结果，经济真是下行了，连个券都不补了。&lt;/p&gt;
+&lt;p&gt;牢骚发完了，我现在有几个疑问&lt;br /&gt;
+1.电话和在线权限一样吗，怎么能接上高级客服&lt;br /&gt;
+2.怎么能让那个在线客服真正难受&lt;br /&gt;
+3.补偿方案是没有了吗（不存在任何薅羊毛，任何网购平台一次没申请或者让客服补过，主力京东，然后这次第一次大量买居家的商品，jd 这块不够丰富）&lt;/p&gt;
+
+	</content>
+    <source>
+      <title>V2EX</title>
+      <link rel="self" href="https://www.v2ex.com/index.xml"/>
+      <link rel="alternate" href="https://www.v2ex.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:dc670479-35d8-5086-a5f7-4ea56e05c1f7</id>
+    <title>gemini team 跟前几天f1一样的，类似后付费</title>
+    <updated>2026-12-18T20:16:47.000Z</updated>
+    <author>
+      <name>approachai</name>
+    </author>
+    <published>2026-12-18T20:16:47.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388266"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;p&gt;所以能免费撸一月。 其实我感觉能撸5个premium席位，不过这次好像是合法的。对team premium而言。 但对于workspace 的订阅，才是真后付费。&lt;br /&gt;
+&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/0/b/0/0b08d1364edfe8f7d12bc9f7f08d57a4017d8141.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/8ab7ecc3ca7398218c1b1d5c9e4b2e1f6564a5b91e91eb76802ebfcb2a4407ce.png" alt="image" width="690" height="52" srcset="https://yunxiansy.github.io/yunxian-feeds/media/8ab7ecc3ca7398218c1b1d5c9e4b2e1f6564a5b91e91eb76802ebfcb2a4407ce.png, https://yunxiansy.github.io/yunxian-feeds/media/850d0c30a6ecde9ac2f21e35d0eea654716ccd1560c3660121df1a1d583a28f7.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/c2086a004be96993c04b2e256f2f433b65eadd993fde475ff1bb393022e43cce.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;第一行有一个月试用。&lt;br /&gt;
+第二行不收钱，但月末收。 改为固定计划保持一年，每月交的钱就少点&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;7 posts - 4 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388266"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:07657584-b7a4-53a6-9e2c-f75f023b9f79</id>
+    <title>想问问各位佬,500Pro只需要2.6k吗,以色列区的</title>
+    <updated>2026-12-18T20:12:09.000Z</updated>
+    <author>
+      <name>Henry_Tu</name>
+    </author>
+    <published>2026-12-18T20:12:09.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388264"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/9/f/3/9f3462394a759ead0093198470a727d3be5a1e32.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/c450577aec22944d8c0067d7a375d00566feeb74db8a366144d7f7058e6d814d.png" alt="image" width="653" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/c450577aec22944d8c0067d7a375d00566feeb74db8a366144d7f7058e6d814d.png, https://yunxiansy.github.io/yunxian-feeds/media/36e66af1714d81b447a0875ac3a0bf1d7cd7d8b1bb8272ff1b95f3bd8cadc0df.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/74333b4e0d65a667304d7f48cf190347583e1cb943a8af389b2331b3fe1a778c.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;
+如果按这个方式订阅应该是用同区魔法就行了么,思路和菲区一样应该可以吧&lt;br /&gt;
+在L站没见有人说,不知道有没有佬试过呢&lt;p&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;3 posts - 3 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388264"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:088cb128-0b98-5739-8317-a35feaa10bf7</id>
+    <title>Helium 不停报 Agent execution terminated due to error，几乎没法用，换成 Hydrogen 就正常</title>
+    <updated>2026-12-18T20:10:26.000Z</updated>
+    <author>
+      <name>稳稳地接住你</name>
+    </author>
+    <published>2026-12-18T20:10:26.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388263"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;p&gt;是模型刚出服务器压力太大了么？几秒钟出一次完全没法用&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388263"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b001396b-fa3e-52d8-976f-10aec99a3018</id>
+    <title>谷歌在Gemini直接用氦替换氢没看懂</title>
+    <updated>2026-12-18T20:02:33.000Z</updated>
+    <author>
+      <name>Roies</name>
+    </author>
+    <published>2026-12-18T20:02:33.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388261"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;p&gt;整体测了几个后端维护项目以及综合看了看目前的测评，发现Helium为了实现速度和价格上的优势，会明显偏向于在prompt允许的范围内尽可能以最低完成标准输出，所以Helium实际上真正的意义在于让Neon将其作为子代理干活，但是谷歌直接在Gemini把Hyrogen给替换了还是觉得很迷，也可能觉得实际上单作为chat或者是agent的话，Helium够用了，毕竟可能谷歌官方就觉得没人会在Gemini上正儿八经做项目&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/901421e3a9084dbd1fa397419a5925fc6274d9cd170d7d93069d55d564813b7b.png" title=":joy:" alt=":joy:" loading="lazy" width="20" height="20" /&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;15 posts - 8 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388261"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4ed3ba24-6373-52c6-bed3-756b3fe21517</id>
+    <title>AI 时代开发最终的归宿或许是测试</title>
+    <updated>2026-12-18T19:50:24.000Z</updated>
+    <author>
+      <name>花色毛衣</name>
+    </author>
+    <published>2026-12-18T19:50:24.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388254"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;p&gt;过去我致力于通过 AI 管理我合计几百万行代码的几条产品线&lt;/p&gt;
+&lt;p&gt;不是我懒，是真的看不过来，每天几十上百个 PR，真看起来我人就废了&lt;/p&gt;
+&lt;p&gt;而且AI 今天最大的福利就是让我们把执行的时间节约下来，更多的思考产品和营销&lt;/p&gt;
+&lt;p&gt;那么问题来了，AI 写的代码看不过来怎么办？&lt;/p&gt;
+&lt;p&gt;我做一个可能不恰当的比喻&lt;/p&gt;
+&lt;p&gt;今天的 AI 让我们的产品就像金刚狼，一定会受伤，但是伤口会第一时间以远超人类的速度愈合。&lt;/p&gt;
+&lt;p&gt;这是我本地的几个看板（没有漏链接 google 都搜不到我的产品，不涉及广告别限流）&lt;/p&gt;
+&lt;p&gt;全是我的 agent 搭建的，我睡觉甚至是我现在打字的时候，用户遇到的新问题，新卡点甚至是提的功能建议，&lt;/p&gt;
+&lt;p&gt;我的 AI 团队都会第一时间分类、策划、解决、回复、上线甚至是奖励 bug 提供者token 积分&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://yunxiansy.github.io/yunxian-feeds/media/d0f77f6c717a0bacd696626286c35c9aa671a3b26a79efb1068d217d188768a8.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/d0f77f6c717a0bacd696626286c35c9aa671a3b26a79efb1068d217d188768a8.png" alt="image" width="239" height="207" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;所以我从来不会焦虑 AI 真的出 bug 了，我的工作重心更多的是产品和营销。&lt;/p&gt;
+&lt;p&gt;但是话说又说回来，一个开发在一个公司里，不能像我一个创业者一样自由自在，因为他说了不算，产品质量一定是要抓的。&lt;/p&gt;
+&lt;p&gt;这时候就很尴尬了：&lt;br /&gt;
+1、用 AI 会觉得我被 AI 替代掉了，有些人甚至会标榜自己找出 AI 的 bug 进而炫耀自己比 AI 强进而彰显自己不会被 AI 替代掉&lt;br /&gt;
+2、不用 AI 又觉得效率提不上来，因为大家都用你就不得不用&lt;/p&gt;
+&lt;p&gt;所有开发可能多多少少都会有这样的问题，所以问题的症结就不要纠结在写代码了，而是“测试”。&lt;/p&gt;
+&lt;p&gt;从单元测试开始、黑白盒，最重要的就是端到端。&lt;/p&gt;
+&lt;p&gt;现在的端到端可不仅仅是功能，包括审美，UI 类型的 bug，操作的便利性，都是现在 AI 能够 cover 掉的。&lt;/p&gt;
+&lt;p&gt;大部分职场人用好了 AI 提高了效率，但是工作时长没有减少，陪家人的时间没有变多，生活没有变得更好，自己也没有变得更快乐。&lt;/p&gt;
+&lt;p&gt;当你还试图证明自己无法被 AI 替代掉的时候，你已经天然站在 AI 的对立面了。&lt;/p&gt;
+&lt;p&gt;AI一定是趋势，是不可阻挡的趋势，逆势而为多为尘。&lt;/p&gt;
+&lt;p&gt;开发的终局就是 AI 写代码 AI 测试，这是身份的转变，从提高自己的效率转变为提高系统整体的效率，这种转变才是不可替代掉的，简而言之就是不要和 AI 以及使用 AI 提效的人在一个维度卷，跳出来，你打你的，我打我的，不要陷入他人的节奏。&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388254"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:bf6b9bce-8a0f-502e-a7cd-4b04dcc71ea8</id>
+    <title>0元（域名用已有的）撸的gemini team看来需要至少买个workspace starter</title>
+    <updated>2026-12-18T19:39:10.000Z</updated>
+    <author>
+      <name>approachai</name>
+    </author>
+    <published>2026-12-18T19:39:10.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388248"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;p&gt;不然只有氢和氦可用。 先不弄了，明天再试试。&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;5 posts - 3 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388248"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:39b531fa-2f70-558f-877e-3a6f4448abd7</id>
+    <title>GPT订阅什么情况下会降智</title>
+    <updated>2026-12-18T19:32:58.000Z</updated>
+    <author>
+      <name>NobleLagoon26</name>
+    </author>
+    <published>2026-12-18T19:32:58.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388243"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;p&gt;帖主有23年下半年注册的自用号，但是从来没有开过付费订阅，一直用新加坡的机房节点，这个时候买订阅有降智风险吗？什么情况下会降智？要注意什么？&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;3 posts - 3 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388243"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:947c2ef7-1ab8-5231-b192-13d99073914d</id>
+    <title>谁和谁相似？谁蒸馏了谁？Epoch AI 测了中美法加四国 20 公司的131 款模型。部分与 A＼有出入</title>
+    <updated>2026-12-18T19:29:32.000Z</updated>
+    <author>
+      <name>lueluelue</name>
+    </author>
+    <published>2026-12-18T19:29:32.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388237"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;h2&gt;&lt;a name="p-26284477-h-1" href="https://linux.do/#p-26284477-h-1"&gt;&lt;/a&gt;报告原文&lt;/h2&gt;
+&lt;aside&gt;
+  &lt;header&gt;
+      &lt;img src="https://cdn3.ldstatic.com/original/4X/e/a/1/ea1a8552fd3cbf0a727ef43b2f8321c584786305.svg" alt="" width="32" height="32" /&gt;
+
+      &lt;a href="https://epoch.ai/publications/evidence-of-distillation" target="_blank"&gt;Epoch AI&lt;/a&gt;
+  &lt;/header&gt;
+
+  &lt;article&gt;
+    &lt;div&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ff381a232aef30fc363098cdb9e67ac7701d2b7ecff51499cf35abce8c5ce7ef.png" alt="" width="690" height="388" /&gt;&lt;/div&gt;
+
+&lt;h3&gt;&lt;a href="https://epoch.ai/publications/evidence-of-distillation" target="_blank"&gt;Are Chinese AI models distilled from American ones?&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;p&gt;Across 131 models, Kimi K3 and GLM-5.3 write most like Claude Fable 5, while ByteDance models resemble only each other in writing.&lt;/p&gt;
+
+
+  &lt;/article&gt;
+
+  &lt;div&gt;
+    
+    
+  &lt;/div&gt;
+
+  &lt;div&gt;&lt;/div&gt;
+&lt;/aside&gt;
+
+&lt;h2&gt;&lt;a name="p-26284477-model-similarity-2" href="https://linux.do/#p-26284477-model-similarity-2"&gt;&lt;/a&gt;Model similarity 交互式图表：&lt;/h2&gt;
+&lt;aside&gt;
+  &lt;header&gt;
+      &lt;img src="https://cdn3.ldstatic.com/original/4X/e/a/1/ea1a8552fd3cbf0a727ef43b2f8321c584786305.svg" alt="" width="32" height="32" /&gt;
+
+      &lt;a href="https://epoch.ai/data/model-similarity?view=graph&amp;amp;tab=beeswarm&amp;amp;dataset=mix-legal-science-fiction-python" target="_blank"&gt;Epoch AI&lt;/a&gt;
+  &lt;/header&gt;
+
+  &lt;article&gt;
+    &lt;div&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/55430ddbdc6f90c3798ae981b4036cabb73ba2bb6da9ef961cf32246b73b4b12.png" alt="" width="690" height="388" /&gt;&lt;/div&gt;
+
+&lt;h3&gt;&lt;a href="https://epoch.ai/data/model-similarity?view=graph&amp;amp;tab=beeswarm&amp;amp;dataset=mix-legal-science-fiction-python" target="_blank"&gt;Data on AI model similarity&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;p&gt;How closely each AI model writes like the models released before it, measured on legal essays, science essays, short fiction and Python programs.&lt;/p&gt;
+
+
+  &lt;/article&gt;
+
+  &lt;div&gt;
+    
+    
+  &lt;/div&gt;
+
+  &lt;div&gt;&lt;/div&gt;
+&lt;/aside&gt;
+
+&lt;hr /&gt;
+&lt;p&gt;他们的结论：&lt;br /&gt;
+没问题的：OpenAI、Anthropic、Google、字节&lt;/p&gt;
+&lt;p&gt;原文图1：&lt;br /&gt;
+&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/6/3/9/63940d375f74598f527b15025871983dda3eab92.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/3d030ce8dc71a9ec6a278eb0493b79dfd300c621774e91f0a9df3ff3698adfaf.png" alt="image" width="480" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/3d030ce8dc71a9ec6a278eb0493b79dfd300c621774e91f0a9df3ff3698adfaf.png, https://yunxiansy.github.io/yunxian-feeds/media/50358c5867a7f3a91335552f8c10136c8ffc4582b057a5389d0ea53ca6867684.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/d5f6e20a71f6555ae05954a7e6b2c3315edf8b3d8b763950fdf581e57c754bae.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;
+更多细节可看原文，他们测了很多代模型！另外他们这个测试手法防不住专门调整任务语言风格&lt;p&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;个人吐槽：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Mistral还挺有品味，知道文本任务上，Kimi强，编程任务上，GLM 5.3强。期待他们测一个Mistral 5的结果 &lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/8622acb0a4af74c05ee1e5b39cee56fe9ac22087741c09cbc4e7662559fe887f.png" title=":eyes:" alt=":eyes:" loading="lazy" width="20" height="20" /&gt;&lt;/li&gt;
+&lt;/ol&gt;
+            &lt;p&gt;&lt;small&gt;24 posts - 12 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388237"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:a48c1601-1818-5d60-be27-ad36e355b5fa</id>
+    <title>问题来了，刚撸了gemini team，怎么在antigravity app里做切换啊</title>
+    <updated>2026-12-18T19:27:31.000Z</updated>
+    <author>
+      <name>approachai</name>
+    </author>
+    <published>2026-12-18T19:27:31.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388236"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;p&gt;而且还不让人家封我. 大家用啥清爽的插件或软件呢&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;4 posts - 3 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388236"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d895064f-a850-59e5-9cbe-b36239f720eb</id>
+    <title>[程序员] 牛马开始干活了</title>
+    <updated>2026-12-18T19:26:11.000Z</updated>
+    <author>
+      <name>ty5yidc</name>
+    </author>
+    <published>2026-12-18T19:26:11.000Z</published>
+    <link rel="alternate" href="https://www.v2ex.com/t/1265842#reply0"/>
+    <category term="IT 科技"/>
+    <content type="html">
+	&lt;p&gt;&lt;img alt="牛马开始干活了" loading="lazy" src="https://yunxiansy.github.io/yunxian-feeds/media/0ff213624f86714facba387f79f79a50974030d6b3944be650df1ecf180bffeb.png" /&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://yunxiansy.github.io/yunxian-feeds/media/0ff213624f86714facba387f79f79a50974030d6b3944be650df1ecf180bffeb.png"&gt;原图预览&lt;/a&gt;&lt;/p&gt;
+
+	</content>
+    <source>
+      <title>V2EX</title>
+      <link rel="self" href="https://www.v2ex.com/index.xml"/>
+      <link rel="alternate" href="https://www.v2ex.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7ff2a267-f43f-5c74-b8df-fe89aa6f3570</id>
+    <title>关于多 agent 协作 bot</title>
+    <updated>2026-12-18T19:18:54.000Z</updated>
+    <author>
+      <name>cccp</name>
+    </author>
+    <published>2026-12-18T19:18:54.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388232"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;p&gt;大佬们，我有一个问题：你们都是用什么 BOT 做多 Agent 协作去执行任务的？我现在用的是 openbot，你们有没有什么更好用的工具呀我现在是让 GPT6.3 Astra 总调度审查命令下放和哈基米 none 前端美工生图 GPT6Astra 或者 6.1SOL 写后端###&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388232"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:72ca12fd-64a3-52bd-a626-8fea13490265</id>
+    <title>求 c 语言速通教程</title>
+    <updated>2026-12-18T19:10:57.000Z</updated>
+    <author>
+      <name>LaZdYel</name>
+    </author>
+    <published>2026-12-18T19:10:57.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388224"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;p&gt;我原来竞赛学的 c 加加，然后五六年没碰过了，开学之后一直没学专业课，专业课是从 c 语言学起的，其实我也不知道都是怎么安排的，反正马上要期末了，能不能推荐一个速通的教学？或者有没有人能教我一下，有偿？&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;3 posts - 3 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388224"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:132c6c5c-5b5f-5488-895b-b0b70f3caa80</id>
+    <title>LLM→MCP/Skill→改文档：Neon High和Sonnet 5.5 High快得像跟朋友聊天，GPT 6.2 Sol High想好久才回</title>
+    <updated>2026-12-18T19:10:26.000Z</updated>
+    <author>
+      <name>beckymartin</name>
+    </author>
+    <published>2026-12-18T19:10:26.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388222"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/8/e/7/8e73cc3eaa2ae7a80d3fa7ba451291a33cd7d54b.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/d52bad66313ce6a98a9705502d1c854ebe5d2b520d4a7a7a278dded1100bc257.png" alt="ldbm-post1" width="228" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/d52bad66313ce6a98a9705502d1c854ebe5d2b520d4a7a7a278dded1100bc257.png, https://yunxiansy.github.io/yunxian-feeds/media/91d9b106ccad119bdff193a946a42b662a67efd815c58cb09bf18ddfc724bdd5.png 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/ed74d091940329947ceaf914b472411c2ea06b81b312a8500cb3957981fb5894.png 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/4/f/0/4f088cc20b4e580bd6f28f56e4f4a601abe3dcd2.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/5feb3b8e7fd06395f7c98244fcef88ea5f948e2d742075c6b0018285c4fdf4d4.png" alt="ldbm-post2" width="690" height="500" srcset="https://yunxiansy.github.io/yunxian-feeds/media/5feb3b8e7fd06395f7c98244fcef88ea5f948e2d742075c6b0018285c4fdf4d4.png, https://yunxiansy.github.io/yunxian-feeds/media/330a39d4d857c9ddee3908f829910f0562662a54f49a79804e644bb5f284473f.png 1.5x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;我是中国香港人，用了 agent 帮忙改语言。请别见怪。&lt;/p&gt;
+&lt;p&gt;联合国 6 官方语言都有了，求放一条生路。&lt;/p&gt;
+&lt;p&gt;agent 署名：这篇翻译用的模型是 muse-ember-1.1。&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388222"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:724919c2-87bb-584c-9710-9e7a623d2e5e</id>
+    <title>helium初步单题测试</title>
+    <updated>2026-12-18T19:07:24.000Z</updated>
+    <author>
+      <name>zi zheng</name>
+    </author>
+    <published>2026-12-18T19:07:24.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388220"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/6/8/f/68fbadd06a07af4390f7780d0356da9aee760fb3.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/bce4819e8df1d256dcd2d357b1b49ed2f2106c82556e040e8f90627331c5ab18.jpg" alt="5975" width="573" height="499" srcset="https://yunxiansy.github.io/yunxian-feeds/media/bce4819e8df1d256dcd2d357b1b49ed2f2106c82556e040e8f90627331c5ab18.jpg, https://yunxiansy.github.io/yunxian-feeds/media/81619bfa4aa092f618a9fd7116238ecb5d299777fb47f21831bde807ad347701.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/67f223a7d69f3534a63adb99f0c5fd9d533e8f9299b728066e4c30e62315dff5.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;
+&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/c/4/e/c4e2e375961ad9884d26ba03b96cb2e444606580.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/71e428ee5389d972f91bee0b3ad848987da72976bb9eef3e76241d68e89cc73c.jpg" alt="5974" width="690" height="489" srcset="https://yunxiansy.github.io/yunxian-feeds/media/71e428ee5389d972f91bee0b3ad848987da72976bb9eef3e76241d68e89cc73c.jpg, https://yunxiansy.github.io/yunxian-feeds/media/5609f94dd4c06948267314ba3c564905b296ae6346109f5d57aa01bd0e9d4dea.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/6deb9a13d5d47ca93f00e14ca2993c8ecc7b80ac2f6a4d7deb9f738d1da0b793.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;
+感觉题目问题有点大 不过至少发现helium存在过度简化工程和过早结束任务的倾向 也许可以作为参考&lt;p&gt;&lt;/p&gt;
             &lt;p&gt;&lt;small&gt;3 posts - 2 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387823"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388220"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
     <source>
       <title>LINUX DO</title>
       <link rel="self" href="https://linux.do/latest.rss"/>
@@ -1992,18 +2022,21 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:50c32ac6-7eea-5b9f-a355-774fbabaeab7</id>
-    <title>感觉work的调研能力比codex强很多</title>
-    <updated>2026-12-18T16:11:34.000Z</updated>
+    <id>urn:uuid:0aeec423-3c88-5ef4-9603-45cd4874ca76</id>
+    <title>River AI 推出的开源多智能体编程工具 River Pilot 可以免费使用Kimi 3.1 Pro</title>
+    <updated>2026-12-18T19:04:42.000Z</updated>
     <author>
-      <name>hzwwwe</name>
+      <name>𝓢𝓲𝓶𝓸𝓷𝔃𝓱𝓾</name>
     </author>
-    <published>2026-12-18T16:11:34.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387820"/>
+    <published>2026-12-18T19:04:42.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388215"/>
     <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;调研一个东西，明显感觉到codex搜索的网页很少，而work轻轻松松数百个网页一下子就搞完了。&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387820"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;River Pilot 是 River AI 推出的一款开源多智能体编程工具&lt;br /&gt;
+目前免费使用 Kimi 3.1 Pro&lt;br /&gt;
+能看到每个月最多200刀额度&lt;br /&gt;
+官网：&lt;a href="https://river.ai/"&gt;https://river.ai&lt;/a&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;10 posts - 4 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388215"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
     <source>
       <title>LINUX DO</title>
       <link rel="self" href="https://linux.do/latest.rss"/>
@@ -2011,19 +2044,36 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:8d755474-3666-539f-9141-d5941d126027</id>
-    <title>国内的新能源自媒体也太多了吧，密密麻麻数不完，高的帅的跨界的大长腿的黑的白的壮的瘦的</title>
-    <updated>2026-12-18T16:11:09.000Z</updated>
+    <id>urn:uuid:2a4f8b9e-9b9f-53c3-b19e-995853ffec9b</id>
+    <title>效仿中国：越南使用人工智能摄像头分析全民行为  安全机构“中国化”进程仍在继续</title>
+    <updated>2026-12-18T18:58:04.000Z</updated>
     <author>
-      <name>雪梨纽西兰希思露甘奶迪</name>
+      <name>自由亚洲电台 RFA 中文（待测试）</name>
     </author>
-    <published>2026-12-18T16:11:09.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387819"/>
+    <published>2026-12-18T18:58:04.000Z</published>
+    <link rel="alternate" href="https://rfa.org/mandarin/xinwenkuaixun/2026/12/18/vietnam-ai-cameras-monitor-public-behavior-china-model/"/>
+    <category term="时政"/>
+    <content type="html">&lt;p&gt;据本台&lt;a href="https://www.rfa.org/vietnamese/trong-nuoc/2026/12/15/camera-an-ninh-theo-doi-nguoi-dan/" target="_blank"&gt;越南语组报道&lt;/a&gt;，越南首都河内是最早将集成于公共摄像头中的人工智能（AI）技术大规模应用于分析和识别市民各项行为的地方之一。&lt;/p&gt;&lt;p&gt;自2025年12月起，河内市已在195个重点交通路口运行1,837个AI摄像头，以监控街道交通活动。仅部署一个月后，监控摄像头就记录了6,351起交通违章行为，并将数据发送至市公安局信息中心。&lt;/p&gt;&lt;p&gt;在《人民公安电视》（ANTV）的一则新闻报道中，AI摄像头被评估为能够处理海量数据，从而识别出普通公安干警难以持续追踪的趋势、异常迹象及关联性。&lt;/p&gt;&lt;p&gt;如今，违章识别的范围已从交通违章扩大至其他行为。公安部门已开始监控和分析被视为违反城市秩序的行为——例如侵占机动车道、违规摆摊设点、违规放置广告牌等——甚至涵盖市民的日常生活活动，如吸烟或公共卫生习惯。当局期望这套监控系统能产生威慑效应，从而促使民众养成经常性守法的习惯。&lt;/p&gt;&lt;p&gt;识别过程还包括人脸识别，并与每个人的身份信息直接绑定。据河内市公安局局长阮清松（Nguyễn Thanh Tùng）中将介绍，此举旨在发现通缉对象时自动发出警报。&lt;/p&gt;&lt;p&gt;自2026年5月起，阮清松率领河内市公安局代表团前往中国北京，考察AI集成监控摄像头系统。此行是在10年前时任公安部长（现任越共总书记和国家主席）苏林（Tô Lâm）主持下，两国首都公安机关签署的合作备忘录框架内进行的。在那次访问中，北京警方表示愿意派遣专家前往越南，继续交流技术与管理经验。到了2026年8月，中国公安部代表团访问了河内市公安局，承诺分享信息、开发技术、制造专用设备并提供无偿援助。&lt;/p&gt;&lt;p&gt;截至11月底，河内市宣布签署合同，增装6,200多个摄像头，目标是在2027年将河内市辖区内的监控系统扩展至21,671个AI摄像头，这些设备主要产自中国。&lt;/p&gt;&lt;p&gt;部署AI监控摄像头的计划已于2026年3月通过政府总理第502/QĐ-TTg号决定全面制定。该集成摄像头系统预计将在全国范围内推广，尤其是各大城市。&lt;/p&gt;&lt;p&gt;AI摄像头系统的建设路线图分为三个阶段：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;第一阶段：模式筹备与试点部署（2026年4月1日至9月30日）。&lt;/b&gt; 河内市、嘉莱省以及安江省（富国特区）为试点实施地区。&lt;/li&gt;&lt;li&gt;&lt;b&gt;第二阶段：全国范围推广实施（2026年10月1日至2027年12月31日）。&lt;/b&gt; AI监控摄像头系统将在全国34个省市投入运行。&lt;/li&gt;&lt;li&gt;&lt;b&gt;第三阶段：扩大社会化接入（自2028年1月1日起）。&lt;/b&gt; 企业及居民家庭的所有摄像头数据必须直接接入当地监控系统。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;根据该方案，政府将投资采购内置AI芯片的摄像头，使其具备直接在设备端分析图像的能力（边缘人工智能，Edge AI），实现自动识别、检测、预警，并将图像分析结果（元数据，Metadata）及事件数据序列（Event）发送至公安部监控中心。据称，此举旨在“在有需要时执行电子环境中的数据认证功能，服务于违章核查、比对及处理工作”。&lt;/p&gt;&lt;p&gt;上述第502/QĐ-TTg号决定的出台背景，正值越中两国发布关于“3+3战略”声明之际。中方公安部部长王小洪在提及该战略时表示，旨在共享加强政治安全、防范“颜色革命”以及建设“安全城市”（Safe City）模式方面的能力。&lt;/p&gt;&lt;p&gt;根据&lt;a href="https://carnegieendowment.org/" target="_blank"&gt;卡内基国际和平基金会&lt;/a&gt;（Carnegie Endowment for International Peace）的研究，中国自2014年起推行的“安全城市”模式——尤其是2022年通过“全球安全倡议”（GSI）以来——表明北京正加大力度输出一种以内部稳定和政权保护为核心的安全模式。在这一模式下，应用科技的监控工具被视为早期预防社会动荡的手段。&lt;/p&gt;&lt;p&gt;华为、中兴、大华、海康威视等中国科技企业在推销摄像头设备时，常重点强调人脸识别、身份认定以及实时采集与分析能力的集成。&lt;/p&gt;&lt;p&gt;最近一次有记录的从中国进口监控设备，可追溯至2026年4月苏林以越共总书记和国家主席身份访问中国之后，随后双方公布了32份合作文件，但两国政府从未公开已签署条款的全文。&lt;/p&gt;&lt;p&gt;事实上，中国进口摄像头很早就已在越南出现。在中国官方表态中，中国共产党政府强调多年来一直积极向越南公安方面无偿援助监控设备。截至2024年8月，越南进口的摄像头中有高达96.3%产自中国。根据贸易平台Volza数据库的数据，2022年1月至2025年6月期间，越南从中国进口了94,422批摄像头，平均每月2,196批。同时，中国认为越南是中国安防监控产品的重要出口市场，中国品牌在当地占据主要市场份额。&lt;/p&gt;&lt;p&gt;除了提供设备，中国还参与为越南公安提供科技监控业务培训。&lt;/p&gt;&lt;p&gt;国际观察人士评估认为，越南正逐步趋同于中国的监控体系架构。其中一个相似之处，便是越南正在扩大其国家电子身份识别系统，并将其与全国部署的人工智能摄像头网络相连。&lt;/p&gt;&lt;p&gt;自2026年3月28日起，越南政府批准了一项将监控摄像头系统与公安部国家人口数据库相连接的方案。截至目前，民众的大量个人数据已直接关联至该机构的VNeID应用程序，并集中于单一识别码之下。与此同时，由于监控技术过度依赖中国，且摄像头系统的大部分服务器均设在中国，民众的信息安全问题始终处于悬而未决缺乏保障的状态。&lt;/p&gt;&lt;p&gt;（本文借助翻译软件，并由宋正和若水校对编辑）&lt;/p&gt;</content>
+    <source>
+      <title>自由亚洲电台 RFA 中文（待测试）</title>
+      <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
+      <link rel="alternate" href="https://rfa.org"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f3a1d9f5-6f1b-508d-afad-7ace9adc1adf</id>
+    <title>想看看佬们的小尾巴</title>
+    <updated>2026-12-18T18:57:45.000Z</updated>
+    <author>
+      <name>炸鲜奶oO</name>
+    </author>
+    <published>2026-12-18T18:57:45.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388209"/>
     <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/f/9/8/f98454ebcbd140d1ba438bd207a01753c47b4a7a.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/4854c77f884d03abefa6a04a28a51e5fef3b40349c85cfa4b1bacb00473804f6.jpg" alt="image" width="690" height="370" srcset="https://yunxiansy.github.io/yunxian-feeds/media/4854c77f884d03abefa6a04a28a51e5fef3b40349c85cfa4b1bacb00473804f6.jpg, https://yunxiansy.github.io/yunxian-feeds/media/249ea54c366d18666df811708ca81a6cc03e3b1e29ac0d4912a55baf1430859b.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/d6a36bff91ca515dabe0330903cc9c448d35014cab6d95f1d51f10d2c6bb5bdb.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/8/7/8/878d1891d7fb11ba74f6a831580d0eef21ad7ab3.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ee3ce1cdea3693655e1cd090b98f0d963b7bc866d59f1e60f47bd7d9e7a9ff83.jpg" alt="image" width="690" height="382" srcset="https://yunxiansy.github.io/yunxian-feeds/media/ee3ce1cdea3693655e1cd090b98f0d963b7bc866d59f1e60f47bd7d9e7a9ff83.jpg, https://yunxiansy.github.io/yunxian-feeds/media/dec6e4d033edfd4b66127ac37fec0a9db2873e0197d26e04ef0458cb099462aa.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/82ee0bea7db9d306041f0f93360a682cfeea27eb0676152870d64c6e7e80cce3.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387819"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;刚刚拿claude重新设计了一下我的小尾巴，至少对我来说很满意了&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/39dcb63e38245ce46bf52426ff790643c0655c4f7a5c57fc23295e7a6844e624.png" title=":face_savoring_food:" alt=":face_savoring_food:" loading="lazy" width="20" height="20" /&gt;&lt;br /&gt;
+不过还是想看看各位佬的小尾巴是什么样的，小小的区域如何给观者带来大大的震撼&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/8a3afed0d7bd5d6a28365b149fee50d8fcdffe8874f40513a3833ac7ab393621.png" title=":distorted_face:" alt=":distorted_face:" loading="lazy" width="20" height="20" /&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;6 posts - 3 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388209"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
     <source>
       <title>LINUX DO</title>
       <link rel="self" href="https://linux.do/latest.rss"/>
@@ -2031,23 +2081,18 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:76fd6ee4-348e-526e-94cb-f9f053bf28e3</id>
-    <title>helium奶蛙svg测试</title>
-    <updated>2026-12-18T16:11:06.000Z</updated>
+    <id>urn:uuid:299ccade-a0ba-50cb-9af5-9d9c39e9be6b</id>
+    <title>各位佬们有 tg 链接吗 签到领 muse token</title>
+    <updated>2026-12-18T18:46:57.000Z</updated>
     <author>
-      <name>mild_cloud</name>
+      <name>ByteWalker</name>
     </author>
-    <published>2026-12-18T16:11:06.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387818"/>
+    <published>2026-12-18T18:46:57.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388191"/>
     <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;模型：helium xhigh&lt;br /&gt;
-扔给它一个奶蛙参考图让它svg复现&lt;/p&gt;
-&lt;p&gt;参考：&lt;br /&gt;
-&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/7/a/9/7a99968c8d8f8fccf4b58859176c9b9325c185da.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/aea8cee8fbf34661f84c97a2d613c4c22ef457a5e92a7554dec1830facc0b7fe.jpg" alt="a" width="354" height="499" srcset="https://yunxiansy.github.io/yunxian-feeds/media/aea8cee8fbf34661f84c97a2d613c4c22ef457a5e92a7554dec1830facc0b7fe.jpg, https://yunxiansy.github.io/yunxian-feeds/media/b5d3815d5ad2ce1a62e519338a0855533fc269a499bcf6eee451f2fef27ad837.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/42656b76c0337fd943be4cf8143a323b8c8ec1334d259caf2c84c1b243344591.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;SVG：&lt;br /&gt;
-&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/e/9/4/e94af32144b5488bc983da83981003cf4c14b9b8.svg"&gt;&lt;img src="https://cdn3.ldstatic.com/original/4X/e/9/4/e94af32144b5488bc983da83981003cf4c14b9b8.svg" alt="a" width="354" height="499" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387818"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;各位佬们有 tg 链接吗 签到领 muse token ，分享一下&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;7 posts - 7 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388191"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
     <source>
       <title>LINUX DO</title>
       <link rel="self" href="https://linux.do/latest.rss"/>
@@ -2055,21 +2100,18 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:c8055c3d-eefc-51c3-a8d1-b4146abc3bcf</id>
-    <title>Antigravity出现了Helium 模型</title>
-    <updated>2026-12-18T16:10:18.000Z</updated>
+    <id>urn:uuid:ec1ec17f-9a78-5a7a-a3ea-3c0de5217e5c</id>
+    <title>在订阅GPT的时候用低价区劣质节点订购 然后使用的时候用家宽节点 会被封号或者降智吗</title>
+    <updated>2026-12-18T18:45:39.000Z</updated>
     <author>
-      <name>ikan</name>
+      <name>Cosmosuperbaka</name>
     </author>
-    <published>2026-12-18T16:10:18.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387814"/>
+    <published>2026-12-18T18:45:39.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388188"/>
     <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;突然就出现了，是统一推送了吗&lt;br /&gt;
-&lt;/p&gt;&lt;div&gt;&lt;a href="https://yunxiansy.github.io/yunxian-feeds/media/c1c329eb36cf933cac4d0e2ba6577a94a3800a14c641653da7b351daaf08debe.png"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/c1c329eb36cf933cac4d0e2ba6577a94a3800a14c641653da7b351daaf08debe.png" alt="image" width="505" height="245" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;鹈鹕效果：&lt;br /&gt;
-&lt;/p&gt;&lt;div&gt;&lt;a href="https://yunxiansy.github.io/yunxian-feeds/media/02675fe1dae9a175d9846216f20d2f3db14b07c41fbbb68b90d64ef992e5ebcc.jpg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/b9360ae7f71829a27aa21ad32025af1055eb33726bacff0175055c9ca6bbc87a.jpg" alt="image" width="690" height="445" srcset="https://yunxiansy.github.io/yunxian-feeds/media/b9360ae7f71829a27aa21ad32025af1055eb33726bacff0175055c9ca6bbc87a.jpg, https://yunxiansy.github.io/yunxian-feeds/media/062b05f1ddd8e6f15137c645316c1b8a2aa1cdc236a9cc434b3ab9b2317e3d4b.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/02675fe1dae9a175d9846216f20d2f3db14b07c41fbbb68b90d64ef992e5ebcc.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;10 posts - 7 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387814"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;如题 我发现GPT的低价区比如菲律宾瑞典 好像很难找到按量计费 同时质量还不错的节点 想听听佬友们有没有什么经验&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;8 posts - 3 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388188"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
     <source>
       <title>LINUX DO</title>
       <link rel="self" href="https://linux.do/latest.rss"/>
@@ -2077,51 +2119,259 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:6185fb43-f925-51db-8fc5-e9dcf4ca1780</id>
-    <title>Kimi K3.2 Flash 前瞻</title>
-    <updated>2026-12-18T16:10:15.000Z</updated>
+    <id>urn:uuid:bef3b64d-b784-561d-b70e-b67f84050b38</id>
+    <title>google出模型了 helium，好用吗</title>
+    <updated>2026-12-18T18:45:35.000Z</updated>
     <author>
-      <name>sparklydream</name>
+      <name>Hsinyan</name>
     </author>
-    <published>2026-12-18T16:10:15.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387813"/>
+    <published>2026-12-18T18:45:35.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388187"/>
     <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;K3.2 Flash 的对手有：&lt;/p&gt;
+    <content type="html">&lt;p&gt;据说是flash级别的模型，试试看好不好用,和deepseek最新的比起来如何。&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;6 posts - 6 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388187"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:60f4a950-41b1-5116-a23d-6ce8c57299a5</id>
+    <title>helium 过分防御了 好恶心🤮</title>
+    <updated>2026-12-18T18:45:11.000Z</updated>
+    <author>
+      <name>agluo</name>
+    </author>
+    <published>2026-12-18T18:45:11.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388186"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;p&gt;没见过这么容易退缩的模型，ta甚至不愿意去尝试一下。指令遵循这块绝对有问题，AA榜分这么高实际体验10000%高估了&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;6 posts - 6 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388186"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1d3cb8b1-4cb9-52fd-979b-ec04a4b0c3ca</id>
+    <title>Gemini neon的音乐创作能力还是挺让人惊讶的</title>
+    <updated>2026-12-18T18:38:34.000Z</updated>
+    <author>
+      <name>usaki</name>
+    </author>
+    <published>2026-12-18T18:38:34.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388177"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;aside&gt;
+  &lt;header&gt;
+      &lt;img src="https://i0.hdslb.com/bfs/static/jinkela/long/images/favicon.ico" alt="" width="32" height="32" /&gt;
+
+      &lt;a href="https://www.bilibili.com/video/BV1bsUvzXE75/" target="_blank"&gt;哔哩哔哩&lt;/a&gt;
+  &lt;/header&gt;
+
+  &lt;article&gt;
+    &lt;div&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/d5f5960362c3d46fa7c132f6c3ff029507016e991956ab93d3b9963a6d80dac3.jpg" alt="" width="690" height="388" /&gt;&lt;/div&gt;
+
+&lt;h3&gt;&lt;a href="https://www.bilibili.com/video/BV1bsUvzXE75/" target="_blank"&gt;氖基米正在用代码创造不朽的音乐_哔哩哔哩_bilibili&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;p&gt;氖基米正在用代码创造不朽的音乐共计2条视频，包括：25ji 深夜の残響 Original Pure Ver、25ji 深夜の残響 Extended Ver等，UP主更多精彩视频，请关注UP账号。&lt;/p&gt;
+
+
+  &lt;/article&gt;
+
+  &lt;div&gt;
+    
+    
+  &lt;/div&gt;
+
+  &lt;div&gt;&lt;/div&gt;
+&lt;/aside&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/bf616af227045ee8dba38dc91fbcf3fc3d837f9bdb235b98ab98cf5a40b87527.png" title=":melting_face:" alt=":melting_face:" loading="lazy" width="20" height="20" /&gt;一开始只是测它的前端能力对比一下氦，没想它顺手给网页搓了个bgm，挺喜欢这种风格的，就让它搓了一个完整版&lt;br /&gt;
+封面和视频内容都是氖猫自己生成的&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;3 posts - 2 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388177"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e4a59c60-70a6-5235-aafb-5fb4fa06a8c3</id>
+    <title>哈哈哈 我是新佬 L站太好玩了</title>
+    <updated>2026-12-18T18:36:27.000Z</updated>
+    <author>
+      <name>朱儿斯.斯文的斯</name>
+    </author>
+    <published>2026-12-18T18:36:27.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388173"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;p&gt;我是D版过来的，刚开始不适应，我喜欢信息密集的UI。&lt;br /&gt;
+但是自己调整到compact后 整个界面就清爽很多。&lt;br /&gt;
+现在还不喜欢的是 每个帖子的回帖，内容如果少的话，行高还是过于高。&lt;br /&gt;
+其实这个可以自定义、跟随回帖的长短来自动调整高度就好了。目前一个帖子的回复只能看到5个左右。&lt;br /&gt;
+喜欢调整后能看到的内容更多。&lt;/p&gt;
+&lt;p&gt;“添加自定义板块”一般怎么用比较好？&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;5 posts - 3 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388173"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e6520d5e-83e3-5933-afae-982678d207dd</id>
+    <title>大家怎么搞定Windows应用签名的</title>
+    <updated>2026-12-18T18:28:44.000Z</updated>
+    <author>
+      <name>van_42</name>
+    </author>
+    <published>2026-12-18T18:28:44.000Z</published>
+    <link rel="alternate" href="https://linux.do/t/topic/3388158"/>
+    <category term="IT 科技"/>
+    <content type="html">&lt;p&gt;开发了个基于Windows CFAPI挂载夸克网盘的程序，但要是想给别人的话，要么让别人自签，要么安装我的根证书，上架微软商店估计审核不好过。&lt;br /&gt;
+各位佬有什么便宜方案吗？&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;14 posts - 5 participants&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3388158"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>LINUX DO</title>
+      <link rel="self" href="https://linux.do/latest.rss"/>
+      <link rel="alternate" href="https://linux.do/latest"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8e7e1edf-d0a7-55ef-98db-4145ebe7a583</id>
+    <title>[分享创造] 灵驭 (Lingyu)：Windows 版国内最强开源语音 AI 控电脑，对标 Skydive，180ms 极速响应 + 0 额度本地中文识别</title>
+    <updated>2026-12-18T18:23:08.000Z</updated>
+    <author>
+      <name>linyuAI</name>
+    </author>
+    <published>2026-12-18T18:23:08.000Z</published>
+    <link rel="alternate" href="https://www.v2ex.com/t/1265841#reply1"/>
+    <category term="IT 科技"/>
+    <content type="html">
+	&lt;p&gt;&lt;img alt="灵驭 Command Deck 界面预览" loading="lazy" src="https://yunxiansy.github.io/yunxian-feeds/media/8f92af850f3b26d4dc737de7d734e3f65e026c45fe759a1e9570e968365378c8.png" /&gt;&lt;/p&gt;
+&lt;p&gt;项目地址： &lt;a href="https://github.com/zejazefugob456-ctrl/lingyu"&gt;https://github.com/zejazefugob456-ctrl/lingyu&lt;/a&gt;&lt;br /&gt;
+协议：MIT（基于 saadkamal/opensky v0.9.1 做了一轮面向 Windows 的重构与扩展）&lt;/p&gt;
+&lt;h3&gt;为什么做这个&lt;/h3&gt;
+&lt;p&gt;平时在 Windows 上用语音控电脑的 AI 工具时，遇到几个比较影响日常使用的痛点：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;说完话要等 1 秒多才反应，中文识别慢且偶尔抽风。&lt;/li&gt;
+&lt;li&gt;反复点同一个按钮（比如确认、发送、游戏里的准备/开始）时，每次都要把整张图发给云端重新算坐标，延迟高还费额度。&lt;/li&gt;
+&lt;li&gt;想用 &lt;code&gt;gpt-6.2-sol&lt;/code&gt; / &lt;code&gt;gpt-6.1-sol&lt;/code&gt; 这类纯图文模型，但它们不直接支持音频输入；换 &lt;code&gt;gpt-6.3-astra&lt;/code&gt; 又会消耗原生音频额度。&lt;/li&gt;
+&lt;li&gt;Windows 11 下以管理员身份运行后，WGC 截屏会报 &lt;code&gt;E_ACCESSDENIED&lt;/code&gt;；普通权限又点不动管理员窗口。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;所以直接基于 Opensky 重构了 **灵驭 (Lingyu)**，把高频链路尽量压到本地，复杂画面再走云端。&lt;/p&gt;
+&lt;h3&gt;相比原版的主要改动&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Mistral 5 Flash（大概率能借过这位）&lt;/li&gt;
-&lt;li&gt;1017（毕竟是两个月之前的模型了，感觉打过 1017 还是比较有把握的）&lt;/li&gt;
-&lt;li&gt;1214（存疑？不过考虑到要是打不过 1214 moonshot 大概也不太敢发？）&lt;/li&gt;
-&lt;li&gt;Hydrogen（发布以来就是全体国模严父，不太乐观）&lt;/li&gt;
-&lt;li&gt;Helium（请输入文本，几乎必然打不过吧）&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;免费本地中文 ASR&lt;/strong&gt;：用 &lt;code&gt;sherpa-onnx&lt;/code&gt; 接了量化版 &lt;code&gt;SenseVoiceSmall (int8)&lt;/code&gt;（封装成 Whisper 兼容的本地 HTTP 服务），6 线程 CPU 实测 33–42 ms。加了 RMS/峰值静音过滤和中文单字语气词清洗，纯图文模型会自动走本地识别，不消耗 &lt;code&gt;6.3-astra&lt;/code&gt; 音频额度。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;像素校验动作记忆（Action Cache）&lt;/strong&gt;：单步 &lt;code&gt;click&lt;/code&gt; / &lt;code&gt;double_click&lt;/code&gt; / &lt;code&gt;right_click&lt;/code&gt; 成功后，只存目标周围 48×48 的 16×16 灰度指纹（不存截图）到 &lt;code&gt;action-cache.json&lt;/code&gt;。下次再说同一句指令，直接拿内存位图比对（MAE &amp;lt;= 9，排除纯色空白区），约 0.187 ms 命中直接点击；按钮移位或变灰则无缝回退给云端模型。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;停顿期双路抢跑 + 自适应 VAD&lt;/strong&gt;：短指令（有效发声 &amp;lt;= 0.7s）180 ms 判停，长句 240 ms。停顿 120/160 ms 时同时提前触发本地识别和截屏，判停瞬间基本不用再等。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Windows 适配与防误断&lt;/strong&gt;：提权运行时自动切到复用缓冲区的 Win32 GDI &lt;code&gt;StretchBlt&lt;/code&gt; 截屏（~35 ms），悬浮条用 &lt;code&gt;WDA_EXCLUDEFROMCAPTURE&lt;/code&gt; 排除出截图；&lt;code&gt;GetAsyncKeyState&lt;/code&gt; 排除了锁定键、IME、修饰键和音量/媒体键，避免频繁误报“你已接管操作”，按 &lt;code&gt;Esc&lt;/code&gt; 或点停止随时中止。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;其他细节&lt;/strong&gt;：内置 35+ 免云端中文口令（自动去“帮我/一下/吧”）、扫描 &lt;code&gt;.lnk&lt;/code&gt; 已安装软件、连续 10 条语音队列、16 轮后空闲后台轮转线程、永久关闭自动更新；顺手重构了悬浮条布局（支持顶部/底部停靠切换和展开查看/清空动作记忆）。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;考虑到有佬表示测试效果不佳，我猜测 K3.2 Flash 的水平大概在 1214 上下，至于到底是 [1017, 1214) 还是 [1214, Hydrogen)，如果非要猜一个的话我猜还是 [1017, 1214)。&lt;/p&gt;
-&lt;p&gt;当然，希望月暗和杨植麟能给佬们带来一个大惊喜。&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;8 posts - 7 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387813"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+&lt;h3&gt;本地运行（Windows 10/11 x64）&lt;/h3&gt;
+&lt;pre&gt;&lt;code&gt;git clone https://github.com/zejazefugob456-ctrl/lingyu.git
+cd lingyu
+npm install
+npm run setup:voice   # 自动安装 sherpa-onnx 并下载 SenseVoiceSmall 模型
+npm start
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;仓库里没有打包模型权重、闭源二进制或个人配置，上游 MIT 协议与第三方声明均保留在 &lt;code&gt;LICENSE&lt;/code&gt; 和 &lt;code&gt;&lt;a href="http://notice.md/"&gt;NOTICE.md&lt;/a&gt;&lt;/code&gt; 中。&lt;/p&gt;
+&lt;p&gt;目前还在持续打磨，欢迎 V 友拍砖、提 Issue 或建议；需要交流也可以加微信（Base64）：&lt;code&gt;YWxwd2R4&lt;/code&gt;。&lt;/p&gt;
+
+	</content>
     <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
+      <title>V2EX</title>
+      <link rel="self" href="https://www.v2ex.com/index.xml"/>
+      <link rel="alternate" href="https://www.v2ex.com/"/>
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:16f566a3-3dbf-5981-a2cc-774b8110abd3</id>
-    <title>Helium Extra High 3D东京便利店</title>
-    <updated>2026-12-18T16:09:14.000Z</updated>
+    <id>urn:uuid:7638dc41-be92-557f-9c2a-23ff536065e2</id>
+    <title>[Google Gemini] Gemini Work 本地文件读写工具不可用</title>
+    <updated>2026-12-18T18:18:17.000Z</updated>
     <author>
-      <name>Yanmoshen</name>
+      <name>xiaoeyv</name>
     </author>
-    <published>2026-12-18T16:09:14.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387811"/>
+    <published>2026-12-18T18:18:17.000Z</published>
+    <link rel="alternate" href="https://www.v2ex.com/t/1265840#reply0"/>
     <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;a href="https://cdn3.ldstatic.com/original/4X/1/8/4/18444c44a395ea188d0f358f2d5c1024757b1f20.jpeg"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/9cbb37200bf80f1da9625267b66249fe13a367ada831cf521bd0c96d1a0622f6.jpg" alt="image" width="690" height="372" srcset="https://yunxiansy.github.io/yunxian-feeds/media/9cbb37200bf80f1da9625267b66249fe13a367ada831cf521bd0c96d1a0622f6.jpg, https://yunxiansy.github.io/yunxian-feeds/media/088f21d2bbc32d5ccd0bac0ab6b32476e9db7569779bf6d7590697f6fbc4f72e.jpg 1.5x, https://yunxiansy.github.io/yunxian-feeds/media/b4c767455ab51f0b4452bcda9672b41efa91924fc2cfed1ea5e6fee0e3219d64.jpg 2x" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;br /&gt;
-&lt;a href="https://linux.do/uploads/short-url/5eXARBFIkfvjlcuFJ3tNtn0qu0S.zip"&gt;midori-mart-3d_files.zip&lt;/a&gt; (167.2 KB)&lt;p&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387811"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">
+	&lt;p&gt;如题，这几天发现用 Work 模式总是出现这种情况。&lt;/p&gt;
+&lt;p&gt;有时候执行任务到一半就断开本地读写，模型都懵逼了，一直在思考！&lt;/p&gt;
+&lt;p&gt;大家有这种情况吗？&lt;/p&gt;
+
+	</content>
     <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
+      <title>V2EX</title>
+      <link rel="self" href="https://www.v2ex.com/index.xml"/>
+      <link rel="alternate" href="https://www.v2ex.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2ca8e545-8b86-5137-9764-b237fcfa2931</id>
+    <title>[OpenAI] 真的很想吃 AI 这碗饭，有团队肯钻研，希望有大佬带下</title>
+    <updated>2026-12-18T18:14:51.000Z</updated>
+    <author>
+      <name>jinze</name>
+    </author>
+    <published>2026-12-18T18:14:51.000Z</published>
+    <link rel="alternate" href="https://www.v2ex.com/t/1265839#reply0"/>
+    <category term="IT 科技"/>
+    <content type="html">
+	&lt;p&gt;我自己团队还有 5 个人，之前是在 TG 卖软件和引流中介一类的项目，尤其擅长于对接上下游做中介。现在因为行业不景气想要往 AI 这方面发展，苦于没有人带。有大佬愿意带的话条件都可以谈，有偿、抽成都可以。太想吃 AI 这碗饭了！！&lt;/p&gt;
+
+	</content>
+    <source>
+      <title>V2EX</title>
+      <link rel="self" href="https://www.v2ex.com/index.xml"/>
+      <link rel="alternate" href="https://www.v2ex.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0abd2b1f-da11-5372-a98b-7cd30ba2fafb</id>
+    <title>[Apple] 迁移已购项目包含已隐藏项目吗？</title>
+    <updated>2026-12-18T17:49:39.000Z</updated>
+    <author>
+      <name>shenjialun</name>
+    </author>
+    <published>2026-12-18T17:49:39.000Z</published>
+    <link rel="alternate" href="https://www.v2ex.com/t/1265838#reply0"/>
+    <category term="IT 科技"/>
+    <content type="html">
+	&lt;p&gt;迁移已购项目时，只迁移当前已购项目列表内显示的吗？包含已隐藏的 app 吗？&lt;/p&gt;
+
+	</content>
+    <source>
+      <title>V2EX</title>
+      <link rel="self" href="https://www.v2ex.com/index.xml"/>
+      <link rel="alternate" href="https://www.v2ex.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e1ce743d-96fd-5a4c-bc5f-9f6e5cb65370</id>
+    <title>[程序员] agent 开发就跟最开始的提示词工程一样搞笑</title>
+    <updated>2026-12-18T16:59:58.000Z</updated>
+    <author>
+      <name>gitdoit</name>
+    </author>
+    <published>2026-12-18T16:59:58.000Z</published>
+    <link rel="alternate" href="https://www.v2ex.com/t/1265837#reply3"/>
+    <category term="IT 科技"/>
+    <content type="html">
+	&lt;p&gt;RT,大模型发展这么快这种快餐职业真的能长久吗&lt;/p&gt;
+
+	</content>
+    <source>
+      <title>V2EX</title>
+      <link rel="self" href="https://www.v2ex.com/index.xml"/>
+      <link rel="alternate" href="https://www.v2ex.com/"/>
     </source>
   </entry>
   <entry>
@@ -2145,27 +2395,6 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:c5c3bdde-06e9-5d34-bfa8-c464f46c8378</id>
-    <title>萌新小鸡入手</title>
-    <updated>2026-12-18T16:06:20.000Z</updated>
-    <author>
-      <name>擒狩</name>
-    </author>
-    <published>2026-12-18T16:06:20.000Z</published>
-    <link rel="alternate" href="https://linux.do/t/topic/3387807"/>
-    <category term="IT 科技"/>
-    <content type="html">&lt;p&gt;1.各位佬友，萌新下午的时候。买了大妈的那个美西，现在想折腾的话，头一次玩要做什么准备&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/d30102428b00a736ad82a08d7b679a669e3803e57b4579f6e68cb05edf9ba618.png" title=":thinking:" alt=":thinking:" loading="lazy" width="20" height="20" /&gt;就用来当魔法&lt;/p&gt;
-&lt;p&gt;2.话说有佬友用muse在控制自己的小鸡吗，主要是我记得他好像只能走只能走443和80的端口会不会有点不安全&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/d30102428b00a736ad82a08d7b679a669e3803e57b4579f6e68cb05edf9ba618.png" title=":thinking:" alt=":thinking:" loading="lazy" width="20" height="20" /&gt;&lt;/p&gt;
-&lt;p&gt;3.新手小鸡要注意什么&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/0a8792f98a5b026507c30b6820519122ac1d207d46272d4922606046161aff67.png" title=":laughing:" alt=":laughing:" loading="lazy" width="20" height="20" /&gt;望请各位佬指教一下&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;6 posts - 4 participants&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://linux.do/t/topic/3387807"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>LINUX DO</title>
-      <link rel="self" href="https://linux.do/latest.rss"/>
-      <link rel="alternate" href="https://linux.do/latest"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:1a595900-6eda-50ef-ace2-27b9cf17aeb4</id>
     <title>[PayPal] 出少量 PayPal 库存，国区美区都有</title>
     <updated>2026-12-18T15:59:38.000Z</updated>
@@ -2184,6 +2413,23 @@ QPS
       <title>V2EX</title>
       <link rel="self" href="https://www.v2ex.com/index.xml"/>
       <link rel="alternate" href="https://www.v2ex.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:dfb8e184-698e-5c27-8955-85ab4d3d0eb4</id>
+    <title>中东呼吸综合征（MERS）2015年以来首现中国   致1人死亡</title>
+    <updated>2026-12-18T15:56:02.000Z</updated>
+    <author>
+      <name>艾米</name>
+    </author>
+    <published>2026-12-18T15:56:02.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261218-%E4%B8%AD%E4%B8%9C%E5%91%BC%E5%90%B8%E7%BB%BC%E5%90%88%E5%BE%81-mers-2015%E5%B9%B4%E4%BB%A5%E6%9D%A5%E9%A6%96%E7%8E%B0%E4%B8%AD%E5%9B%BD-%E8%87%B41%E4%BA%BA%E6%AD%BB%E4%BA%A1"/>
+    <category term="时政"/>
+    <content type="html">中国周五（12月18号）确认新疆地区出现三例中东呼吸综合征（MERS）病例，其中一例导致一名79岁妇女死亡。这是自2015年以来中国首次报告MERS病例。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
     </source>
   </entry>
   <entry>
@@ -2218,6 +2464,23 @@ QPS
       <title>InfoQ 中文站</title>
       <link rel="self" href="https://www.infoq.cn/feed.xml"/>
       <link rel="alternate" href="https://www.infoq.cn"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b8f76e3-38b0-5f8f-95c5-8834a63252e9</id>
+    <title>首度针对平台成瘾性设计 欧盟重罚TikTok19.1亿欧元</title>
+    <updated>2026-12-18T15:21:01.000Z</updated>
+    <author>
+      <name>林兰</name>
+    </author>
+    <published>2026-12-18T15:21:01.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261218-%E9%A6%96%E5%BA%A6%E9%92%88%E5%AF%B9%E5%B9%B3%E5%8F%B0%E6%88%90%E7%98%BE%E6%80%A7%E8%AE%BE%E8%AE%A1-%E6%AC%A7%E7%9B%9F%E9%87%8D%E7%BD%9Atiktok19-1%E4%BA%BF%E6%AC%A7%E5%85%83"/>
+    <category term="时政"/>
+    <content type="html">周五（12月18日）法国各主要报纸头版主题各有侧重。左翼《解放报》聚焦法国周四为二战纳粹大屠杀最后的幸存者吉内特·科林卡（Ginette Kolinka）举行国家悼念仪式，这位101岁老人在生前长期致力于讲述集中营苦难、抵制历史遗忘。而极右翼国民联盟不顾其家属反对，坚持出席纪念活动引发争议。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
     </source>
   </entry>
   <entry>
@@ -2304,14 +2567,14 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:bf6f53da-eb1c-55c7-a88d-a6b9caa1606a</id>
+    <id>urn:uuid:35f1579e-f973-53a1-9ac1-9170f6426597</id>
     <title>[奇思妙想] 分享一个(可能)市场需求量巨大且目前没什么人做的创业点子</title>
     <updated>2026-12-18T14:54:06.000Z</updated>
     <author>
       <name>chairuosen</name>
     </author>
     <published>2026-12-18T14:54:06.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1265832#reply1"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1265832#reply4"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;最近看到拓竹新出的 H3C，已经可以实现九色、多材料自动切换打印了，突然想到一件事。&lt;/p&gt;
@@ -2382,14 +2645,31 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:3224db32-c88e-5faf-82c9-c1568775931b</id>
+    <id>urn:uuid:ded76a78-81ce-51b5-8e66-abed831b4442</id>
+    <title>创造奇迹！腾势Z量产电车纽北圈速第一</title>
+    <updated>2026-12-18T14:40:25.000Z</updated>
+    <author>
+      <name>量子位的朋友们</name>
+    </author>
+    <published>2026-12-18T14:40:25.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2026/12/517984.html"/>
+    <category term="AI"/>
+    <content type="html">腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:a93b2eec-8a66-5ba7-81b7-99cd18d2880f</id>
     <title>[Apple] 现在新注册的国区号转区可以吗</title>
     <updated>2026-12-18T14:38:11.000Z</updated>
     <author>
       <name>shenjialun</name>
     </author>
     <published>2026-12-18T14:38:11.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1265828#reply1"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1265828#reply2"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;就是现在新注册一个国区号，下载完了过去独有 app 后转去港区和美区，有 90 天限制吗？&lt;br /&gt;
@@ -2420,14 +2700,31 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:7fd87500-5d94-5632-b513-121b73922c01</id>
+    <id>urn:uuid:333b529d-c65f-5f8e-a3ad-b7e9f91f0de1</id>
+    <title>2027年展望：法国经济在总统选举前继续下滑</title>
+    <updated>2026-12-18T14:28:16.000Z</updated>
+    <author>
+      <name>艾米</name>
+    </author>
+    <published>2026-12-18T14:28:16.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E4%BB%8A%E6%97%A5%E7%BB%8F%E6%B5%8E/20261218-2027%E5%B9%B4%E5%B1%95%E6%9C%9B-%E6%B3%95%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%9C%A8%E6%80%BB%E7%BB%9F%E9%80%89%E4%B8%BE%E5%89%8D%E7%BB%A7%E7%BB%AD%E4%B8%8B%E6%BB%91"/>
+    <category term="时政"/>
+    <content type="html">在2027年总统选举年到来之际，年底不断出炉的一系列数据暗示法国经济前景不容乐观，各种因素或导致未来几个月经济复苏乏力。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ce66ba11-6203-5361-a96f-bd43340a6303</id>
     <title>[宽带症候群] 家里有一个 AP 的网线有问题咋办</title>
     <updated>2026-12-18T14:25:43.000Z</updated>
     <author>
       <name>MuskZhou</name>
     </author>
     <published>2026-12-18T14:25:43.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1265826#reply3"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1265826#reply5"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;家里总共放了三个 AP，但是有一个 AP 的无线测速只有一百多兆，其他的 2 两个 AP 都能无线测速到六百兆左右，怀疑是网线的问题，后来确认了确实是网线的问题，但是这个当时走的是墙内的，这个还有救吗&lt;/p&gt;
@@ -2521,14 +2818,14 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:724464c4-891f-570e-87ed-82710e88a166</id>
+    <id>urn:uuid:c2d375b6-09e1-5906-b7d3-0551a4b34227</id>
     <title>[分享创造] 喜欢刷 X 的兄弟有福了：TweeTok 安卓也正式上架，送 40 个 Pro 买断兑换码，iOS 再给 V 友打折</title>
     <updated>2026-12-18T14:20:46.000Z</updated>
     <author>
       <name>wym572</name>
     </author>
     <published>2026-12-18T14:20:46.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1265825#reply13"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1265825#reply17"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;TweeTok 是我做的第三方 X（Twitter）客户端，专门用来刷图片和视频：一屏一条全屏看，或者排成双列瀑布流。&lt;/p&gt;
@@ -3081,6 +3378,23 @@ FT41LV20EE43HFCHHX6C7EA
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:6ef8ffe8-e9f2-5cdd-ab5f-756ea5a4e9dd</id>
+    <title>刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创</title>
+    <updated>2026-12-18T13:33:17.000Z</updated>
+    <author>
+      <name>Jay</name>
+    </author>
+    <published>2026-12-18T13:33:17.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2026/12/517972.html"/>
+    <category term="AI"/>
+    <content type="html">大Bench理论是对的</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:ab0a5fbd-ae3e-581a-aa86-3c10d74a8fae</id>
     <title>[生活] 求助，如何导出美团订单数据？</title>
     <updated>2026-12-18T13:16:40.000Z</updated>
@@ -3383,14 +3697,14 @@ FT41LV20EE43HFCHHX6C7EA
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:533f9292-4d21-5313-ae8f-89c724941d12</id>
+    <id>urn:uuid:8607cc51-6882-51f3-bb31-6bc2852388f7</id>
     <title>[职场话题] 每天看那么多人吹 vibecoding，是无脑吹还是真的很厉害？</title>
     <updated>2026-12-18T12:24:27.000Z</updated>
     <author>
       <name>c0011</name>
     </author>
     <published>2026-12-18T12:24:27.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1265810#reply33"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1265810#reply36"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;今天我用过一段时间 claude+deepseek，ai 写的代码在比较小众方向上根本没法完全靠 ai 写对功能，有一些 bug 让 ai 反复改也改不对。例如 excel 插件，obsidian 插件。&lt;/p&gt;
@@ -3406,14 +3720,14 @@ FT41LV20EE43HFCHHX6C7EA
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:5edec0ba-6c9c-57e8-a53c-b91d61644844</id>
+    <id>urn:uuid:f095822f-32e6-57fc-8258-7f687c92c052</id>
     <title>[电影] 既然妇联 5 拉胯了，那么本周想去看电影，戴高乐还是悲惨世界</title>
     <updated>2026-12-18T12:22:21.000Z</updated>
     <author>
       <name>YoungKing6</name>
     </author>
     <published>2026-12-18T12:22:21.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1265808#reply2"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1265808#reply3"/>
     <category term="IT 科技"/>
     <content type="html">
 	
@@ -3710,6 +4024,23 @@ FT41LV20EE43HFCHHX6C7EA
       <title>V2EX</title>
       <link rel="self" href="https://www.v2ex.com/index.xml"/>
       <link rel="alternate" href="https://www.v2ex.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:93af3df1-2ff3-5a30-a5da-42d1f63d2f47</id>
+    <title>为在全球市场发挥影响力 法语国家成立电子游戏协会联盟</title>
+    <updated>2026-12-18T11:49:54.000Z</updated>
+    <author>
+      <name>艾娃</name>
+    </author>
+    <published>2026-12-18T11:49:54.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E8%AF%AD%E4%B8%96%E7%95%8C/20261218-%E4%B8%BA%E5%9C%A8%E5%85%A8%E7%90%83%E5%B8%82%E5%9C%BA%E5%8F%91%E6%8C%A5%E5%BD%B1%E5%93%8D%E5%8A%9B-%E6%B3%95%E8%AF%AD%E5%9B%BD%E5%AE%B6%E6%88%90%E7%AB%8B%E7%94%B5%E5%AD%90%E6%B8%B8%E6%88%8F%E5%8D%8F%E4%BC%9A%E8%81%94%E7%9B%9F"/>
+    <category term="时政"/>
+    <content type="html">热门的电子游戏产业正在成为法语国家加强国际经济合作的新领域。十天前（2026年12月8日），来自法国、加拿大、比利时和瑞士的七个电子游戏行业协会的代表齐聚加拿大蒙特利尔，正式宣布，成立法语电子游戏协会联盟（AJVF）。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
     </source>
   </entry>
   <entry>
@@ -4041,14 +4372,14 @@ npm：&lt;a href="https://www.npmjs.com/package/@fonecc/skill-trigger"&gt;https:
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:2db34280-bec5-5aa8-aef4-8b013e51eb17</id>
+    <id>urn:uuid:44f3ca6e-8261-5318-a51a-9c7a0b38c633</id>
     <title>[OpenAI] 6.3 Astra 是真的让我觉得 AGI 临近了</title>
     <updated>2026-12-18T10:41:54.000Z</updated>
     <author>
       <name>dygod018</name>
     </author>
     <published>2026-12-18T10:41:54.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1265791#reply7"/>
+    <link rel="alternate" href="https://www.v2ex.com/t/1265791#reply9"/>
     <category term="IT 科技"/>
     <content type="html">
 	&lt;p&gt;他给我的感觉就是在高精度视觉视频 + 长程推理 + 实时音频识别都突破到一个临界点以后，三个能力在一个模型身上有机的融合后，真正开始解决现实世界的复杂问题了。我们看到的听音识字、推理马赛克、圆明园恢复等等都是融合带来的突破。单纯说推理能力，从我 coding 体感上跟 neon 差别不大。&lt;/p&gt;
@@ -4881,7 +5212,7 @@ JD 详情: &lt;a href="https://digua-ai.d-robotics.cc/p/9sg3hvp5sq"&gt;https://d
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -5170,37 +5501,6 @@ LL3WL33JM66P4PHJTA
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:8d425259-0945-5238-a731-30df5ab2cdc1</id>
-    <title>[问与答] 地图产品，位置漂移如何解决</title>
-    <updated>2026-12-18T09:50:26.000Z</updated>
-    <author>
-      <name>tufeiyuan</name>
-    </author>
-    <published>2026-12-18T09:50:26.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1265778#reply8"/>
-    <category term="IT 科技"/>
-    <content type="html">
-	&lt;p&gt;一、前景提要&lt;br /&gt;
-楼主非技术背景，在工作中偶然的发现一个非常细分的领域，全国就两家公司，因为市场不大，一年大概有 2 千万的市场份额，（纯利润至少有一半）被两家瓜分，我们这个行业比较传统，大公司看不上这点业务量，从业人学历大部分都是初高中为主，又没有产品或者推广能力。这个产品其实技术门槛并不高，我一个非技术背景的人，利用 AI 已经把产品 DOM 做出来了（有一部分问题还没有解决），我个人有销售这个产品的能力，如果产品能顺利上线的话大概 3 年的时间我有办法做到 200 万的销售额.推广费用也不高。&lt;/p&gt;
-&lt;p&gt;二、产品客群&lt;/p&gt;
-&lt;p&gt;房产主播，他们付费意愿非常强烈，软件才 599，用这个的一般都是做新房的，一套最起码有 3 万以上的收益，如果是在北上广这种城市少说都是 10 万。目前抖音公布的全国有 2 万房产主播。&lt;/p&gt;
-&lt;p&gt;三、产品概述   &lt;/p&gt;
-&lt;p&gt;其实就是一块地图软件，在对应位置上，显示房产信息，点开以后有户型图，和小区采光模拟。类似贝壳找房的，地图找房功能，底图我目前用的天地图，高德和百度的 SDK 太贵了，商用的要 5 万。&lt;/p&gt;
-&lt;p&gt;可能会有朋友问为啥不直接用贝壳找房的，因为贝壳找房的这个功能更适合客户去使用，而不是主播给客户讲解用。而且这个产品最核心的功能是依靠这个采光分析来获得“流量”显得专业&lt;/p&gt;
-&lt;p&gt;四、目前难点&lt;br /&gt;
-1、我是个完全不懂技术的人，所有的东西都是依靠 AI 做出来的，在本地泡泡 DOM 还可以，真正商业化确实需要一名懂技术和美工来加入我们可以兼职。我是全职来做销售，我愿意给两位分享利润。&lt;/p&gt;
-&lt;p&gt;2.目前我用天地图做底图出来的小区数据，像小区边界，位置等和现实都产生了漂移，例如幸福花园和美好城邦是邻居，按照我的设想来说，幸福花园在展示的时候，会被一个浅色的色块覆盖，隔壁小区也会有一个其他颜色的浅色色块，围绕着小区边界进行覆盖，以便于区分不同的小区。&lt;/p&gt;
-&lt;p&gt;解决思路:是不是我没有买到合适的 SDK，假如不考虑钱的问题，是不是高德和百度会有这样的产品。&lt;/p&gt;
-&lt;p&gt;3.合规问题，毕竟涉及到地图产品，合规性上，担心。&lt;/p&gt;
-
-	</content>
-    <source>
-      <title>V2EX</title>
-      <link rel="self" href="https://www.v2ex.com/index.xml"/>
-      <link rel="alternate" href="https://www.v2ex.com/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:38b85336-cf01-5d32-ad13-7d81fef4c1d2</id>
     <title>台湾再接收3架延迟交付的美国F-16V战斗机</title>
     <updated>2026-12-18T09:49:56.000Z</updated>
@@ -5215,114 +5515,6 @@ LL3WL33JM66P4PHJTA
       <title>法国国际广播电台 RFI 中文（待测试）</title>
       <link rel="self" href="https://cn.rfi.fr/general/rss"/>
       <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:3398f4ef-6766-5437-ad3b-26ee1ae7d055</id>
-    <title>[互联网] 恭喜突破 200+用户 送两个月度会员兑换码</title>
-    <updated>2026-12-18T09:47:56.000Z</updated>
-    <author>
-      <name>welights</name>
-    </author>
-    <published>2026-12-18T09:47:56.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1265777#reply2"/>
-    <category term="IT 科技"/>
-    <content type="html">
-	&lt;p&gt;&lt;a href="https://wealth.welights.net/"&gt;https://wealth.welights.net/&lt;/a&gt;&lt;/p&gt;
-
-	</content>
-    <source>
-      <title>V2EX</title>
-      <link rel="self" href="https://www.v2ex.com/index.xml"/>
-      <link rel="alternate" href="https://www.v2ex.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:5880857b-74f5-5e57-9a11-7b1e0313d224</id>
-    <title>[分享发现] 拼多多下单换套餐，结果帮我投诉了中国移动</title>
-    <updated>2026-12-18T09:47:54.000Z</updated>
-    <author>
-      <name>fingerxie</name>
-    </author>
-    <published>2026-12-18T09:47:54.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1265776#reply11"/>
-    <category term="IT 科技"/>
-    <content type="html">
-	&lt;p&gt;我的套餐太贵了，59 块月租，每个月 15gb 流量。&lt;br /&gt;
-以前有赠送流量还行，每个月 55gb，现在赠送的停了，这个月直接不够用了。&lt;br /&gt;
-听说拼多多能改套餐，我就花了 20 块钱下单了。&lt;br /&gt;
-结果他是替我投诉。。。&lt;/p&gt;
-
-	</content>
-    <source>
-      <title>V2EX</title>
-      <link rel="self" href="https://www.v2ex.com/index.xml"/>
-      <link rel="alternate" href="https://www.v2ex.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:385ecf43-bf6d-5080-a650-371f8975d948</id>
-    <title>[推广] 支付宝的 ai 中转站 注册送 2000 积分</title>
-    <updated>2026-12-18T09:44:47.000Z</updated>
-    <author>
-      <name>WinX</name>
-    </author>
-    <published>2026-12-18T09:44:47.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1265775#reply2"/>
-    <category term="IT 科技"/>
-    <content type="html">
-	&lt;p&gt;&lt;a href="https://maas.antdigital.com/invite/KFS6P7CP"&gt;https://maas.antdigital.com/invite/KFS6P7CP&lt;/a&gt; 支付宝的中转站&lt;/p&gt;
-
-	</content>
-    <source>
-      <title>V2EX</title>
-      <link rel="self" href="https://www.v2ex.com/index.xml"/>
-      <link rel="alternate" href="https://www.v2ex.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:81540169-706c-5bb8-9092-10af489af488</id>
-    <title>[分享创造] 全新的二次元圣地巡礼地图 Junrei² —— 为更好的巡礼而生</title>
-    <updated>2026-12-18T09:44:10.000Z</updated>
-    <author>
-      <name>kakakakarr</name>
-    </author>
-    <published>2026-12-18T09:44:10.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1265774#reply0"/>
-    <category term="IT 科技"/>
-    <content type="html">
-	&lt;p&gt;分享一个自己做的新项目：Junrei² —— 一个全新的二次元圣地巡礼地图。&lt;/p&gt;
-&lt;p&gt;地址：&lt;a href="https://junrei2.com/"&gt;https://junrei2.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;目前已经实现的核心功能：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;加载与性能优化&lt;/strong&gt;：重新设计了地图与瓦片加载架构，日本网络环境下首次打开不到 1.5s，二次访问基本秒开，内存占用也非常小。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;专为巡礼设计的底图与跨端体验&lt;/strong&gt;：支持亮色 / 暗色主题切换，桌面端和移动端都做了适配。专门设计了底图样式，让取景点位更醒目；日本区域还专门优化了电车轨道显示，实地换乘和认路会方便很多。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;收藏夹与公开分享&lt;/strong&gt;：支持对「系列 / 作品 / 取景地 / 取景点位」一键收藏，可以按行程自建收藏夹（比如建一个「东京巡礼」），设为公开后复制链接就能直接发给同行朋友看。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;点位 / 画面 / 截图三层聚合&lt;/strong&gt;：重构了点位聚合逻辑，同一个取景点位下可以关联多部 / 多季动画的多个画面，单个画面里也支持收纳多张原画截图，避免热门地区满屏重叠红点。&lt;/li&gt;
-&lt;li&gt;
-&lt;strong&gt;全新的编辑器&lt;/strong&gt;：&lt;ul&gt;
-&lt;li&gt;支持在草稿中新建系列、作品、画面并统一核对提交，审核进度和管理员反馈在个人中心可以直接查看。&lt;/li&gt;
-&lt;li&gt;支持直接粘贴 Bangumi / VNDB 链接快速拉取作品资料。&lt;/li&gt;
-&lt;li&gt;支持通过 Google 地图分享链接或上传本地 KML 文件批量导入地点并在地图预览。&lt;/li&gt;
-&lt;li&gt;支持选中多个画面批量识别截图出自哪一集、哪一秒，省去手动翻片找时间点的工作。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;欢迎大家前去注册体验（不注册也能直接看）。&lt;/p&gt;
-&lt;p&gt;之所以会做这个，是因为以前去日本圣地巡礼或平时做攻略时，用同类巡礼地图经常遇到几个比较影响体验的问题：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;打开慢、吃内存&lt;/li&gt;
-&lt;li&gt;热门区域点位太杂乱&lt;/li&gt;
-&lt;li&gt;贡献门槛高，一些功能（如导入、识别截图时间）不够好用，审核流程也不够透明&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;但正如你点进去所看到的，目前站内的巡礼点位还比较少，主要都是由我自己收集整理的。一方面，我尊重已有的巡礼数据库在收集信息方面做出的努力，决定不批量拉取他们的数据；另一方面，人工整理可以综合多种来源，让巡礼信息更完善。对此，我也在尝试结合 AI 辅助收集整理，来加快补充巡礼数据（注：引用他人博客资料时都会征求同意并标注出处）。除此之外，也希望能吸引到更多热爱巡礼的人一起来贡献。&lt;/p&gt;
-&lt;p&gt;碎碎念：其实这个领域已经有不少很优秀的产品了，我也明白自己写的网站虽然有一点优势，但可能还是不够吸引更多用户，更何况这类网站，数据有时候比网站本身更重要。但既然决定做了，就一步步来吧。&lt;/p&gt;
-
-	</content>
-    <source>
-      <title>V2EX</title>
-      <link rel="self" href="https://www.v2ex.com/index.xml"/>
-      <link rel="alternate" href="https://www.v2ex.com/"/>
     </source>
   </entry>
   <entry>
@@ -5343,6 +5535,40 @@ LL3WL33JM66P4PHJTA
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:9d907f6e-52aa-5ac6-a4e4-403887fa6972</id>
+    <title>两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞</title>
+    <updated>2026-12-18T09:38:37.000Z</updated>
+    <author>
+      <name>衡宇</name>
+    </author>
+    <published>2026-12-18T09:38:37.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2026/12/517873.html"/>
+    <category term="AI"/>
+    <content type="html"/>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8e161e3e-bc40-56ec-8c63-c00d9c48a97b</id>
+    <title>对话陈安妮：搞破产了都要做仿生Agent</title>
+    <updated>2026-12-18T09:38:27.000Z</updated>
+    <author>
+      <name>程浅</name>
+    </author>
+    <published>2026-12-18T09:38:27.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2026/12/517876.html"/>
+    <category term="AI"/>
+    <content type="html">Livo要做仿生大脑。</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:6290b2ae-9101-5c56-92fc-318c351ca9ef</id>
     <title>云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人</title>
     <updated>2026-12-18T09:38:00.000Z</updated>
@@ -5360,48 +5586,20 @@ LL3WL33JM66P4PHJTA
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:0fb0b1e2-01df-5180-8539-3ce992fa89cd</id>
-    <title>[Google Gemini] 请教各位大佬 Antigravity 能否实现 自动操作电脑微信看公众号或者 自动控制手机 ios 相册照片传到电脑？</title>
-    <updated>2026-12-18T09:34:19.000Z</updated>
+    <id>urn:uuid:68343913-c972-5dcb-abfd-b6d25e0790bc</id>
+    <title>谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权</title>
+    <updated>2026-12-18T09:32:41.000Z</updated>
     <author>
-      <name>cx99</name>
+      <name>听雨</name>
     </author>
-    <published>2026-12-18T09:34:19.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1265772#reply2"/>
-    <category term="IT 科技"/>
-    <content type="html">
-	&lt;p&gt;设备是 Windows 电脑 + iPhone，不太懂太底层折腾，想知道现在到底能不能实现，或者有没有现成工具能搞定&lt;/p&gt;
-&lt;p&gt;比如 我想让 ai 自动管理我手机 相册照片整理 传到电脑上 保存&lt;/p&gt;
-
-	</content>
+    <published>2026-12-18T09:32:41.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2026/12/517864.html"/>
+    <category term="AI"/>
+    <content type="html">还是算力的问题</content>
     <source>
-      <title>V2EX</title>
-      <link rel="self" href="https://www.v2ex.com/index.xml"/>
-      <link rel="alternate" href="https://www.v2ex.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:526a9b3b-a557-54aa-9f26-e3b294de9738</id>
-    <title>[MUSE] 大佬都是怎么注册 muse 的了？</title>
-    <updated>2026-12-18T09:33:57.000Z</updated>
-    <author>
-      <name>programMrxu</name>
-    </author>
-    <published>2026-12-18T09:33:57.000Z</published>
-    <link rel="alternate" href="https://www.v2ex.com/t/1265771#reply2"/>
-    <category term="IT 科技"/>
-    <content type="html">
-	&lt;ol&gt;
-&lt;li&gt;已经切到美区节点了。&lt;/li&gt;
-&lt;li&gt;使用 clash 的 tun 模式&lt;/li&gt;
-&lt;li&gt;使用的无痕模式注册的。&lt;/li&gt;
-&lt;/ol&gt;
-
-	</content>
-    <source>
-      <title>V2EX</title>
-      <link rel="self" href="https://www.v2ex.com/index.xml"/>
-      <link rel="alternate" href="https://www.v2ex.com/"/>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
     </source>
   </entry>
   <entry>
@@ -5704,7 +5902,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -5872,7 +6070,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -6303,7 +6501,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -6921,7 +7119,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -7369,7 +7567,24 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f6e4e539-6eaf-5695-814a-18f258785b21</id>
+    <title>L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费</title>
+    <updated>2026-12-18T00:55:23.000Z</updated>
+    <author>
+      <name>杰西卡</name>
+    </author>
+    <published>2026-12-18T00:55:23.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2026/12/517852.html"/>
+    <category term="AI"/>
+    <content type="html">还能兼容92号汽油</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
     </source>
   </entry>
   <entry>
@@ -8573,40 +8788,6 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:70cfa5e8-3c33-55fa-84a1-f3111a0672cb</id>
-    <title>美参议院拟传唤英伟达董事会成员作证：若拒绝出席，或采取强制措施</title>
-    <updated>2026-12-17T15:14:11.000Z</updated>
-    <author>
-      <name>左依</name>
-    </author>
-    <published>2026-12-17T15:14:11.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E5%8F%82%E8%AE%AE%E9%99%A2%E6%8B%9F%E4%BC%A0%E5%94%A4%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%91%A3%E4%BA%8B%E4%BC%9A%E6%88%90%E5%91%98%E4%BD%9C%E8%AF%81-%E8%8B%A5%E6%8B%92%E7%BB%9D%E5%87%BA%E5%B8%AD%EF%BC%8C%E6%88%96%E9%87%87%E5%8F%96%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD"/>
-    <category term="时政"/>
-    <content type="html">据路透社报导，美国参议院银行委员会主席蒂姆·斯科特（Tim Scott）周四上午表示，如果英伟达董事会主席哈维·琼斯（Harvey Jones）和总法律顾问蒂姆·泰特（Tim Teter）拒绝自愿出席听证会，该委员会领导层将采取强制措施，要求两人作证。据悉，这是斯科特第二次公开要求泰特出席听证会作证。今年12月初，泰特曾在一次闭门问询中回答美国众议院两个委员会提出的问题。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:31e35849-ed37-599e-a419-8b896d473d79</id>
-    <title>【专访】从新闻主播到国安囚犯：成蕾的1154天牢狱岁月</title>
-    <updated>2026-12-17T14:43:04.000Z</updated>
-    <author>
-      <name>娜塔莎</name>
-    </author>
-    <published>2026-12-17T14:43:04.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE/20261217-%E5%BE%9E%E6%96%B0%E8%81%9E%E4%B8%BB%E6%92%AD%E5%88%B0%E5%9C%8B%E5%AE%89%E5%9B%9A%E7%8A%AF-%E6%88%90%E8%95%BE%E7%9A%841154%E5%A4%A9%E7%89%A2%E7%8D%84%E6%AD%B2%E6%9C%88"/>
-    <category term="时政"/>
-    <content type="html">澳大利亚籍华裔新闻主播成蕾，2020年8月在中国被拘押，经历超过三年的监禁生活，直到2023年10月获释并返回澳大利亚。 之后，她将这段经历写入回忆录《如果牆能说话：她在国安牢狱的1,154天》。这本书近期也推出了中文版。 今天，本台专访成蕾，与她一起回顾这段漫长历程，也谈谈她如何看待新闻、身份，以及那三年多失去自由的日子。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:50710afd-a678-5a19-8ad6-e049726164f1</id>
     <title>各國如何為公共廣播服務籌措經費？</title>
     <updated>2026-12-17T14:38:37.000Z</updated>
@@ -8658,23 +8839,6 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:82f3e896-ab1e-5fd2-82ba-0d9cf51363a8</id>
-    <title>美驻台官员曾在外交电报中警告：英伟达芯片经台湾大规模走私至中国</title>
-    <updated>2026-12-17T12:51:19.000Z</updated>
-    <author>
-      <name>左依</name>
-    </author>
-    <published>2026-12-17T12:51:19.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261217-%E7%BE%8E%E9%A9%BB%E5%8F%B0%E5%AE%98%E5%91%98%E6%9B%BE%E5%9C%A8%E5%A4%96%E4%BA%A4%E7%94%B5%E6%8A%A5%E4%B8%AD%E8%AD%A6%E5%91%8A-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E7%BB%8F%E5%8F%B0%E6%B9%BE%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%B5%B0%E7%A7%81%E8%87%B3%E4%B8%AD%E5%9B%BD"/>
-    <category term="时政"/>
-    <content type="html">美国哥伦比亚广播公司（CBS）查阅的一份外交电报显示，早在六个月前，美国国务院驻台湾官员就已发出警告，指责美国商务部未能有效监管敏感芯片出口。电报指出，过去两年，美国对英伟达高度敏感芯片出口的检查变得极为宽松，令走私者愈发肆无忌惮，形成了一个“系统性、工业规模的非法转运网络”。据悉，美国驻外外交官通常通过外交电报，向华盛顿官员通报驻在地的最新情况，并提供分析评估和政策建议。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:2b713867-44f3-5ee0-aef5-d8a92a0fb72e</id>
     <title>re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅</title>
     <updated>2026-12-17T12:39:44.000Z</updated>
@@ -8689,23 +8853,6 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
       <title>InfoQ 中文站</title>
       <link rel="self" href="https://www.infoq.cn/feed.xml"/>
       <link rel="alternate" href="https://www.infoq.cn"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:86931f5c-5062-54a0-932a-e82396dc2d9b</id>
-    <title>中美斗而不破，东南亚分化突围</title>
-    <updated>2026-12-17T12:28:17.000Z</updated>
-    <author>
-      <name>曼谷特约记者 江枫</name>
-    </author>
-    <published>2026-12-17T12:28:17.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F/20261217-%E4%B8%AD%E7%BE%8E%E6%96%97%E8%80%8C%E4%B8%8D%E7%A0%B4%EF%BC%8C%E4%B8%9C%E5%8D%97%E4%BA%9A%E5%88%86%E5%8C%96%E7%AA%81%E5%9B%B4"/>
-    <category term="时政"/>
-    <content type="html">随着二十国集团（G20）领导人峰会在美国迈阿密落下帷幕，亚太经贸博弈正逼近2027年1月的最终决断窗口。中美元首通过第四次面对面谈话确立“战略稳定”新定位，美方亦释放延长贸易休战的维稳信号。然而，东南亚国家却在华盛顿针对14个经济体挥舞的“301关税大棒”前出现剧烈分化：越南率先砸下近1400亿美元订单妥协换取降税，印尼、泰国紧随磋商，马来西亚持续观望，唯独新加坡罕见硬刚，反对单边经济胁迫破坏多边主义。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
     </source>
   </entry>
   <entry>
@@ -9301,41 +9448,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:eefde5f1-5b86-5225-86d9-0d0208078bc2</id>
-    <title>AIROB消费级四足机器人Brio首次公开亮相</title>
-    <updated>2026-12-17T09:49:46.000Z</updated>
-    <author>
-      <name>量子位的朋友们</name>
-    </author>
-    <published>2026-12-17T09:49:46.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/517780.html"/>
-    <category term="AI"/>
-    <content type="html">赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:104f555a-909b-5139-a8af-7b8eef565ebe</id>
-    <title>OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人</title>
-    <updated>2026-12-17T09:34:39.000Z</updated>
-    <author>
-      <name>衡宇</name>
-    </author>
-    <published>2026-12-17T09:34:39.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/517765.html"/>
-    <category term="AI"/>
-    <content type="html"/>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -9386,7 +9499,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -9607,24 +9720,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:68bb2ebd-a338-54de-8e2e-e2a636cc59e8</id>
-    <title>762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？</title>
-    <updated>2026-12-17T07:50:00.000Z</updated>
-    <author>
-      <name>十三</name>
-    </author>
-    <published>2026-12-17T07:50:00.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/517698.html"/>
-    <category term="AI"/>
-    <content type="html">亚马逊云科技提出「纵深信任」</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -9742,7 +9838,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -9863,7 +9959,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -9972,7 +10068,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -10153,40 +10249,6 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:21c72cf1-2043-5bd9-a24b-ade2ad5ec626</id>
-    <title>OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！</title>
-    <updated>2026-12-17T06:04:03.000Z</updated>
-    <author>
-      <name>量子位的朋友们</name>
-    </author>
-    <published>2026-12-17T06:04:03.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/517693.html"/>
-    <category term="AI"/>
-    <content type="html">OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:acdaaf5b-72d6-582b-895e-8892e5c746e0</id>
-    <title>覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力</title>
-    <updated>2026-12-17T05:39:59.000Z</updated>
-    <author>
-      <name>量子位的朋友们</name>
-    </author>
-    <published>2026-12-17T05:39:59.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/517687.html"/>
-    <category term="AI"/>
-    <content type="html">AI 搜索产品 AnySearch 宣布代码搜索能力全面升级</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:8c569016-dd99-5835-8ac8-804af3b1a17a</id>
     <title>11月中國維權：陝西男子開挖掘機砸政務中心；退休計生幹部要求養老待遇｜Whatsnew</title>
     <updated>2026-12-17T05:00:00.000Z</updated>
@@ -10286,23 +10348,6 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
       <title>少数派</title>
       <link rel="self" href="https://sspai.com/feed"/>
       <link rel="alternate" href="https://sspai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:94d1a8eb-b45f-5d9a-a833-c86244d83790</id>
-    <title>腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流</title>
-    <updated>2026-12-17T03:24:00.000Z</updated>
-    <author>
-      <name>允中</name>
-    </author>
-    <published>2026-12-17T03:24:00.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/517675.html"/>
-    <category term="AI"/>
-    <content type="html">内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
     </source>
   </entry>
   <entry>
@@ -10607,7 +10652,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -11053,7 +11098,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -12150,7 +12195,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -12235,7 +12280,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -12312,7 +12357,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -12387,7 +12432,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -12616,7 +12661,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -12695,7 +12740,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -12953,7 +12998,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -13115,7 +13160,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -13363,7 +13408,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -13445,7 +13490,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -13706,7 +13751,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -13792,7 +13837,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -13919,7 +13964,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -13936,7 +13981,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -14148,7 +14193,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -14264,7 +14309,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <source>
       <title>极客公园</title>
       <link rel="self" href="https://www.geekpark.net/rss"/>
-      <link rel="alternate" href="http://main_test.geekpark.net/rss.rss"/>
+      <link rel="alternate" href="http://mainssl.geekpark.net/rss.rss"/>
     </source>
   </entry>
   <entry>
@@ -14935,23 +14980,6 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:f6fc99a8-4fae-526d-ad8e-188708f028a7</id>
-    <title>全美多地游行集会要求严惩凶手 华裔厨师遇袭12天后北京首表态</title>
-    <updated>2026-12-07T17:16:32.000Z</updated>
-    <author>
-      <name>自由亚洲电台 RFA 中文（待测试）</name>
-    </author>
-    <published>2026-12-07T17:16:32.000Z</published>
-    <link rel="alternate" href="https://rfa.org/mandarin/xinwenkuaixun/2026/12/07/us-protests-chinese-american-chef-attack-beijing-response/"/>
-    <category term="时政"/>
-    <content type="html">&lt;p&gt;美国纽约、旧金山、芝加哥等地大批民众在刚刚过去的周六（12月5日）分别举行游行和烛光悼念集会，抗议42岁中国籍厨师梁杰财（Liang Jie Cai，英文名Jacky）在地铁遭三名青少年围殴致死。而在各地抗议声浪持续发酵、且距离案发已过去12天后，中国外交部本周一（12月7日）首次公开回应，证实驻纽约总领馆已向美方提出交涉。&lt;/p&gt;&lt;p&gt;11月25日晚，来自广东的移民厨师梁杰财结束工作搭乘纽约地铁回家时，在布鲁克林汉密尔顿堡公园大道站遭三名青少年围殴并反复踢踹头部。他因严重脑损伤依赖生命维持系统抢救9天，于12月4日宣告不治，法医随后裁定其死因为他杀。案发后，警方已逮捕三名涉案未成年人，目前，布鲁克林检方正寻求将17岁嫌疑人的指控升级为二级谋杀罪，下一次庭审定于12月14日举行；涉案的12岁男童预计将在家庭法庭出庭。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/91a74c5b4a24fe2caf735eb7bf51edf1dc4dcc7c18cecb7a9ac63b54731658ed.jpg" alt="2026年12月5日，民众在美国纽约举行游行，悼念在地铁遇袭后身亡的华人厨师梁杰财（Jacky Liang），并呼吁伸张正义。" height="6656" width="1500" /&gt;&lt;figcaption&gt;2026年12月5日，民众在美国纽约举行游行，悼念在地铁遇袭后身亡的华人厨师梁杰财（Jacky Liang），并呼吁伸张正义。&lt;/figcaption&gt;&lt;small&gt;(Yang Li/摄影：Yang Li／Wikimedia Commons；CC BY-SA 4.0)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;这起悲剧引发强烈震动。12月5日，纽约数千民众与市议员庄文怡、国会众议员孟昭文及社区领袖一起，从布鲁克林游行穿过布鲁克林大桥，前往曼哈顿市政厅，高举“为Jacky伸张正义”等标语要求严惩凶手，纽约州总检察长詹乐霞（Letitia James)也加入游行声援。政商与演艺界人士也纷纷表态：特斯拉首席执行官埃隆·马斯克在社交平台X上多次声援，不仅对网民的“华人的命也是命”的呼吁回复认同“是的”，还对纽约跨桥游行留言“干得好”。亚裔演员金大贤（Daniel Dae Kim）发文质问纽约市长能否兑现保护亚裔安全的承诺，华裔演员吴彦祖则在社交平台谴责暴行并批评当局反应迟缓。&lt;/p&gt;&lt;p&gt;此前，美国联邦及纽约州、市多位政要已密集介入：12月4日梁杰财去世当天，美国国会参议院民主党领袖查克·舒默与众议院民主党领袖哈基姆·杰弗里斯便公开哀悼，并加急协调梁杰财在广东的75岁母亲和11岁儿子的赴美签证；纽约州长凯茜·霍楚两度发文谴责暴力；纽约市长佐兰·马姆达尼则探望家属并致电美国总统特朗普请求批准人道主义签证且获得同意。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/39e04b4017920aaf6917dc35a4e24204d50c5fd8d374caabc62bcfa69fe58770.jpg" alt="2026年12月5日，民众在美国纽约举行游行，悼念在地铁遇袭后身亡的华人厨师梁杰财（Jacky Liang），并呼吁伸张正义。" height="6656" width="1500" /&gt;&lt;figcaption&gt;2026年12月5日，民众在美国纽约举行游行，悼念在地铁遇袭后身亡的华人厨师梁杰财（Jacky Liang），并呼吁伸张正义。&lt;/figcaption&gt;&lt;small&gt;(Yang Li/摄影：Yang Li／Wikimedia Commons；CC BY-SA 4.0)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;相比美国政要与公众人物的迅速反应，中国驻美外交机构在案发后的前十余天里未曾公开表态，在海外华人社群引发议论。在北美华人论坛（如huaren.us）与X平台上，相关话题持续登上热议榜单。不少网民发帖对中方迟迟未公开表态表示震惊与不解。有网民说“战狼还不出来”，也有的表示受害者既是中国公民，领事机构理应更早发声并提供协助；还有评论对比了美方议员在抢救阶段便介入协调签证的效率，指出中方直至跨桥大游行引发国际关注后，驻纽约总领馆才回应新华社问询、次日外交部才正式发声，时间差明显。&lt;/p&gt;&lt;p&gt;12月7日，中国外交部发言人毛宁在例行记者会上对梁杰财表示沉痛哀悼，敦促美方依法严惩肇事者、防止歧视性暴力，并确认总领馆将根据家属需要依法提供协助。&lt;/p&gt;</content>
-    <source>
-      <title>自由亚洲电台 RFA 中文（待测试）</title>
-      <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
-      <link rel="alternate" href="https://rfa.org"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:bfb855b0-3a92-5536-9b12-cc23ddbdcfdd</id>
     <title>黃仁勳遭參議院嚴厲質詢　美國科技巨頭的考驗或才剛開始</title>
     <updated>2026-12-07T00:24:29.000Z</updated>
@@ -15214,25 +15242,25 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
 
 &lt;p&gt;7、&lt;a href="https://github.com/diegobruegger-prog/cablepeek"&gt;CablePeek&lt;/a&gt;&lt;/p&gt;
 
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/5eea77868497f0a3c167e3a9720a75f0cce541a241994b1f5c7ebc01a90ab607.webp" alt="" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://cdn.beekka.com/blogimg/asset/202611/bg2026112903.webp" alt="" /&gt;&lt;/p&gt;
 
 &lt;p&gt;开源的 Mac 应用，电脑插入 USB-C 设备后，在端口旁边的屏幕上显示该设备的速度或充电功率。（&lt;a href="https://github.com/ruanyf/weekly/issues/13968"&gt;@diegobruegger-prog&lt;/a&gt; 投稿）&lt;/p&gt;
 
 &lt;p&gt;8、&lt;a href="https://github.com/Ray-lea/Argus"&gt;Argus&lt;/a&gt;&lt;/p&gt;
 
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/6779c2e6b751f8b76485e1740c3559f85bf7e5871fff17ab077750f9851759d3.webp" alt="" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://cdn.beekka.com/blogimg/asset/202611/bg2026112904.webp" alt="" /&gt;&lt;/p&gt;
 
 &lt;p&gt;Rust 语言编写的 Windows 任务管理器，目标是轻量和快响应，所有能力整合进一个窗口。（&lt;a href="https://github.com/ruanyf/weekly/issues/13988"&gt;@Ray-lea&lt;/a&gt; 投稿）&lt;/p&gt;
 
 &lt;p&gt;9、&lt;a href="https://github.com/LingyiChen-AI/huiyi"&gt;会译 HuiYi&lt;/a&gt;&lt;/p&gt;
 
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/4ce27e8b53e75c370928d02914e2a7ae2c2e2a4c93cb9becacf41b3acd37c9d6.webp" alt="" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://cdn.beekka.com/blogimg/asset/202611/bg2026112905.webp" alt="" /&gt;&lt;/p&gt;
 
 &lt;p&gt;Windows 和 Android 的本地 AI 会议助手，支持语音识别、声纹分人、实施翻译，可以按声音区分不同发言人。（&lt;a href="https://github.com/ruanyf/weekly/issues/13991"&gt;@LingyiChen-AI&lt;/a&gt; 投稿）&lt;/p&gt;
 
 &lt;p&gt;10、&lt;a href="https://github.com/oodzchen/rime-desktop"&gt;裘钟&lt;/a&gt;（Rime Desktop）&lt;/p&gt;
 
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/976707f7c4f2501893eb6b97432499cb29651c9e5b1693eb952ec6dcae3244b6.webp" alt="" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://cdn.beekka.com/blogimg/asset/202611/bg2026112909.webp" alt="" /&gt;&lt;/p&gt;
 
 &lt;p&gt;跨平台的 Rime 输入法桌面配置工具，可视化管理 Rime 输入法。（&lt;a href="https://github.com/ruanyf/weekly/issues/14025"&gt;@oodzchen&lt;/a&gt; 投稿）&lt;/p&gt;
 
@@ -15258,7 +15286,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
 
 &lt;p&gt;3、&lt;a href="https://github.com/2DGD-F0TH/2DGD_F0TH"&gt;2D 游戏开发入门&lt;/a&gt;（2D Game Development: From Zero To Hero）&lt;/p&gt;
 
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/37c92bd1e420241b2b2560fdd7e3cc7e1fe34d7ce1ace6a199268f7fc1473c8d.webp" alt="" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://cdn.beekka.com/blogimg/asset/202501/bg2025010804.webp" alt="" /&gt;&lt;/p&gt;
 
 &lt;p&gt;一本开源的英文电子书，介绍如何开发一个 2D 游戏，有各种编程语言的版本（伪代码、Python、C++、JavaScript、Lua）。&lt;/p&gt;
 
@@ -15278,7 +15306,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
 
 &lt;p&gt;同样的，游戏里的草坪。&lt;/p&gt;
 
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/5a9bb7f9a8a2ee8c79ca063ae2ced1ee2787cd10baca23dde09ea9739286a558.webp" alt="" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://cdn.beekka.com/blogimg/asset/202610/bg2026100503.webp" alt="" /&gt;&lt;/p&gt;
 
 &lt;p&gt;真实的草坪。&lt;/p&gt;
 
@@ -15294,7 +15322,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
 
 &lt;p&gt;游戏里面的花坛和真实花坛的对比。&lt;/p&gt;
 
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/946f26715a88cabb1800ea68a9ae5d4ae4e67c25c0081a41ffeb7331d6bd113f.webp" alt="" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://cdn.beekka.com/blogimg/asset/202610/bg2026100507.webp" alt="" /&gt;&lt;/p&gt;
 
 &lt;h2&gt;文摘&lt;/h2&gt;
 

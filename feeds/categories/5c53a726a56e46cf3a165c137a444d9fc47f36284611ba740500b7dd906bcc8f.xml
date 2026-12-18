@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:57a556ca-6e33-5fdf-9728-6129eac03c87</id>
   <title>时政 — Feeds</title>
-  <updated>2026-12-18T15:30:40.000Z</updated>
+  <updated>2026-12-18T18:58:04.000Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -10,6 +10,40 @@
   <link rel="self" type="application/atom+xml" href="https://yunxiansy.github.io/yunxian-feeds/feeds/categories/5c53a726a56e46cf3a165c137a444d9fc47f36284611ba740500b7dd906bcc8f.xml"/>
   <link rel="alternate" type="text/html" href="https://yunxiansy.github.io/yunxian-feeds/"/>
   <subtitle>Distinct stored items belonging to 时政</subtitle>
+  <entry>
+    <id>urn:uuid:2a4f8b9e-9b9f-53c3-b19e-995853ffec9b</id>
+    <title>效仿中国：越南使用人工智能摄像头分析全民行为  安全机构“中国化”进程仍在继续</title>
+    <updated>2026-12-18T18:58:04.000Z</updated>
+    <author>
+      <name>自由亚洲电台 RFA 中文（待测试）</name>
+    </author>
+    <published>2026-12-18T18:58:04.000Z</published>
+    <link rel="alternate" href="https://rfa.org/mandarin/xinwenkuaixun/2026/12/18/vietnam-ai-cameras-monitor-public-behavior-china-model/"/>
+    <category term="时政"/>
+    <content type="html">&lt;p&gt;据本台&lt;a href="https://www.rfa.org/vietnamese/trong-nuoc/2026/12/15/camera-an-ninh-theo-doi-nguoi-dan/" target="_blank"&gt;越南语组报道&lt;/a&gt;，越南首都河内是最早将集成于公共摄像头中的人工智能（AI）技术大规模应用于分析和识别市民各项行为的地方之一。&lt;/p&gt;&lt;p&gt;自2025年12月起，河内市已在195个重点交通路口运行1,837个AI摄像头，以监控街道交通活动。仅部署一个月后，监控摄像头就记录了6,351起交通违章行为，并将数据发送至市公安局信息中心。&lt;/p&gt;&lt;p&gt;在《人民公安电视》（ANTV）的一则新闻报道中，AI摄像头被评估为能够处理海量数据，从而识别出普通公安干警难以持续追踪的趋势、异常迹象及关联性。&lt;/p&gt;&lt;p&gt;如今，违章识别的范围已从交通违章扩大至其他行为。公安部门已开始监控和分析被视为违反城市秩序的行为——例如侵占机动车道、违规摆摊设点、违规放置广告牌等——甚至涵盖市民的日常生活活动，如吸烟或公共卫生习惯。当局期望这套监控系统能产生威慑效应，从而促使民众养成经常性守法的习惯。&lt;/p&gt;&lt;p&gt;识别过程还包括人脸识别，并与每个人的身份信息直接绑定。据河内市公安局局长阮清松（Nguyễn Thanh Tùng）中将介绍，此举旨在发现通缉对象时自动发出警报。&lt;/p&gt;&lt;p&gt;自2026年5月起，阮清松率领河内市公安局代表团前往中国北京，考察AI集成监控摄像头系统。此行是在10年前时任公安部长（现任越共总书记和国家主席）苏林（Tô Lâm）主持下，两国首都公安机关签署的合作备忘录框架内进行的。在那次访问中，北京警方表示愿意派遣专家前往越南，继续交流技术与管理经验。到了2026年8月，中国公安部代表团访问了河内市公安局，承诺分享信息、开发技术、制造专用设备并提供无偿援助。&lt;/p&gt;&lt;p&gt;截至11月底，河内市宣布签署合同，增装6,200多个摄像头，目标是在2027年将河内市辖区内的监控系统扩展至21,671个AI摄像头，这些设备主要产自中国。&lt;/p&gt;&lt;p&gt;部署AI监控摄像头的计划已于2026年3月通过政府总理第502/QĐ-TTg号决定全面制定。该集成摄像头系统预计将在全国范围内推广，尤其是各大城市。&lt;/p&gt;&lt;p&gt;AI摄像头系统的建设路线图分为三个阶段：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;第一阶段：模式筹备与试点部署（2026年4月1日至9月30日）。&lt;/b&gt; 河内市、嘉莱省以及安江省（富国特区）为试点实施地区。&lt;/li&gt;&lt;li&gt;&lt;b&gt;第二阶段：全国范围推广实施（2026年10月1日至2027年12月31日）。&lt;/b&gt; AI监控摄像头系统将在全国34个省市投入运行。&lt;/li&gt;&lt;li&gt;&lt;b&gt;第三阶段：扩大社会化接入（自2028年1月1日起）。&lt;/b&gt; 企业及居民家庭的所有摄像头数据必须直接接入当地监控系统。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;根据该方案，政府将投资采购内置AI芯片的摄像头，使其具备直接在设备端分析图像的能力（边缘人工智能，Edge AI），实现自动识别、检测、预警，并将图像分析结果（元数据，Metadata）及事件数据序列（Event）发送至公安部监控中心。据称，此举旨在“在有需要时执行电子环境中的数据认证功能，服务于违章核查、比对及处理工作”。&lt;/p&gt;&lt;p&gt;上述第502/QĐ-TTg号决定的出台背景，正值越中两国发布关于“3+3战略”声明之际。中方公安部部长王小洪在提及该战略时表示，旨在共享加强政治安全、防范“颜色革命”以及建设“安全城市”（Safe City）模式方面的能力。&lt;/p&gt;&lt;p&gt;根据&lt;a href="https://carnegieendowment.org/" target="_blank"&gt;卡内基国际和平基金会&lt;/a&gt;（Carnegie Endowment for International Peace）的研究，中国自2014年起推行的“安全城市”模式——尤其是2022年通过“全球安全倡议”（GSI）以来——表明北京正加大力度输出一种以内部稳定和政权保护为核心的安全模式。在这一模式下，应用科技的监控工具被视为早期预防社会动荡的手段。&lt;/p&gt;&lt;p&gt;华为、中兴、大华、海康威视等中国科技企业在推销摄像头设备时，常重点强调人脸识别、身份认定以及实时采集与分析能力的集成。&lt;/p&gt;&lt;p&gt;最近一次有记录的从中国进口监控设备，可追溯至2026年4月苏林以越共总书记和国家主席身份访问中国之后，随后双方公布了32份合作文件，但两国政府从未公开已签署条款的全文。&lt;/p&gt;&lt;p&gt;事实上，中国进口摄像头很早就已在越南出现。在中国官方表态中，中国共产党政府强调多年来一直积极向越南公安方面无偿援助监控设备。截至2024年8月，越南进口的摄像头中有高达96.3%产自中国。根据贸易平台Volza数据库的数据，2022年1月至2025年6月期间，越南从中国进口了94,422批摄像头，平均每月2,196批。同时，中国认为越南是中国安防监控产品的重要出口市场，中国品牌在当地占据主要市场份额。&lt;/p&gt;&lt;p&gt;除了提供设备，中国还参与为越南公安提供科技监控业务培训。&lt;/p&gt;&lt;p&gt;国际观察人士评估认为，越南正逐步趋同于中国的监控体系架构。其中一个相似之处，便是越南正在扩大其国家电子身份识别系统，并将其与全国部署的人工智能摄像头网络相连。&lt;/p&gt;&lt;p&gt;自2026年3月28日起，越南政府批准了一项将监控摄像头系统与公安部国家人口数据库相连接的方案。截至目前，民众的大量个人数据已直接关联至该机构的VNeID应用程序，并集中于单一识别码之下。与此同时，由于监控技术过度依赖中国，且摄像头系统的大部分服务器均设在中国，民众的信息安全问题始终处于悬而未决缺乏保障的状态。&lt;/p&gt;&lt;p&gt;（本文借助翻译软件，并由宋正和若水校对编辑）&lt;/p&gt;</content>
+    <source>
+      <title>自由亚洲电台 RFA 中文（待测试）</title>
+      <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
+      <link rel="alternate" href="https://rfa.org"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:dfb8e184-698e-5c27-8955-85ab4d3d0eb4</id>
+    <title>中东呼吸综合征（MERS）2015年以来首现中国   致1人死亡</title>
+    <updated>2026-12-18T15:56:02.000Z</updated>
+    <author>
+      <name>艾米</name>
+    </author>
+    <published>2026-12-18T15:56:02.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261218-%E4%B8%AD%E4%B8%9C%E5%91%BC%E5%90%B8%E7%BB%BC%E5%90%88%E5%BE%81-mers-2015%E5%B9%B4%E4%BB%A5%E6%9D%A5%E9%A6%96%E7%8E%B0%E4%B8%AD%E5%9B%BD-%E8%87%B41%E4%BA%BA%E6%AD%BB%E4%BA%A1"/>
+    <category term="时政"/>
+    <content type="html">中国周五（12月18号）确认新疆地区出现三例中东呼吸综合征（MERS）病例，其中一例导致一名79岁妇女死亡。这是自2015年以来中国首次报告MERS病例。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
   <entry>
     <id>urn:uuid:3cf93b7e-54be-59b8-b335-2976d7f9ec0f</id>
     <title>日本推进战后最大规模军事扩张，动员工业界和民众为持久冲突做准备，中国表示坚决反对</title>
@@ -28,6 +62,23 @@
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:2b8f76e3-38b0-5f8f-95c5-8834a63252e9</id>
+    <title>首度针对平台成瘾性设计 欧盟重罚TikTok19.1亿欧元</title>
+    <updated>2026-12-18T15:21:01.000Z</updated>
+    <author>
+      <name>林兰</name>
+    </author>
+    <published>2026-12-18T15:21:01.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261218-%E9%A6%96%E5%BA%A6%E9%92%88%E5%AF%B9%E5%B9%B3%E5%8F%B0%E6%88%90%E7%98%BE%E6%80%A7%E8%AE%BE%E8%AE%A1-%E6%AC%A7%E7%9B%9F%E9%87%8D%E7%BD%9Atiktok19-1%E4%BA%BF%E6%AC%A7%E5%85%83"/>
+    <category term="时政"/>
+    <content type="html">周五（12月18日）法国各主要报纸头版主题各有侧重。左翼《解放报》聚焦法国周四为二战纳粹大屠杀最后的幸存者吉内特·科林卡（Ginette Kolinka）举行国家悼念仪式，这位101岁老人在生前长期致力于讲述集中营苦难、抵制历史遗忘。而极右翼国民联盟不顾其家属反对，坚持出席纪念活动引发争议。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:5894243c-7feb-5d5d-8ddc-42d67c9c68ba</id>
     <title>遇害华裔厨师梁杰财葬礼在纽约举行，七旬母亲尚不知情</title>
     <updated>2026-12-18T15:03:13.000Z</updated>
@@ -38,6 +89,23 @@
     <link rel="alternate" href="https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20261218-%E9%81%87%E5%AE%B3%E5%8D%8E%E8%A3%94%E5%8E%A8%E5%B8%88%E6%A2%81%E6%9D%B0%E8%B4%A2%E8%91%AC%E7%A4%BC%E5%9C%A8%E7%BA%BD%E7%BA%A6%E4%B8%BE%E8%A1%8C%EF%BC%8C%E4%B8%83%E6%97%AC%E6%AF%8D%E4%BA%B2%E5%B0%9A%E4%B8%8D%E7%9F%A5%E6%83%85"/>
     <category term="时政"/>
     <content type="html">周五（12月18日），悼念者聚集在纽约布鲁克林一家殡仪馆，为遇害的华裔移民厨师梁杰财举行追悼会。梁杰财于12月4日去世，终年42岁。此前，他在一次残暴袭击中头部遭受重创，住院数日后不治身亡。这起事件导致三名青少年被捕，也引发纽约及美国其他地区亚裔群体的强烈关注。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:333b529d-c65f-5f8e-a3ad-b7e9f91f0de1</id>
+    <title>2027年展望：法国经济在总统选举前继续下滑</title>
+    <updated>2026-12-18T14:28:16.000Z</updated>
+    <author>
+      <name>艾米</name>
+    </author>
+    <published>2026-12-18T14:28:16.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E4%BB%8A%E6%97%A5%E7%BB%8F%E6%B5%8E/20261218-2027%E5%B9%B4%E5%B1%95%E6%9C%9B-%E6%B3%95%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%9C%A8%E6%80%BB%E7%BB%9F%E9%80%89%E4%B8%BE%E5%89%8D%E7%BB%A7%E7%BB%AD%E4%B8%8B%E6%BB%91"/>
+    <category term="时政"/>
+    <content type="html">在2027年总统选举年到来之际，年底不断出炉的一系列数据暗示法国经济前景不容乐观，各种因素或导致未来几个月经济复苏乏力。</content>
     <source>
       <title>法国国际广播电台 RFI 中文（待测试）</title>
       <link rel="self" href="https://cn.rfi.fr/general/rss"/>
@@ -127,6 +195,23 @@
       <title>端传媒</title>
       <link rel="self" href="https://theinitium.com/rss/"/>
       <link rel="alternate" href="https://theinitium.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:93af3df1-2ff3-5a30-a5da-42d1f63d2f47</id>
+    <title>为在全球市场发挥影响力 法语国家成立电子游戏协会联盟</title>
+    <updated>2026-12-18T11:49:54.000Z</updated>
+    <author>
+      <name>艾娃</name>
+    </author>
+    <published>2026-12-18T11:49:54.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E8%AF%AD%E4%B8%96%E7%95%8C/20261218-%E4%B8%BA%E5%9C%A8%E5%85%A8%E7%90%83%E5%B8%82%E5%9C%BA%E5%8F%91%E6%8C%A5%E5%BD%B1%E5%93%8D%E5%8A%9B-%E6%B3%95%E8%AF%AD%E5%9B%BD%E5%AE%B6%E6%88%90%E7%AB%8B%E7%94%B5%E5%AD%90%E6%B8%B8%E6%88%8F%E5%8D%8F%E4%BC%9A%E8%81%94%E7%9B%9F"/>
+    <category term="时政"/>
+    <content type="html">热门的电子游戏产业正在成为法语国家加强国际经济合作的新领域。十天前（2026年12月8日），来自法国、加拿大、比利时和瑞士的七个电子游戏行业协会的代表齐聚加拿大蒙特利尔，正式宣布，成立法语电子游戏协会联盟（AJVF）。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
     </source>
   </entry>
   <entry>
@@ -1551,40 +1636,6 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:70cfa5e8-3c33-55fa-84a1-f3111a0672cb</id>
-    <title>美参议院拟传唤英伟达董事会成员作证：若拒绝出席，或采取强制措施</title>
-    <updated>2026-12-17T15:14:11.000Z</updated>
-    <author>
-      <name>左依</name>
-    </author>
-    <published>2026-12-17T15:14:11.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E5%8F%82%E8%AE%AE%E9%99%A2%E6%8B%9F%E4%BC%A0%E5%94%A4%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%91%A3%E4%BA%8B%E4%BC%9A%E6%88%90%E5%91%98%E4%BD%9C%E8%AF%81-%E8%8B%A5%E6%8B%92%E7%BB%9D%E5%87%BA%E5%B8%AD%EF%BC%8C%E6%88%96%E9%87%87%E5%8F%96%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD"/>
-    <category term="时政"/>
-    <content type="html">据路透社报导，美国参议院银行委员会主席蒂姆·斯科特（Tim Scott）周四上午表示，如果英伟达董事会主席哈维·琼斯（Harvey Jones）和总法律顾问蒂姆·泰特（Tim Teter）拒绝自愿出席听证会，该委员会领导层将采取强制措施，要求两人作证。据悉，这是斯科特第二次公开要求泰特出席听证会作证。今年12月初，泰特曾在一次闭门问询中回答美国众议院两个委员会提出的问题。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:31e35849-ed37-599e-a419-8b896d473d79</id>
-    <title>【专访】从新闻主播到国安囚犯：成蕾的1154天牢狱岁月</title>
-    <updated>2026-12-17T14:43:04.000Z</updated>
-    <author>
-      <name>娜塔莎</name>
-    </author>
-    <published>2026-12-17T14:43:04.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE/20261217-%E5%BE%9E%E6%96%B0%E8%81%9E%E4%B8%BB%E6%92%AD%E5%88%B0%E5%9C%8B%E5%AE%89%E5%9B%9A%E7%8A%AF-%E6%88%90%E8%95%BE%E7%9A%841154%E5%A4%A9%E7%89%A2%E7%8D%84%E6%AD%B2%E6%9C%88"/>
-    <category term="时政"/>
-    <content type="html">澳大利亚籍华裔新闻主播成蕾，2020年8月在中国被拘押，经历超过三年的监禁生活，直到2023年10月获释并返回澳大利亚。 之后，她将这段经历写入回忆录《如果牆能说话：她在国安牢狱的1,154天》。这本书近期也推出了中文版。 今天，本台专访成蕾，与她一起回顾这段漫长历程，也谈谈她如何看待新闻、身份，以及那三年多失去自由的日子。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:50710afd-a678-5a19-8ad6-e049726164f1</id>
     <title>各國如何為公共廣播服務籌措經費？</title>
     <updated>2026-12-17T14:38:37.000Z</updated>
@@ -1599,40 +1650,6 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
       <title>BBC 中文（待测试）</title>
       <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
       <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:82f3e896-ab1e-5fd2-82ba-0d9cf51363a8</id>
-    <title>美驻台官员曾在外交电报中警告：英伟达芯片经台湾大规模走私至中国</title>
-    <updated>2026-12-17T12:51:19.000Z</updated>
-    <author>
-      <name>左依</name>
-    </author>
-    <published>2026-12-17T12:51:19.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261217-%E7%BE%8E%E9%A9%BB%E5%8F%B0%E5%AE%98%E5%91%98%E6%9B%BE%E5%9C%A8%E5%A4%96%E4%BA%A4%E7%94%B5%E6%8A%A5%E4%B8%AD%E8%AD%A6%E5%91%8A-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E7%BB%8F%E5%8F%B0%E6%B9%BE%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%B5%B0%E7%A7%81%E8%87%B3%E4%B8%AD%E5%9B%BD"/>
-    <category term="时政"/>
-    <content type="html">美国哥伦比亚广播公司（CBS）查阅的一份外交电报显示，早在六个月前，美国国务院驻台湾官员就已发出警告，指责美国商务部未能有效监管敏感芯片出口。电报指出，过去两年，美国对英伟达高度敏感芯片出口的检查变得极为宽松，令走私者愈发肆无忌惮，形成了一个“系统性、工业规模的非法转运网络”。据悉，美国驻外外交官通常通过外交电报，向华盛顿官员通报驻在地的最新情况，并提供分析评估和政策建议。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:86931f5c-5062-54a0-932a-e82396dc2d9b</id>
-    <title>中美斗而不破，东南亚分化突围</title>
-    <updated>2026-12-17T12:28:17.000Z</updated>
-    <author>
-      <name>曼谷特约记者 江枫</name>
-    </author>
-    <published>2026-12-17T12:28:17.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F/20261217-%E4%B8%AD%E7%BE%8E%E6%96%97%E8%80%8C%E4%B8%8D%E7%A0%B4%EF%BC%8C%E4%B8%9C%E5%8D%97%E4%BA%9A%E5%88%86%E5%8C%96%E7%AA%81%E5%9B%B4"/>
-    <category term="时政"/>
-    <content type="html">随着二十国集团（G20）领导人峰会在美国迈阿密落下帷幕，亚太经贸博弈正逼近2027年1月的最终决断窗口。中美元首通过第四次面对面谈话确立“战略稳定”新定位，美方亦释放延长贸易休战的维稳信号。然而，东南亚国家却在华盛顿针对14个经济体挥舞的“301关税大棒”前出现剧烈分化：越南率先砸下近1400亿美元订单妥协换取降税，印尼、泰国紧随磋商，马来西亚持续观望，唯独新加坡罕见硬刚，反对单边经济胁迫破坏多边主义。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
     </source>
   </entry>
   <entry>
@@ -2942,23 +2959,6 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
       <title>BBC 中文（待测试）</title>
       <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
       <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:f6fc99a8-4fae-526d-ad8e-188708f028a7</id>
-    <title>全美多地游行集会要求严惩凶手 华裔厨师遇袭12天后北京首表态</title>
-    <updated>2026-12-07T17:16:32.000Z</updated>
-    <author>
-      <name>自由亚洲电台 RFA 中文（待测试）</name>
-    </author>
-    <published>2026-12-07T17:16:32.000Z</published>
-    <link rel="alternate" href="https://rfa.org/mandarin/xinwenkuaixun/2026/12/07/us-protests-chinese-american-chef-attack-beijing-response/"/>
-    <category term="时政"/>
-    <content type="html">&lt;p&gt;美国纽约、旧金山、芝加哥等地大批民众在刚刚过去的周六（12月5日）分别举行游行和烛光悼念集会，抗议42岁中国籍厨师梁杰财（Liang Jie Cai，英文名Jacky）在地铁遭三名青少年围殴致死。而在各地抗议声浪持续发酵、且距离案发已过去12天后，中国外交部本周一（12月7日）首次公开回应，证实驻纽约总领馆已向美方提出交涉。&lt;/p&gt;&lt;p&gt;11月25日晚，来自广东的移民厨师梁杰财结束工作搭乘纽约地铁回家时，在布鲁克林汉密尔顿堡公园大道站遭三名青少年围殴并反复踢踹头部。他因严重脑损伤依赖生命维持系统抢救9天，于12月4日宣告不治，法医随后裁定其死因为他杀。案发后，警方已逮捕三名涉案未成年人，目前，布鲁克林检方正寻求将17岁嫌疑人的指控升级为二级谋杀罪，下一次庭审定于12月14日举行；涉案的12岁男童预计将在家庭法庭出庭。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/91a74c5b4a24fe2caf735eb7bf51edf1dc4dcc7c18cecb7a9ac63b54731658ed.jpg" alt="2026年12月5日，民众在美国纽约举行游行，悼念在地铁遇袭后身亡的华人厨师梁杰财（Jacky Liang），并呼吁伸张正义。" height="6656" width="1500" /&gt;&lt;figcaption&gt;2026年12月5日，民众在美国纽约举行游行，悼念在地铁遇袭后身亡的华人厨师梁杰财（Jacky Liang），并呼吁伸张正义。&lt;/figcaption&gt;&lt;small&gt;(Yang Li/摄影：Yang Li／Wikimedia Commons；CC BY-SA 4.0)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;这起悲剧引发强烈震动。12月5日，纽约数千民众与市议员庄文怡、国会众议员孟昭文及社区领袖一起，从布鲁克林游行穿过布鲁克林大桥，前往曼哈顿市政厅，高举“为Jacky伸张正义”等标语要求严惩凶手，纽约州总检察长詹乐霞（Letitia James)也加入游行声援。政商与演艺界人士也纷纷表态：特斯拉首席执行官埃隆·马斯克在社交平台X上多次声援，不仅对网民的“华人的命也是命”的呼吁回复认同“是的”，还对纽约跨桥游行留言“干得好”。亚裔演员金大贤（Daniel Dae Kim）发文质问纽约市长能否兑现保护亚裔安全的承诺，华裔演员吴彦祖则在社交平台谴责暴行并批评当局反应迟缓。&lt;/p&gt;&lt;p&gt;此前，美国联邦及纽约州、市多位政要已密集介入：12月4日梁杰财去世当天，美国国会参议院民主党领袖查克·舒默与众议院民主党领袖哈基姆·杰弗里斯便公开哀悼，并加急协调梁杰财在广东的75岁母亲和11岁儿子的赴美签证；纽约州长凯茜·霍楚两度发文谴责暴力；纽约市长佐兰·马姆达尼则探望家属并致电美国总统特朗普请求批准人道主义签证且获得同意。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/39e04b4017920aaf6917dc35a4e24204d50c5fd8d374caabc62bcfa69fe58770.jpg" alt="2026年12月5日，民众在美国纽约举行游行，悼念在地铁遇袭后身亡的华人厨师梁杰财（Jacky Liang），并呼吁伸张正义。" height="6656" width="1500" /&gt;&lt;figcaption&gt;2026年12月5日，民众在美国纽约举行游行，悼念在地铁遇袭后身亡的华人厨师梁杰财（Jacky Liang），并呼吁伸张正义。&lt;/figcaption&gt;&lt;small&gt;(Yang Li/摄影：Yang Li／Wikimedia Commons；CC BY-SA 4.0)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;相比美国政要与公众人物的迅速反应，中国驻美外交机构在案发后的前十余天里未曾公开表态，在海外华人社群引发议论。在北美华人论坛（如huaren.us）与X平台上，相关话题持续登上热议榜单。不少网民发帖对中方迟迟未公开表态表示震惊与不解。有网民说“战狼还不出来”，也有的表示受害者既是中国公民，领事机构理应更早发声并提供协助；还有评论对比了美方议员在抢救阶段便介入协调签证的效率，指出中方直至跨桥大游行引发国际关注后，驻纽约总领馆才回应新华社问询、次日外交部才正式发声，时间差明显。&lt;/p&gt;&lt;p&gt;12月7日，中国外交部发言人毛宁在例行记者会上对梁杰财表示沉痛哀悼，敦促美方依法严惩肇事者、防止歧视性暴力，并确认总领馆将根据家属需要依法提供协助。&lt;/p&gt;</content>
-    <source>
-      <title>自由亚洲电台 RFA 中文（待测试）</title>
-      <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
-      <link rel="alternate" href="https://rfa.org"/>
     </source>
   </entry>
   <entry>

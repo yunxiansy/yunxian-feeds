@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:9072992f-d3c2-5f93-b26d-7ae3c308b386</id>
   <title>AI — Feeds</title>
-  <updated>2026-12-18T16:46:50.340Z</updated>
+  <updated>2026-12-18T21:08:38.183Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -13,11 +13,11 @@
   <entry>
     <id>urn:uuid:bc2337d6-e6f5-5306-b1d5-4bc14ddd4567</id>
     <title>SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化</title>
-    <updated>2026-12-18T16:46:50.340Z</updated>
+    <updated>2026-12-18T21:08:38.183Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.340Z</published>
+    <published>2026-12-18T21:08:38.183Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;blockquote&gt;
@@ -371,11 +371,11 @@ QPS
   <entry>
     <id>urn:uuid:0f874105-68fd-573a-97a9-f6163a47cc43</id>
     <title>如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界</title>
-    <updated>2026-12-18T16:46:50.339Z</updated>
+    <updated>2026-12-18T21:08:38.182Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.339Z</published>
+    <published>2026-12-18T21:08:38.182Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html"/>
     <category term="AI"/>
     <content type="html">&lt;blockquote&gt;
@@ -482,11 +482,11 @@ QPS
   <entry>
     <id>urn:uuid:64ff4492-b697-5bbb-ad9f-48b69293e53c</id>
     <title>从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路</title>
-    <updated>2026-12-18T16:46:50.339Z</updated>
+    <updated>2026-12-18T21:08:38.182Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.339Z</published>
+    <published>2026-12-18T21:08:38.182Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;算法工程师的一天是“改代码—提交训练—等待—看日志—决定下一步”，过程中还经常被打断。我们团队从 Karpathy 的 AutoResearch 出发，经过三次架构重构，搭建出一套可在企业云端训练平台使用的算法研究自进化系统：系统从单线程 LOOP 探索升级为 CyclicGraph Engine 图探索架构，用状态机保证长周期运行的稳定性，并通过“业务知识库 + 真实大闭环 + 经验自动沉淀”实现系统自进化、越用越好用。&lt;/p&gt;
@@ -611,11 +611,11 @@ QPS
   <entry>
     <id>urn:uuid:208b4fc1-be14-5ba4-b182-311eef3005bc</id>
     <title>美团 LongCat-2.5 正式开源：从看见，到抵达</title>
-    <updated>2026-12-18T16:46:50.338Z</updated>
+    <updated>2026-12-18T21:08:38.181Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.338Z</published>
+    <published>2026-12-18T21:08:38.181Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团正式开源 LongCat-2.5，采用 MIT 协议，支持商用推理部署与二次训练，无需额外授权。&lt;/p&gt;
@@ -660,11 +660,11 @@ QPS
   <entry>
     <id>urn:uuid:d42a0d5d-e892-5c41-a86b-4a737e96c64a</id>
     <title>美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型</title>
-    <updated>2026-12-18T16:46:50.338Z</updated>
+    <updated>2026-12-18T21:08:38.181Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.338Z</published>
+    <published>2026-12-18T21:08:38.181Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团正式发布 &lt;strong&gt;LongCat-2.5&lt;/strong&gt;，这是一个面向长程智能体任务的原生多模态模型。模型总参数量为 &lt;strong&gt;1.6 万亿&lt;/strong&gt;，每个 token 激活约 &lt;strong&gt;480 亿&lt;/strong&gt;参数，在 LongCat-2.0 的基础上进一步强化了原生视觉理解与智能体编程能力。&lt;/p&gt;
@@ -758,11 +758,11 @@ QPS
   <entry>
     <id>urn:uuid:46633898-3ef5-540c-879c-336d230fbac6</id>
     <title>《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践</title>
-    <updated>2026-12-18T16:46:50.337Z</updated>
+    <updated>2026-12-18T21:08:38.180Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.337Z</published>
+    <published>2026-12-18T21:08:38.180Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;《Agent评测白皮书》系列关注如何将评测方法落到实际项目中。在系列第一篇《&lt;a href="https://tech.meituan.com/2026/09/10/Agent-Evaluation-White-Paper-01.html" target="_blank"&gt;Agent评测全览&lt;/a&gt;》中，我们介绍了评测体系的整体构成，以及评测体系与 Agent 相互促进的两条迭代闭环。&lt;/p&gt;
@@ -938,11 +938,11 @@ QPS
   <entry>
     <id>urn:uuid:7eaa0935-6a2f-5673-88e7-683e09a0e958</id>
     <title>EMNLP 2026 | 美团技术团队学术论文精选</title>
-    <updated>2026-12-18T16:46:50.336Z</updated>
+    <updated>2026-12-18T21:08:38.180Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.336Z</published>
+    <published>2026-12-18T21:08:38.180Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;EMNLP 2026 是国际计算语言学协会（Association for Computational Linguistics, ACL）举办的自然语言处理经验方法会议，是自然语言处理与计算语言学领域的国际顶级学术会议之一。&lt;/p&gt;
@@ -1060,11 +1060,11 @@ QPS
   <entry>
     <id>urn:uuid:556de742-95ca-5d02-91f9-cc1c6d44dbe0</id>
     <title>从模仿到自我纠错：Keeta客服模型的RSI实践</title>
-    <updated>2026-12-18T16:46:50.333Z</updated>
+    <updated>2026-12-18T21:08:38.177Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.333Z</published>
+    <published>2026-12-18T21:08:38.177Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。归因把工具和 SOP 的问题剔出去，只让模型学自己的错；修复按事发时的 SOP 构造，训练混合多个 SOP 版本，让模型照着输入里的规则办事；OPSD 的特权信息则是巡检的归因信息。五轮迭代后，31B 模型的 Bad Case 率下降到了线上强模型的一半以下，在线上满意度小幅超过线上强模型&lt;/p&gt;
@@ -1255,11 +1255,11 @@ QPS
   <entry>
     <id>urn:uuid:8da2d2f9-d306-5257-8d89-14540aa84ab4</id>
     <title>从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践</title>
-    <updated>2026-12-18T16:46:50.333Z</updated>
+    <updated>2026-12-18T21:08:38.176Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.333Z</published>
+    <published>2026-12-18T21:08:38.176Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。&lt;/p&gt;
@@ -1340,11 +1340,11 @@ QPS
   <entry>
     <id>urn:uuid:52179204-e81e-5929-962c-5420cabeb7d1</id>
     <title>让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践</title>
-    <updated>2026-12-18T16:46:50.332Z</updated>
+    <updated>2026-12-18T21:08:38.175Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2026-12-18T16:46:50.332Z</published>
+    <published>2026-12-18T21:08:38.175Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;本文分享美团在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。&lt;/p&gt;
@@ -1442,6 +1442,40 @@ QPS
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:ded76a78-81ce-51b5-8e66-abed831b4442</id>
+    <title>创造奇迹！腾势Z量产电车纽北圈速第一</title>
+    <updated>2026-12-18T14:40:25.000Z</updated>
+    <author>
+      <name>量子位的朋友们</name>
+    </author>
+    <published>2026-12-18T14:40:25.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2026/12/517984.html"/>
+    <category term="AI"/>
+    <content type="html">腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:6ef8ffe8-e9f2-5cdd-ab5f-756ea5a4e9dd</id>
+    <title>刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创</title>
+    <updated>2026-12-18T13:33:17.000Z</updated>
+    <author>
+      <name>Jay</name>
+    </author>
+    <published>2026-12-18T13:33:17.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2026/12/517972.html"/>
+    <category term="AI"/>
+    <content type="html">大Bench理论是对的</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:22c69d78-f912-53d4-b05f-f97b0d13608a</id>
     <title>特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报</title>
     <updated>2026-12-18T10:48:00.000Z</updated>
@@ -1476,6 +1510,40 @@ QPS
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:9d907f6e-52aa-5ac6-a4e4-403887fa6972</id>
+    <title>两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞</title>
+    <updated>2026-12-18T09:38:37.000Z</updated>
+    <author>
+      <name>衡宇</name>
+    </author>
+    <published>2026-12-18T09:38:37.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2026/12/517873.html"/>
+    <category term="AI"/>
+    <content type="html"/>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8e161e3e-bc40-56ec-8c63-c00d9c48a97b</id>
+    <title>对话陈安妮：搞破产了都要做仿生Agent</title>
+    <updated>2026-12-18T09:38:27.000Z</updated>
+    <author>
+      <name>程浅</name>
+    </author>
+    <published>2026-12-18T09:38:27.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2026/12/517876.html"/>
+    <category term="AI"/>
+    <content type="html">Livo要做仿生大脑。</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:6290b2ae-9101-5c56-92fc-318c351ca9ef</id>
     <title>云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人</title>
     <updated>2026-12-18T09:38:00.000Z</updated>
@@ -1490,6 +1558,23 @@ QPS
       <title>雷锋网</title>
       <link rel="self" href="https://www.leiphone.com/feed"/>
       <link rel="alternate" href="https://www.leiphone.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:68343913-c972-5dcb-abfd-b6d25e0790bc</id>
+    <title>谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权</title>
+    <updated>2026-12-18T09:32:41.000Z</updated>
+    <author>
+      <name>听雨</name>
+    </author>
+    <published>2026-12-18T09:32:41.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2026/12/517864.html"/>
+    <category term="AI"/>
+    <content type="html">还是算力的问题</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
     </source>
   </entry>
   <entry>
@@ -1575,6 +1660,23 @@ QPS
       <title>雷锋网</title>
       <link rel="self" href="https://www.leiphone.com/feed"/>
       <link rel="alternate" href="https://www.leiphone.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f6e4e539-6eaf-5695-814a-18f258785b21</id>
+    <title>L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费</title>
+    <updated>2026-12-18T00:55:23.000Z</updated>
+    <author>
+      <name>杰西卡</name>
+    </author>
+    <published>2026-12-18T00:55:23.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2026/12/517852.html"/>
+    <category term="AI"/>
+    <content type="html">还能兼容92号汽油</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
     </source>
   </entry>
   <entry>
@@ -1748,40 +1850,6 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:eefde5f1-5b86-5225-86d9-0d0208078bc2</id>
-    <title>AIROB消费级四足机器人Brio首次公开亮相</title>
-    <updated>2026-12-17T09:49:46.000Z</updated>
-    <author>
-      <name>量子位的朋友们</name>
-    </author>
-    <published>2026-12-17T09:49:46.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/517780.html"/>
-    <category term="AI"/>
-    <content type="html">赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:104f555a-909b-5139-a8af-7b8eef565ebe</id>
-    <title>OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人</title>
-    <updated>2026-12-17T09:34:39.000Z</updated>
-    <author>
-      <name>衡宇</name>
-    </author>
-    <published>2026-12-17T09:34:39.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/517765.html"/>
-    <category term="AI"/>
-    <content type="html"/>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:566fbfbc-012e-56d6-b8f6-aba01883b152</id>
     <title>“芝麻找客”首批接入千问办公，为中小企业增加获客途径</title>
     <updated>2026-12-17T09:11:00.000Z</updated>
@@ -1867,23 +1935,6 @@ QPS
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:68bb2ebd-a338-54de-8e2e-e2a636cc59e8</id>
-    <title>762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？</title>
-    <updated>2026-12-17T07:50:00.000Z</updated>
-    <author>
-      <name>十三</name>
-    </author>
-    <published>2026-12-17T07:50:00.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/517698.html"/>
-    <category term="AI"/>
-    <content type="html">亚马逊云科技提出「纵深信任」</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:88d556a5-0506-5acd-bc2f-25e7f85625ce</id>
     <title>京东方的下一块“好屏”：从面板供应走向场景共创</title>
     <updated>2026-12-17T07:45:00.000Z</updated>
@@ -1898,57 +1949,6 @@ QPS
       <title>雷锋网</title>
       <link rel="self" href="https://www.leiphone.com/feed"/>
       <link rel="alternate" href="https://www.leiphone.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:21c72cf1-2043-5bd9-a24b-ade2ad5ec626</id>
-    <title>OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！</title>
-    <updated>2026-12-17T06:04:03.000Z</updated>
-    <author>
-      <name>量子位的朋友们</name>
-    </author>
-    <published>2026-12-17T06:04:03.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/517693.html"/>
-    <category term="AI"/>
-    <content type="html">OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:acdaaf5b-72d6-582b-895e-8892e5c746e0</id>
-    <title>覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力</title>
-    <updated>2026-12-17T05:39:59.000Z</updated>
-    <author>
-      <name>量子位的朋友们</name>
-    </author>
-    <published>2026-12-17T05:39:59.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/517687.html"/>
-    <category term="AI"/>
-    <content type="html">AI 搜索产品 AnySearch 宣布代码搜索能力全面升级</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:94d1a8eb-b45f-5d9a-a833-c86244d83790</id>
-    <title>腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流</title>
-    <updated>2026-12-17T03:24:00.000Z</updated>
-    <author>
-      <name>允中</name>
-    </author>
-    <published>2026-12-17T03:24:00.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/517675.html"/>
-    <category term="AI"/>
-    <content type="html">内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
     </source>
   </entry>
 </feed>
