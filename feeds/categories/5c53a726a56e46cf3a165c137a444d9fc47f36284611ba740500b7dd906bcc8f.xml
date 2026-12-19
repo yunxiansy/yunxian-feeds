@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:57a556ca-6e33-5fdf-9728-6129eac03c87</id>
   <title>时政 — Feeds</title>
-  <updated>2026-12-18T18:58:04.000Z</updated>
+  <updated>2026-12-18T23:51:52.000Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -10,6 +10,243 @@
   <link rel="self" type="application/atom+xml" href="https://yunxiansy.github.io/yunxian-feeds/feeds/categories/5c53a726a56e46cf3a165c137a444d9fc47f36284611ba740500b7dd906bcc8f.xml"/>
   <link rel="alternate" type="text/html" href="https://yunxiansy.github.io/yunxian-feeds/"/>
   <subtitle>Distinct stored items belonging to 时政</subtitle>
+  <entry>
+    <id>urn:uuid:bfdc868f-e680-5765-9f2d-6df8681f1bfa</id>
+    <title>特朗普的否决被国会推翻，更是共和党内部政治力量重新分配的信号</title>
+    <updated>2026-12-18T23:51:52.000Z</updated>
+    <author>
+      <name>阿曼亭</name>
+    </author>
+    <published>2026-12-18T23:51:52.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261218-%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84%E5%90%A6%E5%86%B3%E8%A2%AB%E5%9B%BD%E4%BC%9A%E6%8E%A8%E7%BF%BB%EF%BC%8C%E6%9B%B4%E6%98%AF%E5%85%B1%E5%92%8C%E5%85%9A%E5%86%85%E9%83%A8%E6%94%BF%E6%B2%BB%E5%8A%9B%E9%87%8F%E9%87%8D%E6%96%B0%E5%88%86%E9%85%8D%E7%9A%84%E4%BF%A1%E5%8F%B7"/>
+    <category term="时政"/>
+    <content type="html">周五出版的法国世界报国际版的重点是美国国会推翻特朗普的否决。该报指出，就爱泼斯坦案，特朗普的否决遭到国会推翻，共和党倒戈，总统的影响力明显衰退。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:834d889e-a71b-57f2-82f3-2fd7c2bf0658</id>
+    <title>数百人周五聚集纽约，为梁杰财送葬</title>
+    <updated>2026-12-18T23:39:47.000Z</updated>
+    <author>
+      <name>阿曼亭</name>
+    </author>
+    <published>2026-12-18T23:39:47.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261218-%E6%95%B0%E7%99%BE%E4%BA%BA%E5%91%A8%E4%BA%94%E8%81%9A%E9%9B%86%E7%BA%BD%E7%BA%A6%EF%BC%8C%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E4%B8%BE%E8%A1%8C%E8%91%AC%E7%A4%BC"/>
+    <category term="时政"/>
+    <content type="html">周四，数百人聚集纽约，为在地铁袭击事件中遇害的华裔厨师梁杰财举行葬礼。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e8bbe647-ab64-508e-98e3-522e5b9a50df</id>
+    <title>现场图集：梁杰财葬礼在纽约举行</title>
+    <updated>2026-12-18T23:11:44.000Z</updated>
+    <author>
+      <name>CAITLYN FREEMAN,LEXI PARRA</name>
+    </author>
+    <published>2026-12-18T23:11:44.000Z</published>
+    <link rel="alternate" href="https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-photos/?utm_source=RSS"/>
+    <category term="时政"/>
+    <content type="html">大批民众前来悼念，纽约市长和纽约州长等官员出席。市长马姆达尼在葬礼上致悼词，他形容梁杰财是一名努力打拼的移民，他身上体现了无数移民追求美好生活的梦想。&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/91e64c80161bb16223c535a3152b91944f3f7967e67c14d2ccd14e661ae6dc60.jpg" alt=" Lexi Parra/The New York Times" /&gt;&lt;/p&gt;                    &lt;p&gt;Lexi Parra/The New York Times&lt;/p&gt;                    &lt;p&gt;&lt;/p&gt;</content>
+    <source>
+      <title>纽约时报中文版（待测试）</title>
+      <link rel="self" href="https://cn.nytimes.com/rss/"/>
+      <link rel="alternate" href="https://cn.nytimes.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1f86942c-610a-5e8d-b28c-67ad6e5aa210</id>
+    <title>沒有力量，也沒有智慧，至少還有勇氣——在2026年重玩《時之笛》</title>
+    <updated>2026-12-18T23:00:00.000Z</updated>
+    <author>
+      <name>端傳媒編輯部</name>
+    </author>
+    <published>2026-12-18T23:00:00.000Z</published>
+    <link rel="alternate" href="https://theinitium.com/20261219-culture-zelda-ocarina-of-time-remake/"/>
+    <category term="时政"/>
+    <content type="html">&lt;div&gt;&lt;div&gt;編注： 2026年是《薩爾達傳說》系列40週年。11月5日，任天堂在Switch 2上推出《薩爾達傳說：時之笛》重製版。原作1998年在任天堂64上發售，至今仍是Metacritic上評分最高的遊戲。重製版重做了畫面和操作，迷宮和流程大體沿用原作。發售4天，全球銷量就超過520萬套。28年後，作者借這次重製回看《時之笛》，它教會了後來的遊戲什麼，又在一代玩家身上留下了什麼⋯⋯&lt;/div&gt;&lt;/div&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/4684905c9ee32ffed19d8a02b8fd7c44a444056bbb3c044b552a768a7ec5682b.jpg" alt="沒有力量，也沒有智慧，至少還有勇氣——在2026年重玩《時之笛》" /&gt;&lt;p&gt;關於時間旅行假說，有這樣一個設想：某天，你正待在自己的房間裏，突然面前出現了一扇時空門，裏面走出來一個年老的你，TA 告訴你，在遙遠的未來人們已經發明了時光機，現在 TA 的任務是將時光機的圖紙交給你。多年以後，你用圖紙順利打造出了一臺時光機，在開啟時光旅行後，你也會在某一天回到過去，將圖紙交給過去的自己，完成閉環。&lt;/p&gt;&lt;p&gt;這個假說被稱為「自舉悖論」，因為這張圖紙似乎永遠在時間的循環中流轉，但人們卻找不到它的起始。這個悖論有很多變體，我們可以一路將它追溯至古希臘時代，追溯至柏拉圖提出的「銜尾蛇」符號：一條咬住自己的尾巴，永遠在吞噬着自己的蛇。它意味着循環、永恆與無限。它出現得如此之早，似乎象徵着人類在文明初現的蒙昧當中就已經意識到，史上存在某種無頭無尾的奧妙，它營造了一種關於時間的神秘性，以及人類認知中永恆存在的迷惑與盲區——或許我們永遠無法解開關於時間的謎。&lt;/p&gt;&lt;p&gt;然後在 1998 年，任天堂將這個謎做成了遊戲，也就是後來被諸多玩家和評論家視為最接近「史上最佳遊戲」的《薩爾達傳說：時之笛》。&lt;/p&gt;</content>
+    <source>
+      <title>端传媒</title>
+      <link rel="self" href="https://theinitium.com/rss/"/>
+      <link rel="alternate" href="https://theinitium.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7c535ac2-9f33-577f-9bcc-5392783fef3f</id>
+    <title>日本如何面对前所未有的最大挑战---中国</title>
+    <updated>2026-12-18T22:53:25.000Z</updated>
+    <author>
+      <name>安德烈</name>
+    </author>
+    <published>2026-12-18T22:53:25.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261218-%E9%9D%A2%E5%AF%B9%E6%9C%80%E5%A4%A7%E6%8C%91%E6%88%98%E4%B8%AD%E5%9B%BD-%E6%97%A5%E6%9C%AC%E5%BC%BA%E5%8C%96%E5%9B%BD%E5%AE%89%E6%88%98%E7%95%A5%E5%BA%94%E5%AF%B9"/>
+    <category term="时政"/>
+    <content type="html">日本政府周三通过新版“安保三文件”，包括『国家安全战略』、『国家防卫战略』以及『防卫力整备计划』，大幅增加军费，将未来5年防卫预算增加54%，达致相当于38200亿欧元，到2031年，防卫相关经费将占GDP的3%。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:dbeacb63-a54d-54e4-8e31-830d8b2f5334</id>
+    <title>中国取消『沙丘3』试映  据称男主角服装灵感来自达赖喇嘛</title>
+    <updated>2026-12-18T22:32:46.000Z</updated>
+    <author>
+      <name>安德烈</name>
+    </author>
+    <published>2026-12-18T22:32:46.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261218-%E4%B8%AD%E5%9B%BD%E5%8F%96%E6%B6%88-%E6%B2%99%E4%B8%983-%E8%AF%95%E6%98%A0-%E6%8D%AE%E7%A7%B0%E7%94%B7%E4%B8%BB%E8%A7%92%E6%9C%8D%E8%A3%85%E7%81%B5%E6%84%9F%E6%9D%A5%E8%87%AA%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B"/>
+    <category term="时政"/>
+    <content type="html">《好莱坞报道》（The Hollywood Reporter）独家消息称，北京当局突然取消了本周末好莱坞大片『沙丘3』在北京、上海、深圳等多个城市的优先放映活动。这为该片原定于12月31日在中国正式上映增添了变数。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ad61f965-e014-5b0d-ab82-2f0f1fb614ba</id>
+    <title>拥有170年历史的巴黎巴诗威BHV百货即将破产清算</title>
+    <updated>2026-12-18T21:39:18.000Z</updated>
+    <author>
+      <name>安娜</name>
+    </author>
+    <published>2026-12-18T21:39:18.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261218-%E6%8B%A5%E6%9C%89170%E5%B9%B4%E5%8E%86%E5%8F%B2%E7%9A%84%E5%B7%B4%E9%BB%8E%E5%B7%B4%E8%AF%97%E5%A8%81bhv%E7%99%BE%E8%B4%A7%E5%8D%B3%E5%B0%86%E7%A0%B4%E4%BA%A7%E6%B8%85%E7%AE%97"/>
+    <category term="时政"/>
+    <content type="html">拥有170年历史的巴黎标志性百货商场巴诗威（BHV）即将进入司法清算程序。商场管理层周五(12月18日）晚间确认，由于没有任何收购方案能够满足维持商场继续经营的全部条件，破产清算已成定局。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:9704fdee-ea7f-53c4-8e8f-4a0be81eb188</id>
+    <title>圣诞停火前夕克里米亚大桥再遭袭 泽连斯基称永久停火迎来良机</title>
+    <updated>2026-12-18T21:35:22.000Z</updated>
+    <author>
+      <name>安娜</name>
+    </author>
+    <published>2026-12-18T21:35:22.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261218-%E5%9C%A3%E8%AF%9E%E5%81%9C%E7%81%AB%E5%89%8D%E5%A4%95%E5%85%8B%E9%87%8C%E7%B1%B3%E4%BA%9A%E5%A4%A7%E6%A1%A5%E5%86%8D%E9%81%AD%E8%A2%AD-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E7%A7%B0%E6%B0%B8%E4%B9%85%E5%81%9C%E7%81%AB%E8%BF%8E%E6%9D%A5%E8%89%AF%E6%9C%BA"/>
+    <category term="时政"/>
+    <content type="html">俄罗斯任命的克里米亚地区负责人周五(12月18日）表示，乌克兰当天再次袭击连接俄罗斯本土与克里米亚半岛的大桥，导致交通一度中断。与此同时，乌克兰总统泽连斯基表示，即将实施的三次节日停火为实现永久停火提供了“非常好的机会”，前提是俄罗斯也有这一意愿。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:77f01fcd-edb7-50d1-91c7-7cdf31b30613</id>
+    <title>美国民主党将人工智能监管列为新一届国会首要任务</title>
+    <updated>2026-12-18T21:31:15.000Z</updated>
+    <author>
+      <name>安娜</name>
+    </author>
+    <published>2026-12-18T21:31:15.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261218-%E7%BE%8E%E5%9B%BD%E6%B0%91%E4%B8%BB%E5%85%9A%E5%B0%86%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%9B%91%E7%AE%A1%E5%88%97%E4%B8%BA%E6%96%B0%E4%B8%80%E5%B1%8A%E5%9B%BD%E4%BC%9A%E9%A6%96%E8%A6%81%E4%BB%BB%E5%8A%A1"/>
+    <category term="时政"/>
+    <content type="html">即将出任美国参议院多数党领袖的民主党人舒默周五（12月18日）表示，加强人工智能（AI）监管将成为民主党明年1月掌控国会后的“首要任务”。民主党计划在新一届国会履职后的头六个月内推动相关立法，这意味着美国人工智能政策可能发生重大转变，并预示着民主党与总统特朗普之间将展开一场较量。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:a6ab6000-6d81-5fef-aac8-b60533c4ec4e</id>
+    <title>联合国安理会授权联黎部队2027年继续执行部分任务</title>
+    <updated>2026-12-18T21:28:05.000Z</updated>
+    <author>
+      <name>安娜</name>
+    </author>
+    <published>2026-12-18T21:28:05.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261218-%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E7%90%86%E4%BC%9A%E6%8E%88%E6%9D%83%E8%81%94%E9%BB%8E%E9%83%A8%E9%98%9F2027%E5%B9%B4%E7%BB%A7%E7%BB%AD%E6%89%A7%E8%A1%8C%E9%83%A8%E5%88%86%E4%BB%BB%E5%8A%A1"/>
+    <category term="时政"/>
+    <content type="html">联合国安理会周五(12月18日）通过一项决议，授权联合国驻黎巴嫩临时部队（联黎部队）在2027年底完成撤离和清算之前继续执行部分任务，并将明年3月31日定为就未来向黎巴嫩提供支持的具体方式作出决定的最后期限。法国总统马克龙则承诺，法国将继续致力于捍卫黎巴嫩的国家主权。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:a0a393be-4c9c-5436-b8e9-9e4208f38695</id>
+    <title>英伟达芯片转运风波：美国将Megaspeed印尼子公司列入黑名单</title>
+    <updated>2026-12-18T21:24:50.000Z</updated>
+    <author>
+      <name>安娜</name>
+    </author>
+    <published>2026-12-18T21:24:50.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261218-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E8%BD%AC%E8%BF%90%E9%A3%8E%E6%B3%A2-%E7%BE%8E%E5%9B%BD%E5%B0%86megaspeed%E5%8D%B0%E5%B0%BC%E5%AD%90%E5%85%AC%E5%8F%B8%E5%88%97%E5%85%A5%E9%BB%91%E5%90%8D%E5%8D%95"/>
+    <category term="时政"/>
+    <content type="html">美国政府周五（12月18日）将一批企业列入黑名单，其中包括新加坡Megaspeed International公司的印度尼西亚子公司。这家新加坡企业被指违反美国出口禁令，将英伟达芯片违规转运至中国。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:54390a70-2198-5522-9668-d3db516e6f1f</id>
+    <title>【CDT关注】柴静｜蒋介石之子是斯大林的人质还是信徒？</title>
+    <updated>2026-12-18T21:10:55.000Z</updated>
+    <author>
+      <name>unknown</name>
+    </author>
+    <published>2026-12-18T21:10:55.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735149.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735149.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/7b7ff0e3379878af874a3c86b03751f77f9362d09ce184c4e52f5d26b8d0aeeb.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;蒋介石之子是斯大林的人质还是信徒？&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%9F%B4%E9%9D%99" target="_blank"&gt;柴静&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.13&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://www.youtube.com/watch?v=_EJ7LCsxJsY" target="_blank"&gt;柴静&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%92%8B%E7%BB%8F%E5%9B%BD" target="_blank"&gt;蒋经国&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%BA%BA%E7%89%A9%E9%A6%86" target="_blank"&gt;人物馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;1978年蒋经国当选台湾总统，与邓小平隔海对峙。50年前在莫斯科他对蒋介石宣称：“今后我不再认你为父”，自称共产主义青年团之子，与邓小平并排而立。苏联12年，蒋经国是斯大林的人质还是信徒？如何活过大饥荒和大清洗？&lt;/p&gt;
+&lt;p&gt;在苏联人眼里，他是忠诚的信徒；美国人眼里，他是受迫害的人质；当年同学说他站在共产党一边；台湾学者说苏联经历让他反共。蒋经国向不同的人讲起这十二年，说法也不相同。这一期节目，柴静把各方档案，两蒋日记和历史当事人回忆并置，校验，在复杂的历史情境里寻找人性的真实。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;h2&gt;赴苏留学：家族安排，也是现实需要&lt;/h2&gt;
+&lt;p&gt;1925年，16岁的蒋经国前往苏联。这个决定并不只是出于他个人的信仰。当时国民党的势力还主要局限在广东，北伐所需的武器、经费和军事顾问都要靠莫斯科提供。所以，蒋介石虽然对苏联和共产党心存戒备，还是同意儿子进入莫斯科中山大学。这所学校是苏联以孙中山的名义创办的，目的是为改造国民党和中国社会培养干部。&lt;/p&gt;
+&lt;p&gt;出发时，蒋经国身上还带着父亲要求的纪律观念和孝道。但在去苏联的船上，他换上了工人装，读起了共产主义书刊，渐渐把苏联看成锻造“革命新人”的中心。到了莫斯科，校内严密的组织生活深深吸引了他：学生要汇报思想、接受批评、互相监督，个人意志必须服从上级指示。这套秩序后来成为他理解政治、治理社会的重要底色。&lt;/p&gt;
+&lt;h2&gt;中大岁月：在组织中成长，与父亲决裂&lt;/h2&gt;
+&lt;p&gt;在莫斯科中山大学，蒋经国加入了共青团，和后来成为中国最高领导人的邓小平同班。邓小平擅长辩论，蒋经国也慢慢成了积极发言的学生。两人都接受组织对个人生活的严格约束，但蒋经国更敢公开表达不满。受到批评时，他会写信申辩，表明自己并不完全认同组织的指控。&lt;/p&gt;
+&lt;p&gt;这段时间里，蒋介石多次给儿子寄去《曾国藩家书》，叮嘱他用功读书、克制自己。蒋经国则用革命的语言追问民生主义和共产主义是什么关系，父亲有一阵也以“革命同志”的口吻回信。1927年“四一二”事变后，国民党在上海清洗共产党人，蒋经国公开称父亲是革命的叛徒，还在莫斯科的集会上批判他。柴静在节目中认为，这次公开决裂既是一种政治表态，也是一个长期在严父管教下长大的儿子对家庭权威的反抗。&lt;/p&gt;
+&lt;h2&gt;从批判蒋介石到质疑斯大林&lt;/h2&gt;
+&lt;p&gt;“四一二”事件使蒋经国陷入双重冲突：一方面，父亲镇压共产党让他感到羞耻。另一方面，他发现苏共高层早就在争论“蒋介石会不会背叛革命”：托洛茨基和拉狄克警告说国民党靠不住，斯大林却坚持继续利用蒋介石。后来国民党很快转向清党，证明了前者的判断，蒋经国也因此开始批评斯大林。&lt;/p&gt;
+&lt;p&gt;但这些批评并没有让他离开组织，反而让他更加努力地证明自己的忠诚。他和冯玉祥的女儿冯弗能谈恋爱，受到了政治审查，随后被要求分手。&lt;/p&gt;
+&lt;p&gt;蒋经国的导师拉狄克失势后，王明成了新的政治权威。失去了保护伞的蒋经国，不仅在校园内面临着愈发严苛的政治审查，更直接暴露在王明的锋芒之下。然而，蒋经国并没有选择一味顺从。面对王明借“江浙同乡会”案掀起的整风浪潮，他不仅在听证会上当众嘲讽这一莫须有的罪名，甚至在日后王明作为中共驻共产国际代表重返莫斯科、权倾一时之际，依然敢于在公开会议上旧事重提，直指王明当年制造冤案、排斥异己。&lt;/p&gt;
+&lt;p&gt;1929年以后，苏联对所谓托派、反革命与外国间谍的清查不断扩大。许多中国学生遭到审讯、流放或监禁，部分人后来被处决；蒋经国认识的导师、同学与曾经保护过他的干部，也陆续从政治生活中消失。节目引用的苏联统计显示，1937年至1938年约154万人被捕、68万人被枪决。&lt;/p&gt;
+&lt;p&gt;蒋经国没有像许多同学那样遭到最严厉的处置。节目提出一种解释：他的身份既是蒋介石之子，也是苏联可能用来与南京沟通的政治筹码。蒋经国持续提交入党申请、保证忠诚，并在文字中批判父亲，可能既有信仰成分，也有自我保护的需要。他在这段时期的日记留下许多空白，因此很难断定每一次表态究竟出于真心、恐惧，还是两者同时存在。&lt;/p&gt;
+&lt;h2&gt;集体化和饥荒改变了他的治理观&lt;/h2&gt;
+&lt;p&gt;1931年以后，蒋经国先是进工厂做工，后来又被派到农村参加集体化运动。他亲眼看到国家强行征收粮食、农民生活困苦，也看到基层的行政命令互相矛盾。&lt;/p&gt;
+&lt;p&gt;对这段经历，节目特别做了澄清。流传很广的“在阿尔泰金矿服苦役九个月”一说，现有档案无法证实。他的日记反而显示，1933年他在乌拉尔的一家重型机械厂工作。换句话说，他在西伯利亚的经历可以确认，但具体在哪里、是否服过苦役，不能全盘照收。&lt;/p&gt;
+&lt;p&gt;在工厂里，蒋经国强调纪律、技术和劳动效率，但也逐渐意识到，光靠惩罚提高不了生产。1934年的记录显示，他认为掌握技术、产品做得好的人应该拿更多报酬。可见他对计划经济的看法也在调整。多年后回顾自己在上海主持经济管制的经历时，他也承认，当年的做法太依赖意志和政治要求，很难长期维持。节目因此认为，苏联岁月对他来说更像一场复杂的历练，而不只是意识形态灌输。&lt;/p&gt;
+&lt;h2&gt;回国不是抹掉过去，而是把苏联经验重新组合&lt;/h2&gt;
+&lt;p&gt;1937年，大清洗进入高峰，蒋经国终于离开了苏联。在这之前，他的处境仍然非常危险：王明一再翻出旧案，他被撤掉了工厂的职务，还被牵扯进日本间谍的嫌疑。中方需要先确认，蒋介石是否愿意接纳这个长年留在苏联、公开批判过父亲的儿子。蒋经国自己也拿不准父亲是不是还想让他回家。走进中国大使馆时，他问的第一件事就是父亲是否真的希望他回国。十二年的分离，已经在父子之间留下了很深的不信任。&lt;/p&gt;
+&lt;p&gt;回到中国后，他向蒋介石提交报告，重新学习中文与传统经典，并以传统礼仪修复父子关系，但没有立刻否定苏联社会中关于平等、组织与群众动员的经验。&lt;/p&gt;
+&lt;p&gt;多年以后，蒋经国执掌台湾，邓小平也在中国大陆重新掌握最高权力。这对莫斯科的老同学，最终在海峡两岸形成了鲜明对照。对于蒋经国在苏联的十二年，节目没有给出非此即彼的结论。他可能曾经真诚地相信革命，也可能在关键时刻把信仰当作保护自己的工具。更准确的说法是：信徒、质疑者、人质和政治继承人，这几重身份长期交织在他一个人身上。&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
   <entry>
     <id>urn:uuid:2a4f8b9e-9b9f-53c3-b19e-995853ffec9b</id>
     <title>效仿中国：越南使用人工智能摄像头分析全民行为  安全机构“中国化”进程仍在继续</title>
@@ -488,7 +725,7 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <published>2026-12-18T06:00:43.000Z</published>
     <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735147.html"/>
     <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735147.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/1a3ba548c1dc26914bcda4bb3fb5698cd75465ad0f00908a58f683286813d974.jpg" alt="" /&gt;&lt;/a&gt;&lt;div&gt;
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735147.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/1a3ba548c1dc26914bcda4bb3fb5698cd75465ad0f00908a58f683286813d974.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
 &lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
 &lt;strong&gt;标题：&lt;/strong&gt;木白文笔平平｜哈尔滨“猪”事件，结局不该是媒体的稿子打不开&lt;br /&gt;
 &lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%9C%A8%E7%99%BD%E6%96%87%E7%AC%94%E5%B9%B3%E5%B9%B3" target="_blank"&gt;写字的木白&lt;/a&gt;&lt;br /&gt;
@@ -1346,23 +1583,6 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:6e3ce1bf-7eea-52f5-ae0f-3a03a48eaff2</id>
-    <title>法国酝酿新法案，计划禁止15岁以下未成年人使用部分社交媒体</title>
-    <updated>2026-12-17T23:42:35.000Z</updated>
-    <author>
-      <name>阿曼亭</name>
-    </author>
-    <published>2026-12-17T23:42:35.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261217-%E6%B3%95%E5%9B%BD%E9%85%9D%E9%85%BF%E6%96%B0%E6%B3%95%E6%A1%88%EF%BC%8C%E8%AE%A1%E5%88%92%E7%A6%81%E6%AD%A215%E5%B2%81%E4%BB%A5%E4%B8%8B%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BA%E4%BD%BF%E7%94%A8%E9%83%A8%E5%88%86%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93"/>
-    <category term="时政"/>
-    <content type="html">法国政府周四在部长会议上审议了一项新的法案草案，计划禁止15岁以下未成年人使用部分社交媒体平台。与第一版法案不同，新草案并没有提出全面禁止未成年人使用社交媒体。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:1158f223-af0b-5457-aa03-bbf39d58fb4a</id>
     <title>为了一个承诺 ——电影《武汉2020–天边》诞生记</title>
     <updated>2026-12-17T23:25:58.000Z</updated>
@@ -1431,143 +1651,6 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:88765b87-026f-5e85-86b2-a1e9547e9169</id>
-    <title>每日一语 2026.12.16</title>
-    <updated>2026-12-17T22:25:27.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-17T22:25:27.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735103.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;p&gt;“法外之猪。”&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/8cc46c4daaad2755514d1eb5258e20fd9d6c3ab9b742d5a01b23cfb86065a635.png" alt="image" /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:47634432-7969-5f7d-9f30-3ae2b4228edf</id>
-    <title>以色列新总理与泽连斯基通电话 双方近期将举行会晤</title>
-    <updated>2026-12-17T21:49:22.000Z</updated>
-    <author>
-      <name>安娜</name>
-    </author>
-    <published>2026-12-17T21:49:22.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261217-%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%80%BB%E7%90%86%E4%B8%8E%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E9%80%9A%E7%94%B5%E8%AF%9D-%E5%8F%8C%E6%96%B9%E8%BF%91%E6%9C%9F%E5%B0%86%E4%B8%BE%E8%A1%8C%E4%BC%9A%E6%99%A4"/>
-    <category term="时政"/>
-    <content type="html">以色列新任总理艾森科特周四（12月17日）与乌克兰总统泽连斯基通电话，双方商定于“近期”举行会晤。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:ca487187-cfbf-5476-9cc8-e5556c389b1a</id>
-    <title>特朗普看好万斯与鲁比奥联手竞选2028年美国总统大选</title>
-    <updated>2026-12-17T21:45:24.000Z</updated>
-    <author>
-      <name>安娜</name>
-    </author>
-    <published>2026-12-17T21:45:24.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E7%89%B9%E6%9C%97%E6%99%AE%E7%9C%8B%E5%A5%BD%E4%B8%87%E6%96%AF%E4%B8%8E%E9%B2%81%E6%AF%94%E5%A5%A5%E8%81%94%E6%89%8B%E7%AB%9E%E9%80%892028%E5%B9%B4%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89"/>
-    <category term="时政"/>
-    <content type="html">美国总统特朗普周四（12月17日）表示，如果副总统万斯与国务卿鲁比奥搭档参加2028年美国总统大选，那将是“非常棒的事”。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:0ad6e5db-570f-5c9f-bd2c-0241bfe70a2c</id>
-    <title>美国国会通过法案 禁止中国汽车进入美国市场至少至2042年</title>
-    <updated>2026-12-17T21:40:41.000Z</updated>
-    <author>
-      <name>安娜</name>
-    </author>
-    <published>2026-12-17T21:40:41.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E9%80%9A%E8%BF%87%E6%B3%95%E6%A1%88-%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA%E8%87%B3%E5%B0%91%E8%87%B32042%E5%B9%B4"/>
-    <category term="时政"/>
-    <content type="html">美国联邦众议院周四（12月17日）以压倒性多数通过一项法案，禁止中国汽车进入美国市场至少至2042年。这是美国数十年来最重大的汽车行业监管立法。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:10b318cf-48f0-5979-aa58-1ef944482ed9</id>
-    <title>好比老虎机诱人上瘾 欧盟对TikTok开出巨额罚单</title>
-    <updated>2026-12-17T21:37:56.000Z</updated>
-    <author>
-      <name>安德烈</name>
-    </author>
-    <published>2026-12-17T21:37:56.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261217-%E5%A5%BD%E6%AF%94%E8%80%81%E8%99%8E%E6%9C%BA%E8%AF%B1%E4%BA%BA%E4%B8%8A%E7%98%BE-%E6%AC%A7%E7%9B%9F%E5%AF%B9tiktok%E5%BC%80%E5%87%BA%E5%B7%A8%E9%A2%9D%E7%BD%9A%E5%8D%95"/>
-    <category term="时政"/>
-    <content type="html">欧盟周四因TikTok损害用户福祉，对其处以近20亿欧元的创纪录罚款，隶属中国字节跳动集团的这家平台对此处罚提出强烈异议，并表示将提起上诉。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:eae41ced-d013-5d4e-81e1-927b0da06fd0</id>
-    <title>美国国会推翻特朗普对爱泼斯坦案档案公开法案的否决 特朗普遭遇重大挫败</title>
-    <updated>2026-12-17T21:37:54.000Z</updated>
-    <author>
-      <name>安娜</name>
-    </author>
-    <published>2026-12-17T21:37:54.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E6%8E%A8%E7%BF%BB%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E7%88%B1%E6%B3%BC%E6%96%AF%E5%9D%A6%E6%A1%88%E6%B3%95%E6%A1%88%E7%9A%84%E5%90%A6%E5%86%B3-%E7%89%B9%E6%9C%97%E6%99%AE%E9%81%AD%E9%81%87%E9%87%8D%E5%A4%A7%E6%8C%AB%E8%B4%A5"/>
-    <category term="时政"/>
-    <content type="html">美国国会周四（12月17日）以压倒性多数推翻总统特朗普的否决，使一项要求进一步公开爱泼斯坦案档案的法案正式成为法律。这对特朗普而言是一次沉重的政治打击。在国会表决后，特朗普坚称，他在爱泼斯坦案中“没有什么可隐瞒的”。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:e6e60531-5dcf-5397-ad9a-f098f5605902</id>
-    <title>美CECC报告指中国加强打压少数民族及民间组织　吁限制中国海产进口</title>
-    <updated>2026-12-17T21:32:38.000Z</updated>
-    <author>
-      <name>华盛顿特约记者 陈米亚</name>
-    </author>
-    <published>2026-12-17T21:32:38.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261217-%E7%BE%8Ececc%E6%8A%A5%E5%91%8A%E6%8C%87%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%BC%BA%E6%89%93%E5%8E%8B%E5%B0%91%E6%95%B0%E6%B0%91%E6%97%8F%E5%8F%8A%E6%B0%91%E9%97%B4%E7%BB%84%E7%BB%87-%E5%90%81%E9%99%90%E5%88%B6%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%BA%A7%E8%BF%9B%E5%8F%A3"/>
-    <category term="时政"/>
-    <content type="html">美国国会及行政部门中国问题委员会（Congressional-Executive Commission on China，CECC）发布2026年度报告，指中国过去一年进一步加强对社会及少数民族的控制，透过法律和行政措施限制言论、宗教及公民社会活动，并将部分打压措施延伸至海外。报告警告，中国的人权问题已不只影响境内民众，也可能威胁美国社区、企业及市场，尤其是强迫劳动商品进入美国供应链，以及中国当局对海外批评人士施加压力等问题。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:cdd0e351-6f78-5ead-96f1-4d82b898ba27</id>
-    <title>卢特尼克就对华芯片出口监管问题推责 引发国会两党不满</title>
-    <updated>2026-12-17T21:26:29.000Z</updated>
-    <author>
-      <name>安娜</name>
-    </author>
-    <published>2026-12-17T21:26:29.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E5%8D%A2%E7%89%B9%E5%B0%BC%E5%85%8B%E5%B0%B1%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%9B%91%E7%AE%A1%E9%97%AE%E9%A2%98%E6%8E%A8%E8%B4%A3-%E5%BC%95%E5%8F%91%E5%9B%BD%E4%BC%9A%E4%B8%A4%E5%85%9A%E4%B8%8D%E6%BB%A1"/>
-    <category term="时政"/>
-    <content type="html">美国商务部长卢特尼克周四（12月17日）在国会听证会上，将备受争议的对华芯片出口监管问题归咎于英伟达公司及特朗普政府其他高官，引发两党参议员强烈不满，部分议员甚至要求他辞职。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:04871b13-31ef-5132-aa28-34aa57a3c2d5</id>
     <title>还原梁杰财之死：短短六分钟内究竟发生了什么？</title>
     <updated>2026-12-17T17:37:58.000Z</updated>
@@ -1599,23 +1682,6 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
       <title>自由亚洲电台 RFA 中文（待测试）</title>
       <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
       <link rel="alternate" href="https://rfa.org"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:55f5d8f7-2fc5-571f-bbb7-ed9a90a4c2ad</id>
-    <title>美商务部长在国会否认监管不力指控，并称黄乐预计“很快”受到刑事起诉</title>
-    <updated>2026-12-17T15:55:01.000Z</updated>
-    <author>
-      <name>左依</name>
-    </author>
-    <published>2026-12-17T15:55:01.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E5%95%86%E5%8A%A1%E9%83%A8%E9%95%BF%E5%9C%A8%E5%9B%BD%E4%BC%9A%E5%90%A6%E8%AE%A4%E7%9B%91%E7%AE%A1%E4%B8%8D%E5%8A%9B%E6%8C%87%E6%8E%A7%EF%BC%8C%E5%B9%B6%E7%A7%B0%E9%BB%84%E4%B9%90%E9%A2%84%E8%AE%A1-%E5%BE%88%E5%BF%AB-%E5%8F%97%E5%88%B0%E5%88%91%E4%BA%8B%E8%B5%B7%E8%AF%89"/>
-    <category term="时政"/>
-    <content type="html">美国商务部长卢特尼克周四在国会就英伟达丑闻接受听证时，否认自己在国家安全问题上存在“监管不力”的情况。卢特尼克态度强硬，并宣布黄乐预计将“很快、很快”受到刑事起诉。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
     </source>
   </entry>
   <entry>
@@ -2333,23 +2399,6 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:5bf8d342-acdd-5371-b5ae-5539931dac28</id>
-    <title>“双11”也不再买买买，中国国内消费持续低迷</title>
-    <updated>2026-12-15T04:41:34.000Z</updated>
-    <author>
-      <name>MURPHY ZHAO,艾莎</name>
-    </author>
-    <published>2026-12-15T04:41:34.000Z</published>
-    <link rel="alternate" href="https://cn.nytimes.com/business/20261215/china-retail-sales-slump/?utm_source=RSS"/>
-    <category term="时政"/>
-    <content type="html">数据显示，11月社会消费品零售总额同比仅增长0.5%，低于预期。这反映出中国经济的日益分化，出口继续高涨的同时，国内经济持续疲软，政府提振内需的努力效果减弱。&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/45b1798fcc3151786993d45d97fe4747d6cfbe0d088def30a4435afc75c50330.jpg" alt="预计中国将再次录得创纪录的贸易顺差，但国内经济持续疲软。 The New York Times" /&gt;&lt;/p&gt;                    &lt;p&gt;The New York Times&lt;/p&gt;                    &lt;p&gt;预计中国将再次录得创纪录的贸易顺差，但国内经济持续疲软。&lt;/p&gt;</content>
-    <source>
-      <title>纽约时报中文版（待测试）</title>
-      <link rel="self" href="https://cn.nytimes.com/rss/"/>
-      <link rel="alternate" href="https://cn.nytimes.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:9e10dcf3-99b3-5612-a0c5-bfc52d56756a</id>
     <title>美国与越、印完成贸易谈判 分析指G20回归经济中心</title>
     <updated>2026-12-15T01:30:48.000Z</updated>
@@ -2462,23 +2511,6 @@ https://shows.acast.com/initium-reports/20261218-young-chinese-people-go-t-japan
     <link rel="alternate" href="https://theinitium.com/20261215-international-how-maha-plunged-the-us-into-a-measles-crisis/"/>
     <category term="时政"/>
     <content type="html">&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/2b669a5e1fa5c8cb2f81c96ddca91ce088ddf7e0dbe87f07552f22195974a98a.jpg" alt="「讓美國再度健康」卻讓美國深陷麻疹疫情：wellness和健康，差別在哪裏？" /&gt;&lt;p&gt;（作者為遺傳學博士，科普作者，播客《說醫解藥》主理人）&lt;/p&gt;&lt;p&gt;11月17日，泛美衛生組織宣布美國、墨西哥和玻利維亞不再被認定為「麻疹消除國」。美國在2000年宣布消除麻疹，這個狀態保持了26年。&lt;/p&gt;&lt;p&gt;所謂「麻疹消除」是指一個國家境內連續12個月以上沒有出現不受控制的本土傳播，一旦麻疹傳播超過這個時間，說明它已經在當地重新紮根，認證也就隨之失去。&lt;/p&gt;&lt;p&gt;「麻疹消除國」的認證本身更多是象徵意義，但導致美國失去該認證的麻疹本土傳播並不是象徵，是真實的健康代價。2026年至今，美國確診的麻疹感染病例已經超過5000例，是35年來最多的一年，約九分之一的病例需要住院，2025年以來，美國已有13人死於麻疹。&lt;/p&gt;</content>
-    <source>
-      <title>端传媒</title>
-      <link rel="self" href="https://theinitium.com/rss/"/>
-      <link rel="alternate" href="https://theinitium.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:85a076f7-d8c4-5bd4-9ceb-288711dad580</id>
-    <title>【華爾街日報】習近平清洗上海市委書記陳吉寧的背後：AI政策分歧</title>
-    <updated>2026-12-14T22:58:00.000Z</updated>
-    <author>
-      <name>端傳媒編輯部</name>
-    </author>
-    <published>2026-12-14T22:58:00.000Z</published>
-    <link rel="alternate" href="https://theinitium.com/20261215-wsj-behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy/"/>
-    <category term="时政"/>
-    <content type="html">&lt;div&gt;&lt;div&gt;編按：《華爾街日報》是全球最具影響力的財經媒體之一，每日產出大量深度報導，涵蓋國際政治、商業財經與科技趨勢。在「WSJ守護精選」欄目中，端傳媒編輯每週二、四從中挑選涉及中國、科技、中美關係等華文讀者最關心議題的報導。&lt;/div&gt;&lt;/div&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ce9081cdccbc9d3497b1bd3572f5aff64327ac99da1c2aae534dc4a96ee51253.jpg" alt="【華爾街日報】習近平清洗上海市委書記陳吉寧的背後：AI政策分歧" /&gt;&lt;p&gt;今年7月，習近平到訪上海，出席由中國政府主辦的年度世界人工智慧大會。期間他考察了這座城市的AI發展情況，但結果令他不滿。&lt;/p&gt;&lt;p&gt;據接近中國政府決策層的人士透露，這位中國領導人認為上海的進展不及杭州，後者擁有DeepSeek等獲中央政府支持的&lt;a href="https://cn.wsj.com/articles/%E5%BC%95%E9%A0%98%E4%B8%AD%E5%9C%8Bai%E7%AB%B6%E9%80%9F%E7%9A%84%E5%85%88%E9%8B%92%E5%9F%8E%E5%B8%82-%E6%9D%AD%E5%B7%9E-39b32780?ref=theinitium.com"&gt;領先AI新創企業&lt;/a&gt;。這些人士稱，習近平還擔憂上海AI行業的迅猛發展正超出中共對其有效監管的能力。&lt;/p&gt;</content>
     <source>
       <title>端传媒</title>
       <link rel="self" href="https://theinitium.com/rss/"/>
