@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>urn:uuid:90db934a-45fa-5688-9a58-5848b5bb7d29</id>
+  <title>财经 — Feeds</title>
+  <updated>2026-12-24T16:00:00.000Z</updated>
+  <author>
+    <name>Feeds</name>
+  </author>
+  <generator uri="https://github.com/llun/feeds">FeedsFetcher</generator>
+  <link rel="self" type="application/atom+xml" href="https://yunxiansy.github.io/yunxian-feeds/feeds/categories/7ce207856799903f40240908be7115b031f7d811e015fb1a748fca44abdcd98a.xml"/>
+  <link rel="alternate" type="text/html" href="https://yunxiansy.github.io/yunxian-feeds/"/>
+  <subtitle>Distinct stored items belonging to 财经</subtitle>
+  <entry>
+    <id>urn:uuid:0b69cb49-dc00-5e4d-9cd8-6039315870ef</id>
+    <title>《季候风》与港乐都市叙事</title>
+    <updated>2026-12-24T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-24T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/4b764d87-d6d3-4bba-a6a8-834c6337d093"/>
+    <category term="财经"/>
+    <content type="html">王一鸣：大抵自《季候风》那个时候起，几代香港词人和歌者始终保持对现代都市生活的清醒、克制和深刻理解。季候风自西向东、逐年往复，那股流动的力量从未停歇。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1d1604f7-e716-509c-be03-c9b4c5994748</id>
+    <title>艾迪·马丁内斯：他画出了怎样的“纯过日子”？</title>
+    <updated>2026-12-24T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-24T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/907da7ae-617b-45fc-ad68-8e533c670849"/>
+    <category term="财经"/>
+    <content type="html">他的作品被周杰伦等实力藏家欣赏。作品聚焦生活细节，追求精神自由、希望打破桎梏，却拒绝用极端激烈的方式。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2ffc2beb-93a6-5ed4-b9be-1604ae4b58df</id>
+    <title>《峡湾》：欧洲反对欧洲</title>
+    <updated>2026-12-24T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-24T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/fc628cbf-896c-454d-8fb2-042a581d3b07"/>
+    <category term="财经"/>
+    <content type="html">这部影片有助于人们理解，在当下欧洲社会中某种在外人看来颇为费解的反欧盟情绪。导演蒙吉延续了他借用微观个体诊断宏观社会的思路，诊断结果并不乐观：如今的欧洲，似乎患上了全局性的疑难杂症。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:30393e9e-92fd-53c0-b118-dfbd21e42394</id>
+    <title>中国经济未来的需求结构</title>
+    <updated>2026-12-24T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-24T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/7f5f2e32-633a-450b-b83a-8210bb6202e7"/>
+    <category term="财经"/>
+    <content type="html">刘劲：如果投资的主要理由是保持当期的GDP增长，而不是未来有足够的需求和回报，那么今天通过投资解决的需求不足，就可能成为明天更大的供给过剩和债务问题。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:63094c40-4c96-5161-9c71-572d29ccc584</id>
+    <title>上海出租车新政：行政垄断旧管制体系的复归</title>
+    <updated>2026-12-24T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-24T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/295df206-6b4a-4f86-92c6-049fcd7b352e"/>
+    <category term="财经"/>
+    <content type="html">翁一：网约车是新市场秩序颠覆旧市场秩序，堪称划时代变革。上海此次试图回到以运力调控为核心的牌照化管理老路，把网约车重新套入传统巡游出租车的牌照管制框架，是逆流而行。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:81f0dcc2-4bf6-59a2-85c8-2db9fbcbcf83</id>
+    <title>西普尼或比黄金更值钱　投资者却不买账</title>
+    <updated>2026-12-24T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-24T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/243f8e5a-0ad0-460c-bb28-390eb4d2e618"/>
+    <category term="财经"/>
+    <content type="html">中国最大金表制造商西普尼今年盈利强劲增长，股价却因金价剧烈波动而重挫。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:9b6d761b-5a3d-5617-8db1-728bf2781b65</id>
+    <title>2026年中国时政大事盘点</title>
+    <updated>2026-12-24T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-24T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/953418c3-f769-4fbd-9ca3-e582d56c7291"/>
+    <category term="财经"/>
+    <content type="html">叶胜舟：食品安全引发信任危机；天灾人祸造成大量人员遇难；科技重大突破接二连三；王虹和邓煜同获菲尔兹奖；朱镕基逝世；中国空间站迎来首位香港和外籍太空人……</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d598f79e-6470-5330-b94a-59d59e244e50</id>
+    <title>纽约的环保雄心与普通业主的生存账单</title>
+    <updated>2026-12-24T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-24T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/bbd9e40c-5ab2-424b-bb40-19b3442d5061"/>
+    <category term="财经"/>
+    <content type="html">孙昱：纽约市政府在确定减排速度、技术路线和合规期限时，需要评估居民的实际支付能力，并考虑更具针对性的财政支持及更灵活的实施安排。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e6f8a90e-60d8-5e5b-9a4d-1481a5d31382</id>
+    <title>《此刻的生活》：“工具人化的渣男”和“总要被动觉醒的女性”</title>
+    <updated>2026-12-24T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-24T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/c68d619b-9efd-4e01-ba74-cdb31c0d4b32"/>
+    <category term="财经"/>
+    <content type="html">摆脱他人的控制与压迫，与主动定义自己的人生，是两个不同层次的命题。一个女人并不必先经历不幸，才有资格去寻求另一种人生。她对幸福的追求不需要一个渣男、不需要一场“生活灾难”来赋予其正当性。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e8dc6992-7240-5fa0-8652-ea558369ff50</id>
+    <title>一场音乐大赛能发掘真正的音乐家吗？</title>
+    <updated>2026-12-24T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-24T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/80401f94-6d9a-4693-ba46-2204b2a4de86"/>
+    <category term="财经"/>
+    <content type="html">在日内瓦国际音乐比赛的常务秘书长看来，音乐是一个竞争相当激烈的领域，仅凭天赋惊人、技巧出色，并不足以建立一条职业之路。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ef7f0c4d-a73d-538c-8c36-e92a5e767f8f</id>
+    <title>匡灵秀：哀伤之中，喜剧几乎是唯一能让人喘口气的东西</title>
+    <updated>2026-12-24T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-24T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/99635fb4-e60b-44eb-9981-543c65bab1aa"/>
+    <category term="财经"/>
+    <content type="html">她的最新小说围绕语言学习、离散身份、家庭回忆以及对亲人的追念展开，这是她尝试走出沉默封闭的哀伤，开始笑谈痛苦记忆与自身荒谬的一次书写。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f8d08e79-a8a6-5dae-ab6c-f4b4905915a4</id>
+    <title>黄仁勋辞职又复职：一场关键人风险的全球巨头定价实验</title>
+    <updated>2026-12-24T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-24T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/9cc0fb5e-5209-4e55-aead-3b2b4e1a08d5"/>
+    <category term="财经"/>
+    <content type="html">何适、赵松松：黄仁勋事件揭示的是资本市场对关键人风险的一次极端定价：当治理缺陷被市场独立定价，单一企业的问题，就不再只是这家企业的问题。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1ced751c-1002-5b79-9243-b395e6fe5873</id>
+    <title>伯纳姆的十年计划：五年选举周期能否承载长期国家战略？</title>
+    <updated>2026-12-23T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-23T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/430bc216-7dcb-44b7-93f8-f7960de0b2e3"/>
+    <category term="财经"/>
+    <content type="html">何越：不能简单地用“大政府”或“小政府”的概念来理解伯纳姆的改革。他希望精简中央政府机构，同时强化地方政府及公共服务的治理能力。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2e57f3e8-7ed4-5eca-ba74-1db7c1c5cc61</id>
+    <title>特朗普中期选举受挫，欧洲为何仍难松一口气？</title>
+    <updated>2026-12-23T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-23T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/8ca90a1e-f406-42c0-aa85-f4001d4d0e38"/>
+    <category term="财经"/>
+    <content type="html">张冬方：其实，中期选举后，欧盟方并没有表现出很大的热情。毕竟，来自特朗普主义的冲击波，仍然变幻莫测。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:34e38598-9a5a-5946-ba5e-b2534a9f7530</id>
+    <title>中国、智利和比利时：公海条约总部之争升温</title>
+    <updated>2026-12-23T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-23T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/232fb7c3-0207-4226-a62f-034c8771af17"/>
+    <category term="财经"/>
+    <content type="html">林子晴, 丹尼尔·克雷西：素来不为公众关注的海洋条约秘书处选址之争，如今演变为多国的角力场，令期待借条约推进海洋保护的人士忧心忡忡。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5b6831fc-e23c-54c8-a4c8-1548aa06d728</id>
+    <title>先购恒大再并雅生活 太盟物管王国的野望</title>
+    <updated>2026-12-23T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-23T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/d5de2f82-447d-48d7-aac7-c7755740f5ee"/>
+    <category term="财经"/>
+    <content type="html">亚洲私募投资集团太盟入主恒大物业后，拟溢价近65%私有化雅生活，作价仍较每股账面净值低逾六成。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:71af1534-8d97-5637-ae4f-fd66a51fd323</id>
+    <title>短期调整不改黄金需求的长期支撑</title>
+    <updated>2026-12-23T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-23T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/663bc588-53a7-4c0d-86e3-15413dba38f9"/>
+    <category term="财经"/>
+    <content type="html">陈巧玲 ：本轮调整并不代表结构性和方向性的趋势，它是利率预期重估、强美元压制以及杠杆资金出清共同作用的结果，这些都未从根本上改变黄金的长期基本面。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:94f25243-bf3e-59ae-a0e7-d2b28a1cdb77</id>
+    <title>每周时事分析：李在明支持率跌破30%的启示</title>
+    <updated>2026-12-23T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-23T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/d2256e84-59b5-431d-89ed-24502e941592"/>
+    <category term="财经"/>
+    <content type="html">曹辛：李在明支持率的下降与他连续推出的执政命令和政策有关。支持率连续下跌为他剩下的三年多任期增加了不确定和不稳定性。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d93f9ff6-900a-55cc-bd8b-ab47562a5cc6</id>
+    <title>俄乌战争是否会真正终结冷战？</title>
+    <updated>2026-12-23T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-23T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/5052e505-67c6-45e5-985f-ae5578ae6e65"/>
+    <category term="财经"/>
+    <content type="html">孙兴杰：俄乌战争重塑美俄欧战略关系。一个强调战略自主的欧洲，一个实力遭到削弱的俄罗斯，以及一个以西半球优先的美国，未来或许会形成战略三角关系。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7246f816-6571-5709-b42c-3e0cc256d190</id>
+    <title>2027年投资展望：当韧性面临考验</title>
+    <updated>2026-12-22T16:00:00.000Z</updated>
+    <author>
+      <name>FT中文网</name>
+    </author>
+    <published>2026-12-22T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.ftchinese.com/story/40c157e3-cecb-4bb2-8345-6b3591685fdc"/>
+    <category term="财经"/>
+    <content type="html">陈敏兰：过去几年，经济和市场展现出较强的韧性，但这并不意味着不确定性消退。展望2027年，投资不应仅依赖市场本身的韧性，而是增强投资组合韧性，以应对更为多样的市场情景。</content>
+    <source>
+      <title>FT中文网</title>
+      <link rel="self" href="https://www.ftchinese.com/rss/feed"/>
+      <link rel="alternate" href="https://www.ftchinese.com/"/>
+    </source>
+  </entry>
+</feed>
