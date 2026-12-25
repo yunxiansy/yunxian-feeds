@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:57a556ca-6e33-5fdf-9728-6129eac03c87</id>
   <title>时政 — Feeds</title>
-  <updated>2026-12-25T17:09:33.000Z</updated>
+  <updated>2026-12-25T21:50:50.000Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -10,6 +10,674 @@
   <link rel="self" type="application/atom+xml" href="https://yunxiansy.github.io/yunxian-feeds/feeds/categories/5c53a726a56e46cf3a165c137a444d9fc47f36284611ba740500b7dd906bcc8f.xml"/>
   <link rel="alternate" type="text/html" href="https://yunxiansy.github.io/yunxian-feeds/"/>
   <subtitle>Distinct stored items belonging to 时政</subtitle>
+  <entry>
+    <id>urn:uuid:9dd31a2d-66a8-54e7-8b5e-2169fdd6b199</id>
+    <title>暴雪强风洪水持续侵袭美国 圣诞假期出行严重受阻</title>
+    <updated>2026-12-25T21:50:50.000Z</updated>
+    <author>
+      <name>安娜</name>
+    </author>
+    <published>2026-12-25T21:50:50.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261225-%E6%9A%B4%E9%9B%AA%E5%BC%BA%E9%A3%8E%E6%B4%AA%E6%B0%B4%E6%8C%81%E7%BB%AD%E4%BE%B5%E8%A2%AD%E7%BE%8E%E5%9B%BD-%E5%9C%A3%E8%AF%9E%E5%81%87%E6%9C%9F%E5%87%BA%E8%A1%8C%E4%B8%A5%E9%87%8D%E5%8F%97%E9%98%BB"/>
+    <category term="时政"/>
+    <content type="html">美国东部遭遇强降雨，西北部和中西部出现强降雪，连日来导致数千架次航班取消或延误。受恶劣天气影响，美国民众25日的圣诞假期出行仍严重受阻。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e81d92d4-8ae5-5e6a-a04c-c93b82edaf7c</id>
+    <title>英国国王查尔斯三世圣诞致辞呼吁不要让科技掩盖人性</title>
+    <updated>2026-12-25T21:44:05.000Z</updated>
+    <author>
+      <name>安娜</name>
+    </author>
+    <published>2026-12-25T21:44:05.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261225-%E8%8B%B1%E5%9B%BD%E5%9B%BD%E7%8E%8B%E6%9F%A5%E5%B0%94%E6%96%AF%E4%B8%89%E4%B8%96%E5%9C%A3%E8%AF%9E%E8%87%B4%E8%BE%9E%E5%91%BC%E5%90%81%E4%B8%8D%E8%A6%81%E8%AE%A9%E7%A7%91%E6%8A%80%E6%8E%A9%E7%9B%96%E4%BA%BA%E6%80%A7"/>
+    <category term="时政"/>
+    <content type="html">英国国王查尔斯三世25日在圣诞致辞中呼吁，不要让科技发展掩盖人性光辉。他在致辞中谈及人工智能带来的深刻变革及其引发的担忧。在多名专家警告人工智能可能对人类生存构成威胁后，英国首相伯纳姆承诺，将确保人工智能安全列为英国2027年担任G20轮值主席国期间的“紧迫优先要务”。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:39e63644-eb56-5ba1-a998-766350506584</id>
+    <title>伊朗称在美国封锁下仍允许中国船只通过霍尔木兹海峡</title>
+    <updated>2026-12-25T21:39:10.000Z</updated>
+    <author>
+      <name>安娜</name>
+    </author>
+    <published>2026-12-25T21:39:10.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E4%BC%8A%E6%9C%97%E7%A7%B0%E5%9C%A8%E7%BE%8E%E5%9B%BD%E5%B0%81%E9%94%81%E4%B8%8B%E4%BB%8D%E5%85%81%E8%AE%B8%E4%B8%AD%E5%9B%BD%E8%88%B9%E5%8F%AA%E9%80%9A%E8%BF%87%E9%9C%8D%E5%B0%94%E6%9C%A8%E5%85%B9%E6%B5%B7%E5%B3%A1"/>
+    <category term="时政"/>
+    <content type="html">伊朗议会议长卡利巴夫表示，尽管美国实施海上封锁，伊朗仍允许中国船只通过具有战略重要性的霍尔木兹海峡。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4abb7cad-fe9d-5665-95ec-170deb421fee</id>
+    <title>美国发布新版网络战略：引入私营企业、强化人工智能应用并聚焦中国</title>
+    <updated>2026-12-25T21:35:40.000Z</updated>
+    <author>
+      <name>安娜</name>
+    </author>
+    <published>2026-12-25T21:35:40.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261225-%E7%BE%8E%E5%9B%BD%E5%8F%91%E5%B8%83%E6%96%B0%E7%89%88%E7%BD%91%E7%BB%9C%E6%88%98%E7%95%A5-%E5%BC%95%E5%85%A5%E7%A7%81%E8%90%A5%E4%BC%81%E4%B8%9A-%E5%BC%BA%E5%8C%96%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%BA%94%E7%94%A8%E5%B9%B6%E8%81%9A%E7%84%A6%E4%B8%AD%E5%9B%BD"/>
+    <category term="时政"/>
+    <content type="html">美国国防部在圣诞平安夜公布新版网络战略，主张采取更加主动的姿态应对外国对手。新战略的重点包括允许私营企业直接参与军事网络行动、扩大人工智能（AI）的应用，以及将中国列为首要安全关切。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:da774392-ab38-5c12-9e28-be24e9a410d8</id>
+    <title>芬兰国防部称俄罗斯军机涉嫌在圣诞节当晚侵犯芬兰领空</title>
+    <updated>2026-12-25T21:31:13.000Z</updated>
+    <author>
+      <name>安娜</name>
+    </author>
+    <published>2026-12-25T21:31:13.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261225-%E8%8A%AC%E5%85%B0%E5%9B%BD%E9%98%B2%E9%83%A8%E7%A7%B0%E4%BF%84%E7%BD%97%E6%96%AF%E5%86%9B%E6%9C%BA%E6%B6%89%E5%AB%8C%E5%9C%A8%E5%9C%A3%E8%AF%9E%E8%8A%82%E5%BD%93%E6%99%9A%E4%BE%B5%E7%8A%AF%E8%8A%AC%E5%85%B0%E9%A2%86%E7%A9%BA"/>
+    <category term="时政"/>
+    <content type="html">芬兰国防部25日发表声明称，一架俄罗斯军用飞机当天晚间涉嫌在波罗的海波尔沃附近海域上空侵犯芬兰领空。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:da48f0b3-d926-5d92-87d1-cc4e6dce79c4</id>
+    <title>经济学家呼吁欧盟对中国采取更强硬立场</title>
+    <updated>2026-12-25T21:20:12.000Z</updated>
+    <author>
+      <name>柏林特约记者 丹兰</name>
+    </author>
+    <published>2026-12-25T21:20:12.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%AE%B6%E5%91%BC%E5%90%81%E6%AC%A7%E7%9B%9F%E5%AF%B9%E4%B8%AD%E5%9B%BD%E9%87%87%E5%8F%96%E6%9B%B4%E5%BC%BA%E7%A1%AC%E7%AB%8B%E5%9C%BA"/>
+    <category term="时政"/>
+    <content type="html">据德国《时代周报》报道：德国国有开发银行复兴银行(KfW)的首席经济学家迪尔克·舒马赫（Dirk Schumacher）表示，中国正在用大量产品冲击全球市场。他呼吁欧盟采取更强硬的对华贸易政策，除了征收关税外，还应对中国商品实施进口配额。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7660abc3-a5ad-5266-8614-712d1efa1b3f</id>
+    <title>真主党旅宣布袭击了科威特境内美军基地， 以回应美国针对伊拉克的侵略行径</title>
+    <updated>2026-12-25T21:16:53.000Z</updated>
+    <author>
+      <name>安东尼</name>
+    </author>
+    <published>2026-12-25T21:16:53.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261225-%E7%9C%9F%E4%B8%BB%E5%85%9A%E6%97%85%E5%AE%A3%E5%B8%83%E8%A2%AD%E5%87%BB%E4%BA%86%E7%A7%91%E5%A8%81%E7%89%B9%E5%A2%83%E5%86%85%E7%BE%8E%E5%86%9B%E5%9F%BA%E5%9C%B0%EF%BC%8C-%E4%BB%A5%E5%9B%9E%E5%BA%94%E7%BE%8E%E5%9B%BD%E9%92%88%E5%AF%B9%E4%BC%8A%E6%8B%89%E5%85%8B%E7%9A%84%E4%BE%B5%E7%95%A5%E8%A1%8C%E5%BE%84"/>
+    <category term="时政"/>
+    <content type="html">一支由伊朗支持、势力强大的伊拉克民兵武装“真主党旅”于周五宣称对前一天针对科威特境内美军基地的袭击负责，并称此举是为了回应“近期美国针对伊拉克的侵略行径”。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c744cb5d-3b38-5aaf-88bb-6952862844bd</id>
+    <title>在中国张掖，兔狲和大型风电项目的斗争有进展了</title>
+    <updated>2026-12-25T21:11:38.000Z</updated>
+    <author>
+      <name>呢喃</name>
+    </author>
+    <published>2026-12-25T21:11:38.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261225-%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%BC%A0%E6%8E%96%EF%BC%8C%E5%85%94%E7%8B%B2%E5%92%8C%E5%A4%A7%E5%9E%8B%E9%A3%8E%E7%94%B5%E9%A1%B9%E7%9B%AE%E7%9A%84%E6%96%97%E4%BA%89%E6%9C%89%E8%BF%9B%E5%B1%95%E4%BA%86"/>
+    <category term="时政"/>
+    <content type="html">本期法国世界报头版关注点如下：美国加大力度向古巴施压、2026年成为石油中间商大赚特赚的一年、特朗普家族企业受到监控、法国2027年总统选举各党派近况、圣诞和元旦期间，法兰西岛大区各大医院医疗资源紧张、法国媒体遭受信息泄露、法国国防独立和战略模式受到新技术和有限的预算的威胁、法国高校政治化的动员走向式微等等。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4111b18f-5533-58cd-bc96-08fe3bf0ac8a</id>
+    <title>芬兰称其击落的飞行物疑似俄罗斯巡航导弹，欧洲领导人密集发声</title>
+    <updated>2026-12-25T19:26:38.000Z</updated>
+    <author>
+      <name>呢喃</name>
+    </author>
+    <published>2026-12-25T19:26:38.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261225-%E8%8A%AC%E5%85%B0%E7%A7%B0%E5%85%B6%E5%87%BB%E8%90%BD%E7%9A%84%E9%A3%9E%E8%A1%8C%E7%89%A9%E7%96%91%E4%BC%BC%E4%BF%84%E7%BD%97%E6%96%AF%E5%B7%A1%E8%88%AA%E5%AF%BC%E5%BC%B9%EF%BC%8C%E6%AC%A7%E6%B4%B2%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%AF%86%E9%9B%86%E5%8F%91%E5%A3%B0"/>
+    <category term="时政"/>
+    <content type="html">路透社12月25日消息，芬兰方面当天表示，12月23日在其领空内被击落的飞行物极有可能是一枚俄罗斯巡航导弹。这也是俄乌战争全面爆发以来，俄罗斯巡航导弹第一次在北欧和波罗的海地区遭到拦截的报告。俄方截至发稿尚未正式回应。俄罗斯驻赫尔辛基大使馆因圣诞节休馆，也未立即回应置评请求。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1e5fe588-7571-5ffd-9106-a45ad5a83f79</id>
+    <title>Feminist Killjoys｜忍看朋辈成新鬼，我们拒绝霸凌的世界</title>
+    <updated>2026-12-25T18:29:10.000Z</updated>
+    <author>
+      <name>unknown</name>
+    </author>
+    <published>2026-12-25T18:29:10.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735335.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735335.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/07c3b5c57c114aaf3debb6121172ceea057a7a031f86a10118013b5cdb6e8ac5.jpg" alt="" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;Feminist Killjoys｜忍看朋辈成新鬼，我们拒绝霸凌的世界&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/Feminist%20Killjoys" target="_blank"&gt;扫兴鬼联盟&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.25&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/Pazc-qbC7-u8ZTQ-rklY0Q" target="_blank"&gt;微信公众号-Feminist Killjoys&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%81%8C%E5%9C%BA%E9%9C%B8%E5%87%8C" target="_blank"&gt;职场霸凌&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;圣诞节的早上，打开各类社交媒体，最先跳出来的是缅怀的消息。&lt;/p&gt;
+&lt;p&gt;大家说：晚安，学妹。忍看朋辈成新鬼，我们惋惜鲜活生命的逝去，也震惊系统的可怖。&lt;/p&gt;
+&lt;p&gt;据目前公开可见的信息，许艺馨是香港中文大学（深圳）2026届毕业生，22岁，今年9月进入深圳华为财经工作。12月21日，她从宿舍楼坠亡，距离入职不过三个多月。&lt;/p&gt;
+&lt;p&gt;据家属公开的材料，她在入职期间获得的实质性辅导十分有限，面对陌生业务时，还曾遭遇带教人员的言语打压与冷暴力。&lt;/p&gt;
+&lt;p&gt;与此同时，新浪平台出现了以华为回应相关说法严重失实为标题的内容，网络上也流传着将事件归因于个人家庭及生活变故、称企业已经报警的说法。&lt;/p&gt;
+&lt;p&gt;众说纷纭，个体表达悲伤，系统推卸责任。&lt;/p&gt;
+&lt;p&gt;我无意在这里再次陈列她的痛苦和自述，年轻的生命无法重回人间。&lt;/p&gt;
+&lt;p&gt;但是在了解整个事件的过程中，我看到了香港中文大学（深圳）学生事务处三年前发布的一篇支教活动回顾。我想摘录一点在这里。&lt;/p&gt;
+&lt;p&gt;在那篇文章里，她这样介绍自己：&lt;/p&gt;
+&lt;p&gt;“我是经管学院的许艺馨，小朋友们叫我星星老师~我教的课程是合唱。”&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/030a1028ffe74e467a8a9329c085e57a52df1288278ed4a4e9747332686fce05.png" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;我在这个页面停留了很久。&lt;/p&gt;
+&lt;p&gt;我看到很多相似的、年轻的生命。我们怀揣着相似的理想和热情，写下一些看起来青涩、但是无比真挚的文字。但是从象牙塔走进职场，一切转变都是巨大的、甚至是毁灭性的。我们疑惑、自我怀疑、持续受挫，最终无法避免的绝望。&lt;/p&gt;
+&lt;p&gt;过去的几个月，我也频繁收到相似的消息。朋友们先后步入职场，和工作的责任一同到来的就是巨大的压力和焦虑。&lt;/p&gt;
+&lt;p&gt;有人躲进厕所隔间流泪，还要担心哭泣的声音是否会打扰到隔壁的同事。有人无法理解为什么曾经那么自信的自己，会在短短几个月里变得如此畏惧犯错。有太多无处诉说的痛苦，压在心里沉甸甸，别人看来却轻飘飘。&lt;/p&gt;
+&lt;p&gt;我在她身上看到自己、看到朋友、看到千千万万个年轻人。&lt;/p&gt;
+&lt;p&gt;过去几个月，我的社媒充斥着各类求职指导，大家热衷于分享修改简历、投递申请、准备面试的使用指南，研究怎样才能获得一份更好的工作。这当然是重要的，可是在所有关于求职的准备里，似乎很少有人认真告诉我们，获得这份工作之后，如果遭遇了不合理的对待，该怎么办？&lt;/p&gt;
+&lt;p&gt;每年都有无数应届毕业生从象牙塔走进职场。我们的朋友可能会面对这些事情，我们的同学可能会面对，我们自己也可能会面对。&lt;/p&gt;
+&lt;p&gt;所以，除了表达哀思，我还想整理一些真正用得上的东西。&lt;/p&gt;
+&lt;p&gt;希望这篇文章在传递哀思情绪的同时，可以回答一些具体的问题，同样成为一颗投放在互联网中的石子，可以泛起一些涟漪。&lt;/p&gt;
+&lt;p&gt;欢迎相关专业人士对本文中的疏漏提出指正。&lt;/p&gt;
+&lt;h2&gt;01｜辨认不合理的对待&lt;/h2&gt;
+&lt;p&gt;对于刚刚进入职场的人来说，辨认不合理的对待其实很困难。&lt;/p&gt;
+&lt;p&gt;如果不了解行业惯例，不知道其他公司的新人通常能够获得多少培训，当然大家也很难判断眼前这位前辈的要求是否合理，在整个行业里究竟处于什么水平。&lt;/p&gt;
+&lt;p&gt;于是，当有人告诉你“职场就是这样的”，大家都很容易相信。&lt;/p&gt;
+&lt;p&gt;国际劳工组织（ILO）在《工作中的暴力和骚扰：雇主实践指南》中，对正常管理与职场侵害作了一个很有帮助的区分。&lt;/p&gt;
+&lt;p&gt;分配任务、提出批评、要求改进工作表现，都属于管理者的正常职责，前提是这些行为客观、合理，且不滥用管理权力。&lt;/p&gt;
+&lt;p&gt;而故意隐瞒必要信息、羞辱员工、设定不可能完成的目标与期限、孤立某个人等，则可能属于职场欺凌与骚扰的表现。&lt;/p&gt;
+&lt;p&gt;具体到日常工作中，有几个场景尤其值得留意。&lt;/p&gt;
+&lt;p&gt;① 上级反复说你能力不行&lt;/p&gt;
+&lt;p&gt;一份报告出现数据错误，上级要求你重新核算，甚至严厉地指出错误可能造成的后果，都可以理解。&lt;/p&gt;
+&lt;p&gt;但如果你每次得到的反馈都是“你怎么这么笨”“这点事情都做不好”，却一直不知道究竟哪里出了问题，可以试着追问一句：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“这份报告具体是哪几处不符合要求？您能不能挑一处跟我讲讲，我按这个标准把其他地方也检查一遍。”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;观察对方接下来的反应。&lt;/p&gt;
+&lt;p&gt;一个希望你有所进步的人，通常能够告诉你怎样改进。如果每一次追问都只换来更多对你个人能力的贬低，就需要重新评估这段工作关系。&lt;/p&gt;
+&lt;p&gt;② 带教不提供指导，却要求你独立完成陌生业务&lt;/p&gt;
+&lt;p&gt;这里有一项我非常希望大家都可以了解的研究。&lt;/p&gt;
+&lt;p&gt;2007年，Bauer等人汇总了70组新人研究样本，发现一个人能否顺利适应工作，与三件事密切相关。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;角色清晰度——我知道自己负责什么，也知道怎样才算做好。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;自我效能感——我相信自己有能力完成这些工作。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;社会接纳度——我在团队里有可以交流、请教和合作的人。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;研究中一个很有意思的发现是，新人主动搜集信息、向别人请教，与更清晰的职责认知和更好的团队融入有关，但在其统计模型中，与自我效能感并没有显著关联。&lt;/p&gt;
+&lt;p&gt;组织提供的系统性入职培养与适应安排，则与以上三项都呈正相关。&lt;/p&gt;
+&lt;p&gt;这可以解释为什么有些新人明明已经非常努力地提问、查资料、主动学习，却依然越来越没有信心。&lt;/p&gt;
+&lt;p&gt;一个人需要有机会在指导下完成工作，得到反馈，修正错误，再逐渐独立。&lt;/p&gt;
+&lt;p&gt;如果遇到类似情况，可以把自己的进度和困难一起告诉带教：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“前面两部分我已经做完了，现在卡在最后一步的数据处理上。我看了之前的文件，发现有两种做法，您方便告诉我这次按哪一种吗？或者我可以找哪位同事确认一下？”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;如果多次求助都没有得到回应，任务却临近截止，可以及时向项目负责人说明进度、已经尝试过的方法，以及仍然缺少的支持。&lt;/p&gt;
+&lt;p&gt;主动学习或许是环境中认为的新人的责任，但建立有效的新人培养机制一定是组织的责任。&lt;/p&gt;
+&lt;p&gt;③ 被孤立，或者被排除在必要的工作之外&lt;/p&gt;
+&lt;p&gt;同事没有邀请你一起吃午饭，和同事故意不通知你参加工作会议，性质有所不同。&lt;/p&gt;
+&lt;p&gt;尤其需要留意的是那些直接妨碍你完成工作的排斥行为。&lt;/p&gt;
+&lt;p&gt;例如，重要通知只有你没有收到，工作权限被无故取消，负责的项目发生了变动却无人告知，事后又由你承担责任。&lt;/p&gt;
+&lt;p&gt;这时候，可以直接指出具体的工作障碍：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“我今天才知道项目昨天改了交付时间，之前的通知我这边没收到。麻烦把我也拉进同步消息的群里吧，免得下次再漏掉。”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;如果情况持续发生，记下每一次遗漏的信息及其造成的后果。&lt;/p&gt;
+&lt;p&gt;④ 上级或HR反复暗示你可能转不了正&lt;/p&gt;
+&lt;p&gt;试用期最折磨人的地方之一，是不确定性。&lt;/p&gt;
+&lt;p&gt;如果有人告诉你“照这样下去可能留不下来”，与其回家之后反复揣测这句话的意思，不妨尽可能弄清楚四件事。&lt;/p&gt;
+&lt;p&gt;录用条件是什么？目前哪几项没有达到？还有多少时间可以改进？谁负责最终考核？&lt;/p&gt;
+&lt;p&gt;可以约一次简短的沟通：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“我想提前了解一下试用期的进度。目前有哪些地方是您比较担心的？如果接下来一个月我想把这些问题解决，您建议我优先改哪几项？”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;沟通之后，尽量通过邮件或工作消息确认双方讨论过的内容。&lt;/p&gt;
+&lt;h2&gt;02｜面对职场霸凌，我们可以做些什么？&lt;/h2&gt;
+&lt;p&gt;① 把模糊的指责变成具体的问题&lt;/p&gt;
+&lt;p&gt;面对笼统的否定，可以尝试让对方明确指出工作上的问题。&lt;/p&gt;
+&lt;p&gt;被质疑工作能力时：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“能不能具体说一下这次哪些地方没有达到要求？我想知道接下来应该重点改进什么。”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;接到陌生业务，却没有人指导时：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“这部分我之前没有接触过，自己查了资料之后还有两个地方不太确定。有之前做过的案例可以参考吗？或者我可以找哪位同事请教一下？”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;被安排明显超出负荷的工作时：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“我手上还有A和B两项工作，今天之内可能没办法全部完成。您看哪一项优先级最高？剩下的我安排到明天，可以吗？”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;如果对方持续拒绝提供明确标准，或者在你提出合理问题后变本加厉地打压你，就需要考虑其他解决途径。&lt;/p&gt;
+&lt;p&gt;② 留下记录&lt;/p&gt;
+&lt;p&gt;从入职开始，建议保存以下材料：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;劳动合同、录用通知、岗位说明、薪资约定；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;试用期录用条件、绩效考核标准及反馈；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;工资流水、考勤记录、社保缴纳记录；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;涉及调岗、降薪、处分、辞退的重要沟通；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;与侮辱、威胁、骚扰、工作排斥相关的证据。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;重要的口头安排，可以事后通过工作消息确认。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“刚刚说的我记一下，今天先处理客户的材料，原定下午交的报告顺延到明天上午，对吧？”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;如果已经遭遇持续性的不当对待，建议单独建立一份事件备忘录。&lt;/p&gt;
+&lt;p&gt;时间＋地点＋涉及人员＋具体行为＋在场证人＋相关证据＋实际影响。&lt;/p&gt;
+&lt;p&gt;尽量保留完整的聊天记录、账号信息、时间及原始载体。&lt;/p&gt;
+&lt;p&gt;③ 寻找其他求助渠道&lt;/p&gt;
+&lt;p&gt;如果问题来自直属上级或带教人员，可以根据实际情况联系：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;上一级管理者、其他项目负责人；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;HR、员工关系部门、工会；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;企业内部合规、举报或申诉渠道；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;外部劳动法律师、公共法律服务机构。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;投诉前，了解由谁受理、是否保密、如何调查，以及有没有防止报复的措施。&lt;/p&gt;
+&lt;p&gt;投诉时，说明具体事实、造成的影响和自己的诉求。例如申请更换带教人员、恢复工作权限、重新核实考核结果，或者调查某次不当行为。&lt;/p&gt;
+&lt;p&gt;HR同时承担着企业的人事管理职责。如果涉及重大利益冲突，建议同步寻求独立的法律意见。&lt;/p&gt;
+&lt;h2&gt;03｜面对朋友的求助，我们可以做些什么？&lt;/h2&gt;
+&lt;p&gt;我想，这也是很多人在看到许艺馨的消息之后，会反复思考的一个问题。&lt;/p&gt;
+&lt;p&gt;如果有一天，我的朋友也陷入了类似的困境，而她恰好拨通了我的电话，我能为她做些什么？&lt;/p&gt;
+&lt;p&gt;我们很容易站在旁观者的角度，替朋友想出许多解决办法。&lt;/p&gt;
+&lt;p&gt;“那你为什么不辞职呢？”&lt;/p&gt;
+&lt;p&gt;“你完全可以去找HR投诉啊。”&lt;/p&gt;
+&lt;p&gt;“以你的学历和能力，难道还找不到下一份工作吗？”&lt;/p&gt;
+&lt;p&gt;这些话大多出于好意。但对于一个已经陷入深深的自我怀疑、每天连正常吃饭和睡觉都很困难的人来说，重新找工作、搜集证据、与上级交涉，每一件事都需要消耗她此刻可能已经所剩无几的精力。&lt;/p&gt;
+&lt;p&gt;有时候，她甚至需要花费额外的力气，向我们解释为什么这些看起来如此简单的事情，自己却迟迟做不到。&lt;/p&gt;
+&lt;p&gt;所以，如果朋友愿意向你讲述她的处境，不妨先听她说完。&lt;/p&gt;
+&lt;p&gt;问问她有没有吃饭，最近状态好不好。问问她现在住在哪里，身边有没有可以照应她的人。&lt;/p&gt;
+&lt;p&gt;也可以直接问她：&lt;/p&gt;
+&lt;p&gt;“你现在是想让我陪你聊聊天，还是想让我和你一起想想办法？”&lt;/p&gt;
+&lt;p&gt;如果她愿意，我们可以把一些笼统的关心变成更具体的帮助。&lt;/p&gt;
+&lt;p&gt;“你把劳动合同发给我吧，我和你一起看看。”&lt;/p&gt;
+&lt;p&gt;“我这周末有空，要不要一起改改简历？我也帮你留意一下有没有合适的岗位。”&lt;/p&gt;
+&lt;p&gt;“明天要不要请一天假？我陪你去趟医院。”&lt;/p&gt;
+&lt;p&gt;“要不你先来我这里住几天？其他的事情我们慢慢想。”&lt;/p&gt;
+&lt;p&gt;我们可以用一种更关怀，更柔和的方式，握住朋友伸出的手。&lt;/p&gt;
+&lt;h2&gt;写在文末｜我想和大家一起完善这份指南&lt;/h2&gt;
+&lt;p&gt;由于本人专业背景与工作经验有限，尽管查阅了一些资料，但我明白有许多具体而复杂的现实情况，是这篇文章无法充分覆盖的。&lt;/p&gt;
+&lt;p&gt;所以我也想在这里发出一份邀请。&lt;/p&gt;
+&lt;p&gt;如果你是劳动法律师、人力资源从业者、心理咨询师、精神科医生、工会工作者、企业管理者，或者是一位已经在职场中摸爬滚打的过来人，欢迎向我们分享你的专业知识与实践经验。我们想要继续追问：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;刚刚入职时，有哪些事情是你希望自己能够早点知道的？&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;如何识别隐蔽的职场霸凌、性别歧视与性骚扰？&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;遭遇打压、孤立、不合理考核或劝退时，有哪些真正有效的应对方式？&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;在投诉、取证、劳动仲裁和离职过程中，有哪些容易被忽略的细节？&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;如果身边的朋友正在经历严重的职场困境，我们能够提供哪些具体的帮助？&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;作为前辈或管理者，怎样建立一个对新人更加友善的工作环境？&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;如果你曾经经历过类似的事情，欢迎分享那些真正帮助你走出困境的方法。&lt;/p&gt;
+&lt;p&gt;在如此庞大的结构面前，个体实在是过于弱小，追问是必要的，结构的转变也是必须要呼唤的。但或许此刻，我们可以从具体的问题出发，尝试在下沉的时刻拉住彼此的手，未来就不会面对更多生命的凋零。&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:dcb14105-70d2-538b-a28b-daf0819f0763</id>
+    <title>【404文库】随即播放Shuffle｜无声的霸凌</title>
+    <updated>2026-12-25T18:16:58.000Z</updated>
+    <author>
+      <name>unknown</name>
+    </author>
+    <published>2026-12-25T18:16:58.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735332.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735332.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/2cd8d7560554d48839b34b23fb1d85d31faaa17c441994cf128fb8316e97ae25.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;【404文库】随即播放Shuffle｜无声的霸凌&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E9%9A%8F%E5%8D%B3%E6%92%AD%E6%94%BEShuffle" target="_blank"&gt;作者&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.25&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/kkwQmO0LA5j3rmh5eja_SQ" target="_blank"&gt;微信公众号-随即播放Shuffle&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%81%8C%E5%9C%BA%E9%9C%B8%E5%87%8C" target="_blank"&gt;职场霸凌&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%9C%9F%E7%90%86%E9%A6%86" target="_blank"&gt;真理馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;说起“霸凌”，很多人脑子里冒出来的第一画面，大概还停留在《黑暗荣耀》里那些让人头皮发麻的镜头：烫伤皮肤的卷发棒、空荡的体育馆、当众被按在地上羞辱。&lt;/p&gt;
+&lt;p&gt;正因为这些画面太有冲击力，我们在无形中把“霸凌”画得太窄了。现实里，大多数霸凌并没有那么剧烈，它可能是日复一日的言语贬低，是群体里不动声色的排挤，是明知你需要配合却故意冷处理，是仗着位置高一点就肆意敲打。&lt;/p&gt;
+&lt;p&gt;人与人相处本来就有摩擦，意见不合、脾气冲撞、工作上挨几句重话，不能全都叫作霸凌。但区分普通矛盾和霸凌其实并不难，就看两件事：伤害是不是持续发生的，以及双方的位置是不是平等的。&lt;/p&gt;
+&lt;p&gt;普通冲突大多是一来一往的，彼此有争辩的余地；而霸凌往往是单向的、反复的消耗，一方握着更多话语权或群体认同，另一方只能被动承受。&lt;/p&gt;
+&lt;p&gt;在所有看不见的霸凌里，孤立是最容易被轻描淡写的一种。&lt;/p&gt;
+&lt;p&gt;排斥一个人根本不需要骂脏话，它可以表现得很体面：平时大家有说有笑，你一走近，脸色立刻沉下来；工作上需要配合，消息发出去石沉大海；你主动示好，买杯咖啡分给周围人，换来的却是清一色的冷淡和拒绝。&lt;/p&gt;
+&lt;p&gt;把这些细节拆开来看，每一件都小得拿不上台面，可当整个房间里的人都对你保持冷漠，每一次沟通和解释都石沉大海时，人的念头就会慢慢转向自己：是不是我真的很讨厌？是不是我真的哪里有问题？&lt;/p&gt;
+&lt;p&gt;孤立最磨人的地方，是它会把你用来判断现实的参照系一点点抽走。当一个人所处的整个环境都在排斥他，他究竟应该如何在这个环境里自处？&lt;/p&gt;
+&lt;p&gt;很多人下意识觉得，霸凌是校园里的事，进了社会，大家都是成年人，这类事情就会自动消失。其实没有。&lt;/p&gt;
+&lt;p&gt;它只是换了一套更体面的说法，叫“管理”，叫“竞争”，叫“职场规则”。&lt;/p&gt;
+&lt;p&gt;领导和员工、带教导师和新人、正式员工和试用期新人，权力本来就不对等。严格管理、高标准要求、就事论事的批评和绩效考核，这些本身都不是霸凌；可当有人借着位置和规则，故意不给必要的工作信息、拒绝正常的协作、把需要学习的项目转手拿走、借着试用期和淘汰机制反复敲打羞辱时，管理就变成了压迫。&lt;/p&gt;
+&lt;h2&gt;一个年轻人是如何失去自信的&lt;/h2&gt;
+&lt;p&gt;图片上的女孩叫许艺馨，她从香港中文大学（深圳）毕业，入职华为财经仅三个多月，就离开了这个世界。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ecd5070d7c771cdb713e2e404fe2f7eb3f8786bef93ad944c6b3e665091ef210.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;许艺馨大学毕业接受学院采访&lt;/p&gt;
+&lt;p&gt;从她的毕业采访、父亲的回忆和同学们的讲述来看，她原本完全不是那种性格孤僻、不善交际的人。读书时她一路优秀，待人处事有礼貌、很得体；校招进华为时定级14A，甚至比不少研究生还高。在家里，她懂事到临走前最后一次早起上班，还特意叮嘱妈妈：“别叫醒爸爸，我总是将不良情绪转给爸爸了，我心情好了，他难受，妈妈你让爸爸别抽烟了。”&lt;/p&gt;
+&lt;p&gt;入职之后，她也没有消极应付，一直在拼命想办法融入。根据友人12月19日与她视频通话后的回忆、父亲的聊天记录以及她生前留下的备忘录，她把闹钟定在早上5点45分，在家早起背工作文档熟悉业务；有不会的就去问同事，遭到冷眼后就自己啃资料；主动找上级和HR沟通；为了弄清自己的试用期处境，她还自己付费找过两个HR咨询，也找过心理咨询。&lt;/p&gt;
+&lt;p&gt;可她面对的环境是什么样的？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/f2b4d771d13bbf50922d3c945216775fbae558feb740ec3a87d70d9506547113.jpg" alt="imgv" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/6c3f7aa79e2c36105f4e4723f31470c64d4ce178177c2a947e825a959bcfb5da.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;友人记录的 12 月 19 日视频通话内容。&lt;/p&gt;
+&lt;p&gt;据备忘录和家人、友人的转述，三个多月里，作为从未接触过相关业务的新人，她几乎得不到有效的带教——开会遇到一个代码问题去请教，被直接发过来几百页文件让“自己去找”；设计表格前后只指导过两次。她在备忘录里写下过这种落差：“对于从没接触过业务的我来说，从0到1是很难的……我学不懂交上去的东西都说你应该懂啊，我看着其他新员工逐渐上手，我要转不了正，我每天都好害怕。”&lt;/p&gt;
+&lt;p&gt;有一次，上级让她整理部门各岗位的工作进展做快报，她逐个去问同事，却频频遭到冷眼，很少有人配合，工作推不下去，紧接着又被上级质疑能力。不会做、需要时间学习的项目，转手就被交给其他试用期员工。上级和HR多次暗示她“不适合在这里待”“有可能留不下来”，周围还有人说她“听不懂别人说话，看不懂别人脸色”，甚至聚在一起说她的坏话。&lt;/p&gt;
+&lt;p&gt;哪怕她试图用最普通的方式缓和关系，换来的依然是冷场。她在备忘录里轻描淡写地记了一笔：“昨天我分发瑞幸，发现人家都不要哈哈，因为过好自己的生活就好了。”&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/92fc7e2cae9c34632ff97cf3d1b86416ed8c6970a1dc95375ac58745d52c4bf8.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;许艺馨生前留下的备忘录片段&lt;/p&gt;
+&lt;p&gt;在12月19日和朋友的两个小时视频里，以及这份备忘录里，能清楚地看到一个人是怎么一点点垮掉的。&lt;/p&gt;
+&lt;p&gt;起初她还明白，是带教方式出了问题。可随着整夜失眠、全身爆痘、长期得不到任何正向反馈，她开始全盘推翻自己。她写下：“我发现新员工培训我真的不如新员工们，没有思考能力，没有学习能力，专业能力一塌糊涂，记不住东西。”“爸妈对不起，他们为了我也很辛苦，但是我就是一个巨大的loser。”她觉得“社会从来没有正反馈，日子真的没有盼头”，“社会人吃人，都是单打独斗加团队竞争，你不努力有的是人把你挤下来……全部是信息差，也没有人真正在意你的死活”。&lt;/p&gt;
+&lt;p&gt;到最后，她连对老朋友的信任都动摇了，在视频里对朋友说：“别人愿意跟我玩，是因为他们觉得我厉害。我要是不厉害了，他们就不会跟我玩了。”&lt;/p&gt;
+&lt;p&gt;仅仅三个多月，一个原本阳光、自信、待人得体的年轻人，把环境里所有的冷漠、敷衍和打压，统统吞进肚子里，变成了对自己的定罪。&lt;/p&gt;
+&lt;h2&gt;走不掉的人，为什么总在反思自己&lt;/h2&gt;
+&lt;p&gt;每次类似的事情被讨论，总会有人轻飘飘地甩出一句话：“干得这么难受，直接辞职不就行了？”“大不了换一份工作，何必跟自己过不去？”&lt;/p&gt;
+&lt;p&gt;说这话的人，大概低估了当下离开的成本。在现在的就业环境里，刚毕业的年轻人拿到一份大厂offer，背后是几个月的投递和一轮又一轮筛选。一旦在试用期主动退出，要面对的不仅是一份工作的消失，还有现实的经济压力、简历上说不清的空白，以及下一家面试官随时可能抛来的追问：“你为什么没过试用期？”&lt;/p&gt;
+&lt;p&gt;许艺馨在备忘录里写过一句话：“他们希望我努力，我也不愿意一辈子啃老。”哪怕父母安慰说“大不了被淘汰了开个小店生活”，那种对前途的不确定感和不想辜负期待的重压，依然会把人按在原地。&lt;/p&gt;
+&lt;p&gt;留下来，没有能力改变环境；走出去，又觉得自己输不起。&lt;/p&gt;
+&lt;p&gt;我们总是告诉年轻人要学会适应社会，却很少有人认真讨论，当一个人所处的环境本身存在问题时，ta究竟还能有什么选择？&lt;/p&gt;
+&lt;p&gt;比糟糕的环境更让人窒息的，往往是环境之外的二次审视。一旦有人说自己被孤立了、被针对了，迎面砸过来的很少是“到底发生了什么”，而是一连串挑刺一样的反问：&lt;/p&gt;
+&lt;p&gt;“是不是你太敏感了？”&lt;/p&gt;
+&lt;p&gt;“是不是你不懂人情世故？”&lt;/p&gt;
+&lt;p&gt;“是不是你情商太低？”&lt;/p&gt;
+&lt;p&gt;“大家都是这么过来的，为什么只有你受不了？”&lt;/p&gt;
+&lt;p&gt;“现在年轻人的心理素质怎么这么差？”&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/2f8a9fd413f94344752589e1a1f34ee1af056ab5d0e7b8fb95da6f47e67fec8c.jpg" alt="imgv" /&gt;&lt;/p&gt;
+&lt;p&gt;许艺馨生前和友人的聊天记录&lt;/p&gt;
+&lt;p&gt;本来该问的是，那种冷暴力、排斥和不公平的对待合不合理。但转眼之间，被审视的却变成了受害者的性格、情商和抗压能力。一个人明明受了委屈，却得先自证自己足够优秀、足够圆滑、足够坚强，好像只有挑不出任何毛病，才配要求一个正常、公平的环境。&lt;/p&gt;
+&lt;p&gt;讽刺的是，从目前公开的回忆来看，许艺馨几乎已经是一个“完美受害者”了——名校毕业，待人有礼貌，努力，主动示好，遇到困境花钱找HR咨询、找心理咨询自救。可即便如此，她在那个环境里依然被贴上“看不懂别人脸色”的标签，依然被磨到怀疑自己的社交能力。&lt;/p&gt;
+&lt;p&gt;如果连一个几乎无可挑剔的人都逃不过这样的消耗，那更多没那么圆融、有点内向，甚至本身就有缺点的普通人，遇到不公时又该怎么办？&lt;/p&gt;
+&lt;p&gt;说一个人“太玻璃心”，比承认一套带教机制失灵、承认群体里存在冷漠和纵容，要省事得多。只要把问题归到受害者身上，其他人就什么都不用反思了。&lt;/p&gt;
+&lt;h2&gt;心理素质好，不应该意味着忍受伤害&lt;/h2&gt;
+&lt;p&gt;年轻人的确需要面对挫折，也得慢慢学着适应社会。许艺馨的父亲在出事之前，也曾像无数中国家长一样劝过她：“你从学校到职场，必然有这么个过程，要学曾国藩，挺经，挺过去就好了。”&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/e727bafbf84f8fd2da0bfcdc4c2ee92af8e81f92dbcce00ebc9f5725c099434f.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;许艺馨父亲在事后回忆中的文字&lt;/p&gt;
+&lt;p&gt;这种话里没有恶意，它只是我们这个社会流传太久的一套生存逻辑——遇到难处，先忍，先挺。&lt;/p&gt;
+&lt;p&gt;可适应社会，不等于必须接受羞辱、孤立和不合理的对待。心理素质好，是遇到工作失误能稳住阵脚，是面对正常竞争能扛住压力，而不是没有情绪、不会崩溃，更不是把别人施加的消耗照单全收，还反过来怪自己不够能忍。&lt;/p&gt;
+&lt;p&gt;更奇怪的是，平时一个人在消耗里挣扎，问“怎么办”的时候，周围很少有人真正当回事；等到悲剧真的发生了，大家才开始聚在一起，严肃地讨论起他的心理承受能力够不够强。&lt;/p&gt;
+&lt;p&gt;不管是在校园还是在职场，我们似乎总要等到拳头真正落下，甚至等到有人付出了生命的代价，才肯承认霸凌的存在。&lt;/p&gt;
+&lt;p&gt;如果一种环境需要身处其中的人靠不断忍受伤害、靠否定自己才能待下去，那真正值得反思的，究竟是谁？为什么我们总是急着要求年轻人提高心理素质，却很少反过来问一句：那些让人痛苦的事情，本来就应该发生吗？&lt;/p&gt;
+&lt;p&gt;再回头看许艺馨的遭遇，如果所有的讨论最后都停留在“她为什么没能再挺一挺”，那这件事其实什么也没有留下。&lt;/p&gt;
+&lt;p&gt;当一个22岁的年轻人还没放弃，还在早上五点多起床背文档、还在买咖啡示好、还在一次次向外界发出求助信号的时候，她身边的同事、带教的导师、背后的管理机制，为什么没有接住她？&lt;/p&gt;
+&lt;p&gt;我们没有理由要求一个人拥有无限忍受不公的能力。如果每一次都要把年轻人逼到绝境才能意识到环境是有毒的，那么这个代价是否有些太大了？&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7f0cc540-12fd-5e5c-95c8-2670816e69d5</id>
+    <title>美民主党明年1月传召赫格塞斯　调查对伊朗战争</title>
+    <updated>2026-12-25T18:08:23.000Z</updated>
+    <author>
+      <name>华盛顿特约记者 陈米亚</name>
+    </author>
+    <published>2026-12-25T18:08:23.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261225-%E7%BE%8E%E6%B0%91%E4%B8%BB%E5%85%9A%E6%98%8E%E5%B9%B41%E6%9C%88%E4%BC%A0%E5%8F%AC%E8%B5%AB%E6%A0%BC%E5%A1%9E%E6%96%AF-%E8%B0%83%E6%9F%A5%E5%AF%B9%E4%BC%8A%E6%9C%97%E6%88%98%E4%BA%89"/>
+    <category term="时政"/>
+    <content type="html">美国民主党计划明年1月在国会举行一系列针对伊朗战争的监督听证会，传召国防部长赫格塞斯（Pete Hegseth）及多名高级军事官员作证，调查特朗普（Donald Trump）政府的开战决策、军事行动、伤亡及战争开支。民主党在11月中期选举后取得国会主导权，预料将加强对政府军事政策的监督，并利用国防预算谈判限制战争经费。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2dffbbc1-16ec-5741-a9fb-39b7dfb3ff73</id>
+    <title>艾大荀女士｜如果我们至少能为许艺馨做一件事</title>
+    <updated>2026-12-25T18:03:20.000Z</updated>
+    <author>
+      <name>unknown</name>
+    </author>
+    <published>2026-12-25T18:03:20.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735322.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735322.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/a5f29e988d707e1e2e45b3c9b18f185fdb610bdba506e0e751be35668de0a18c.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;艾大荀女士｜如果我们至少能为许艺馨做一件事&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%89%BE%E5%A4%A7%E8%8D%80%E5%A5%B3%E5%A3%AB" target="_blank"&gt;艾小荀&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.24&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/EIL70n3htASuREbzJ8vxvw" target="_blank"&gt;微信公众号-艾大荀女士&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%89%93%E5%B7%A5%E4%BA%BA" target="_blank"&gt;打工人&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;今早赶飞机，打开手机就看到了许艺馨同学的同学们为她写的悼文，并试图还原她生前的遭遇。&lt;/p&gt;
+&lt;p&gt;简单来说，她是一个今年七月刚刚毕业于港中深的优秀毕业生。无论是从毕业采访还是他人口述中，都是一位优秀、善良、热情开朗的女孩。这位女孩，在入职深圳某大厂几个月后，选择了结束自己的生命。多项证据指向其生前所在的职场，众多网友质疑她是否遭遇了职场霸凌。&lt;/p&gt;
+&lt;p&gt;我翻了许多条小红书的评论区，心里有些不是滋味。&lt;/p&gt;
+&lt;p&gt;一方面，越来越多的讨论中，更多年轻人都在讲述自己曾经遭遇过严重的职场霸凌。&lt;/p&gt;
+&lt;p&gt;另一方面，现在网上的讨论中，仍有许多在指责她抗压能力不够强，或者指责她的父母没有给她足够的支持。也有一部分声音在指责这个公司，但似乎更多人默认，这个公司就是这样。还是把更多的讨论放在了个体身上。&lt;/p&gt;
+&lt;p&gt;而年轻人应该怎么保护自己？路径依然是模糊的。&lt;/p&gt;
+&lt;p&gt;更多遭遇职场霸凌的年轻人看到网上的这些讨论，会否更加绝望：这么优秀的年轻人，即使是以这么决绝的方式，还是会被指责。自己应该怎么办呢？&lt;/p&gt;
+&lt;h2&gt;01&lt;/h2&gt;
+&lt;p&gt;说一个可能会有点反常识的观点，我不认为许艺馨的带教是唯一一个应该为此负责任的人。&lt;/p&gt;
+&lt;p&gt;根据网上的信息，这位带教已经在该公司的该岗位上工作了十一年。她的性格、行事方式绝对不是一天变成的。而且，她也可能用对待许艺馨的方式对待过许多人。之前的员工们都怎么样了？他们是否跟公司抗争过，最后的结果如何？&lt;/p&gt;
+&lt;p&gt;包括网上流传的信息里提到一个细节：许艺馨买了咖啡，全组人没一个人喝。如果这条信息属实，在公司的场景里，哪怕有一个人曾经对她伸出援手，可能结局都会不一样。&lt;/p&gt;
+&lt;p&gt;而且我觉得，必须要公司内部的人站出来，当事人才会觉得有帮助。因为只有同公司的人才会更加了解她的处境，给出更切实的建议，她才会知道是这套职场评价标准有问题，而不是自己的问题。群体性的沉默，并纵容孤立她的人的行为，都是帮凶。&lt;/p&gt;
+&lt;p&gt;以上提到的所有，都需要公司出面做更多的解释说明。也只有这家公司自己，才能真正改变他们自己的职场制度和文化。&lt;/p&gt;
+&lt;p&gt;而普通的员工，即使没有办法直接对抗领导和制度；最起码，可以私下里对被孤立、霸凌的同事表示安慰。这个已经会很重要。&lt;/p&gt;
+&lt;h2&gt;02&lt;/h2&gt;
+&lt;p&gt;更多人应该怎么对抗职场霸凌？说实话，哪怕是作为我所在的行业里小有名气的发声博主，我也不知道。&lt;/p&gt;
+&lt;p&gt;一个月前，我非常偶然地看见了堂妹的小红书更新。她在贴子里求助，入职新公司半年以来经常会被领导同事们开不合时宜的玩笑。无论她拒绝对方的笑话，还是沉默，对方都只会变本加厉。&lt;/p&gt;
+&lt;p&gt;这条评论区里，有许多陌生的网友给了很多建议。主要的建议是分为两部分：骑驴找马找一份新的工作，直接在公司掀桌子。&lt;/p&gt;
+&lt;p&gt;前者很实用，但其实对劳动者来说并不公平。即使离职，前公司也有可能在新公司背调时做手脚。而且，在现在的大环境下，找一份新工作所耗费的时间精力成本都不低。&lt;/p&gt;
+&lt;p&gt;后者，对堂妹来说不那么适用，她是性格很温柔的人。她自己说，没人把她的脾气当回事。但其实脾气火爆如我一样敢于掀桌子，之后也会陷入更长久地自我怀疑中。&lt;/p&gt;
+&lt;p&gt;那时候我非常认真地查了一下工伤认定当中是否包含精神伤害。众多法律意见反馈给我的是，很难。而她所在的公司是一个小公司，并没有完整的HR监督反馈流程。&lt;/p&gt;
+&lt;p&gt;最后我想了很久，建议她及时去看心理医生，保留好所有的证据。虽然内心里我也不太知道这些证据能够在什么场景派上用场。我用我的公众号帮她发声维权吗？&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/4b1f5943dacbe830a9efe6bdb89e46b417b6d1230c73d2e67aaf1c06ce7906e3.png" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;更多年轻人，应该如何拿起制度、法律的武器保护自己？其实我想听一听更多HR、律师朋友的实用建议。&lt;/p&gt;
+&lt;h2&gt;03&lt;/h2&gt;
+&lt;p&gt;而更多的网上讨论中，我也会希望大家停止对许同学个人和她父母的指责。&lt;/p&gt;
+&lt;p&gt;有的说许同学深陷优绩主义叙事才无法接受自己无法融入职场，或者指责她抗压能力弱。但是，现在的年轻人有逃脱优绩主义叙事的可能吗？在我毕业的年份里，双非院校进入大厂尚且不是难事；如今的年轻人在短短四年大学时间里要卷成绩、卷实习，还有的要花大力气考研或者申请研究生。哪怕是把现在职场里的我们扔回现在的校园里，都不一定能存活，更不要说找到工作。&lt;/p&gt;
+&lt;p&gt;有的说，许同学的父母应该给她更多的支持。话是没错，更多父母的确应该反思如何为孩子构筑托举屏障。但是，必须要说的是，有着传统观念、并不具备托举孩子的经济能力的父母就是这个社会的大多数。&lt;/p&gt;
+&lt;p&gt;以及，就算父母有能力，就能够帮助孩子抵御全部来自职场、社会的恶意吗？并不能。我在大厂的时候，身边有太多家境优渥、背景光鲜的同事，依旧为了公司考核的KPI诚惶诚恐，改PPT改到凌晨三点。当一个人进入了一个环境和一套评价体系，想要脱身并没有那么容易。&lt;/p&gt;
+&lt;p&gt;我们不要放弃追究给许同学真正造成伤害的源头，不要把一家公司、有毒职场文化的责任内化到个人身上。&lt;/p&gt;
+&lt;p&gt;……而如果我们要让更多年轻人从优绩主义叙事、害怕失败的情绪中解脱出来，可以有更多的分享：&lt;/p&gt;
+&lt;p&gt;我们在职场中如何熬过了那些艰难的时刻，然后发现那只是眼前的困难；&lt;/p&gt;
+&lt;p&gt;或者，并没有按照主流叙事生存的我们，现在在过着怎样的生活；&lt;/p&gt;
+&lt;p&gt;又或者，即使“失败”，离开了光鲜的公司和工作，我们如何重新找到自己的价值。&lt;/p&gt;
+&lt;p&gt;这些，都比指责更有生命力，更为持久。&lt;/p&gt;
+&lt;h2&gt;04&lt;/h2&gt;
+&lt;p&gt;为了许艺馨，和更多和她一样的年轻人们，请我们每个人都多做一点事情。&lt;/p&gt;
+&lt;p&gt;如果你身边有被孤立的同事，给出一点关心和支持；&lt;/p&gt;
+&lt;p&gt;如果你懂得更多打工人应该如何更好地保护自己，可以给出更多实用的建议；&lt;/p&gt;
+&lt;p&gt;如果你和我一样，也都只是普通网友。最起码，我们可以释放更多善意，让更多年轻人知道，眼前的困难过后，也许天气没有那么晴朗，但起码生活还能继续。&lt;/p&gt;
+&lt;p&gt;许艺馨同学已经走了；希望我们为活着的人，尝试构建一个更能托举彼此的屏障。&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:87297663-180a-5ca8-b316-adb054977d1d</id>
+    <title>AI故事计划｜坠亡前，一个大厂女孩的竭力自救</title>
+    <updated>2026-12-25T18:02:41.000Z</updated>
+    <author>
+      <name>unknown</name>
+    </author>
+    <published>2026-12-25T18:02:41.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735324.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735324.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/ffe876a2963c19e0d859d8629c5817562106847580e9c4cf13339e3edb139361.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;AI故事计划｜坠亡前，一个大厂女孩的竭力自救&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/AI%E6%95%85%E4%BA%8B%E8%AE%A1%E5%88%92" target="_blank"&gt;王梦源 周意&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.25&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/zOs83jmchbzTHUQ4_IjNaA" target="_blank"&gt;微信公众号-AI故事计划&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E9%9D%92%E5%B9%B4%E5%B0%B1%E4%B8%9A" target="_blank"&gt;青年就业&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%BA%BA%E7%89%A9%E9%A6%86" target="_blank"&gt;人物馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;2026年12月21日，22岁的许艺馨从深圳某大厂的员工宿舍24楼坠亡。据网络流传的许艺馨父亲的控诉，这场悲剧的矛头直指严苛的职场环境：带教忽视、同事排挤、可能无法转正……种种压力，集中在她以试用期员工的身份加入该大厂的三个月。&lt;/p&gt;
+&lt;p&gt;3个月的职场求生之前，她熬过了15年的校园生活。在高中、大学同学的眼中，她好像凭借着极强的自我驱动力，完美攻克人生各个阶段的挑战。她付出从未落败的努力，考入名校、成为优秀毕业生、顺利申学、又以本科生身份斩获大厂14A硕士级别的offer……&lt;/p&gt;
+&lt;p&gt;被新的职场环境吞没前，她进行了更大程度的努力来自救。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;像大部分优秀学生一样，许艺馨乐于提问。但提问鲜少有收获。&lt;/p&gt;
+&lt;p&gt;据网络流传的父亲的叙述，今年9月入职的她“遇到一个代码不会，去问她（带教老师）时，她发给她几百页文件，说都在这上面，自己去找”。3个月，她仅得到带教老师2次认真的指导。&lt;/p&gt;
+&lt;p&gt;许艺馨转而从日常挤出时间自学。每天早晨上班前，她用闹钟提前叫醒自己，背诵工作文档。比高中早读还刻苦，有时闹钟设在5点45分，早于深圳冬季的日出。父亲观察，“（背完）然后睡10分钟”，再去上班。&lt;/p&gt;
+&lt;p&gt;这些习自校园的进步手段，是许艺馨3个月的职场求生，最初的自救。2026年12月21日，她在该深圳大厂的员工宿舍24楼坠亡。所有的自救尝试，最终没能织成兜住她的那张网。&lt;/p&gt;
+&lt;p&gt;回溯她的校园经历，这些努力手段一向有效。许艺馨从小是优秀学生。父亲自述，“她在她们同龄人中，是第一批少先队员、第一批少队小队长、中队长、大队长……”&lt;/p&gt;
+&lt;p&gt;2019年，和许艺馨共同就读于深圳某高中的封黎，与她在高中学生会共事并相识。封黎记得，尖子班的她，成绩始终是班级前几名。几乎每学期的表彰大会都有她，甚至一届大会获得多项科目年级前十的单科奖，被反复表彰。&lt;/p&gt;
+&lt;p&gt;她那时就积极提问。几乎每节课下课后，封黎去问数学老师不懂的题目，在她前面排队的，永远都有许艺馨。&lt;/p&gt;
+&lt;p&gt;“只要是遇到问题，她真的是想方设法地解决这个问题”，封黎回忆，有时大考结束老师讲完试卷，无论是高楼层的语文老师办公室，还是二楼的英语老师办公室，每当她去单独求解时，总会遇到许艺馨。&lt;/p&gt;
+&lt;p&gt;像后来的职场一样，在校园同样必须为学习而牺牲。封黎介绍，哪怕是高一，学生们每天也有几门课业的压力，经常要打着手电筒在晚上补作业。许艺馨尚且游刃有余，还常常能挤出一两个小时练琴。&lt;/p&gt;
+&lt;p&gt;在琴房通往教学区的路上，四面通透的玻璃走廊被阳光照亮，优秀、上进的许艺馨在琴声中朝封黎微笑，给她留下了十分明媚的印象。&lt;/p&gt;
+&lt;p&gt;2022年，许艺馨如愿被香港中文大学（深圳校区）会计学专业录取，熬过了人生第一道重要关卡。&lt;/p&gt;
+&lt;p&gt;努力之外，许艺馨外向、热心。身为大学寝室的室友，李莫记得，许艺馨会主动邀室友一同乘她的电动车上课。“她是一个需要跟人打交道来充电的女孩，非常E（外向）。”这种性格让她收获了不错的人缘。&lt;/p&gt;
+&lt;p&gt;李莫还目睹了许艺馨在人生下一关的付出。实习中，她曾在深沪之间通勤，也在德勤做审计实习时顶住高强度课业压力，兼顾任务到深夜两三点。&lt;/p&gt;
+&lt;p&gt;毕业前，许艺馨的付出倍增。她同时兼顾了找工作、升学与考公。每天在宿舍学习面试的高难度专业知识，又多次找人打磨模拟面试。此外，她还申请了港硕，坚持用多邻国练习粤语，提前适应香港语言环境，又同步准备GRE和雅思。&lt;/p&gt;
+&lt;p&gt;环境的压力下，许艺馨会有让李莫感觉直接的表达。有时，许某馨会直接询问同学们的申学进度，耿直地打听大家的实习情况、学业分数。有时，她焦虑课业拿不到A，也会向朋友们倾诉，寻求认可。&lt;/p&gt;
+&lt;p&gt;但这一关也很快被她顺利通过。有一天，李莫忽然听到许艺馨说，自己放弃了十几万的港硕留位费，接收了深圳某大厂的offer，定级是14A，为硕士校招职级，是本科学历超出同级的表现。据校招指导网站的数据显示，14A的年包约37.5万。&lt;/p&gt;
+&lt;p&gt;2026年9月6日，入职培训结束的当天，她在朋友圈写下：“未来也时刻提醒自己：‘有勇气改变，有耐心接受，有智慧辨别’”，似乎已做好准备迎接未来挑战。&lt;/p&gt;
+&lt;p&gt;“我变得更加松弛和成熟….更愿意相信自己”，在她毕业、拿到offer所接受的采访中，她自述通过挑战后的心态变化，而不变的是：“我期待在每一个阶段都能看到更好的自己。”&lt;/p&gt;
+&lt;p&gt;下一个挑战是试用期转正。据自称与她视频通话的朋友发在网络的信息，试用期员工有淘汰可能。竞争成为氛围。她更是多次被上级和Hr暗示“不适合在这里待”“有可能留不下来”。&lt;/p&gt;
+&lt;p&gt;新的挑战中似乎杂有冷漠和恶意。上级安排她去整理部门所有岗位的工作进展。她去找同事们挨个询问工作内容，却被冷眼相待，得不到配合。工作因同事无法推进，却成为上级怀疑她工作能力的理由。&lt;/p&gt;
+&lt;p&gt;本应帮她融入职场的带教老师，也成为她职场求生的挑战之一。除了很少指导她，有时，带教老师原本正和别人有说有笑，看到她走近，脸色就变了。她拿着问题去请教，对方会反问她，新来的都已经会了，为什么她还不会。&lt;/p&gt;
+&lt;p&gt;想要开导她的父亲，建议她学习曾国藩的态度，劝她“挺过去就好了”。&lt;/p&gt;
+&lt;p&gt;她付出了更具体的自救努力。同一视频通话的好友提及，她向好友倾诉，自己曾付费找过两个Hr咨询自己的工作状况。在提及试用期的去留问题时，对方的回答都很消极，其中一位Hr建议她去找上级谈。她还找过心理咨询，得到建议“多找朋友聊聊”。&lt;/p&gt;
+&lt;p&gt;自救难以得到她想要的正反馈，好像被困在了一次次失败又重新挑战的关卡里。尽管在这之前，同样的努力让她的人生一路过关斩将，从高中到就业，走出了近乎完美的人生路径。&lt;/p&gt;
+&lt;p&gt;她仍主动寻求朋友的帮助以自救。据网络流传的她的备忘录自述，“每天睡不着，全身长痘”的她，和不同人电话，从对方口中确认自己的优秀。&lt;/p&gt;
+&lt;p&gt;12月14日，晚上21点，在一位自称同校好友发出的聊天记录里，许艺馨向其抱怨。她被同事指责说话太直白、被同事告状说自己工作计较，因而陷入自我怀疑“自私自我”“脆弱需要人”。她也控诉职场“险恶”“冷漠”。该好友不断安慰她，“正常职场大家还是好好干活的”。&lt;/p&gt;
+&lt;p&gt;12月19日，许艺馨又向一好友发起视频求助。两个小时里，她的表达“沉重、压抑、消极，围绕着‘狼性文化‘‘竞争与淘汰’‘社会化程度不高’，多次谈到‘压力’。”&lt;/p&gt;
+&lt;p&gt;据该好友在网上整理的文字回忆，视频中的她，面容暗淡，眼睛无神，脸上和身上都被压力逼出痘痘、疹子。她哭嚎着“怎么办”，还透露了长期的精神痛苦：入职以来，她经常半夜醒来；去外面吃饭，会觉得周围的一切“很嘈杂”。&lt;/p&gt;
+&lt;p&gt;除了哭泣，她还会在说话中途变得呆滞。她用手指把一缕头发卷起来，放在额前把玩，长久地沉默发呆，显露出一个崩溃边缘的人的状态。谈及职场求生的困难，她彻底否定自己：“我好蠢笨”“我没有学习能力”“我没有社交技巧”。&lt;/p&gt;
+&lt;p&gt;第二天，她又一次尝试自救，向职场中的“社会化”难题发起挑战：买咖啡分享给同事。&lt;/p&gt;
+&lt;p&gt;“我记得小的时候在天桥同情乞丐，昨天我分发瑞幸，发现人家都不要哈哈。”这些话写自12月21日周一早晨6点32分。在职场的新一周开始，她像写周报似回顾昨天的社交失败，并制定了新的自救计划。“我要真自救，要像田某某那样自律还得补齐我的社交能力，我的思考能力，才能受人尊重，才能获得一个好的生活。”&lt;/p&gt;
+&lt;p&gt;“我其实一直都没办法靠自己努力，我要靠外界，比如大学，我表现好了有人夸我……”终于挤入完美职场的她，否定了自己努力的天份，“从来不是一个靠自己努力能成功的人哈哈，全靠同学帮忙加自己努力。”&lt;/p&gt;
+&lt;p&gt;但她又强调自己必须努力，“社会从来没有正反馈，日子真的没有盼头，我还得持续不断地努力。”“你不努力有的是人把你挤下来。”&lt;/p&gt;
+&lt;p&gt;12月21日，人生的最后一个周一，她选择彻底退出挑战。&lt;/p&gt;
+&lt;p&gt;*应受访者要求，人物信息有适度模糊&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b333059d-58e9-57c1-98f5-0f4948f50019</id>
+    <title>读宋史的赵大胖｜一位绝望的职场失意自杀者</title>
+    <updated>2026-12-25T18:01:56.000Z</updated>
+    <author>
+      <name>unknown</name>
+    </author>
+    <published>2026-12-25T18:01:56.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735319.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735319.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/c7f665821672608aa31bcbebbd10e5b852323fdfe3119fcae3c0f096afb6c94a.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;读宋史的赵大胖｜一位绝望的职场失意自杀者&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%AF%BB%E5%AE%8B%E5%8F%B2%E7%9A%84%E8%B5%B5%E5%A4%A7%E8%83%96" target="_blank"&gt;龅牙赵&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.25&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/6KuUUznLuL2UK-FaVN7P9Q" target="_blank"&gt;微信公众号-读宋史的赵大胖&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%AE%98%E5%91%98%E8%87%AA%E6%9D%80" target="_blank"&gt;官员自杀&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;北宋熙宁二年春，朝廷对于官员的考核期满，开始为那些干满了一个周期的官员重新调配工作。一个叫胡枚的官员，也到了重新分配的年限。&lt;/p&gt;
+&lt;p&gt;他此前的职务是吏部南曹，也就是在吏部负责审查官员的资格、以及官员考核材料的勘察工作。按照此前的分配规律，他这样的职务任期满了以后一般都是安排到路一级的监司工作，也就是负责转运、刑狱、仓储等工作，交通便利，工作时间相对自由。&lt;/p&gt;
+&lt;p&gt;胡枚平常工作也算是认真负责，在同事和领导心中印象也不错，他一直认为自己可以也能得到这样一个工作。&lt;/p&gt;
+&lt;p&gt;但是当分配结果下来之后，他吓了一跳，他被安排到兴元府当知府。&lt;/p&gt;
+&lt;p&gt;兴元府就是今天的陕西汉中，位置偏远，条件艰苦，而且这时候宋神宗正在跟西夏的李秉常闹别扭，经常在边境搞一些摩擦，兴元知府到时候还要负责战备物资的筹集和运输，工作肉眼可见的繁忙。&lt;/p&gt;
+&lt;p&gt;胡枚不想去，于是找了很多大臣求情，别人都不愿意帮他，最后，他找到了知枢密院事陈升之，也就是陈旭，为了避宋神宗赵顼名字的讳改成了现在这个名字。&lt;/p&gt;
+&lt;p&gt;陈升之还算是客气地接待了他，但是听说他的来意之后，当即表示了拒绝，理由是他现在这个位置，不方便推荐人，容易落一个朋党的名声。&lt;/p&gt;
+&lt;p&gt;胡枚很失望，叹了一口气说，兴元府实在是太远了，他是浙江人，家里非常穷，根本就没有路费去上任，如果一定要安排他去兴元府，只能把家里的两个女儿卖给人当奴婢筹钱了。&lt;/p&gt;
+&lt;p&gt;陈升之听到这样的话，非常鄙视，认为这根本不应该是一个知府级别的官员应该说出来的话，于是当场叫下人送汤。&lt;/p&gt;
+&lt;p&gt;所谓的汤，就是宋代流行的一种花果药材泡制的饮料，送汤一般就表示会客到此结束，该送客了。&lt;/p&gt;
+&lt;p&gt;胡枚接过汤以后并没有喝，而是像上坟一样，三奠于地，随后告辞。&lt;/p&gt;
+&lt;p&gt;陈升之被他的这一个奇怪举动惊骇到了，但是也不知道说什么好。&lt;/p&gt;
+&lt;p&gt;随后，胡枚便收拾行装回到浙江去等待兴元知府的位置空缺出来，在船上郁郁寡欢，于是拿起笔在船窗上写下了两句诗：&lt;/p&gt;
+&lt;p&gt;西梁万里何时到？&lt;/p&gt;
+&lt;p&gt;争似怀沙入九泉。&lt;/p&gt;
+&lt;p&gt;当天晚上，胡枚就溺死在汴水之中。&lt;/p&gt;
+&lt;p&gt;一个官员非正常死亡，朝廷开始追查原因，一度怀疑是被谋杀的，正准备一查到底，结果陈升之就把胡枚找他时候的反常言行说了出来，大家又看到了船窗上的诗句之后，才觉得，胡枚是真的因为仕途不顺和经济压力才投河自尽的。&lt;/p&gt;
+&lt;p&gt;至于胡枚为什么会被安排到这么偏远的地方去任职，可能有很大的原因，是他在吏部的时候因为工作问题得罪了同僚。&lt;/p&gt;
+&lt;p&gt;得罪同僚的原因，可能也是因为不能随波逐流，否则他这个岗位，是不可能存不下来钱的。&lt;/p&gt;
+&lt;p&gt;再说了，其实兴元知府也是一个肥差，一旦宋神宗和李秉常开战，兴元府每过一笔物资就有一笔油水，他这个做知府的很快就能赚得盆满钵满。&lt;/p&gt;
+&lt;p&gt;可能终究还是……不合群吧。&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1877ad3d-466b-5a5e-9314-915ff446d41f</id>
+    <title>塞尔维亚总统大选前瞻：选民要将权力都交给学生名单</title>
+    <updated>2026-12-25T17:19:13.000Z</updated>
+    <author>
+      <name>古莉</name>
+    </author>
+    <published>2026-12-25T17:19:13.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261225-%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89%E5%89%8D%E7%9E%BB-%E9%80%89%E6%B0%91%E8%A6%81%E5%B0%86%E6%9D%83%E5%8A%9B%E9%83%BD%E4%BA%A4%E7%BB%99%E5%AD%A6%E7%94%9F%E5%90%8D%E5%8D%95"/>
+    <category term="时政"/>
+    <content type="html">塞尔维亚本周日举行总统选举，热门候选人是“学生名单”推举的一名前化学教授。这次总统选举的背景是12月12日一家军火厂发生原因尚未查明的大爆炸，造成至少20人死亡，数百人受伤，震惊了全国。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
   <entry>
     <id>urn:uuid:7040f514-b29c-5f62-a436-1e47e3131914</id>
     <title>英王聖誕文告談 AI：科技絕不能掩蓋人性光輝</title>
@@ -647,125 +1315,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:3f165e43-112e-566e-85fa-cdb042683ee7</id>
-    <title>特朗普：古巴将会发生“非常壮观的事情”</title>
-    <updated>2026-12-24T21:11:53.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-24T21:11:53.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%8F%A4%E5%B7%B4%E5%B0%86%E4%BC%9A%E5%8F%91%E7%94%9F-%E9%9D%9E%E5%B8%B8%E5%A3%AE%E8%A7%82%E7%9A%84%E4%BA%8B%E6%83%85"/>
-    <category term="时政"/>
-    <content type="html">周四，特朗普表示，他将在“未来几周内”决定美国是否可能对古巴进行军事干预。与此同时，华盛顿正加大对古巴的压力。“我们不知道，但未来几周内我们会做出决定，”这位美国总统在平安夜接受NBC新闻电话采访时说道。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:09605a60-5b88-5864-91d2-c33049d96282</id>
-    <title>中国证实中美贸易休战延至明年7月</title>
-    <updated>2026-12-24T21:09:26.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-24T21:09:26.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E4%B8%AD%E5%9B%BD%E8%AF%81%E5%AE%9E%E4%B8%AD%E7%BE%8E%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%BB%B6%E8%87%B3%E6%98%8E%E5%B9%B47%E6%9C%88"/>
-    <category term="时政"/>
-    <content type="html">美国财政部长贝森特于12月23日在X网站上宣布，美中两国将把互惠关税休战期延长至2027年7月10日。中国商务部证实，中美同意将贸易休战期再延长半年至明年7月10日，称此举将为世界经济注入更多确定性和稳定性。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:a4d6a209-532f-54df-a433-019236e45875</id>
-    <title>古巴担心美国可能进行军事干预</title>
-    <updated>2026-12-24T21:06:47.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-24T21:06:47.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E5%8F%A4%E5%B7%B4%E6%8B%85%E5%BF%83%E7%BE%8E%E5%9B%BD%E5%8F%AF%E8%83%BD%E8%BF%9B%E8%A1%8C%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84"/>
-    <category term="时政"/>
-    <content type="html">据美国媒体援引匿名消息人士报道，哈瓦那居民对美国可能即将对古巴进行军事干预保持高度警惕。尽管美国官员尚未证实任何此类计划，但近几日多家媒体报道称，华盛顿可能通过军事干预或类似委内瑞拉的秘密行动推翻古巴共产党政权。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:d18a8ca2-7f05-5307-9c5a-c79fd993a662</id>
-    <title>特朗普签农业法案让美乳酪外销   欧洲强烈不满</title>
-    <updated>2026-12-24T21:05:08.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-24T21:05:08.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E7%89%B9%E6%9C%97%E6%99%AE%E7%AD%BE%E5%86%9C%E4%B8%9A%E6%B3%95%E6%A1%88%E8%AE%A9%E7%BE%8E%E4%B9%B3%E9%85%AA%E5%A4%96%E9%94%80-%E6%AC%A7%E6%B4%B2%E5%BC%BA%E7%83%88%E4%B8%8D%E6%BB%A1"/>
-    <category term="时政"/>
-    <content type="html">一项旨在扶持美国农民的里程碑式新法案，却威胁到欧洲受保护的原产地名称，欧洲业内人士周四对此予以谴责。特朗普周三签署生效的新“农业法案”将在未来十年内提供约1.374万亿美元的联邦支出，从而为美国农民提供巨额补贴。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:a521dd3f-c838-50e0-b8da-f789540727b6</id>
-    <title>土自主研发的国产隐身战机“可汗”（Kaan）首飞成功</title>
-    <updated>2026-12-24T21:02:55.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-24T21:02:55.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261224-%E5%9C%9F%E8%87%AA%E4%B8%BB%E7%A0%94%E5%8F%91%E7%9A%84%E5%9B%BD%E4%BA%A7%E9%9A%90%E8%BA%AB%E6%88%98%E6%9C%BA-%E5%8F%AF%E6%B1%97-kaan-%E9%A6%96%E9%A3%9E%E6%88%90%E5%8A%9F"/>
-    <category term="时政"/>
-    <content type="html">土耳其总统周四证实，土耳其第五代“可汗”（Kaan）战斗机的新型原型机在安卡拉完成了首飞，并发布了该机的首批照片。该原型机已获得出口合同。“可汗”P1原型机在位于安卡拉西北数十公里处的土耳其航空航天工业公司（TAI，或称图萨斯）工厂完成了首飞，该机正是在此研发的。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:e3fb8cda-9487-5146-ab1e-8221f20a8c19</id>
-    <title>BHV玛黑百货：12月27日晚将永久关闭</title>
-    <updated>2026-12-24T20:59:34.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-24T20:59:34.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261224-bhv%E7%8E%9B%E9%BB%91%E7%99%BE%E8%B4%A7-12%E6%9C%8827%E6%97%A5%E6%99%9A%E5%B0%86%E6%B0%B8%E4%B9%85%E5%85%B3%E9%97%AD"/>
-    <category term="时政"/>
-    <content type="html">巴黎拥有170年历史的BHV玛黑百货（里沃利街门店）将于 2026年12月27日（周日）晚 永久关闭，比此前公布的2027年1月11日提前了两周，位于伊夫林省的 BHV Parly 2 也将同步关门。与此同时，位于巴黎市政厅附近的BHV百货公司也即将进入清算程序，原因是缺乏符合其生存所有必要条件的收购要约。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:3b9a28c8-fbe6-54f3-99d6-f9cd58d2160b</id>
-    <title>两只“出生”于长春市的小企鹅刚满月</title>
-    <updated>2026-12-24T20:55:33.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-24T20:55:33.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261224-%E4%B8%A4%E5%8F%AA-%E5%87%BA%E7%94%9F-%E4%BA%8E%E9%95%BF%E6%98%A5%E5%B8%82%E7%9A%84%E5%B0%8F%E4%BC%81%E9%B9%85%E5%88%9A%E6%BB%A1%E6%9C%88"/>
-    <category term="时政"/>
-    <content type="html">今年11月底，吉林省今年一对儿巴布亚企鹅宝宝在长春中泰海洋世界顺利破壳降生。现在已满月企鹅获悉心照料 “长海儿”和“春生儿”是在吉林长春降生的一对企鹅宝宝。刚满一个月的两只小企鹅，现阶段正接受人工辅助喂养。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:baaee8b7-c9d5-5bff-950a-68f3ad92db6e</id>
     <title>（独家） 中国国防科技大学遭美列管12年本月仍採購英伟达管制產品</title>
     <updated>2026-12-24T19:02:44.000Z</updated>
@@ -970,57 +1519,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:5a2e49c9-8623-5d1b-93f4-0bf521d63fd9</id>
-    <title>马克龙敦促伊朗停止对法敌对行动</title>
-    <updated>2026-12-24T14:40:17.000Z</updated>
-    <author>
-      <name>娜塔莎</name>
-    </author>
-    <published>2026-12-24T14:40:17.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261224-%E9%A9%AC%E5%85%8B%E9%BE%99%E6%95%A6%E4%BF%83%E4%BC%8A%E6%9C%97%E5%81%9C%E6%AD%A2%E5%AF%B9%E6%B3%95%E6%95%8C%E5%AF%B9%E8%A1%8C%E5%8A%A8"/>
-    <category term="时政"/>
-    <content type="html">据法新社报道，法国总统马克龙周四表示，他已敦促伊朗总统佩泽希齐扬立即停止针对法国的“敌对行动”。此前，法国指责伊朗于10月对法国多家超市发动大规模网络攻击，导致智能冷藏设备瘫痪。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:326a9ed8-becd-5b32-85e4-dab40513c422</id>
-    <title>中国称再启台湾东部海域执法行动 台湾：无权管辖 周边船舶毋须理会</title>
-    <updated>2026-12-24T14:23:42.000Z</updated>
-    <author>
-      <name>娜塔莎</name>
-    </author>
-    <published>2026-12-24T14:23:42.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261224-%E4%B8%AD%E5%9B%BD%E7%A7%B0%E5%86%8D%E5%90%AF%E5%8F%B0%E6%B9%BE%E4%B8%9C%E9%83%A8%E6%B5%B7%E5%9F%9F%E6%89%A7%E6%B3%95%E8%A1%8C%E5%8A%A8-%E5%8F%B0%E6%B9%BE-%E6%97%A0%E6%9D%83%E7%AE%A1%E8%BE%96-%E5%91%A8%E8%BE%B9%E8%88%B9%E8%88%B6%E6%AF%8B%E9%A1%BB%E7%90%86%E4%BC%9A"/>
-    <category term="时政"/>
-    <content type="html">中国交通运输部宣布启动第二次台湾岛以东海域海上交通专项执法行动，开展海上人命安全救助演练。台湾交通部航港局对此回应表示，中国无权对台湾周边海域行使任何形式的控制权或管辖权，周边海域船舶毋须理会中方所谓交通管制要求，也无需作出回应。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:2dd63e59-f022-569f-9936-7daf7177cb81</id>
-    <title>乌克兰提议将三次停火不间断全面覆盖至明年1月初，俄方拒绝，且对美国监督“不知情”</title>
-    <updated>2026-12-24T12:15:10.000Z</updated>
-    <author>
-      <name>呢喃</name>
-    </author>
-    <published>2026-12-24T12:15:10.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261224-%E4%B9%8C%E5%85%8B%E5%85%B0%E6%8F%90%E8%AE%AE%E5%B0%86%E4%B8%89%E6%AC%A1%E5%81%9C%E7%81%AB%E5%85%A8%E9%9D%A2%E8%A6%86%E7%9B%96%E8%87%B3%E6%98%8E%E5%B9%B41%E6%9C%88%E5%88%9D%EF%BC%8C%E4%BF%84%E6%96%B9%E6%8B%92%E7%BB%9D%EF%BC%8C%E4%B8%94%E5%AF%B9%E7%BE%8E%E5%9B%BD%E7%9B%91%E7%9D%A3-%E4%B8%8D%E7%9F%A5%E6%83%85"/>
-    <category term="时政"/>
-    <content type="html">12月24日，由美国斡旋促成的俄乌首轮节日停火生效，美方同时启动监督机制，监测停火的执行情况。乌克兰方面提出，希望将目前为期48小时的停火，延长至覆盖整个两周节日，并进一步推动实现更长时间的停火。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:d39cf90b-2373-5ac2-af19-4bd3e47afd7c</id>
     <title>南韓大學生為何串連示威？大法院長彈劾案引爆青年反彈共同民主黨｜Whatsnew</title>
     <updated>2026-12-24T11:35:00.000Z</updated>
@@ -1052,23 +1550,6 @@
       <title>BBC 中文（待测试）</title>
       <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
       <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:572ba284-44b4-5749-8be2-c49dc1c848ce</id>
-    <title>中美关税休战因何延长? 贝森特：在重建关键产业的过程中避免造成不必要的干扰</title>
-    <updated>2026-12-24T10:51:55.000Z</updated>
-    <author>
-      <name>夏榕</name>
-    </author>
-    <published>2026-12-24T10:51:55.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261224-%E4%B8%AD%E7%BE%8E%E5%85%B3%E7%A8%8E%E4%BC%91%E6%88%98%E5%9B%A0%E4%BD%95%E5%BB%B6%E9%95%BF-%E8%B4%9D%E6%A3%AE%E7%89%B9-%E5%9C%A8%E9%87%8D%E5%BB%BA%E5%85%B3%E9%94%AE%E4%BA%A7%E4%B8%9A%E7%9A%84%E8%BF%87%E7%A8%8B%E4%B8%AD%E9%81%BF%E5%85%8D%E4%B8%8D%E5%BF%85%E8%A6%81%E7%9A%84%E5%B9%B2%E6%89%B0"/>
-    <category term="时政"/>
-    <content type="html">美国影坛巨人克林特·伊斯特伍德以96岁高龄在自家牧场安然离世，周四12月24日出刊的法国主流日报无不推出探讨他留给世界影坛遗产的缅怀专题。与此同时，北京和华盛顿之间的贸易休战协议延长至2027年7月10日，也成为各报经济版面的焦点。除此之外，最新一期的《快报》和《观点》两份周刊不约而同地地关注中国出现神秘的中东呼吸综合征（MERS）病例。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
     </source>
   </entry>
   <entry>
@@ -1210,65 +1691,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:c071b678-f317-54ce-b8dc-fc3d2f2e00ca</id>
-    <title>【CDT关注】BBC｜中国为大学建立“官方翻墙”通道 允许访问谷歌等网站</title>
-    <updated>2026-12-24T03:57:13.000Z</updated>
-    <author>
-      <name>不忘初心</name>
-    </author>
-    <published>2026-12-24T03:57:13.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735311.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735311.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/a8f1a01a3b5038d95d667bae78b5b668f26367ee8412e8f8ee3ce2bd4e225d85.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;中国为大学建立“官方翻墙”通道 允许访问谷歌等网站&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/BBC" target="_blank"&gt;BBC&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.21&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/simp" target="_blank"&gt;BBC中文网&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%BF%BB%E5%A2%99" target="_blank"&gt;翻墙&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%AF%9D%E8%AF%AD%E9%A6%86" target="_blank"&gt;话语馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;12月21日，BBC中文发表报道&lt;a href="https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/simp" target="_blank"&gt;《中国为大学建立“官方翻墙”通道 允许访问谷歌等网站》&lt;/a&gt;。在中国当局不断加大对个人使用VPN“翻墙”的打击力度之际，一项由官方推出的“翻墙”服务已覆盖全国近千所高校，允许师生在实名认证后访问谷歌、维基百科等长期遭中国防火墙屏蔽的网站。&lt;/p&gt;
-&lt;p&gt;据报道，这项名为“国际学术资源访问通道”的服务由教育部管理的中国教育和科研计算机网（CERNET）推出。师生需连接校园网、完成实名认证并下载专用浏览器，方可访问白名单内的网站。目前，该服务覆盖846个域名、92项导航资源，单周会话数已超过1.3亿次。&lt;/p&gt;
-&lt;p&gt;值得注意的是，今年11月，江苏海洋大学在宣布开通这一服务的&lt;a href="https://www.jou.edu.cn/info/1052/50528.htm" target="_blank"&gt;通知&lt;/a&gt;中明确表示，平台采用“站点白名单与访问日志留存相结合的管控方式”。同月，中国警察网发文警告，包括查阅外文资料、学术交流在内的教职工“翻墙”行为，已“触碰法律与纪律红线”。&lt;/p&gt;
-&lt;p&gt;今年9月，哈尔滨工程大学曾对20名使用VPN访问境外网络的学生予以警告处分。BBC中文还发现，已有高校开始采购专门用于监控VPN翻墙行为的系统。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;相关阅读：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/chinese/732310.html"&gt;历史押韵｜哈工程20个学生翻墙被处分，是因保研遭举报吗？&lt;/a&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;早在十年前，中国学术界就有多位院士公开呼吁解禁部分国际学术网站。同年，中国数字时代曾&lt;a href="https://chinadigitaltimes.net/chinese/543367.html"&gt;收录&lt;/a&gt;一名网站运营者与阿里云客服的对话。当这名网站运营者向客服解释，自己的网站仅提供了谷歌和谷歌学术的官方网站链接，并未涉及VPN时，得到的回复是：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;谷歌是在封网站，跟是不是VPN没关系，能连上就不正常。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;以下是&lt;a href="https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/simp" target="_blank"&gt;BBC中文报道&lt;/a&gt;的内容节选：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;中国正在向数以百万计的大学学生和老师开放“国际学术资源访问通道”，允许其透过校园网络访问谷歌（Google）、维基百科（Wikipedia）等长期在中国大陆遭屏蔽的网站。&lt;/p&gt;
-&lt;p&gt;包括东南大学、南京航空航天大学在内的大学在本月发布通知，称学校正式向全校师生开放“国际学术资源访问通道”，允许学生合规访问一系列白名单上的网站。&lt;/p&gt;
-&lt;p&gt;BBC中文看到的网页截屏显示，可访问的网站包括Google搜索、Google邮箱服务Gmail、Google翻译和维基百科等网站。资源列表一栏则包括YouTube。&lt;/p&gt;
-&lt;p&gt;……&lt;/p&gt;
-&lt;p&gt;不过，这并不意味着师生可以自由访问国际互联网。&lt;/p&gt;
-&lt;p&gt;江苏海洋大学在11月发布的通知中称，该平台采用“站点白名单与访问日志留存相结合的管控方式”，为校内用户提供“安全、合规、稳定、可追溯”的访问通道。&lt;/p&gt;
-&lt;p&gt;这意味着师生浏览了什么网站，都可能被记录。校方同时警告使用者不得传输、存储涉密或敏感信息，不得访问与科研教学无关的“违法有害网站”。&lt;/p&gt;
-&lt;p&gt;……&lt;/p&gt;
-&lt;p&gt;香港科技大学社会科学部荣休教授丁学良对BBC中文表示，新平台的出现可能意味着当局正在进行新的尝试，但允许科研人员访问国际学术网站并非新鲜事。随着中国与西方科技竞争加剧，一直有学者呼吁当局放宽网络限制，以免拖慢科研步伐。&lt;/p&gt;
-&lt;p&gt;据中国官方媒体报道，早在2016年的一次院士会议上，就有多名院士公开呼吁解禁部分国际学术网站。&lt;/p&gt;
-&lt;p&gt;报道引述一名未具名院士的发言称：“严格的网络监管，对我们搞科研的人来讲，损失是非常大的。”另一名院士则指出：“在没有比较和认识的情况下，我们想走在世界科技发展的前面，想世界领先，我觉得是非常困难的。”&lt;/p&gt;
-&lt;p&gt;……&lt;/p&gt;
-&lt;p&gt;山东烟台科技学院11月宣布开通这一通道时指出，师生在检索国际期刊数据库、使用开源开发平台时，普遍面临访问不稳定、体验不顺畅的问题，日益成为制约科研效率的现实瓶颈。&lt;/p&gt;
-&lt;p&gt;丁学良认为，实际上，通过翻墙访问境外网站的学生并不少见。他回忆，自己曾在中国大陆高校任教，讨论到一些中国媒体尚未公开报道的话题时，有时会看到学生露出“会心一笑”的表情。&lt;/p&gt;
-&lt;p&gt;对于这一政策趋势的前景，丁学良持谨慎态度。“现在的网络控制技术已经非常成熟，也非常灵活。如果在当局看来这在政治上仍然不可靠，政策也可能往回走。”&lt;/p&gt;
-&lt;p&gt;目前，中国官方媒体和社交平台尚无对该消息的大规模报道和讨论，不过，在海外社交平台上，有一些网民担忧，官方推出新的学术访问通道，是否意味着当局将进一步收紧对私人VPN的管控。&lt;/p&gt;
-&lt;p&gt;还有网民讽刺道：“这就像给你关上了门之后，留了一个狗洞。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/simp" target="_blank"&gt;点击阅读原文。&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:daf7cafc-d5f8-5f16-8573-50ea8779eb04</id>
     <title>美中同意貿易休戰期再延六個月</title>
     <updated>2026-12-24T03:45:14.000Z</updated>
@@ -1283,54 +1705,6 @@
       <title>BBC 中文（待测试）</title>
       <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
       <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:9d251f03-0a8e-5371-b20b-956b3260ab58</id>
-    <title>假装思考｜对不起 ，人民日报，没处理好尊界事件，哪来向上的支点？</title>
-    <updated>2026-12-24T03:25:56.000Z</updated>
-    <author>
-      <name>不忘初心</name>
-    </author>
-    <published>2026-12-24T03:25:56.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735301.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735301.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/74521381df2a2df0e36bc8cc9217fff10cfe6e1cf31d623b60be6b4e9cc40c16.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/5cf898365df3acdac1625284512605cb9bad2804a3622df95bb90f22901e8117.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;周末一个不留神，尊界汽车的调查结果出来了，人民日报发文&lt;a href="https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&amp;amp;mid=2667051538&amp;amp;idx=1&amp;amp;sn=be2a99d648bc79490f3ffb5a0b3dc976&amp;amp;scene=21#wechat_redirect" target="_blank"&gt;《让尊界事件成为中国汽车向上的一个“支点”》&lt;/a&gt;，表面上看客观理性，但是整体内容看下来，跟我对尊界事件这两个多月的观感有着很大不同。（有些激愤、这篇暂时不单独放星球了，也在这里摊开讲讲吧）&lt;/p&gt;
-&lt;p&gt;这个标题有点问题，一个事件本身是成不了支点的，能成为支点的，是从处理事件吸取的教训。一战打完，全世界认为是结束一切战争的战争，结果二十多年后，更惨烈的二战开打了……只要不肯认真反思，尊界事件顶多是又一个很快被忘掉的热搜。&lt;/p&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;对不起 ，人民日报，没处理好尊界事件，哪来向上的支点？&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%81%87%E8%A3%85%E6%80%9D%E8%80%83" target="_blank"&gt;假装思考&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.21&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://archive.is/l5k0J" target="_blank"&gt;微信公众号“假装思考”&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%8D%8E%E4%B8%BA%E5%B0%8A%E7%95%8CV800%E4%BA%8B%E4%BB%B6" target="_blank"&gt;华为尊界V800事件&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;首先，我注意到原文这一句话：“中国新能源汽车产业崛起不过十余年，新材料、新结构、新电子架构快速落地，很多安全边界需要持续发现、持续验证”，很荒唐，刹车是什么新技术吗？制动踏板总成支架，是汽车发明之初就有的东西，汽车工程最底层、最原始的东西，踩一脚急刹，车踏板不能断，这是基本的常识，属于什么新材料还是新结构？&lt;/p&gt;
-&lt;p&gt;通报里都说了，断裂原因就是“江淮未充分评估承载能力”。这不就是赶工期、降成本导致的低级机械设计事故吗？这是最基础工程上的失职，你给说成是激光雷达、固态电池、智驾算法这类新材料、新结构，这不是故意偷换概念吗？&lt;/p&gt;
-&lt;p&gt;文章还说了， “奔驰、丰田、福特等汽车品牌，都曾因安全问题深陷信任危机，但最终也选择直面问题、积极改正，重获消费者和市场信任”，这个类比看起来很恰当，因为奔驰、丰田、福特历史上也都经历过大规模召回，但不能只挑对自己有利的一部分事实，因为人家面临的是天价惩罚的铁腕处理。&lt;/p&gt;
-&lt;p&gt;丰田汽车的2009的“踏板门”危机，丰田最初也在掩盖和推诿，结果被罚了 12 亿美元，创下当时美国汽车史最高纪录，加上集体诉讼赔偿，丰田付出了几十亿美元的惨痛代价，丰田章男还不得不去美国国会听证会上当众落泪道歉。比起咱们的车企，丰田当年是太惨了，但我想，这就是他们能够重获信任的重要原因。&lt;/p&gt;
-&lt;p&gt;强行类比，只看到国外车企也会犯错，却不问人家是怎么处理的，不就是照猫画虎，证明别人家也有蟑螂吗？这样只会培养出一群犯了错也没什么大不了的巨婴企业。&lt;/p&gt;
-&lt;p&gt;接下来，文章对此事件进行了回顾，“回顾事件发生到调查结论公布的这段时间，网上网下关于这件事情的讨论，虽然观点各有不同，但其出发点，都是希望中国汽车特别是新能源汽车产业能够持续健康发展。”但我想请大家注意，过去这两个月发生的仅仅是观点不同吗？&lt;/p&gt;
-&lt;p&gt;人们有记忆的，一个是自费买 6 台车、封存 3 台备查揪出致命安全隐患的测评团队，还有一边是放出“3000N静态测试“的公关操作、还有精准删帖的各大平台，更不要说，还有一群造谣测评人“喷液氮”、“日本间谍”，还tm放出消息说是测评人“已经进去了”的谣言，请问，扣上间谍帽子、拼命造谣的人，他们的出发点也是为了中国汽车健康发展吗？&lt;/p&gt;
-&lt;p&gt;一句“出发点都是好的”，轻飘飘的，还是典型的动机论，直接把是非黑白搅成了一锅浆糊，让所有造谣者网暴者全身而退，因为他们出发点都是好的？对于测评团队来说，他们这次测评，换来的却是长达两个月的提心吊胆、一身污名，但“出发点都是好的”这句话，直接将他们和造谣者放在了天平的两端，试图称出同样的重量。&lt;/p&gt;
-&lt;p&gt;文章只想当作一个质量和安全问题，“同时需要指出的是，任何关于尊界事件的讨论，都不应该偏离质量与安全这一主题”。只聚焦在质量和安全这一主题上，善意的角度来说，是把它当成了一个单纯的技术问题，但刹车这种最基础的东西都能糊弄，就在说明这根本不是技术，而是整个行业的生态治理出了问题，&lt;/p&gt;
-&lt;p&gt;利润丰厚、定位高端旗舰车型连刹车都不好，这难道不是整个行业在大造速成车生态的缩影？卖车的时候铺天盖地是科技赋能，享受品牌溢价和流量红利，但出事的时候只有江淮汽车，这种权责切割的主题，难道不该讨论吗？&lt;/p&gt;
-&lt;p&gt;质量和安全的命题很重要，但他只是生态建设下的一个小命题。一个健康的生态，不应该只有一种声音。舆论场动辄用抹黑民族工业，日本间谍来捂嘴，能让各大平台的测评视频第二天就消失不见，未来的测评机构还敢不敢做类似的测试？这难道不也是一个重要的问题吗？&lt;/p&gt;
-&lt;p&gt;文章之前还在举例奔驰是直面问题。但直面问题的前提，是允许暴露问题。奔驰A级当年在瑞典的测评，麋鹿测试直接翻车了，当时全欧洲有没有平台连夜删掉报道？有没有人说是抹黑德国工业？德国官方通报里有没有写“进一步规范汽车媒体测评活动”？&lt;/p&gt;
-&lt;p&gt;独立的测评机构，本身就是一种重要的生态纠错机制。但文章最后把这个当做一个道德自律问题，“严肃认真看待出现的问题，将其视为改进产品设计、提升产品质量、维护消费者合法权益的契机。这是一个成熟、负责任的企业应有的态度”。这话没毛病，但是道德自律有用的话，为啥还能出最基础的安全问题？之前行业没有道德自觉，你这一教育就突然有了？说实话，这种你要认真、你要负责blabla的道德劝诫，含金量不高于教江湖老头背诵弟子规。&lt;/p&gt;
-&lt;p&gt;尊界事件是不是中国汽车向上的支点，我不知道。我只知道，强调车企的道德自觉和行业自律，是把中国汽车向上的全部重量，压在一个最靠不住的支点上。人们说现在懂车帝赢了，但以后还会不会有懂车帝这样的刺头，大家心里都有数。个别品牌和它的拥趸，就像是旱厕，你能在它头上拉几次，但只要你掉下去一次，你就完了。&lt;/p&gt;
-&lt;p&gt;最后是文章所展望的未来，“相信此次事件的处理和相关工作的跟进，将有利于提升国内外对中国新能源汽车产业高质量发展的信心，我们迈向汽车强国的步伐必将更加坚实有力“，如果单看这结尾，的确很棒，就是和前面的说的没什么关系，失败是成功之母，但你得是吸取教训啊，前面的安全把控问题、舆论监督问题，质量监管问题也没有解决，但笔锋一转就突然起飞了，等于是自说自话，闭眼许愿。 &lt;/p&gt;
-&lt;p&gt;换任何一个清醒的车主，看完整个过程，心里冒出来的会是信心吗？信任这玩意儿培养起来很慢，塌起来却非常快，当年三鹿奶粉把消费者收拾服帖了，但直到现在，人们对国产奶粉有信心了吗？&lt;/p&gt;
-&lt;p&gt;真的想让尊界事件成为汽车向上的一个支点，那么支点必须要建立在坚硬的经验教训上。不然，别的地方是企业一出事儿，产品没了，咱们这里是企业一出事儿，支点没了。&lt;/p&gt;
-&lt;p&gt;最后我认为，很多行业，不局限于汽车工业，它们向上的支点总要包含三个内容，一块是对事发前的对生命的敬畏，一块是事发后的天价惩罚，还有一块就是，事发时，允许说话的阳光生态。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
     </source>
   </entry>
   <entry>
@@ -1504,115 +1878,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:34bae7fc-c70e-5c98-a7a3-19e5b58b3aef</id>
-    <title>【年终专题】对于中共的跨国镇压，国际社会的沉默震耳欲聋……2026年度报告汇</title>
-    <updated>2026-12-23T16:00:37.000Z</updated>
-    <author>
-      <name>指南针成精</name>
-    </author>
-    <published>2026-12-23T16:00:37.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735198.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735198.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/dc99706e1a9a8eedc2d17b733a072a41b54057b47af6d9aa3c7b5c292c9faf8b.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
-
-
-
-
-&lt;/div&gt;
-&lt;blockquote&gt;&lt;p&gt;
-编者按：《CDT报告汇》栏目收录和中国言论自由及其他人权问题相关的报告资讯。这些报告的来源多种多样，包括机构调查、学术研究、媒体报道和网民汇集等等。也欢迎读者向我们&lt;a href="https://chinadigitaltimes.net/chinese/telegrambot"&gt;推荐&lt;/a&gt;值得关注的报告。
-&lt;/p&gt;&lt;/blockquote&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;【年终专题】对于中共的跨国镇压，国际社会的沉默震耳欲聋……2026年度报告汇&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;中国数字时代&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.23&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/chinese/category/cdt-stories/cdt%E6%8A%A5%E5%91%8A%E6%B1%87" target="_blank"&gt;CDT报告汇&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;&lt;strong&gt;CDT编者按：2026年即将过去，中国数字时代为读者整理了年终专题，共8篇，包括年度每日一语、年度404文章、年度报告汇、年度敏感词、年度CDT关注、年度播客、年度视频和年度人物。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;本文是年终专题第5篇，下一篇是“年度关注”。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;2026年，中国数字时代【CDT报告汇】栏目共介绍了147篇研究报告、调查报道及深度文章，内容涵盖中国数字极权、跨国镇压、新闻自由、宗教自由、学术自由、维吾尔人权、西藏人权、劳工权利、中国经济、民主制度、女性及性少数群体权利等多个方面。&lt;/p&gt;
-&lt;p&gt;其中，今年报道最多的主题仍然是中国数字极权。与此同时，跨国镇压也成为今年尤为突出的议题，相关报告及文章共计18篇，内容涉及中共的全球监控网络、数字跨国镇压、国际司法合作机制遭到滥用、针对海外维吾尔人的跨国镇压，以及国际社会在应对跨国镇压方面的不足。&lt;/p&gt;
-&lt;p&gt;从海外警察站到国际刑警组织的红色通缉令，从针对海外异议人士的网络攻击到对其境内亲属的胁迫，从海外大学校园内的监控与自我审查，到以签证和探亲许可为筹码的“跨国收编”，2026年发布的多份研究报告进一步揭示了中国政府将政治控制延伸至国境之外的方式。&lt;/p&gt;
-&lt;p&gt;对于许多已经离开中国的人而言，地理意义上的离开并不必然意味着政治意义上的自由。国境线能够阻隔一个国家的执法人员，却未必能够阻隔来自这个国家的监控、威胁和恐惧。&lt;/p&gt;
-&lt;p&gt;与此同时，跨国镇压也并非仅仅关乎海外中国异议人士及少数民族群体的权利。当一个国家试图限制身处另一个国家境内的人行使言论自由、集会自由及其他基本权利时，它所挑战的也是东道国的司法主权、人权保障机制和公共讨论空间。&lt;/p&gt;
-&lt;p&gt;中国数字时代回顾了2026年【CDT报告汇】中颇具代表性的六篇报道，并结合其他相关研究，梳理这一年来有关中国跨国镇压的研究发现。&lt;/p&gt;
-&lt;h2&gt;一、从海外警察站到全球监控网络，中共跨国镇压网络遍布海外华人社区&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;相关报道：&lt;a href="https://chinadigitaltimes.net/chinese/733914.html"&gt;【CDT报告汇】保护卫士：中国海外社区监控网络持续扩张，已查明1247个联络点遍布全球91个国家&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;2022年，国际人权组织保护卫士（Safeguard Defenders）曾发布&lt;a href="https://chinadigitaltimes.net/chinese/687679.html"&gt;报告&lt;/a&gt;，揭露了50多个国家存在100多个中国海外警察站的情况，引发多国调查。最新报告指出，这些活动并非孤立的地方政府行为，而是将国内网格化治理模式输出海外的系统性安排。&lt;/p&gt;
-&lt;p&gt;然而，今年11月6日，保护卫士再次发布报告&lt;a href="https://safeguarddefenders.com/en/formula4repression" target="_blank"&gt;《镇压公式：中国的全球社区管控网格》&lt;/a&gt;，指出：“2022年海外警察站遭曝光后，相关活动并未停止，而是逐渐转向更隐蔽的跨部门协作模式。”&lt;/p&gt;
-&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/48f95f8bd612f84643aaa41e61fdb98ca5b3fa3e47234bf89a7091d18bde8493.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;报告封面&lt;/p&gt;
-&lt;p&gt;中国当局通过统战部门、侨联及海外华人社团，将国内的网格化监控体系延伸至全球。报告查明，中国至少有74个党政机关在海外指定了1247个联络点，涉及至少91个国家。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;证据显示的不是关闭，而是扩张：如今，来自中国五个省份的十多支警察力量，正通过一个遍布全球的中共海外执行者网络开展工作。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;报告强调，侨联是这套体系的重要枢纽。它通过海外关联侨团建立联络网络，使中国公安、检察院、法院及司法部门能够在境外开展信息收集、人员追踪及政治管控等活动。&lt;/p&gt;
-&lt;p&gt;然而，报告中更为重要的一项发现是，这套体系并非仅针对个别异议人士，而是将整个海外华人社区纳入一种类似于中国国内网格化管理的管控网络。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;对个人及其家属建档、盯住“重点人员”、破坏抗议活动、追查个人下落、骚扰异见人士：这些就是中共在海外执行的网格任务。人们谈论跨国镇压，通常是一个目标一个目标地讲。中共的网格不是这样运作的。它把整个社群当作单位，给每个人分派角色：有人被监视，有人负责监视，所有人都被管住。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h2&gt;二、无法割舍的人质：从跨国镇压到跨国收编&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;相关报道：&lt;a href="https://chinadigitaltimes.net/chinese/730626.html"&gt;【CDT报告汇】郑国恩：中国当局利用探亲许可胁迫海外维吾尔人保持沉默&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;今年8月12日，德国知名新疆问题学者、共产主义受难者纪念基金会研究员郑国恩（Adrian Zenz）和研究员Muetter Tohti共同提出了一个有关跨国镇压的新模式：“跨国收编”（transnational co-optation）。&lt;/p&gt;
-&lt;p&gt;他们在共产主义受难者纪念基金会（Victims of Communism Memorial Foundation）网站上&lt;a href="https://victimsofcommunism.org/china-is-finding-new-ways-to-coerce-uyghurs-abroad/" target="_blank"&gt;刊文&lt;/a&gt;称，中国政府正在改变针对海外维吾尔人的跨国镇压方式，从直接威胁、骚扰和恐吓，转向以探亲许可、签证及家人出境许可等为筹码的“跨国收编”（transnational co-optation）。&lt;/p&gt;
-&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/7d1b2e2cd1e3a0ebad2a951a80d80d1a47513e7db3d1ff8fdf2bffdf62352a8d.png" /&gt;&lt;/p&gt;
-&lt;p&gt;文章封面&lt;/p&gt;
-&lt;p&gt;文章指出，自2023年以来，中国政府开始允许部分海外维吾尔人返回新疆探亲。这一政策从未正式宣布，而是通过口耳相传逐渐扩散。2025年，“一位在华盛顿颇具影响力的维吾尔族活动人士表示”，返回新疆已经“司空见惯”。“甚至一些曾经公开批评北京的人士也曾到访新疆，并在回国后彻底放弃了维权活动。一些新疆居民甚至被允许出国探亲，这似乎构成了一种双向开放的假象。”&lt;/p&gt;
-&lt;p&gt;作者将这一机制称为“恢复性诱因”（restorative inducement）：政府首先剥夺某种权利，再以恢复此前被剥夺的权利作为交换条件。文章称，多年来，新疆与海外维吾尔社群的联系受到严格限制，一些维吾尔人甚至可能因为接到海外电话而被拘留。长期的家庭分离，使得与父母和其他亲人重聚的机会成为极具吸引力的交换条件。美国维吾尔协会前主席埃尔菲达尔·伊尔特比尔（Elfidar Iltebir）就表示：“维吾尔人愿意冒一切风险进行最后一次探望，也许是为了最后一次见见即将离世的父母。”&lt;/p&gt;
-&lt;p&gt;但文章称，部分人的探亲之旅附带政治条件。根据作者进行的保密访谈及获得的录音，多名于2023年至2024年返回新疆的维吾尔人在入境后遭到警方问话。警方曾向其中一名维吾尔裔美国男子提出，可以为其提供工作机会、商业资金以及家人的旅行许可，条件是他必须成为警方的线人，提供有关海外维吾尔社群的信息；当他犹豫时，警方则以将其父母送入“再教育营”相威胁。&lt;/p&gt;
-&lt;p&gt;另一些返乡者则被要求参与宣传。一位年轻的维吾尔族女性被指示“回去后把你的美好经历告诉所有人”。另一名游客被要求按照脚本发表声明，并被拍摄下来，宣称“维吾尔人生活得很好，新疆正在蓬勃发展”。文章称：“即使现在，她仍然感到不得不与警方保持联系，因为她会担心录像会被公开，让她在自己的社区里背上叛徒的骂名。”&lt;/p&gt;
-&lt;p&gt;据悉，这种“跨国收编”行为并不局限于海外维吾尔人社区，也存在于海外华人及藏人社区。&lt;/p&gt;
-&lt;p&gt;早在2018年，中国数字时代就曾收录自由亚洲电台的报道&lt;a href="https://chinadigitaltimes.net/chinese/577358.html"&gt;《国保海外撒网 诱异见留学生做卧底》&lt;/a&gt;。报道介绍了中国海外异议人士古懿及吴乐宝遭到中国国保威逼利诱的经历。&lt;/p&gt;
-&lt;p&gt;2024年，西藏人权与民主促进中心也发布报告&lt;a href="https://tchrd.org/wp-content/uploads/2024/02/Chinese-Transnational-Repression-of-Tibetan-Diaspora-Communities.pdf" target="_blank"&gt;《中国对海外藏人社区的跨国镇压》&lt;/a&gt;。报告指出，部分海外藏人在申请返回西藏的签证时，需要由中国境内人士提供担保，以确保他们返回海外后不会从事损害中共利益的活动。&lt;/p&gt;
-&lt;h2&gt;三、跨国镇压中的数字极权：数字跨国镇压与人工智能&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;相关报道：&lt;a href="https://chinadigitaltimes.net/chinese/725499.html"&gt;【CDT报告汇】OpenAI报告：中共官员策划“网络特战”，抹黑高市早苗，攻击海外异议人士&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;如果说海外警察站及侨务联络网络构成了跨国镇压在现实社会中的组织基础，那么人工智能技术的发展则为研究数字跨国镇压提供了新的观察窗口。&lt;/p&gt;
-&lt;p&gt;今年12月25日，OpenAI发布了最新的报告&lt;a href="https://cdn.openai.com/pdf/df438d70-e3fe-4a6c-a403-ff632def8f79/disrupting-malicious-uses-of-ai.pdf" target="_blank"&gt;《阻止恶意使用我们的模型》&lt;/a&gt;（Disrupting Malicious Uses of Our Models），系统披露了过去一年中其模型被用于诈骗、虚假舆论操纵及跨国影响力行动的多起案例。&lt;/p&gt;
-&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/bb22d183aaa9705e0e0f888b4c31b752d0d9f2c46564c4d1f84d1cd4bbd1f155.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;报告封面&lt;/p&gt;
-&lt;p&gt;其中，OpenAI在审查ChatGPT用户活动时，发现并封禁了一个与中国执法系统相关联的账号。报告专门用一个章节介绍了这个账号及其背后的“网络特战”（Cyber Special Operations）。&lt;/p&gt;
-&lt;p&gt;根据报告的描述，这类“网络特战”被定位为一项规模庞大、资源密集且具有持续性的工程。行动涉及至少数百名人员，在数十个平台上运营数以千计的虚假账号，并大量依赖本地部署的人工智能模型，尤其是中国本土模型。&lt;/p&gt;
-&lt;p&gt;更令研究人员警惕的是，该用户所描述的战术库的规模。报告称，该用户提及了超过100种不同的战术手段，涵盖操纵叙事、压制信息、削弱异议人士的公信力与正当性、制造社会与心理压力等多个方面，甚至包括将异议人士的家属作为施压对象，以及通过持续骚扰损害异议人士的心理健康。&lt;/p&gt;
-&lt;p&gt;报告中提到了多位遭到攻击的中国异议人士，包括“李老师不是你老师”、界立建和惠波等。&lt;/p&gt;
-&lt;h2&gt;四、被滥用的规则：国际司法合作中的跨国镇压&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;相关报道：&lt;a href="https://chinadigitaltimes.net/chinese/734424.html"&gt;【CDT报告汇】国际人权顾问组织：红色通缉令沦为中国跨国镇压工具&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;除了直接派遣人员在海外实施监控、威胁及骚扰之外，中国政府还被指利用国际司法合作机制，借助其他国家的执法力量，对身处海外的中国公民及政治异议人士施加压力。&lt;/p&gt;
-&lt;p&gt;2026年11月25日，在国际刑警组织第94届全体大会于香港召开前夕，国际人权顾问组织（International Human Rights Advisors，IHR Advisors）联合香港监察（Hong Kong Watch）及香港自由委员会基金会（Committee for Freedom in Hong Kong Foundation）发布报告&lt;a href="https://ihr-advisors.com/wp-content/uploads/2026/11/The-Red-Notice-Trap_-2026.pdf" target="_blank"&gt;《红色通缉令陷阱：中国和香港如何将国际刑警组织的通缉机制转化为迫使人员返回的工具》&lt;/a&gt;（The Red Notice Trap: How China and Hong Kong Turn Interpol Alerts into Instruments of Return）。&lt;/p&gt;
-&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/461590b1b7216c10320b62ed2d642f8550d4d15341602539413daa753450d5d0.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;报告封面&lt;/p&gt;
-&lt;p&gt;报告强调：“红色通缉令并非国际逮捕令，而是通过国际刑警组织发布的一种警方通缉通知……同一份通缉令可能在一个国家毫无效力，却在另一个国家导致当事人立即被拘留。甚至在法院审查相关指控之前，它就可能影响当事人的旅行、移民及银行业务。早在引渡问题被提上议程之前，伤害往往就已经发生。”&lt;/p&gt;
-&lt;p&gt;国际人权顾问组织援引中国官方数据称，截至2024年底，“天网行动”开展十年来，中国从120多个国家和地区追回外逃人员14048名，追回赃款666.2亿元人民币。然而，其中通过引渡方式追回的仅有79人，通过遣返方式追回的有712人，在境外被捕的有1986人。&lt;/p&gt;
-&lt;p&gt;报告提及的一个案例涉及维吾尔族活动人士伊德里斯·艾山（Idris Hasan）。2021年7月，他因中国申请发布的红色通缉令在摩洛哥被捕。尽管国际刑警组织在两周内暂停了该通缉令的效力，随后又将其撤销，但他仍被羁押长达43个月，直至2025年2月才获释。报告表示：“国际刑警组织可以纠正自己的数据，却无法逆转各国当局已经启动的程序。”&lt;/p&gt;
-&lt;h2&gt;五、海外维吾尔人社区是中共跨国镇压的首要目标&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;相关报道：&lt;a href="https://chinadigitaltimes.net/chinese/725499.html"&gt;【CDT报告汇】维吾尔人权项目：亲人断联成为中共当局针对维吾尔人跨境镇压的新手段&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;在2026年【CDT报告汇】收录的跨国镇压相关研究中，几乎每一篇都会提到海外维吾尔人社区的遭遇。几乎每一份报告都将维吾尔人列为中共跨国镇压的主要受害群体之一。&lt;/p&gt;
-&lt;p&gt;2月23日，维吾尔人权项目（Uyghur Human Rights Project，UHRP）发布了一份&lt;a href="https://uhrp.org/report/fading-ties-uyghur-family-separation-as-a-tool-of-transnational-repression/" target="_blank"&gt;有关维吾尔人家庭分离的调查报告&lt;/a&gt;。报告指出，自2016年以来，中国当局通过切断跨境家庭联系，将“家庭分离”系统性地转化为跨国镇压工具。对许多海外维吾尔人而言，亲情不再只是私人生活的一部分，而是成为政治压力与恐惧的延伸。&lt;/p&gt;
-&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/c0df60a73f83b30ba6aabf77bf9e9eba259b11eaf5beabf70730f567e3b34b1b.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;报告封面&lt;/p&gt;
-&lt;p&gt;报告援引纽约学者麦麦提·伊敏博士的研究结果指出，2016年至2019年间，维吾尔侨民与国内家人的联系急剧减少，估计约有70%的美国维吾尔人与家人失去了联系。维吾尔人权项目也通过访谈海外维吾尔人，并结合非政府组织的资料与公开报道发现，自2016年以来，这种“亲人断联”的情况大幅增加，并被中共当局用作向海外维吾尔人施压的手段。&lt;/p&gt;
-&lt;p&gt;报告指出：“维吾尔族家庭的分离既非偶然，也非暂时的，而是跨国镇压的蓄意策略。”报告及相关资料显示，家庭分离并非个别现象。报告援引的人权机构数据显示，至少有数百起案例表明，维吾尔人因在海外有亲属而遭到拘押或长期监控。“许多海外维吾尔人不知道他们的父母、兄弟姐妹或孩子是否安全、是否被拘留，甚至是否还活着。”&lt;/p&gt;
-&lt;h2&gt;六、震耳欲聋的沉默：国际社会对中共跨国镇压熟视无睹&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;相关报道：&lt;a href="https://chinadigitaltimes.net/chinese/729865.html"&gt;【CDT报告汇】科兰兹克：对于中共的跨境镇压，国际社会的沉默震耳欲聋&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;2026年7月13日，美国外交关系协会（Council on Foreign Relations，CFR）东南亚及南亚问题高级研究员约书亚·科兰兹克（Joshua Kurlantzick）发表文章&lt;a href="https://www.cfr.org/articles/chinas-transnational-repression-is-being-met-with-a-deafening-silence-2" target="_blank"&gt;《中国的跨国镇压正遭遇震耳欲聋的沉默》&lt;/a&gt;（China’s Transnational Repression Is Being Met With a Deafening Silence）。&lt;/p&gt;
-&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/0be905ea5923a8c044140d74428dc17dc3c50b5094f53db73bf958759b23e4a0.png" /&gt;&lt;/p&gt;
-&lt;p&gt;文章封面&lt;/p&gt;
-&lt;p&gt;文章以缅甸裔美国学者敏津（Min Zin）在中国遭到拘押的事件为切入点，并借此描绘了北京跨国镇压体系的全貌，以及美国政府近乎沉默的应对态度。&lt;/p&gt;
-&lt;p&gt;作者表示，敏津案绝非孤例。他援引自由之家的统计称，2014年以来，全球已确认854起跨国镇压事件。其中，与北京有关的就多达319起，占全球总量的近四分之一，而这还只是直接的、实体形式的跨国镇压事件。数字监控、网络骚扰、针对境内亲属的威胁以及由此产生的自我审查等现象，并未被这一统计数据完整涵盖。&lt;/p&gt;
-&lt;p&gt;2025年6月，七国集团首次就跨国镇压问题发表正式声明。加拿大等国也通过立法加强对外国干预及跨国镇压活动的应对。部分国家针对涉嫌参与海外监控、非法执法及骚扰异议人士的人员展开了刑事调查。&lt;/p&gt;
-&lt;p&gt;科兰兹克在文章中同样承认这些行动的意义，但他认为，现有应对措施的力度与跨国镇压问题的严重程度仍不相称。他尤其批评美国政府可能因为贸易及外交方面的考虑，而未能充分回应有关人权问题。&lt;/p&gt;
-&lt;p&gt;对此，他批评美国政府称：“面对这一切，特朗普政府的回应几乎是一片空白。”峰会上似乎并未真正谈及中国针对美国公民的行动；美国国会及行政当局中国委员会（CECC）甚至警告称，白宫高层官员被要求约束其他部门，以免任何在人权问题上施压的行动干扰对华贸易关系；在被媒体问及敏津案时，美国国务院也只是表示“已知悉有关一名美国公民在华被拘的报道”。&lt;/p&gt;
-&lt;p&gt;最后，科兰兹克呼吁美国及其西方盟友将跨国镇压议题摆上每一次对华交涉的台面，并与盟友一道对相关官员实施定向制裁。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:f5867a73-1d4d-5898-b1de-82dfe8a7ee81</id>
     <title>黎智英传住院 照片显示玛丽医院外警力增加</title>
     <updated>2026-12-23T12:26:00.000Z</updated>
@@ -1627,106 +1892,6 @@
       <title>自由亚洲电台 RFA 中文（待测试）</title>
       <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
       <link rel="alternate" href="https://rfa.org"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:eeff3486-a549-5a94-a847-dd74db5ce4eb</id>
-    <title>读宋史的赵大胖｜成功解决了老百姓吃盐不贵的问题</title>
-    <updated>2026-12-23T11:52:41.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-23T11:52:41.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735291.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735291.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/eff7015e7b968073e7831b312e215c8c6a093b429bb21916fe0a373a8dc6d4d3.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;读宋史的赵大胖｜成功解决了老百姓吃盐不贵的问题&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%AF%BB%E5%AE%8B%E5%8F%B2%E7%9A%84%E8%B5%B5%E5%A4%A7%E8%83%96" target="_blank"&gt;龅牙赵&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.23&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/v66RywFiUgzEZplxnmNJdg" target="_blank"&gt;微信公众号-读宋史的赵大胖&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%BD%91%E7%BA%A6%E8%BD%A6" target="_blank"&gt;网约车&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;众所周知，我的主业是读宋史，一般来说，我用这样的话作为开头，就是要单纯地讲一个宋代的历史小故事。&lt;/p&gt;
-&lt;p&gt;北宋熙宁三年，权提点江西刑狱张颉给宋神宗上书，说虔州（今江西赣州）的私盐太严重了，从宋仁宗时期就很严重。&lt;/p&gt;
-&lt;p&gt;食盐是必不可少的生活物资，中国古代其实并不缺盐，蜀地有井盐，河东有湖盐，沿海的城市有海盐，这玩意儿产量极大，储存、运输又不会变质，按理说价格应该非常便宜才是。&lt;/p&gt;
-&lt;p&gt;但是自从管仲这个臭表脸在齐国拉上了食盐专卖的栅栏之后，从很多人口中英明神武的汉武帝开始，后世的很多统治者都学会了把食盐专卖当成隐形税收的办法，宋朝皇帝当然也不例外。&lt;/p&gt;
-&lt;p&gt;因此，食盐的价格，一直都是一种畸高的状态。价越高，皇帝心里越高兴，当然，为了避免引起民变，他们也在努力寻找这个阈值。&lt;/p&gt;
-&lt;p&gt;而虔州的情况就有点接近这个阈值了，当时官方的食盐质量非常差，提纯不够，味道苦涩，杂质很多，导致经常容易吸湿，即便是这样的劣质盐，也要卖47钱一斤，关键是还短斤缺两。&lt;/p&gt;
-&lt;p&gt;可能很多朋友对这个价格没什么概念，我做一个对比吧，在当时，全国的羊肉价格每斤也差不多60钱，陕西这边因为猪羊很多，每斤甚至30多钱就能买到。&lt;/p&gt;
-&lt;p&gt;也就是说，食盐的价格甚至比羊肉还贵，而且还是质量低劣、短斤缺两的情况下。&lt;/p&gt;
-&lt;p&gt;哪里有需求，哪里就有供应，很快，一岭之隔的广东盐贩子发现了这里的商机，他们翻山越岭将私盐运送到虔州售卖，“纯白不杂”，一斤20文，而且买一斤送半斤，相当于一斤13文，不到官方售价的三分之一。&lt;/p&gt;
-&lt;p&gt;这种巨大的性价比优势摆着，虔州的百姓当然纷纷选择了岭南的私盐。&lt;/p&gt;
-&lt;p&gt;朝廷很快就发现了虔州的问题，因为总销量下降得很厉害，一年只卖了一百万斤出头。朝廷收不上来钱，当然不干了，于是就开始围剿私盐贩子，结果这帮人团结起来，拿起武器在深山老林跟官兵对抗，官兵一直拿不下他们，足足持续了二十年。&lt;/p&gt;
-&lt;p&gt;朝廷曾经想过办法，无非就是两点：一是卡死岭南进入虔州的私盐路径，不要给他们可乘之机；二是稍稍降低虔州的食盐价格，加大从通州、泰州运盐到虔州的力度，并且实行奖励机制，只要百姓纳税一百钱，就每年奖励二斤盐。&lt;/p&gt;
-&lt;p&gt;虽然少，但终归是天恩。&lt;/p&gt;
-&lt;p&gt;当然，这帮官员也知道虔州盐的质量差，但是他们把责任推给了运盐的船工，认为是他们在路上往盐里掺杂质和劣等盐，把多余的盐都贪污了。&lt;/p&gt;
-&lt;p&gt;于是，他们决定每三年更换一次盐船，不给船工熟能生奸的机会，同时每一批货增加20%作为损耗，作为他们灵活操作的灰色空间。等食盐经过三百里水路运到虔州之后，如果能够达到足额，就给予一定的奖励。&lt;/p&gt;
-&lt;p&gt;这一项措施的确有效，在很短的时间内就把虔州的官盐市场恢复了，每年可以卖到361万斤，比最低时候的一百万斤出头增加了两倍多。&lt;/p&gt;
-&lt;p&gt;但是几年之后，这些管理措施逐渐废弛，官盐又开始高价低质，百姓又开始吃私盐，一切又回到了宋仁宗时候的老样子。&lt;/p&gt;
-&lt;p&gt;熙宁三年七月十三日，宋神宗发诏书，要求重新执行当初制定的三年一换船的策略以及各种奖励机制，要确保虔州的官盐市场稳定。&lt;/p&gt;
-&lt;p&gt;这件事吧，折腾几十年，说句不好听的话，成功解决了虔州老百姓吃盐不难、吃盐不贵的问题，明明可以吃到13文一斤的优质盐，偏偏只能吃四十多文一斤的劣质官盐。&lt;/p&gt;
-&lt;p&gt;不管是宋仁宗、宋英宗还是宋神宗，改来改去，无非就是想要保住朝廷的收入，即便是在市场最畸形的时候，也只愿意“稍减虔盐价”，生怕多减了三五文自己就要血亏，然后拼命阻击那些卖便宜盐的外地人。&lt;/p&gt;
-&lt;p&gt;除了税收、管理、运输、售卖这一条线的人获利了，普通老百姓得到什么好处了？花更多的钱，买更差的盐，还得感谢宋神宗的政策好。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/258278541a5bd4519d67abcc3eb6d780238f95773f28787ead974e1091ac2a54.jpg" alt="img" /&gt;&lt;br /&gt;
-&lt;/p&gt;&lt;p&gt;赣州宋城北门&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:36944e18-d193-54eb-a7b2-e1290140a6bc</id>
-    <title>建设性意见｜滴滴的平台生意，危险了</title>
-    <updated>2026-12-23T11:35:04.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-23T11:35:04.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735288.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735288.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/9d4c532cd8b63792d0e391515953fd1e52ea65243018653723dab592031c85bc.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;建设性意见｜滴滴的平台生意，危险了&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%BB%BA%E8%AE%BE%E6%80%A7%E6%84%8F%E8%A7%81" target="_blank"&gt;项栋梁&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.22&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/SsjHIyC_7cxwcB2jWWysHQ" target="_blank"&gt;微信公众号-建设性意见&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%BD%91%E7%BA%A6%E8%BD%A6" target="_blank"&gt;网约车&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;网约车市场发展十余年来，滴滴先后打败国内外竞争对手，成为网约车市场份额第一的平台。这几年，滴滴不是没有挑战者，高德在持续追赶，美团也一度发起冲锋，但滴滴的网约车龙头地位始终稳固。然而这次，滴滴的生意真的危险了。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/dfeda44f7479a5d72c6093692a863c015aa6aabd7acf5deffb92999a59e59a7c.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;上海网约车管理新规实施之后，短期影响的是用户打车的体验与司机的收入，不过这些在经过一段时间震荡后应该都会逐步形成新的平衡。真正长期的影响，其实是把网约车这门生意基础的商业模型给颠覆了。&lt;/p&gt;
-&lt;p&gt;以前，网约车生意的本质，以及滴滴这家公司核心的商业模式是平台经济：符合条件的司机和车子加入平台成为服务供应方，有出行需求的市民使用平台成为消费者，而滴滴作为平台发挥的作用是用算法匹配这些供给与需求，并在过程中抽取佣金。&lt;/p&gt;
-&lt;p&gt;平台经济非常重要的特征是“人能自由流动，价格随行就市”，这也是平台经济能够维系的核心基础。&lt;/p&gt;
-&lt;p&gt;在司机与汽车的供给端，滴滴作为平台只需要设立最低准入门槛就行，好赚的时候自然会有更多司机入驻，不好赚的时候也会有司机流出，市场供给能够动态平衡地满足市民打车需求，订单价格也能真实反映社会发展现状。&lt;/p&gt;
-&lt;p&gt;如果网约车生意好赚、订单价格高的时候没有更多司机和车子补充进来，市民打车的需求就会被抑制，打车的人就会被迫变少，继而打车价格又会重新下行。最终，打车价格没涨多少，订单量却萎缩一大截，平台的业务总体上其实是被压缩的。&lt;/p&gt;
-&lt;p&gt;上海的网约车管理新规，最立竿见影的是清退“不合规”司机和车辆，可影响最深远的其实是以行政力量控制住了网约车牌照的总数。&lt;/p&gt;
-&lt;p&gt;理论上，不符合“规定”的网约车被清退了，司机收入提高了，就会有更多满足条件符合规定的司机和车子加入进来，通过增加供给来平抑价格。&lt;/p&gt;
-&lt;p&gt;可实际上，新增网约车牌照的路子，早在2023年底就已经被堵死了，即便是人和车都符合条件，也无法申请拿到新增的网约车牌照。&lt;/p&gt;
-&lt;p&gt;“严格管理”的意思是设定一条公开的标准，不符合条件的坚决踢走，符合条件的可以进来，至于进来多少那是市场的调节。&lt;/p&gt;
-&lt;p&gt;“牌照管控”的意思是先设定一个市场的牌照总量，再定一个标准把超出总量的部分清退，老人离开后空出牌照名额，新人要加入就得购买牌照。&lt;/p&gt;
-&lt;p&gt;上海的网约车新规，明面上是“严格管理”，本质上是“牌照管控”。对滴滴这样的网约车平台来说，这是一项颠覆性的变化：自此以后，一个司机想要加入开网约车的行列，最先要做的不是到平台注册账号，而是想办法先去高价购买一个开网约车的资格。滴滴在这一端就完全丧失了作为平台的主动权。&lt;/p&gt;
-&lt;p&gt;从钱的角度来分析就更直接。原先网约车司机每月跑出来的钱，留下司机认为这份工作应该挣到的收入，剩下的都是平台可以抽取佣金的空间。但现在，司机要先为维持牌照交一笔钱，然后留出每月该挣的钱，如果还有剩下的才是平台可以抽佣金的空间。很显然，滴滴平台抽佣金的空间被大幅压缩了。&lt;/p&gt;
-&lt;p&gt;按照这种牌照管控的模式，网约车实质上就变成了“网络预约出租车”，总量有管控，牌照要交钱，和狭义的出租车没有区别。&lt;/p&gt;
-&lt;p&gt;假如上海模式以后推广到全国范围，那整个网约车市场就相当于全面出租车化，滴滴也就从平台变成了诸多出租车公司之一，再不会有全国领先的优势。&lt;/p&gt;
-&lt;p&gt;这种模式的“成熟阶段”其实有一个现成的样本可供参考，就是香港。&lt;/p&gt;
-&lt;p&gt;虽然是国际大都市，但香港一直到2025年前其实都是没有合法网约车存在的，很难想象吧？香港，是出租车的天下。&lt;/p&gt;
-&lt;p&gt;我让豆包工作帮我总结了香港出租车和网约车牌照管控的现状，供大家参考。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/509a37dfa2ae3879ea307a14b6b2addad5d5e551c64608484d23419ceb591f83.png" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;在香港，一张红色出租车牌照目前大约价值250万港币，香港市区的出租车牌照自几十年前就再也没有新增过，只能存量流通。&lt;/p&gt;
-&lt;p&gt;直到2025年，香港特区才通过立法允许一部分网约车合法运营，但限制网约车总量不超过1万辆。在可预见的未来，任何网约车平台在香港都不会有很大的发展。&lt;/p&gt;
-&lt;p&gt;所以我才说，滴滴的生意，危险了。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
     </source>
   </entry>
   <entry>
