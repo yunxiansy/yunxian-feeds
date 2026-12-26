@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:57a556ca-6e33-5fdf-9728-6129eac03c87</id>
   <title>时政 — Feeds</title>
-  <updated>2026-12-25T23:00:00.000Z</updated>
+  <updated>2026-12-26T09:25:55.000Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -10,6 +10,395 @@
   <link rel="self" type="application/atom+xml" href="https://yunxiansy.github.io/yunxian-feeds/feeds/categories/5c53a726a56e46cf3a165c137a444d9fc47f36284611ba740500b7dd906bcc8f.xml"/>
   <link rel="alternate" type="text/html" href="https://yunxiansy.github.io/yunxian-feeds/"/>
   <subtitle>Distinct stored items belonging to 时政</subtitle>
+  <entry>
+    <id>urn:uuid:c776cf38-35f5-5f90-a0a4-bec4705af177</id>
+    <title>欲摆脱对中国依赖  日本投资3700多亿日元开发海底稀土</title>
+    <updated>2026-12-26T09:25:55.000Z</updated>
+    <author>
+      <name>东京特约记者 楚良一</name>
+    </author>
+    <published>2026-12-26T09:25:55.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261226-%E6%AC%B2%E6%91%86%E8%84%B1%E5%AF%B9%E4%B8%AD%E5%9B%BD%E4%BE%9D%E8%B5%96-%E6%97%A5%E6%9C%AC%E6%8A%95%E8%B5%843700%E5%A4%9A%E4%BA%BF%E6%97%A5%E5%85%83%E5%BC%80%E5%8F%91%E6%B5%B7%E5%BA%95%E7%A8%80%E5%9C%9F"/>
+    <category term="时政"/>
+    <content type="html">为摆脱对中国的依赖，日本政府将加快开发南鸟岛（东京都）近海深海海底的稀土资源。政府计划从2027年度起，在5年内投入3702亿日元，着手建立一套完整的生产体系，涵盖从海底抽取泥浆、运输到精炼等各个环节。稀土是先进产业不可或缺的资源，日本政府将以2031年度开始商业化利用为目标，推动这一项目具体落实。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:9611a37a-c630-5fe8-ab3c-f38edd6c755a</id>
+    <title>金正恩携妻女出席滑雪度假村开幕  赞度假村证明了朝鲜“革命建设”的成功</title>
+    <updated>2026-12-26T09:15:21.000Z</updated>
+    <author>
+      <name>林兰</name>
+    </author>
+    <published>2026-12-26T09:15:21.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261226-%E9%87%91%E6%AD%A3%E6%81%A9%E6%90%BA%E5%A6%BB%E5%A5%B3%E5%87%BA%E5%B8%AD%E6%BB%91%E9%9B%AA%E5%BA%A6%E5%81%87%E6%9D%91%E5%BC%80%E5%B9%95-%E8%B5%9E%E5%BA%A6%E5%81%87%E6%9D%91%E8%AF%81%E6%98%8E%E4%BA%86%E6%9C%9D%E9%B2%9C-%E9%9D%A9%E5%91%BD%E5%BB%BA%E8%AE%BE-%E7%9A%84%E6%88%90%E5%8A%9F"/>
+    <category term="时政"/>
+    <content type="html">路透社发自首尔报道，朝鲜领导人金正恩周六（12月26日）携家人出席了一座滑雪度假村的盛大揭幕典礼。朝鲜官媒报道说，这座设施彰显了金正恩希望为人民提供的“文明生活水平”。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:9da61302-0342-50bd-b88a-ae7632056f71</id>
+    <title>毛泽东诞辰133周年 民众聚集湖南韶山喊“革命无罪、造反有理”</title>
+    <updated>2026-12-26T08:22:27.000Z</updated>
+    <author>
+      <name>自由亚洲电台 RFA 中文（待测试）</name>
+    </author>
+    <published>2026-12-26T08:22:27.000Z</published>
+    <link rel="alternate" href="https://rfa.org/mandarin/xinwenkuaixun/2026/12/26/crowds-gather-in-shaoshan-hunan-for-133rd-anniversary-mao-zedong-birth/"/>
+    <category term="时政"/>
+    <content type="html">&lt;p&gt;12月26日是中国已故领导人毛泽东诞辰133周年纪念日。在毛泽东故乡湖南韶山的毛泽东广场，25日晚涌入大量人潮，群众高喊“革命无罪、造反有理”等口号。&lt;/p&gt;&lt;p&gt;香港明报报道，广场25至27日采取实名预约制，加设验票闸口严格管控，进出须核验身分证。当局虽早前颁例严禁未经批准集会，25日起进入毛泽东广场也须实名预约，但民众热情未减。今年，年轻人成为纪念毛诞主力。&lt;/p&gt;&lt;p&gt;微博“我是小猪倌”写道：今夜韶山无眠！目及所处，全是年轻人！&lt;/p&gt;&lt;p&gt;微博“葵视界”写道：往年的六、七十岁的人不多见了，看来年轻人已经成了主流！年轻人就是不一样，散场后，有许多人没有走，而是仨一堆俩一伙地围在一起在交谈，在评论，在听政z见解！我们那代人是为了情怀，而现在的年轻人在思考问题！！！&lt;/p&gt;&lt;p&gt;从社交平台X账号“李老师不是你老师”上传的多个视频可见，群众挥舞红旗、合唱红歌，喊出的口号包括“革命无罪、造反有理”、“打倒特色资本主义”、“将无产阶级文化革命进行到底”、“消灭私有制、恢复公有制”、“打倒走资派”、“打倒官僚主义”、“炮打修正主义司令部”、“共产主义万岁”、“人民万岁”、“毛主席万岁”等。甚至还有反映当前社会现象的口号如“落实八小时工作制”、“落实双休制度”、“外卖骑手万岁”、网约车司机万岁”等。&lt;/p&gt;&lt;p&gt;独立时评人蔡慎坤在他的X账号发文写道，习近平效法毛泽东，不断强化个人权威控制意识形态，试图将中国拉回到毛泽东时代。一些对现实不满、对未来感到迷茫的年轻人，正好借助毛时代的政治口号表达自己的现实诉求。这既是一种历史的荒诞，也是一种深刻的现实讽刺。&lt;/p&gt;&lt;p&gt;他说，这些上世纪五六十年代的政治口号，正是习近平今天所恐惧的。值得玩味的是，落实八小时工作制和双休制度，本来是现代社会劳动者最基本、最正当的权益，如今却要借助毛泽东时代的革命口号来争取。当年毛泽东用来对付政敌的口号，如今被年轻人用来拷问现实政治。&lt;/p&gt;&lt;p&gt;汉学家白杰明（Geremie R. Barmé）在研究期刊《中国遗产》（China Heritage）发表题为“&lt;a href="https://chinaheritage.net/journal/the-26th-of-december-an-anniversary-that-bedevils-xi-jinping/" target="_blank"&gt;12月26日，一个令习近平困扰的纪念日&lt;/a&gt;”的文章指出，对当前北京领导层而言，民间自发且带有民粹色彩的怀念毛泽东浪潮，既无法公开否定，又可能转化为对现状的批判力量，成为令当局感到棘手的政治难题。&lt;/p&gt;</content>
+    <source>
+      <title>自由亚洲电台 RFA 中文（待测试）</title>
+      <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
+      <link rel="alternate" href="https://rfa.org"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:9d3eb850-edcd-58ed-95cf-ca1b2c333a16</id>
+    <title>中国年末“欠薪维权”频发 官媒称“经济寒冬论”是流感病毒</title>
+    <updated>2026-12-26T07:19:45.000Z</updated>
+    <author>
+      <name>自由亚洲电台 RFA 中文（待测试）</name>
+    </author>
+    <published>2026-12-26T07:19:45.000Z</published>
+    <link rel="alternate" href="https://rfa.org/mandarin/yataibaodao/2026/12/26/china-economic-downturn/"/>
+    <category term="时政"/>
+    <content type="html">&lt;p&gt;年末原本应是圣诞节与新年气氛浓厚的时节，但今年的中国似乎没有这个余裕。根据X平台账号“李老师不是你老师”近日发布的贴文可看到，光是12月该平台转发的“欠薪维权”事件就超过十起，工资拖欠时常从数月到数年不等，让网民哀号：“临聘的是机器人不用吃饭、不用生活吗？”&lt;/p&gt;&lt;p&gt;欠薪等现象也让中国互联网上流传“经济寒冬论”，认为中国前景一片黯淡；然而，官媒24日发文驳斥这种说法，称这个论调是蓄意渲染悲情，是“流感病毒”。对此，上海郑先生接受本台访问时直白表示：“我相信我眼睛看到的！” 郑先生称，不但退休金福利冻结、夏季与年末的补贴也全暂停，编制内劳工薪水被拖欠都是不争事实，甚至以往热闹的商业街也都变得冷清，“最热闹的南京路，现在商店营业员比顾客多，你想这什么景象？”&lt;/p&gt;&lt;h4&gt;&lt;b&gt;年底各地传欠薪　拖欠数月到数年皆有&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;根据“李老师不是你老师”X账号，12月23日，&lt;a href="https://x.com/whyyoutouzhele/status/2135895731991171288" target="_blank"&gt;河北邯郸干侯风电场项目&lt;/a&gt;被指拖欠工资，多名工人堵门讨薪；12月21日，&lt;a href="https://x.com/whyyoutouzhele/status/2135405011928572376" target="_blank"&gt;黑龙江哈尔滨因城发投集团&lt;/a&gt;拖欠农民工工资，多名人员聚集讨薪；12月21日，&lt;a href="https://x.com/whyyoutouzhele/status/2135138241007300857" target="_blank"&gt;贵州一公办高校&lt;/a&gt;拖欠农民工工资近四年，讨薪人员堵门维权；12月17日，&lt;a href="https://x.com/whyyoutouzhele/status/2133562488428052885" target="_blank"&gt;内蒙古被欠薪的工人们&lt;/a&gt;用数台挖掘机堵住了工地领导的办公室；12月17日，&lt;a href="https://x.com/whyyoutouzhele/status/2133824584977904092" target="_blank"&gt;河南一名小红书博主&lt;/a&gt;发文感叹遭欠工资，引发大量反响，甚至有河南网民指出连在编人员和小学老师的基本工资也未发放。&lt;/p&gt;&lt;p&gt;对于中国年底欠薪维权事件层出不穷，各地临聘人员，甚至编制内的员工都面临被企业拖欠薪资的窘境，郑先生接受本台访问时表示，每年都有农民工欠薪的消息，过去新闻会报，官方会对欠薪情况做些呼吁等等，“现在大面积多了，怎么报？现在都挑好的报。”&lt;/p&gt;&lt;p&gt;他指出，上海较少发生欠薪事件，“上海相对比较好一些，如果对我们整个国家来说，上海也出现这么状况的话，其他地方更不要谈。比较经济落后的地方，特别是东北三省的，他们公务员就是拿一个生活费可吃口饭。”先前他去浙江时也得知，有些企业编制内员工每个月工资只达到2000到2500，与原本说好的5000多有落差，企业会称年底就会补足薪水，“这还算好的。”&lt;/p&gt;&lt;p&gt;被问及是否感觉今年的状况更差，郑先生无奈表示：“中央不是提出要大家要怎么学会过紧日子吗？反正就经济状况不好嘛。”已经退休的他说，过去每年退休金都逐年加100，但今年完全没听到任何消息，“从2005年开始每年一加，连续加了20年，今年特例没有加了。”&lt;/p&gt;&lt;p&gt;退休人士的福利缩水，创业者也难以持续经营。郑先生指出，目前私营的老板最惨，生意接不到，工人工资还是得发，“所以很多人也不做了......一直做一直亏，倒不如关门得好。”&lt;/p&gt;&lt;h4&gt;&lt;b&gt;官媒驳“经济寒冬论”称是蓄意唱衰&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;面对自媒体与网民在网上分享“经济寒冬论”，称中国目前经济下行，年关难过等言论，官媒《人民日报》24日发表文章“&lt;a href="https://finance.people.com.cn/BIG5/n1/2026/1224/c1004-40857187.html" target="_blank"&gt;警惕！所谓“经济寒冬论”是流感病毒&lt;/a&gt;”，称中国经济稳健前行，反驳网民传播的“经济寒冬论”是“拿体感温差做文章，片面夸大困难、放大焦虑情绪、有意渲染悲情，把中国经济前景说得一片黯淡。”&lt;/p&gt;&lt;p&gt;文章列举几项数据反驳经济下行论调，包含截至11月中国已出口逾1000万辆汽车；截至12月21日，快递业务量已突破2000亿件；文章称中国今年经济增速预计落在4.5至5%的目标区间；人均国内生产总值有望首次突破10万等等。&lt;/p&gt;&lt;p&gt;该文指出，目前正处于转型发展关键期，在高端制造、数智经济、现代服务等新动能对经济贡献率在40%以上，中国经济蛋糕不是变小，而是持续做大，“经济寒冬论”是被故意制造出来的“流感病毒”，要警惕其传染性与迷惑性。&lt;/p&gt;&lt;h4&gt;&lt;b&gt;上海市民：生活水平下降是事实&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;“我相信我眼睛看到的，（官方）说得再好听也没用。”对于官媒反驳“经济寒冬论”，郑先生直白地说，“这状况不是你说好就是好，因为好不好，老百姓的生活水准在下降，那是不争的事实。”他举例，以前政府会在年底发放大米油盐等“大礼包”，让大家好过年，夏天也会送洗发水、花露水、毛巾等等，还会补贴高温费，“今年什么都没有，我去问了。”&lt;/p&gt;&lt;p&gt;尚未退休的劳工同样也面临福利缩减，甚至欠薪的情况。郑先生指出，过往单位会发年终奖金，“大家会讨论这个人拿几千、那个人拿几千。”他表示，但这热闹盛况已消失，甚至过往年底、距离年节一个多月前也开始会有打工族带行李大包小包要返乡，今年似乎少了很多。&lt;/p&gt;&lt;p&gt;年底圣诞节与隔年农历春节前通常是热闹消费潮，然而今年似乎格外冷清。郑先生表示，“整个经济大气候不好，上海跟过去比较起来，好像没有热闹的感觉。”他指出，今年店家受限于官方规定，不能有圣诞树，什么都不能弄，“以前上海圣诞很热闹、通宵的，商家生意特别好。”反观今年，店员比顾客还多，“最热闹的南京路，现在商店营业员比顾客多，你想这什么景象？”&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/3a114e6ff2615cb8e8a84aa871ef1135c0d1566bedba8d3e8d3e7f62f7292775.jpg" alt="年末消费冷淡。图为上海环贸iapm商场资料照。" height="3979" width="1500" /&gt;&lt;figcaption&gt;年末消费冷淡。图为上海环贸iapm商场资料照。&lt;/figcaption&gt;&lt;small&gt;(HECTOR RETAMAL/AFP)&lt;/small&gt;&lt;/figure&gt;&lt;h4&gt;&lt;b&gt;上海市民：医保福利大减 &lt;/b&gt;&lt;/h4&gt;&lt;p&gt;薪水减、物价涨、福利却缩水，原本拮据的人更雪上加霜。郑先生表示，以前医保涵盖的药物较多，但在改制过后，医保负担的药物却越来越不管用，“医保不花钱的那种药都看不好，能看得好病的药全部要你自己付钱。”郑先生形容，现在的医保如同挂一个大饼在桥上，若生了一场比较大的病，等于要把家里积蓄全倒光。&lt;/p&gt;&lt;p&gt;郑先生拿过去自己的就医案例指出，还没退休时他曾动过肾结石微创手术，手术费用3万元，当时医保能帮忙负担2万多，剩下的6、7千他拿到其他政府单位去报销，基本上可以负担。但他说：“现在你去找也没用，现在政府他跟你两手一摊没钱，不是说不补助给你，是没钱，要你自己先垫。”&lt;/p&gt;&lt;p&gt;在万物皆涨、收入或福利冻涨的情况下，多数人开始选择不出门。郑先生就说：“现在就包括我们上海，很多大家没事就窝在屋里，少花钱，能省一点吃饱就好。”&lt;/p&gt;</content>
+    <source>
+      <title>自由亚洲电台 RFA 中文（待测试）</title>
+      <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
+      <link rel="alternate" href="https://rfa.org"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:3a6c2e08-9c23-5de5-8736-43dbd114c610</id>
+    <title>《哈利波特》電視劇首播：比電影更忠於原著，卻少了魔力？</title>
+    <updated>2026-12-26T06:31:54.000Z</updated>
+    <author>
+      <name>BBC 中文（待测试）</name>
+    </author>
+    <published>2026-12-26T06:31:54.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="时政"/>
+    <content type="html">距離首部《哈利波特》小說出版近30年，HBO新版電視劇正式登場。有粉絲盛讚新劇更忠於原著，人物刻畫也更細膩，但有劇評人認為它失去了電影版的魔力，甚至批評它不過是為了「圈錢」。</content>
+    <source>
+      <title>BBC 中文（待测试）</title>
+      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:fea5bd92-754c-5388-97a0-dcb2f424a0b5</id>
+    <title>特朗普擬簽署晶片出口管制法案，中國警告將引發全球經濟混亂</title>
+    <updated>2026-12-26T05:51:10.000Z</updated>
+    <author>
+      <name>BBC 中文（待测试）</name>
+    </author>
+    <published>2026-12-26T05:51:10.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="时政"/>
+    <content type="html">特朗普承認，有關法案「很可能引發大規模貿易戰，甚至帶來更嚴重的後果」。</content>
+    <source>
+      <title>BBC 中文（待测试）</title>
+      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0471808e-56ef-5b6e-b57d-90aec9c46754</id>
+    <title>從叫聲獨特的企鵝，到「像泰勒絲」的昆蟲：認識2026年前不為人知的物種</title>
+    <updated>2026-12-26T05:21:50.000Z</updated>
+    <author>
+      <name>BBC 中文（待测试）</name>
+    </author>
+    <published>2026-12-26T05:21:50.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="时政"/>
+    <content type="html">每年，全球各地的科學家都會發現新的物種。這些動物都是新演化出來的生命形式嗎？科學家又是透過什麼程序，來確認這些動物界新成員的身分呢？</content>
+    <source>
+      <title>BBC 中文（待测试）</title>
+      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:6c335910-f382-5a0c-b2ab-2c6c6f51cb21</id>
+    <title>每日一语 2026.12.25</title>
+    <updated>2026-12-26T04:38:33.000Z</updated>
+    <author>
+      <name>指南针成精</name>
+    </author>
+    <published>2026-12-26T04:38:33.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735345.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;p&gt;&lt;img alt="" src="https://yunxiansy.github.io/yunxian-feeds/media/4027fcb0ec2a7be1292a93d09ead4a1992c868021c9db4e506c17ea1127abe07.png" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7e01a05e-d1d3-51cc-bfaa-1c7ecb1e370f</id>
+    <title>【404文库】香港校招｜今年刚毕业的优秀毕业生从公司24楼宿舍跳下</title>
+    <updated>2026-12-26T04:26:40.000Z</updated>
+    <author>
+      <name>指南针成精</name>
+    </author>
+    <published>2026-12-26T04:26:40.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735343.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735343.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/c4d41267da9bc41453faf47c11e3f7544748acce512e1231159172bd8f62b79d.jpg" alt="" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;今年刚毕业的优秀毕业生从公司24楼宿舍跳下&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E9%A6%99%E6%B8%AF%E6%A0%A1%E6%8B%9B" target="_blank"&gt;香港校招&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.25&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/Nte3JroaTwKgDiTUbscdjQ" target="_blank"&gt;香港校招&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%8D%8E%E4%B8%BA" target="_blank"&gt;华为&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;blockquote&gt;&lt;p&gt;
+编者注：本文涉及自杀相关内容，可能引起部分读者不适，敬请谨慎阅读。&lt;/p&gt;
+&lt;p&gt;如果您或您身边的人正面临心理危机，或出现自伤、自杀的念头，请及时寻求专业帮助。中国大陆读者可拨打全国心理援助热线（12356），其他国家和地区的读者可联系当地心理援助或危机干预机构。如面临紧迫的生命危险，请立即联系当地紧急救援服务。
+&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/7273541acb9c7082124ce36aa1d0ac57f66f0a865be5e1222e00c01c6b059097.jpg" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/45049591708f199b70d59261f01fcd546d6a48efe0a757c3f1fc56b87bd57470.jpg" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/7ad35835eb17c5fac7aff62b982dc45c1df1ce1dc2eb7eb77cb236e539535ff7.jpg" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/0996aebc7af2275b3b44b3699985a2a952eae570353871345da7083e10726961.jpg" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/33d48673b022db1da08c584968e5802410d713aab460cfd5c271e043711e21f6.jpg" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/52f6077d99562e11ca6151e0772f09933ca1e2093fe8b74b2ea9d1f2ae42fa80.jpg" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/9c7771d6c88c8f7b2082f130fee299ac4e9377ad9ad3578e785db020d498f619.jpg" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/f8bb2ef469583365aa7beff8b01a9472d9bf466a6695498bd4047711d889223c.jpg" /&gt;&lt;/p&gt;
+&lt;p&gt;愿逝者安息！！&lt;/p&gt;
+&lt;p&gt;（声明：以上内容来自网络，具体内容仅供参考，侵权删。）&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:70ee6ccd-b28c-5539-bbca-afc3e637023c</id>
+    <title>【404文库】深圳小树｜深圳某名企发生“疑似职场霸凌”致死22岁名校女生事件</title>
+    <updated>2026-12-26T04:17:12.000Z</updated>
+    <author>
+      <name>指南针成精</name>
+    </author>
+    <published>2026-12-26T04:17:12.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735341.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735341.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/8dc999c4691c28f5b3bc623947d3b2d2702782676aa6731a913771fd8a3a4283.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;深圳某名企发生“疑似职场霸凌”致死22岁名校女生事件&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%B7%B1%E5%9C%B3%E5%B0%8F%E6%A0%91" target="_blank"&gt;深圳小树&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.25&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/h4bcKoqNiPOkVVMxJgTQWg" target="_blank"&gt;深圳小树&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%8D%8E%E4%B8%BA" target="_blank"&gt;华为&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;blockquote&gt;&lt;p&gt;
+编者注：本文涉及自杀相关内容，可能引起部分读者不适，敬请谨慎阅读。&lt;/p&gt;
+&lt;p&gt;如果您或您身边的人正面临心理危机，或出现自伤、自杀的念头，请及时寻求专业帮助。中国大陆读者可拨打全国心理援助热线（12356），其他国家和地区的读者可联系当地心理援助或危机干预机构。如面临紧迫的生命危险，请立即联系当地紧急救援服务。
+&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;在今天我的公众号排期本来是要写《后会友期》综艺里的纠纷的。但是微博上一条热搜真接把我给浑身浇了一桶冷水一般的冰凉。深圳一家知名企业里的一个刚入职的22岁的姑娘许同学，21号在公司宿舍里选择了离开这个冰冷的世界。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/5c4f4cec77b4a3aca54094bfd0a8a9db8368fb6abfb933e75eaa9a9ce8d3e914.png" /&gt;&lt;/p&gt;
+&lt;p&gt;发生在深圳，我很熟悉的名校和名企，女生是00后，22岁。可以说，这个女生的家长和我是同一条路径陪孩子打怪升级的升学的家长，简直有可能就是我们身边的哪一位家长。同为他人父母，今天是广东的第二轮降温，我的心寒到了极点。这条热搜怎么能不让人难受与共情呢？于是，我去的证仔细实了这个消息。把所有我能各方求证的信息公开出来，我想，这才是对女生家长的最好的安慰。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/b1010afcf33e4362d9edaa78170a79507d5764167634c3bc15303bd560d81d27.png" /&gt;&lt;/p&gt;
+&lt;p&gt;今天是圣诞节，本人当年一时兴起取了“深圳小树”这个公众号的名字，也无心插柳的写过许多发生在深圳的热点事件，但对于这样当事人的处境与背景几乎有些重叠的悲剧事件中，我本着“幸福者避让”原则，已经有些回避来还原这类事件了，但对于许同学这样一个优秀的深二代 00后的遭遇，真是没法做到视而不见。我一直也关注忧虑深二代们的就业问题，没想到会发生如此极端的事情，这不得不让人思考这个事件发生的代表性。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzUyNTk0NTQwOQ==&amp;amp;mid=2247487101&amp;amp;idx=1&amp;amp;sn=5e29b256fa738773ecadf7fcd8a477f5&amp;amp;scene=21#wechat_redirect" target="_blank"&gt;“深二代”的出路“考公考编”？30年河东30年河西的深圳&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;1. 我们先证实许同学本科毕业于 香港中文大学（深圳），简称港中深。在事件发生后，学校原来的优秀毕业生就业宣传视频里有过许同学出镜的镜头。学校方面为了应对舆论，把许同学的视频进行了下架处理。现在看到许多许同学的学姐学妹也在为她声援中。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/f808bb7929ede50bf3891d14471cd0e1e58d22b215445ce6ac531bf3232f685c.png" /&gt;&lt;/p&gt;
+&lt;p&gt;这是来自香港中文大学（深圳）的官方视频中有提到许同学是经管学校的，收到了华为财经的offer .&lt;/p&gt;
+&lt;p&gt;&lt;img alt="image" src="https://yunxiansy.github.io/yunxian-feeds/media/e3b2ae075b66e9e37c46ae709cd4eef4e9054c41095d2b17a63a27db4886cbf3.png" /&gt;&lt;/p&gt;
+&lt;p&gt;视频中的许同学端庄大方，优秀，自信，侃侃而谈自己即将进入知名大厂的希望与向往。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/e34f0ee0643dfcd1ae00f11d146f6b2b947a2b22f4b58be38348b6c5759222f7.png" /&gt;&lt;/p&gt;
+&lt;p&gt;核示了许艺馨同学毕业自香港中文大学（深圳）以后，我作为一个深圳学生的家长补充下这所学校的背景，有不明真相的人轻描淡写的评论，都去香港的学校读书了，还回来干嘛。这是一个认知误区，香港中文大学（深圳）简称港中深，学校是深圳的，内地与香港合办的高校，也要走高考体系6+3+1模式招生。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/f721cf90b9eab2731ca889f42389b4e73c65130904b0a5fcf1c43f7f46486b42.png" /&gt;&lt;/p&gt;
+&lt;p&gt;（港 中深发函说明他们下架许同学视频的理由）&lt;/p&gt;
+&lt;p&gt;这所学校定位非常高端，用的是香港中文大学的级别教授师资，全英语授课，学生的出口大多数去全球一流大学留学深造了，要么本科毕业像许同学这样进了知名大厂。高考分要求也很高。我家孩子一个小学同学从四大高中之一的毕业，本来是680分的高考分祼分，弃填了清华北大的志愿，去了港中深，现在在美国前20的名校硕博连读。&lt;/p&gt;
+&lt;p&gt;许同学当年从深圳科高要考上港中深的话，在上千名同级同学里，那也是千里挑一级别的优秀程度了。港中深要以3.8的GPA毕业的优秀毕业生，她在学校的学业里也是付出了很大的努力，而且是具备相当大的抗压能力的。&lt;/p&gt;
+&lt;p&gt;2. 我们从许同学家长与和她视频过的好友的文字记录里再来核对事件的因素是不是“职场霸凌”。&lt;/p&gt;
+&lt;p&gt;首先，我写公众号7-8年了，还记得几所名校的研究生，自， 杀的事件，有其中都有很多隐秘的上下级职场霸凌的心理极限施压当事人存在。但冷漠的看客往往从当事人的身份上去轻飘飘的来一句：都能考上名校了，心理还这么脆弱吗？这样的声音，不次于是在对受害人的二次加害。&lt;/p&gt;
+&lt;p&gt;小树在职场20来年，也是在一家大型机构里供职，最后的十年的部门主要是企业大学培训部门，也给新员工当过Mentor . 从小许同学的交流中可以看出，她真是受到了极其不公正的待遇。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/e50fe72eadc483bd49a5f6a4008ca56de4808b1a3dcfc9b11b6a06ab8ae812b1.png" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/c01ded0f210746a013fcf9d1659a41e07586570331a32111d012bc821d6002de.png" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/b6c7c68ee08c63c17f6314ee5a9e0c10cc6e4c80076e73e20f33def905c1533a.png" /&gt;&lt;/p&gt;
+&lt;p&gt;从这段当事人之间沟通的描述中我们从字里行间来看看为何说这就是很典型的职场霸凌（PUA）一个新人的套路了。&lt;/p&gt;
+&lt;p&gt;许同学才入职三个月，这三个月还是一个应届生的试用期，应该还没办法正式上手工作的，这三个月至少都是培训期。一家大型企业的财务部门，三个月真是很难从书本转换到一个企业业务层面的作业，需要企业指派的mentor (导师）从本部门的业务层面指导。工作就是解决许许多多的部门业务层面实践的问题的。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/45d4e0f63e815d58f9dd8ced15d25c67f0f55b6472590eda07d45ead10cb5fe9.png" /&gt;&lt;/p&gt;
+&lt;p&gt;（刚入职时有经过新员工培训时的希望满满，到了部门里，迅速的成为了柴火丫头）&lt;/p&gt;
+&lt;p&gt;比如我们给新员工培训的时候，我们的企业培训部除了公司层面通用的系统和业务流程的培训就至少要十来天了。我们那样的企业没有硬性的招应届生的要求，还是招的大部分是有业务经验的次新员工，我们系统部门单单是培训一个企业内部的ERP系统就是3天。这到实操层面，真得是会有许许多多的问题要消化的。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/7e883f12654a3c76d39728afe6358859432b6d248b622e2f8a46f0f881602c86.png" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/071ef4be9729c40f2efedc4daa7fd58648e8925ec5627dface011e2ecf3c396d.png" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/e648de5baa8233925fdfe3fc396787fdb65fd360999e9a82f5111cb75343bbab.png" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/707d136cf0c7f40510614256c106d038c8aaa0b3f4bb34a7ba227d5d9082fcfd.png" /&gt;&lt;/p&gt;
+&lt;p&gt;（被打压被全盘否定的状态下许同学的心态已经崩了, 这起事件中，除了那个导师，和她一个团队的新人也是功不可没的拉帮结派。现在的大学生不是未社会化，是极度的社会化了，在学校里已经为了绩点，保研，搞各种小团队，拉帮结派，进入职场，这类人和职场里的老油条们就是狼狈为奸了。）&lt;/p&gt;
+&lt;p&gt;导师在这个时候，把几个新员工放在一起竞争，厚此薄彼，还给脸色给人看。其中我看到有一段许同学给大家买瑞幸咖啡，却没有一个人接受。这太人难堪了，太让人下不了台了，是一点体面也不给人了。这种集体性的排斥与孤立，不要和人再说什么抗压能力了。不是这个导师指明了打压她的方向，其他人敢明目张胆的这样对待自己的同事吗？这是一种什么样的公司文化？在这样令人窒息的环境里，你呼吸都是一种错误，你拿什么来抵挡这样的无声的冷暴力？&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/d1823fa8607028a32134e836d268ff1153cfef9f1551ddcc0d9ee8cb2805aa87.png" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/16e896ed137d935168e05f276b573fa1387dc21e62e9f27e42d7eed6418889f2.png" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/67a64cba6cbe6605e9d0b53a958c3a2b0ddead6f603435d3766ea9c95bfd6b5e.png" /&gt;&lt;/p&gt;
+&lt;p&gt;在许爸和朋友复盘这个事件里，这些滴滴带血的文字里，我真是读到了一个老父亲的体面，善良与隐忍。他教会了女儿这些美德，但他应该知道女儿进了一家“狼性文化”闻名的公司。里面都是狼人啊？这些人性的美德正是压垮女儿的最后一根稻草。许同学做出来了这个选择难道不是因为自己的个性缺乏了“以暴制暴的攻击能力吗”。当然，我们今天不应该来叩问受害人应该完美，但这样血的教训，当家长的必须汲取。&lt;/p&gt;
+&lt;p&gt;在一个“吃人”的环境里，不要羊落狼口。&lt;/p&gt;
+&lt;p&gt;作为一个女生的家长，我从来不允许女孩隐忍，我一个50岁的人了，也是一个忍不了一点委屈的人。关注我朋友圈的人看到我这几天在朋友圈上发疯，我就是在回击一个对我冷暴力的密友，直接和她公开断交。&lt;/p&gt;
+&lt;p&gt;在这里，我又不得不说这家知名企业就是搞这样恩威并施的狼性文化的企业文化来的。他们家早期的原罪是“员工猝死，996，把员工送去坐牢，残酷的末位淘汰制，40岁退休的潜规则”，一系列把员工当耗材的员工关系。汽车相关产品也是出现生命事故，在商业利益面前，生命在这家企业的价值观里面不值一提。&lt;/p&gt;
+&lt;p&gt;连我这个小小的公众号这几年来，几次他们上热搜的事件，我无意中评论了一番。从微博上几百个阅读量的，到公众号上几千个阅读量的文章，后台都曾经收到过他们公关部门发他们大名鼎鼎的公司公章过来要求平台删文的强势作风。这家公司不接受外部的监督，就可想而知内部的腐朽，发生这样的事件，除了让人心寒，更多的是悲凉，也不是意料之外的。&lt;/p&gt;
+&lt;p&gt;我不希望许同学鲜活的美丽的年轻的生命就这样消没声息的消逝。一个深圳的00后，一个优秀的深二代，一路努力拼到名校毕业进入知名的机构，人生还没开始，便戛然而止。这不是她的个人悲剧，这是一个时代的隐喻与悲伤。&lt;/p&gt;
+&lt;p&gt;我也不希望只有我们这样微小的自媒体为她发声，从文吉儿到许同学，那些消失的主流媒体在哪里？你们的良知何在？&lt;/p&gt;
+&lt;p&gt;欢迎留言分享你的观察与思考&lt;/p&gt;
+&lt;p&gt;如果你有观点想表达，请在评论区告知&lt;/p&gt;
+&lt;p&gt;声明：图片来源网络公开发布。&lt;/p&gt;
+&lt;p&gt;往期回顾：&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzUyNTk0NTQwOQ==&amp;amp;mid=2247490061&amp;amp;idx=1&amp;amp;sn=cbd5cae4a1dc305d7ea1bd02a50b269c&amp;amp;scene=21#wechat_redirect" target="_blank"&gt;《后会友期》嘉宾文吉儿的人脉与资源绝对让我意想不到：用500万公益资金拍烂片曝光了&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzUyNTk0NTQwOQ==&amp;amp;mid=2247490146&amp;amp;idx=1&amp;amp;sn=89de3a1c7329598f2623b67cdf3a5a4c&amp;amp;scene=21#wechat_redirect" target="_blank"&gt;我被文吉儿亲自下场投诉删文，她在心虚什么？慌啥子嘛慌&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzUyNTk0NTQwOQ==\&amp;amp;mid=2247490104\&amp;amp;idx=1\&amp;amp;sn=b748b8e5f8f83fd75e45c6f7963bbbf9\&amp;amp;scene=21#wechat_redirect" target="_blank"&gt;从《后会友期》嘉宾文吉儿争议到公益基金质疑，文基会的公开回应去哪里了？&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzUyNTk0NTQwOQ==\&amp;amp;mid=2247490024\&amp;amp;idx=1\&amp;amp;sn=8e4a90b259c3320120222869d9ae226f\&amp;amp;scene=21#wechat_redirect" target="_blank"&gt;黄仁勋辞职英伟达股价未止跌，或触发全球科技股股灾&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzUyNTk0NTQwOQ==\&amp;amp;mid=2247489998\&amp;amp;idx=1\&amp;amp;sn=c23ff70ed6ed3ea385024e98bb8793b5\&amp;amp;scene=21#wechat_redirect" target="_blank"&gt;黄仁勋出轨门又爆大瓜，还有小四，英伟达股价月余蒸发三分之一&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzUyNTk0NTQwOQ==\&amp;amp;mid=2247489581\&amp;amp;idx=1\&amp;amp;sn=de1facb3666be05294495d6099c3351a\&amp;amp;scene=21#wechat_redirect" target="_blank"&gt;蒋方舟与贾浅浅：文坛二代“双姝”何以沦为“双蛀”&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzUyNTk0NTQwOQ==\&amp;amp;mid=2247488954\&amp;amp;idx=1\&amp;amp;sn=006e1d9ac33380df09de38f63dc41661\&amp;amp;scene=21#wechat_redirect" target="_blank"&gt;深圳小树的1995-2025：三十年间，我们与时代大断层共舞&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzUyNTk0NTQwOQ==\&amp;amp;mid=2247489216\&amp;amp;idx=1\&amp;amp;sn=825b54777fe3ccd74106ac7348a06b7a\&amp;amp;scene=21#wechat_redirect" target="_blank"&gt;漫谈更年期：疼痛是信号！&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzUyNTk0NTQwOQ==\&amp;amp;mid=2247488477\&amp;amp;idx=1\&amp;amp;sn=a96aed99a419c059bb4bc96421c65784\&amp;amp;scene=21#wechat_redirect" target="_blank"&gt;原创小说-《同学会 大结局之51- 青山高中同学会终局 》&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;请点击“在看”推荐本文&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:64646326-9bea-5aae-914e-172288ab1661</id>
+    <title>【404文库】晖常有道｜从今天早上开始，网友们都在悼念许艺馨</title>
+    <updated>2026-12-26T03:52:43.000Z</updated>
+    <author>
+      <name>指南针成精</name>
+    </author>
+    <published>2026-12-26T03:52:43.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735339.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735339.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/6f3862401bbaffc8f96335e6a5d5f775f1f5fda5cd57f5f891519fd559d44feb.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;从今天早上开始，网友们都在悼念许艺馨&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%99%96%E5%B8%B8%E6%9C%89%E9%81%93" target="_blank"&gt;晖常有道&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.25&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/oLBSLQa0ioFmxRxePPfDfA" target="_blank"&gt;晖常有道&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%8D%8E%E4%B8%BA" target="_blank"&gt;华为&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;blockquote&gt;
+&lt;p&gt;编者注：本文涉及自杀相关内容，可能引起部分读者不适，敬请谨慎阅读。&lt;/p&gt;
+&lt;p&gt;如果您或您身边的人正面临心理危机，或出现自伤、自杀的念头，请及时寻求专业帮助。中国大陆读者可拨打全国心理援助热线（12356），其他国家和地区的读者可联系当地心理援助或危机干预机构。如面临紧迫的生命危险，请立即联系当地紧急救援服务。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;我一直觉得，人生一世，也就这一回的事，所以还是要尽可能珍惜自己的生命，能活着的话，还是好好的活着，为自己也为爱自己的家人而活着。&lt;/p&gt;
+&lt;p&gt;我相信绝大多数人都是这么想的，所以看到一个年轻的生命逝去时，才会无比的痛惜，特别是这个年轻的生命因为他人原因而逝去，则更为可惜。&lt;/p&gt;
+&lt;p&gt;显然许艺馨就是这样，从今天凌晨开始，已经有无数的网友在悼念她了。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/5b616579acfc5e891e22cba703e824c67228c33938c2b9a98c83f382cb069435.png" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/2e31956f6692cb846e31a00c839489e3e068177e1454bc3ddaaed919ec941380.png" /&gt;&lt;/p&gt;
+&lt;p&gt;一直到现在，都还有网友在悼念她。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/072e812a30d4dd9ab10167ec111a4578afd9b29866ba786adfbc58be2f16a5b9.png" /&gt;&lt;/p&gt;
+&lt;p&gt;这是网友们具体的悼念词。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/b9ee5339ef82092e04645f32fad3ada179dbaa1adaa747b6506be3edd9341a85.png" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/5dac965bc091c53ead5f106226372ab21f8d3cd9d0c6109061c258762df2f127.png" /&gt;&lt;/p&gt;
+&lt;p&gt;截至到目前，已经有将近三万网友转发了关于许艺馨的悼念文章，千名网友留下了自己的悼念词。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/4e530409d3fc8a8990bdd16f2984cf5221459758e6d1b0f2219d87509a3d9929.png" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/8e8b205d1e13a4bb9ac8590ba052eee569e62a6989aacce16519bef963aee260.png" /&gt;&lt;/p&gt;
+&lt;p&gt;网友们之所以悼念她，原因很简单，她真的是一个很优秀的女生，走的时候才22岁。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/843ab5265549b0a196dd42d6fc9cc17d24f76597bff89b4d86a5f7b89b872dde.png" /&gt;&lt;/p&gt;
+&lt;p&gt;她是21号离开这个世界的，到今天已经四天了。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/931997850c5ea4ea636eb2c2f7b944bc02e7e72918f054bbfbaa699951e2f919.png" /&gt;&lt;/p&gt;
+&lt;p&gt;她因职场霸凌而走的。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/d0626374562bdb1782aea1edd2326850f00b65037109cbfbcd34e8a051402e20.png" /&gt;&lt;/p&gt;
+&lt;p&gt;她原本是一个优秀的女生，很多细节都证明了这一点。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/e20ff8713fc2260f698c7ef09f031b42ae302acf03d4f6ef3a677d0d2bfa1a52.png" /&gt;&lt;/p&gt;
+&lt;p&gt;可是她所在的公司却是这么霸凌她的。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/086c01750a8a4965a146c808e521bb2a8efce7a078bbfc557c075efcc075e2c5.png" /&gt;&lt;/p&gt;
+&lt;p&gt;这一点激起了很多网友们的共鸣。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/30577fb21d2de931c4a3ebdb3890a0132e479c786ae02e64ae3c5c7b1a99c795.png" /&gt;&lt;/p&gt;
+&lt;p&gt;这是许艺馨生前的原话。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/8d4c2234726ef18d894c2598db821a7170bd304471add66e141967bc248a5db1.png" /&gt;&lt;/p&gt;
+&lt;p&gt;她也想好好活着，可是她已经扛不住了。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/c3f8a8618718d2223d6e2ab07334f5cfff546ea75cbfd29cdcdfca7c270593e7.png" /&gt;&lt;/p&gt;
+&lt;p&gt;这是许艺馨父母的原话。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/6cc851ea2752b89a918ee972072c04246e1a3ee0c06d87f2f4eddb1dbe51701c.png" /&gt;&lt;/p&gt;
+&lt;p&gt;许艺馨的培训老师一直在霸凌她。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/0178eabf77fbb6eddfa48a3a3fc2871c17f2e0a92c8fc43dc6d38fcbf88a817c.png" /&gt;&lt;/p&gt;
+&lt;p&gt;这是许艺馨的同学对她的评价。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/2fe209f116dc10a93315c858d4c6f660cc234e2aacf207e6715c7afd3c94b249.png" /&gt;&lt;/p&gt;
+&lt;p&gt;请大家记住殷韩钰这个名字，正是她长期霸凌许艺馨。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/45484ccc3b81bb23dd705dcb3f7a16e9b360cf33fcb919e7d846654df245b3c1.png" /&gt;&lt;/p&gt;
+&lt;p&gt;这就是许艺馨的人生，这就是她在华为被霸凌的全过程，一个22岁的优秀女生，就这样离开了她挚爱的人世间，我想她一定很不甘心，也有很多留恋，可是她真的撑不下去了。&lt;/p&gt;
+&lt;p&gt;从21号到今天，事情已经过去4天了，可是华为方面到现在都没有给出一个说明，更不用说歉意了，我不知道华为公司是怎么想的，为何如此冷漠，4天过去都没有一个回应。&lt;/p&gt;
+&lt;p&gt;但作为自媒体作者，我只想把这些整理出来，让更多朋友们看到许艺馨的遭遇，更看到华为在这件事上的傲慢。&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7d98a4b8-5319-5355-9c91-3176042bdaa0</id>
+    <title>【404文库】竹不倒｜圣诞夜，应该真快要完蛋了！</title>
+    <updated>2026-12-26T03:37:43.000Z</updated>
+    <author>
+      <name>指南针成精</name>
+    </author>
+    <published>2026-12-26T03:37:43.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735336.html"/>
+    <category term="时政"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735336.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/b733ced0912dd4119516a8a92bf12e441ad00c06463f20530fc70dd1a3f0b444.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;纯聊天，随便写了，想到哪儿就写到哪儿。&lt;/p&gt;
+&lt;p&gt;刚在看微博，看到的东西，一言难尽。。。有被烧掉的圣诞树的画面，有CBD连夜拆掉圣诞树的视频，有某些学校发布的禁止全校师生过圣诞夜以及互送苹果的通知，还有一个父亲把女儿打得脸上冒血的短视频，仅仅因为女儿说了一句她要过圣诞夜。&lt;/p&gt;
+&lt;p&gt;甚至还看到了一张AI制图：志愿军拿枪指着圣诞老人。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/10439124407b51562bbb4b218cabd65b5658808402854101a620a615fc5be9f6.png" /&gt;&lt;/p&gt;
+&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;圣诞夜，应该真快要完蛋了！&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%AB%B9%E4%B8%8D%E5%80%92" target="_blank"&gt;有竹不倒&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.25&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/aSJ0EEA0RiKThZmaVYbMvw" target="_blank"&gt;微信公众号-竹不倒&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%B0%8F%E7%B2%89%E7%BA%A2" target="_blank"&gt;小粉红&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;我都纳闷了，志愿军怎么可能拿枪指着圣诞老人呢？这到底是黑谁呀？&lt;/p&gt;
+&lt;p&gt;也可见这帮人究竟是什么成分，究竟是多没脑子。圣诞老人不就是一个手无寸铁的平民吗？一个送礼物的老人，你拿枪指着他干什么？&lt;/p&gt;
+&lt;p&gt;你可能会说，中国人就是要抵制洋节，就是不准过圣诞夜，就是要有自己的文化自信。这一套陈词滥调，我真的是看一遍恶心一次。说这些话的人，真知道文化自信是什么吗。哪有靠抵制别人的节日来证明自己的文化自信的这种操作？&lt;/p&gt;
+&lt;p&gt;真正的文化自信，是一个人喜欢过春节，那就去过春节；喜欢过圣诞节，那就去过圣诞节。这两者之间并没有任何冲突，圣诞节也不会因为中国人过了，就把春节挤出日历。&lt;/p&gt;
+&lt;p&gt;最近刚看完了一本世界史，我发现在关键的时间节点上，世界迎来文明、迎来进步的时候，必然都伴随着交流、借鉴以及融合。&lt;/p&gt;
+&lt;p&gt;闭关锁国，大家都知道。其实，大家讨厌的日本，也有过一个闭关锁国的阶段，好像是幕府年代吧。那也是日本历史上相对垃圾的一个时期。什么意思呢？就是如果一种文化足够优秀、足够有生命力，它根本不需要通过禁止别人接触其他文化来保护自己。反而是那种稍微看到一点外来文化就如临大敌的心态，显得落后……实际上也落后。&lt;/p&gt;
+&lt;p&gt;突然想到了唐朝，中国历史上一个鼎盛的朝代。唐朝就有那种“胡服胡乐随便来，唐诗丝绸往外走”的底气。对，是底气。动辄就觉得一个外来节日就能入侵我们，或者说侵入我们，不正是底气不足的表现吗？&lt;/p&gt;
+&lt;p&gt;天天喊着中华文明五千年，别的文明都灭绝了，中华文明一直延续到了现在，你怕什么？佛教从印度传来，不也一直在中国存在吗？我也没见有谁说要抵制佛教吧。&lt;/p&gt;
+&lt;p&gt;我自己不喜欢和尚道士，我也不会抵制他们。有时候爬上山，我还给他们烧两根香。&lt;/p&gt;
+&lt;p&gt;其实，说句实话，我对基督教同样一点兴趣都没有。但我可能会去过圣诞夜，就跟我爬上山会点两根香一样。&lt;/p&gt;
+&lt;p&gt;这样的人很多啊，他们根本不知道圣诞节的宗教含义，也不想知道。&lt;/p&gt;
+&lt;p&gt;这就像北大教授张颐武说的那样，圣诞节在中国，它的宗教背景早就被抽干净了。大部分年轻人不过就是借着别人的瓶子来装一下自己的酒。为什么要过圣诞夜？只是给冬日里一个放松、相聚的由头，只是过一种气氛。99%的人都不知道，也不会在意圣诞节的内涵。也所以，这怎么会跟爱国扯到一起去呢？我想不通。&lt;/p&gt;
+&lt;p&gt;退一万步说，如果一个人过圣诞夜，他就不爱国，那我们喝咖啡、吃汉堡、穿牛仔裤，用外国品牌的手机，看好莱坞的电影，这算什么？为什么偏偏到了圣诞节、圣诞夜，就和爱国、文化入侵扯上关系了。&lt;/p&gt;
+&lt;p&gt;我想不到理由，唯一能解释的，就是有一点类似于看人下菜碟。因为咖啡、汉堡、牛仔裤、外国品牌的手机这些东西，你抵制不了，它们真的能带来实实在在的变化，真的是很多人所需要的，甚至抵制圣诞夜的很多人也需要这些东西，所以他们不会去抵制。芯片之类更不用说了。&lt;/p&gt;
+&lt;p&gt;而圣诞夜呢，就好像一个概念，一种别人的生活习惯，不会带来什么具体的损失。哎，于是他们就来劲了。这些人就特别擅长从别人的生活习惯里检查政治立场，好显得自己很有话语权的样子。&lt;/p&gt;
+&lt;p&gt;十分讽刺，这画面连胡锡进都看不下去了，发了条微博，说平安夜和长津湖的胜利毫不相关。他还怀念起了自己的母亲，说以前在平安夜一定要回家陪父母吃饭。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/60480817fde9833120c37ac8a9dc5d5dce23070da0f5469f6cf99ef2f8360128.png" /&gt;&lt;/p&gt;
+&lt;p&gt;当现实画面发展到连胡锡进都觉得离谱的时候，当这种现实场景连胡锡进都开始假惺惺地呼吁说要保留空间的时候，我有种感觉，我觉得圣诞节、圣诞夜在中国确实可能真要完蛋了，确实要被他们成功的抵制掉了。&lt;/p&gt;
+&lt;p&gt;至于这会带来什么好处呢？我想是没有任何好处的，也不可能有任何好处。甚至相反，一个连圣诞夜都容不下的社会，它所能容下的东西或许会越来越少。&lt;/p&gt;
+&lt;p&gt;记得2014年，《新京报》评论过圣诞节。当时的媒体会说些真话的，它们写道，把传统文化与西方文化对立，多少也折射出一种狭隘的文化心理……媚俗化圣诞节是商业社会的一个普遍现象，妖魔化圣诞节则与对待外来文化的态度有关。不能不说，这二者都过头了。&lt;/p&gt;
+&lt;p&gt;当时是过头，现在好像是准备要掉头的样子。&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代中文版</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
   <entry>
     <id>urn:uuid:24d1e8d1-65f8-5632-8489-0a52bbf2c24e</id>
     <title>伊藤潤二真人化注定平庸？受困二次元的恐怖世界</title>
@@ -207,7 +596,7 @@
     <published>2026-12-25T18:29:10.000Z</published>
     <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735335.html"/>
     <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735335.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/07c3b5c57c114aaf3debb6121172ceea057a7a031f86a10118013b5cdb6e8ac5.jpg" alt="" /&gt;&lt;/a&gt;&lt;div&gt;
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735335.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/07c3b5c57c114aaf3debb6121172ceea057a7a031f86a10118013b5cdb6e8ac5.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
 &lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
 &lt;strong&gt;标题：&lt;/strong&gt;Feminist Killjoys｜忍看朋辈成新鬼，我们拒绝霸凌的世界&lt;br /&gt;
 &lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/Feminist%20Killjoys" target="_blank"&gt;扫兴鬼联盟&lt;/a&gt;&lt;br /&gt;
@@ -511,188 +900,6 @@
       <title>法国国际广播电台 RFI 中文（待测试）</title>
       <link rel="self" href="https://cn.rfi.fr/general/rss"/>
       <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:2dffbbc1-16ec-5741-a9fb-39b7dfb3ff73</id>
-    <title>艾大荀女士｜如果我们至少能为许艺馨做一件事</title>
-    <updated>2026-12-25T18:03:20.000Z</updated>
-    <author>
-      <name>unknown</name>
-    </author>
-    <published>2026-12-25T18:03:20.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735322.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735322.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/a5f29e988d707e1e2e45b3c9b18f185fdb610bdba506e0e751be35668de0a18c.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;艾大荀女士｜如果我们至少能为许艺馨做一件事&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%89%BE%E5%A4%A7%E8%8D%80%E5%A5%B3%E5%A3%AB" target="_blank"&gt;艾小荀&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.24&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/EIL70n3htASuREbzJ8vxvw" target="_blank"&gt;微信公众号-艾大荀女士&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%89%93%E5%B7%A5%E4%BA%BA" target="_blank"&gt;打工人&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;今早赶飞机，打开手机就看到了许艺馨同学的同学们为她写的悼文，并试图还原她生前的遭遇。&lt;/p&gt;
-&lt;p&gt;简单来说，她是一个今年七月刚刚毕业于港中深的优秀毕业生。无论是从毕业采访还是他人口述中，都是一位优秀、善良、热情开朗的女孩。这位女孩，在入职深圳某大厂几个月后，选择了结束自己的生命。多项证据指向其生前所在的职场，众多网友质疑她是否遭遇了职场霸凌。&lt;/p&gt;
-&lt;p&gt;我翻了许多条小红书的评论区，心里有些不是滋味。&lt;/p&gt;
-&lt;p&gt;一方面，越来越多的讨论中，更多年轻人都在讲述自己曾经遭遇过严重的职场霸凌。&lt;/p&gt;
-&lt;p&gt;另一方面，现在网上的讨论中，仍有许多在指责她抗压能力不够强，或者指责她的父母没有给她足够的支持。也有一部分声音在指责这个公司，但似乎更多人默认，这个公司就是这样。还是把更多的讨论放在了个体身上。&lt;/p&gt;
-&lt;p&gt;而年轻人应该怎么保护自己？路径依然是模糊的。&lt;/p&gt;
-&lt;p&gt;更多遭遇职场霸凌的年轻人看到网上的这些讨论，会否更加绝望：这么优秀的年轻人，即使是以这么决绝的方式，还是会被指责。自己应该怎么办呢？&lt;/p&gt;
-&lt;h2&gt;01&lt;/h2&gt;
-&lt;p&gt;说一个可能会有点反常识的观点，我不认为许艺馨的带教是唯一一个应该为此负责任的人。&lt;/p&gt;
-&lt;p&gt;根据网上的信息，这位带教已经在该公司的该岗位上工作了十一年。她的性格、行事方式绝对不是一天变成的。而且，她也可能用对待许艺馨的方式对待过许多人。之前的员工们都怎么样了？他们是否跟公司抗争过，最后的结果如何？&lt;/p&gt;
-&lt;p&gt;包括网上流传的信息里提到一个细节：许艺馨买了咖啡，全组人没一个人喝。如果这条信息属实，在公司的场景里，哪怕有一个人曾经对她伸出援手，可能结局都会不一样。&lt;/p&gt;
-&lt;p&gt;而且我觉得，必须要公司内部的人站出来，当事人才会觉得有帮助。因为只有同公司的人才会更加了解她的处境，给出更切实的建议，她才会知道是这套职场评价标准有问题，而不是自己的问题。群体性的沉默，并纵容孤立她的人的行为，都是帮凶。&lt;/p&gt;
-&lt;p&gt;以上提到的所有，都需要公司出面做更多的解释说明。也只有这家公司自己，才能真正改变他们自己的职场制度和文化。&lt;/p&gt;
-&lt;p&gt;而普通的员工，即使没有办法直接对抗领导和制度；最起码，可以私下里对被孤立、霸凌的同事表示安慰。这个已经会很重要。&lt;/p&gt;
-&lt;h2&gt;02&lt;/h2&gt;
-&lt;p&gt;更多人应该怎么对抗职场霸凌？说实话，哪怕是作为我所在的行业里小有名气的发声博主，我也不知道。&lt;/p&gt;
-&lt;p&gt;一个月前，我非常偶然地看见了堂妹的小红书更新。她在贴子里求助，入职新公司半年以来经常会被领导同事们开不合时宜的玩笑。无论她拒绝对方的笑话，还是沉默，对方都只会变本加厉。&lt;/p&gt;
-&lt;p&gt;这条评论区里，有许多陌生的网友给了很多建议。主要的建议是分为两部分：骑驴找马找一份新的工作，直接在公司掀桌子。&lt;/p&gt;
-&lt;p&gt;前者很实用，但其实对劳动者来说并不公平。即使离职，前公司也有可能在新公司背调时做手脚。而且，在现在的大环境下，找一份新工作所耗费的时间精力成本都不低。&lt;/p&gt;
-&lt;p&gt;后者，对堂妹来说不那么适用，她是性格很温柔的人。她自己说，没人把她的脾气当回事。但其实脾气火爆如我一样敢于掀桌子，之后也会陷入更长久地自我怀疑中。&lt;/p&gt;
-&lt;p&gt;那时候我非常认真地查了一下工伤认定当中是否包含精神伤害。众多法律意见反馈给我的是，很难。而她所在的公司是一个小公司，并没有完整的HR监督反馈流程。&lt;/p&gt;
-&lt;p&gt;最后我想了很久，建议她及时去看心理医生，保留好所有的证据。虽然内心里我也不太知道这些证据能够在什么场景派上用场。我用我的公众号帮她发声维权吗？&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/4b1f5943dacbe830a9efe6bdb89e46b417b6d1230c73d2e67aaf1c06ce7906e3.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;更多年轻人，应该如何拿起制度、法律的武器保护自己？其实我想听一听更多HR、律师朋友的实用建议。&lt;/p&gt;
-&lt;h2&gt;03&lt;/h2&gt;
-&lt;p&gt;而更多的网上讨论中，我也会希望大家停止对许同学个人和她父母的指责。&lt;/p&gt;
-&lt;p&gt;有的说许同学深陷优绩主义叙事才无法接受自己无法融入职场，或者指责她抗压能力弱。但是，现在的年轻人有逃脱优绩主义叙事的可能吗？在我毕业的年份里，双非院校进入大厂尚且不是难事；如今的年轻人在短短四年大学时间里要卷成绩、卷实习，还有的要花大力气考研或者申请研究生。哪怕是把现在职场里的我们扔回现在的校园里，都不一定能存活，更不要说找到工作。&lt;/p&gt;
-&lt;p&gt;有的说，许同学的父母应该给她更多的支持。话是没错，更多父母的确应该反思如何为孩子构筑托举屏障。但是，必须要说的是，有着传统观念、并不具备托举孩子的经济能力的父母就是这个社会的大多数。&lt;/p&gt;
-&lt;p&gt;以及，就算父母有能力，就能够帮助孩子抵御全部来自职场、社会的恶意吗？并不能。我在大厂的时候，身边有太多家境优渥、背景光鲜的同事，依旧为了公司考核的KPI诚惶诚恐，改PPT改到凌晨三点。当一个人进入了一个环境和一套评价体系，想要脱身并没有那么容易。&lt;/p&gt;
-&lt;p&gt;我们不要放弃追究给许同学真正造成伤害的源头，不要把一家公司、有毒职场文化的责任内化到个人身上。&lt;/p&gt;
-&lt;p&gt;……而如果我们要让更多年轻人从优绩主义叙事、害怕失败的情绪中解脱出来，可以有更多的分享：&lt;/p&gt;
-&lt;p&gt;我们在职场中如何熬过了那些艰难的时刻，然后发现那只是眼前的困难；&lt;/p&gt;
-&lt;p&gt;或者，并没有按照主流叙事生存的我们，现在在过着怎样的生活；&lt;/p&gt;
-&lt;p&gt;又或者，即使“失败”，离开了光鲜的公司和工作，我们如何重新找到自己的价值。&lt;/p&gt;
-&lt;p&gt;这些，都比指责更有生命力，更为持久。&lt;/p&gt;
-&lt;h2&gt;04&lt;/h2&gt;
-&lt;p&gt;为了许艺馨，和更多和她一样的年轻人们，请我们每个人都多做一点事情。&lt;/p&gt;
-&lt;p&gt;如果你身边有被孤立的同事，给出一点关心和支持；&lt;/p&gt;
-&lt;p&gt;如果你懂得更多打工人应该如何更好地保护自己，可以给出更多实用的建议；&lt;/p&gt;
-&lt;p&gt;如果你和我一样，也都只是普通网友。最起码，我们可以释放更多善意，让更多年轻人知道，眼前的困难过后，也许天气没有那么晴朗，但起码生活还能继续。&lt;/p&gt;
-&lt;p&gt;许艺馨同学已经走了；希望我们为活着的人，尝试构建一个更能托举彼此的屏障。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:87297663-180a-5ca8-b316-adb054977d1d</id>
-    <title>AI故事计划｜坠亡前，一个大厂女孩的竭力自救</title>
-    <updated>2026-12-25T18:02:41.000Z</updated>
-    <author>
-      <name>unknown</name>
-    </author>
-    <published>2026-12-25T18:02:41.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735324.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735324.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/ffe876a2963c19e0d859d8629c5817562106847580e9c4cf13339e3edb139361.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;AI故事计划｜坠亡前，一个大厂女孩的竭力自救&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/AI%E6%95%85%E4%BA%8B%E8%AE%A1%E5%88%92" target="_blank"&gt;王梦源 周意&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.25&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/zOs83jmchbzTHUQ4_IjNaA" target="_blank"&gt;微信公众号-AI故事计划&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E9%9D%92%E5%B9%B4%E5%B0%B1%E4%B8%9A" target="_blank"&gt;青年就业&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%BA%BA%E7%89%A9%E9%A6%86" target="_blank"&gt;人物馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;2026年12月21日，22岁的许艺馨从深圳某大厂的员工宿舍24楼坠亡。据网络流传的许艺馨父亲的控诉，这场悲剧的矛头直指严苛的职场环境：带教忽视、同事排挤、可能无法转正……种种压力，集中在她以试用期员工的身份加入该大厂的三个月。&lt;/p&gt;
-&lt;p&gt;3个月的职场求生之前，她熬过了15年的校园生活。在高中、大学同学的眼中，她好像凭借着极强的自我驱动力，完美攻克人生各个阶段的挑战。她付出从未落败的努力，考入名校、成为优秀毕业生、顺利申学、又以本科生身份斩获大厂14A硕士级别的offer……&lt;/p&gt;
-&lt;p&gt;被新的职场环境吞没前，她进行了更大程度的努力来自救。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;像大部分优秀学生一样，许艺馨乐于提问。但提问鲜少有收获。&lt;/p&gt;
-&lt;p&gt;据网络流传的父亲的叙述，今年9月入职的她“遇到一个代码不会，去问她（带教老师）时，她发给她几百页文件，说都在这上面，自己去找”。3个月，她仅得到带教老师2次认真的指导。&lt;/p&gt;
-&lt;p&gt;许艺馨转而从日常挤出时间自学。每天早晨上班前，她用闹钟提前叫醒自己，背诵工作文档。比高中早读还刻苦，有时闹钟设在5点45分，早于深圳冬季的日出。父亲观察，“（背完）然后睡10分钟”，再去上班。&lt;/p&gt;
-&lt;p&gt;这些习自校园的进步手段，是许艺馨3个月的职场求生，最初的自救。2026年12月21日，她在该深圳大厂的员工宿舍24楼坠亡。所有的自救尝试，最终没能织成兜住她的那张网。&lt;/p&gt;
-&lt;p&gt;回溯她的校园经历，这些努力手段一向有效。许艺馨从小是优秀学生。父亲自述，“她在她们同龄人中，是第一批少先队员、第一批少队小队长、中队长、大队长……”&lt;/p&gt;
-&lt;p&gt;2019年，和许艺馨共同就读于深圳某高中的封黎，与她在高中学生会共事并相识。封黎记得，尖子班的她，成绩始终是班级前几名。几乎每学期的表彰大会都有她，甚至一届大会获得多项科目年级前十的单科奖，被反复表彰。&lt;/p&gt;
-&lt;p&gt;她那时就积极提问。几乎每节课下课后，封黎去问数学老师不懂的题目，在她前面排队的，永远都有许艺馨。&lt;/p&gt;
-&lt;p&gt;“只要是遇到问题，她真的是想方设法地解决这个问题”，封黎回忆，有时大考结束老师讲完试卷，无论是高楼层的语文老师办公室，还是二楼的英语老师办公室，每当她去单独求解时，总会遇到许艺馨。&lt;/p&gt;
-&lt;p&gt;像后来的职场一样，在校园同样必须为学习而牺牲。封黎介绍，哪怕是高一，学生们每天也有几门课业的压力，经常要打着手电筒在晚上补作业。许艺馨尚且游刃有余，还常常能挤出一两个小时练琴。&lt;/p&gt;
-&lt;p&gt;在琴房通往教学区的路上，四面通透的玻璃走廊被阳光照亮，优秀、上进的许艺馨在琴声中朝封黎微笑，给她留下了十分明媚的印象。&lt;/p&gt;
-&lt;p&gt;2022年，许艺馨如愿被香港中文大学（深圳校区）会计学专业录取，熬过了人生第一道重要关卡。&lt;/p&gt;
-&lt;p&gt;努力之外，许艺馨外向、热心。身为大学寝室的室友，李莫记得，许艺馨会主动邀室友一同乘她的电动车上课。“她是一个需要跟人打交道来充电的女孩，非常E（外向）。”这种性格让她收获了不错的人缘。&lt;/p&gt;
-&lt;p&gt;李莫还目睹了许艺馨在人生下一关的付出。实习中，她曾在深沪之间通勤，也在德勤做审计实习时顶住高强度课业压力，兼顾任务到深夜两三点。&lt;/p&gt;
-&lt;p&gt;毕业前，许艺馨的付出倍增。她同时兼顾了找工作、升学与考公。每天在宿舍学习面试的高难度专业知识，又多次找人打磨模拟面试。此外，她还申请了港硕，坚持用多邻国练习粤语，提前适应香港语言环境，又同步准备GRE和雅思。&lt;/p&gt;
-&lt;p&gt;环境的压力下，许艺馨会有让李莫感觉直接的表达。有时，许某馨会直接询问同学们的申学进度，耿直地打听大家的实习情况、学业分数。有时，她焦虑课业拿不到A，也会向朋友们倾诉，寻求认可。&lt;/p&gt;
-&lt;p&gt;但这一关也很快被她顺利通过。有一天，李莫忽然听到许艺馨说，自己放弃了十几万的港硕留位费，接收了深圳某大厂的offer，定级是14A，为硕士校招职级，是本科学历超出同级的表现。据校招指导网站的数据显示，14A的年包约37.5万。&lt;/p&gt;
-&lt;p&gt;2026年9月6日，入职培训结束的当天，她在朋友圈写下：“未来也时刻提醒自己：‘有勇气改变，有耐心接受，有智慧辨别’”，似乎已做好准备迎接未来挑战。&lt;/p&gt;
-&lt;p&gt;“我变得更加松弛和成熟….更愿意相信自己”，在她毕业、拿到offer所接受的采访中，她自述通过挑战后的心态变化，而不变的是：“我期待在每一个阶段都能看到更好的自己。”&lt;/p&gt;
-&lt;p&gt;下一个挑战是试用期转正。据自称与她视频通话的朋友发在网络的信息，试用期员工有淘汰可能。竞争成为氛围。她更是多次被上级和Hr暗示“不适合在这里待”“有可能留不下来”。&lt;/p&gt;
-&lt;p&gt;新的挑战中似乎杂有冷漠和恶意。上级安排她去整理部门所有岗位的工作进展。她去找同事们挨个询问工作内容，却被冷眼相待，得不到配合。工作因同事无法推进，却成为上级怀疑她工作能力的理由。&lt;/p&gt;
-&lt;p&gt;本应帮她融入职场的带教老师，也成为她职场求生的挑战之一。除了很少指导她，有时，带教老师原本正和别人有说有笑，看到她走近，脸色就变了。她拿着问题去请教，对方会反问她，新来的都已经会了，为什么她还不会。&lt;/p&gt;
-&lt;p&gt;想要开导她的父亲，建议她学习曾国藩的态度，劝她“挺过去就好了”。&lt;/p&gt;
-&lt;p&gt;她付出了更具体的自救努力。同一视频通话的好友提及，她向好友倾诉，自己曾付费找过两个Hr咨询自己的工作状况。在提及试用期的去留问题时，对方的回答都很消极，其中一位Hr建议她去找上级谈。她还找过心理咨询，得到建议“多找朋友聊聊”。&lt;/p&gt;
-&lt;p&gt;自救难以得到她想要的正反馈，好像被困在了一次次失败又重新挑战的关卡里。尽管在这之前，同样的努力让她的人生一路过关斩将，从高中到就业，走出了近乎完美的人生路径。&lt;/p&gt;
-&lt;p&gt;她仍主动寻求朋友的帮助以自救。据网络流传的她的备忘录自述，“每天睡不着，全身长痘”的她，和不同人电话，从对方口中确认自己的优秀。&lt;/p&gt;
-&lt;p&gt;12月14日，晚上21点，在一位自称同校好友发出的聊天记录里，许艺馨向其抱怨。她被同事指责说话太直白、被同事告状说自己工作计较，因而陷入自我怀疑“自私自我”“脆弱需要人”。她也控诉职场“险恶”“冷漠”。该好友不断安慰她，“正常职场大家还是好好干活的”。&lt;/p&gt;
-&lt;p&gt;12月19日，许艺馨又向一好友发起视频求助。两个小时里，她的表达“沉重、压抑、消极，围绕着‘狼性文化‘‘竞争与淘汰’‘社会化程度不高’，多次谈到‘压力’。”&lt;/p&gt;
-&lt;p&gt;据该好友在网上整理的文字回忆，视频中的她，面容暗淡，眼睛无神，脸上和身上都被压力逼出痘痘、疹子。她哭嚎着“怎么办”，还透露了长期的精神痛苦：入职以来，她经常半夜醒来；去外面吃饭，会觉得周围的一切“很嘈杂”。&lt;/p&gt;
-&lt;p&gt;除了哭泣，她还会在说话中途变得呆滞。她用手指把一缕头发卷起来，放在额前把玩，长久地沉默发呆，显露出一个崩溃边缘的人的状态。谈及职场求生的困难，她彻底否定自己：“我好蠢笨”“我没有学习能力”“我没有社交技巧”。&lt;/p&gt;
-&lt;p&gt;第二天，她又一次尝试自救，向职场中的“社会化”难题发起挑战：买咖啡分享给同事。&lt;/p&gt;
-&lt;p&gt;“我记得小的时候在天桥同情乞丐，昨天我分发瑞幸，发现人家都不要哈哈。”这些话写自12月21日周一早晨6点32分。在职场的新一周开始，她像写周报似回顾昨天的社交失败，并制定了新的自救计划。“我要真自救，要像田某某那样自律还得补齐我的社交能力，我的思考能力，才能受人尊重，才能获得一个好的生活。”&lt;/p&gt;
-&lt;p&gt;“我其实一直都没办法靠自己努力，我要靠外界，比如大学，我表现好了有人夸我……”终于挤入完美职场的她，否定了自己努力的天份，“从来不是一个靠自己努力能成功的人哈哈，全靠同学帮忙加自己努力。”&lt;/p&gt;
-&lt;p&gt;但她又强调自己必须努力，“社会从来没有正反馈，日子真的没有盼头，我还得持续不断地努力。”“你不努力有的是人把你挤下来。”&lt;/p&gt;
-&lt;p&gt;12月21日，人生的最后一个周一，她选择彻底退出挑战。&lt;/p&gt;
-&lt;p&gt;*应受访者要求，人物信息有适度模糊&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:b333059d-58e9-57c1-98f5-0f4948f50019</id>
-    <title>读宋史的赵大胖｜一位绝望的职场失意自杀者</title>
-    <updated>2026-12-25T18:01:56.000Z</updated>
-    <author>
-      <name>unknown</name>
-    </author>
-    <published>2026-12-25T18:01:56.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735319.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735319.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/c7f665821672608aa31bcbebbd10e5b852323fdfe3119fcae3c0f096afb6c94a.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;读宋史的赵大胖｜一位绝望的职场失意自杀者&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%AF%BB%E5%AE%8B%E5%8F%B2%E7%9A%84%E8%B5%B5%E5%A4%A7%E8%83%96" target="_blank"&gt;龅牙赵&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.25&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/6KuUUznLuL2UK-FaVN7P9Q" target="_blank"&gt;微信公众号-读宋史的赵大胖&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%AE%98%E5%91%98%E8%87%AA%E6%9D%80" target="_blank"&gt;官员自杀&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;北宋熙宁二年春，朝廷对于官员的考核期满，开始为那些干满了一个周期的官员重新调配工作。一个叫胡枚的官员，也到了重新分配的年限。&lt;/p&gt;
-&lt;p&gt;他此前的职务是吏部南曹，也就是在吏部负责审查官员的资格、以及官员考核材料的勘察工作。按照此前的分配规律，他这样的职务任期满了以后一般都是安排到路一级的监司工作，也就是负责转运、刑狱、仓储等工作，交通便利，工作时间相对自由。&lt;/p&gt;
-&lt;p&gt;胡枚平常工作也算是认真负责，在同事和领导心中印象也不错，他一直认为自己可以也能得到这样一个工作。&lt;/p&gt;
-&lt;p&gt;但是当分配结果下来之后，他吓了一跳，他被安排到兴元府当知府。&lt;/p&gt;
-&lt;p&gt;兴元府就是今天的陕西汉中，位置偏远，条件艰苦，而且这时候宋神宗正在跟西夏的李秉常闹别扭，经常在边境搞一些摩擦，兴元知府到时候还要负责战备物资的筹集和运输，工作肉眼可见的繁忙。&lt;/p&gt;
-&lt;p&gt;胡枚不想去，于是找了很多大臣求情，别人都不愿意帮他，最后，他找到了知枢密院事陈升之，也就是陈旭，为了避宋神宗赵顼名字的讳改成了现在这个名字。&lt;/p&gt;
-&lt;p&gt;陈升之还算是客气地接待了他，但是听说他的来意之后，当即表示了拒绝，理由是他现在这个位置，不方便推荐人，容易落一个朋党的名声。&lt;/p&gt;
-&lt;p&gt;胡枚很失望，叹了一口气说，兴元府实在是太远了，他是浙江人，家里非常穷，根本就没有路费去上任，如果一定要安排他去兴元府，只能把家里的两个女儿卖给人当奴婢筹钱了。&lt;/p&gt;
-&lt;p&gt;陈升之听到这样的话，非常鄙视，认为这根本不应该是一个知府级别的官员应该说出来的话，于是当场叫下人送汤。&lt;/p&gt;
-&lt;p&gt;所谓的汤，就是宋代流行的一种花果药材泡制的饮料，送汤一般就表示会客到此结束，该送客了。&lt;/p&gt;
-&lt;p&gt;胡枚接过汤以后并没有喝，而是像上坟一样，三奠于地，随后告辞。&lt;/p&gt;
-&lt;p&gt;陈升之被他的这一个奇怪举动惊骇到了，但是也不知道说什么好。&lt;/p&gt;
-&lt;p&gt;随后，胡枚便收拾行装回到浙江去等待兴元知府的位置空缺出来，在船上郁郁寡欢，于是拿起笔在船窗上写下了两句诗：&lt;/p&gt;
-&lt;p&gt;西梁万里何时到？&lt;/p&gt;
-&lt;p&gt;争似怀沙入九泉。&lt;/p&gt;
-&lt;p&gt;当天晚上，胡枚就溺死在汴水之中。&lt;/p&gt;
-&lt;p&gt;一个官员非正常死亡，朝廷开始追查原因，一度怀疑是被谋杀的，正准备一查到底，结果陈升之就把胡枚找他时候的反常言行说了出来，大家又看到了船窗上的诗句之后，才觉得，胡枚是真的因为仕途不顺和经济压力才投河自尽的。&lt;/p&gt;
-&lt;p&gt;至于胡枚为什么会被安排到这么偏远的地方去任职，可能有很大的原因，是他在吏部的时候因为工作问题得罪了同僚。&lt;/p&gt;
-&lt;p&gt;得罪同僚的原因，可能也是因为不能随波逐流，否则他这个岗位，是不可能存不下来钱的。&lt;/p&gt;
-&lt;p&gt;再说了，其实兴元知府也是一个肥差，一旦宋神宗和李秉常开战，兴元府每过一笔物资就有一笔油水，他这个做知府的很快就能赚得盆满钵满。&lt;/p&gt;
-&lt;p&gt;可能终究还是……不合群吧。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
     </source>
   </entry>
   <entry>
@@ -1121,23 +1328,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:44471552-6262-5e6f-976f-10646e186c90</id>
-    <title>國際太空站「棘手」連接器中斷了平安夜的太空漫步</title>
-    <updated>2026-12-25T04:22:15.000Z</updated>
-    <author>
-      <name>BBC 中文（待测试）</name>
-    </author>
-    <published>2026-12-25T04:22:15.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cr933qekv77wo/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="时政"/>
-    <content type="html">兩名太空人聖誕夜漂浮到艙外執行緊急任務，但無法斷開故障冷卻泵上的四根氨管中的一根。</content>
-    <source>
-      <title>BBC 中文（待测试）</title>
-      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:b0925450-caee-5e32-9504-028412f06a12</id>
     <title>梁杰财之死令我最难以释怀的一点</title>
     <updated>2026-12-25T04:14:25.000Z</updated>
@@ -1203,24 +1393,6 @@
       <title>BBC 中文（待测试）</title>
       <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
       <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:86916419-f759-5f6a-82e9-cfad71c1c50a</id>
-    <title>每日一语 2026.12.24</title>
-    <updated>2026-12-24T23:36:50.000Z</updated>
-    <author>
-      <name>unknown</name>
-    </author>
-    <published>2026-12-24T23:36:50.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735315.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;p&gt;Happy Christmas, We must outlive them all!&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/b04a4c7928d28e7f23f489ac792a6611f45c457aa4e73d3cd3f81e21caff5677.jpg" alt="" /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
     </source>
   </entry>
   <entry>
@@ -1315,40 +1487,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:09ac4822-f92a-5ac4-8772-703801519dfd</id>
-    <title>芯片管制新法案：“不会动用总统否决权”</title>
-    <updated>2026-12-24T21:20:18.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-24T21:20:18.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%96%B0%E6%B3%95%E6%A1%88-%E4%B8%8D%E4%BC%9A%E5%8A%A8%E7%94%A8%E6%80%BB%E7%BB%9F%E5%90%A6%E5%86%B3%E6%9D%83"/>
-    <category term="时政"/>
-    <content type="html">特朗普周四宣布，尽管他对国会通过的旨在限制美国微芯片出口的里程碑式法案有所保留，但他不会动用总统否决权。该法案可能会引发北京方面的反应。这位美国总统在接受美国全国广播公司（NBC）电话采访时表示:“我认为这是一项可能引发诸多问题的法案，但我还是会签署使其生效”。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:2a32574f-30bb-5a62-920b-ad10d594ccb0</id>
-    <title>法总统大选日期提前一周惹怒梅朗雄</title>
-    <updated>2026-12-24T21:15:44.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-24T21:15:44.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261224-%E6%B3%95%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89%E6%97%A5%E6%9C%9F%E6%8F%90%E5%89%8D%E4%B8%80%E5%91%A8%E6%83%B9%E6%80%92%E6%A2%85%E9%83%8E%E9%9B%84"/>
-    <category term="时政"/>
-    <content type="html">法国政府宣布将2027年总统选举提前一周举行，第一轮投票从原定的2027年4月18日调整至4月11日，第二轮则从5月2日提前至4月25日。有分析认为，这是为了避免第二轮投票与5月1日国际劳动节和其他活动发生冲突，这是法兰西第五共和国成立以来首次更改选举日期。梅朗雄表示，如此武断是无法接受的。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:baaee8b7-c9d5-5bff-950a-68f3ad92db6e</id>
     <title>（独家） 中国国防科技大学遭美列管12年本月仍採購英伟达管制產品</title>
     <updated>2026-12-24T19:02:44.000Z</updated>
@@ -1400,125 +1538,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:7cb21f6f-5422-5b1c-a0e8-4f9a01bcf870</id>
-    <title>【年终专题】胡平：母亲临终前嘱咐我，不要回中国……2026年度关注</title>
-    <updated>2026-12-24T17:30:50.000Z</updated>
-    <author>
-      <name>指南针成精</name>
-    </author>
-    <published>2026-12-24T17:30:50.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735261.html"/>
-    <category term="时政"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735261.html"&gt;&lt;img width="564" height="240" src="https://yunxiansy.github.io/yunxian-feeds/media/6752bb35cbba759fdd2d662d2b14895cd70988f6a1978a70dc98c3b73d434588.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
-
-
-
-
-&lt;/div&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;【年终专题】胡平：母亲临终前嘱咐我，不要回中国……2026年度关注&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%B8%AD%E5%9B%BD%E6%95%B0%E5%AD%97%E6%97%B6%E4%BB%A3" target="_blank"&gt;中国数字时代&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.24&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/404%E6%A1%A3%E6%A1%88%E9%A6%86" target="_blank"&gt;404档案馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;&lt;strong&gt;CDT编者按：2026年即将过去，中国数字时代为读者整理了年终专题，包括年度每日一语、年度404文章、年度敏感词、年度报告汇、年度人物等。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;本文是年终专题第6篇，下一篇是《年度播客》。&lt;/strong&gt;&lt;br /&gt;
-中国数字时代长期关注中国大陆的审查与抗争，但我们也留意到，墙内与墙外并非泾渭分明。一方面，中共大外宣遍及全球；另一方面，包括华人在内的全球民众也在戮力捍卫自由。为此，我们设立【CDT关注】栏目，旨在发掘并助推中国境外网络中反抗中共专制的努力，尤其是华人世界中勇敢的声音和行动。&lt;/p&gt;
-&lt;p&gt;2026年，中国数字时代【CDT关注】栏目共收录了59篇来自海外独立媒体等机构的报道。主题涵盖女性及性少数群体权利、跨国镇压及流亡者、历史记忆、言论自由、香港国安法、司法公正、政治体制、公共安全与问责、数字健康以及少数民族权利等。&lt;/p&gt;
-&lt;p&gt;其中，女性及性少数群体权利、跨国镇压及流亡者、历史记忆是报道最多的三个主题，分别有11篇、10篇和7篇报道。&lt;/p&gt;
-&lt;p&gt;这一年，我们看到，有人为了维护最基本的身体自主权，不得不与父权和公权力抗争；有人远离故土，却依然无法摆脱来自中国的政治压迫；有人试图保存一段历史、讲述一段亲身经历，却连纪念逝者的权利也被剥夺。&lt;/p&gt;
-&lt;p&gt;从身体到故土，从现实到历史，权力试图控制的不仅是人们当下的生活，还有人们选择如何生活、如何讲述过去的权利。&lt;/p&gt;
-&lt;p&gt;中国数字时代从上述三个主题中选取了八篇具有代表性的报道，与读者一同回顾2026年的【CDT关注】。&lt;/p&gt;
-&lt;h2&gt;一、父权与公权力夹击下的女性&lt;/h2&gt;
-&lt;p&gt;从山西和顺女硕士疑似被拐卖案，到深圳女性劝烟者遭警方强制“裸检”，再到失踪26年的北京女子孙美华被寻回，三起看似不同的事件，暴露出中国女性在父权与公权力双重压迫下的共同困境。&lt;/p&gt;
-&lt;p&gt;当女性的身体、自由与尊严遭到侵犯时，本应保护她们的公权力有时却成为她们寻求公正的另一重障碍。&lt;/p&gt;
-&lt;h3&gt;&lt;a href="https://chinadigitaltimes.net/chinese/724821.html"&gt;【CDT关注】水瓶纪元｜女硕士疑似被拐卖案：强奸不被起诉背后的沉重现实&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;2026年1月，山西和顺女硕士疑似被拐卖案再次引发舆论关注。&lt;/p&gt;
-&lt;p&gt;拥有硕士学历、患有精神疾病的卜某，在失踪13年后被家人寻回。失踪期间，她与当地村民张某军共同生活，并生育子女。然而，尽管外界对她是否遭到拐卖及长期性侵害提出诸多质疑，当地检察机关最终仍对张某军作出不起诉决定。&lt;/p&gt;
-&lt;p&gt;1月30日，独立媒体“水瓶纪元”发表调查报道，对案件背后的司法逻辑、基层治理以及精神障碍女性的权益保障问题进行了梳理。&lt;/p&gt;
-&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/fb0469c503c10ce883eb6c91c139388779f4ce3c8c57bf0a9b0272529474e4e8.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;文章封面照片&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;文章指出，该案揭示了司法实践中残酷的双重标准。虽然同村另外两人因偶尔的性侵被批捕，但作为长期非法同居者的张某军，却因“照顾”了卜某并解决了其生存问题而免于刑责，甚至连变卖亲生子女的行为也被定性为“民间送养”。&lt;/p&gt;
-&lt;p&gt;这起悲剧更彻底暴露了基层治理与社会救助体系的系统性失灵。事实上，当地公安、扶贫工作组和妇联早已知晓卜某的存在，却层层默许了这种非法同居关系，甚至将其作为扶贫对象加以“关怀”，而非及时查证身份并进行救助。当司法无法严惩“收留型强奸”，且公共福利体系无法有效覆盖流浪精障群体时，这些女性只能被迫依赖这种充满剥削的“家庭”来维持生存。如果不建立完善的强制报告制度和兜底救助方案，类似的悲剧依然无解。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h3&gt;&lt;a href="https://chinadigitaltimes.net/chinese/726918.html"&gt;【CDT关注】水瓶纪元｜深圳“裸检”风波：男权与警权夹击下的女性劝烟者&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;4月，微博博主小姬在深圳一处公交站台劝阻一名男子吸烟，双方随后发生冲突。然而，在小姬主动报警后，事情的发展却出乎她的意料。&lt;/p&gt;
-&lt;p&gt;4月29日，“水瓶纪元”发表报道，记录了小姬在派出所遭遇强制脱衣检查的经历。&lt;/p&gt;
-&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/dd9826c960038ea54cb3c0b0dfed80b17687b2686d78bd62be8fb72b17613fde.png" /&gt;&lt;/p&gt;
-&lt;p&gt;文章封面照片&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;小姬告诉水瓶纪元，在被带入执法办案中心前，没有人告知她违反了什么法律，没有进行登记签字等手续，也没有任何文书。她多次询问，得到的回答要么是“来的每个人都说自己没有犯法”，要么是“配合调查是公民的义务”。&lt;/p&gt;
-&lt;p&gt;小姬说，在安检室，看到陈某首先经过了普通的安检，“墙上有两个（示意的）巴掌印，所有人看着，他就趴在那检查了一下。”随即轮到她被搜身时，女警察要求她撅着屁股双手撑在墙上，催促她脱光衣服，“还让我把内裤脱了，脱到膝盖以下”。她和陈某及男警，此时只有一帘之隔，令她倍感羞辱。她不确定在她拉上帘子“裸检”时，陈某是否有同等待遇。小姬说，她还被要求摘掉隐形眼镜。作为1200度近视加散光患者，她多次表达摘下眼镜后自己无法视物，对方仍要求她摘除，并允许她给朋友打电话送来护理液和眼镜盒。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;事实上，女性在公共场所劝阻吸烟时遭遇辱骂、威胁甚至肢体冲突，并非孤立现象。在相关事件的网络讨论中，主动维护自身权益的女性也常常成为被污名化的对象。&lt;/p&gt;
-&lt;h3&gt;&lt;a href="https://chinadigitaltimes.net/chinese/731901"&gt;【CDT关注】自由娜拉｜北京女子孙美华失踪26年被寻回，山东曹县警方一度否认存在“拐卖”&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;9月8日，在民间寻亲志愿者的帮助下，失踪26年的北京女子孙美华终于与家人相认，并从山东省菏泽市曹县返回北京。&lt;/p&gt;
-&lt;p&gt;被发现时，孙美华与当地一名被称为“龙叔”的老人共同生活，她的精神状况已明显恶化，生活自理能力也明显下降。围绕她如何来到当地、是否曾遭到拐卖和虐待等问题，村民的说法、家属的质疑与警方的调查结论之间存在诸多矛盾。&lt;/p&gt;
-&lt;p&gt;9月18日，长期关注精神障碍女性权益的独立媒体“自由娜拉”发表报道，梳理了孙美华被寻回的过程。&lt;/p&gt;
-&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/b47b1e1a972cd213361d510fe2dc787f0293eaf53fbae6cabff38116021d4d28.png" /&gt;&lt;/p&gt;
-&lt;p&gt;文章封面截图&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;“龙叔”家另一位精神障碍女子“霞”的存在，加剧了“拐卖”质疑。两年前，她已在“初心”帮助下寻回陕西家人，网络消息称她被前夫拐卖到这里，嫁给“龙叔”侄子“小龙”，但人贩子与收买者显然均未被追究。“霞”先后生育一女一儿，寻亲成功后仍然留在这里生活。&lt;/p&gt;
-&lt;p&gt;知情人士称，8月底，面对网络举报，曹县公安曾对寻亲志愿者表示未发现“龙叔”对孙美华有拐卖、虐待、强迫卖淫等情形。而据多位村民透露，随着网络舆论发酵，近期当地警方曾将“龙叔”带走调查，但不确定是否采取强制措施。目前此事尚未有任何官方通报，而中国境内社交媒体网站上的相关讨论遭到大规模删除封禁。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h2&gt;二、离开中国，却未能摆脱中国的政治压迫&lt;/h2&gt;
-&lt;p&gt;对于许多中国政治流亡者而言，离开中国并不意味着获得完整的自由。他们可能从此无法回到故乡，无法与家人团聚，甚至无法在父母临终前见上最后一面。而对于新一代海外中国异议人士而言，即便身处自由社会，他们也依然面临来自中共当局的威胁与骚扰。&lt;/p&gt;
-&lt;h3&gt;&lt;a href="https://chinadigitaltimes.net/chinese/733979.html"&gt;【CDT关注】美国之音｜原声带：胡平｜母亲临终前嘱咐我：不要回中国&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;11月15日，&lt;a href="https://www.voachinese.com/a/roll-the-tape-huping-20261114/8223620.html" target="_blank"&gt;美国之音《原声带》栏目采访了流亡海外近四十年的胡平&lt;/a&gt;。这次采访不同于以往的时政评论，而是以胡平与母亲的关系为主线，通过母亲留下的数百封家书，回顾一个普通中国家庭半个多世纪以来受到政治运动、政治迫害和流亡生活影响的经历。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;2000年，流亡纽约的政治学者胡平收到来自成都的家信，87岁的母亲病重。胡平希望回到中国见母亲最后一面，中国当局拒绝了他的申请，而病榻上的母亲也给他写了一封信，叮嘱他不要回来。即使中国领馆允许你回来，我也不想让你回来，她写道，“我可信不过他们。”&lt;/p&gt;
-&lt;p&gt;为什么一位母亲在生命的最后时刻，宁愿不见自己唯一的儿子？答案藏在这个家庭半个多世纪的悲欢离合中。在纽约，胡平向我们打开了母亲留下的几百封家书。今天的《原声带》，我们不听胡平谈时政，只听一个儿子讲述他的母亲，命运如何被政治一再改写。政治依然横亘在他们中间。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;h3&gt;&lt;a href="https://chinadigitaltimes.net/chinese/730219.html"&gt;【CDT关注】追光者Pulse｜李老师：中共下台，我才能过上正常生活&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;7月30日，香港媒体“追光者Pulse HK News”刊出对“李老师不是你老师”（李颖）的独家专访——这是李老师首次“露半面”接受拍摄，也是他首次在台北举行的国际会议上向逾百人公开演讲。此前，李老师行事极为低调，鲜少露面，网上流传的照片大多是伪造的。但李老师觉得，或许是时候直面公众、直面恐惧了。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;他自嘲，自己俨如一个「行走中的跨境镇压博物馆」。中国人身处海外，也不能畅所欲言，极权以各种手段骚扰他的生活，而住在中国的父母，更是无法幸免。他举例，父母出远门，警察会要求「陪同」，跟父母有联络的人都会被监控，政府甚至威胁要断父母的养老金、亲戚朋友的孩子考大学或入党都会受影响。「在国内的压力就是方方面面的，因为我出去时还是个学生，所以他们无办法给我定什么经济犯罪」。&lt;/p&gt;
-&lt;p&gt;谈到父母，他语调一沉，还有更多不能公开的细节。家人被监控、成为人质，当然担心他们会被抓，父母觉得有压力，曾经劝他不要继续了，那个时候他的确想过放弃，「就在我下定决心不再做的那一天，我在国内的银行卡被封了，我就意识到已没有回头路了」。政权恐吓他，差点儿成功了，但他们从未想过，有些事情是适得其反，打压愈大、反抗愈大。&lt;/p&gt;
-&lt;p&gt;只有眼前路，没有身后身。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;h3&gt;&lt;a href="https://chinadigitaltimes.net/chinese/733678.html"&gt;【CDT关注】莽莽｜“窄门之后，仍是窄门”：签证收紧后，在日华人的去与留&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;与此同时，在国际政治关系日趋紧张的背景下，海外华人还面临着另一重困境：部分东道国不断收紧的移民政策，以及日益加剧的排外情绪。一些人因为中国国内政治与社会环境的恶化而选择离开。然而，他们逃离了一重困境，却不得不面对另一重困境。&lt;/p&gt;
-&lt;h2&gt;三、不被允许的历史记忆&lt;/h2&gt;
-&lt;p&gt;2026年，距离六四事件已过去37年。然而，在中国大陆，这段历史依然是不能被公开谈论的禁忌，甚至连遇难者家属一年一度的聚会也遭到当局阻挠。但在墙外，仍然有人通过音乐、影像、口述历史和文字记录，努力保存这段不被允许的历史记忆。&lt;/p&gt;
-&lt;p&gt;这一部分的价值不仅在于回顾历史，更在于呈现历史记忆与当下政治现实之间的联系：37年过去了，审查与压迫并未随着时间的流逝而结束。&lt;/p&gt;
-&lt;h3&gt;&lt;a href="https://chinadigitaltimes.net/chinese/724455.html?utm_source=chatgpt.com"&gt;【CDT关注】中国人权｜中国当局首次阻止天安门母亲年度聚会&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;1月16日，非政府组织“中国人权”（Human Rights in China，HRIC）受天安门母亲群体委托，发布了一篇&lt;a href="https://hrichina.substack.com/p/2026?r=2k7x28&amp;amp;utm_campaign=post&amp;amp;utm_medium=web&amp;amp;triedRedirect=true" target="_blank"&gt;文章&lt;/a&gt;，表示中国当局首次阻止了天安门母亲的年度聚会。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;我们天安门母亲群体一年一度的新春聚会遭到了政府的无理阻拦，第一次被禁止举行。&lt;/p&gt;
-&lt;p&gt;原定于2025年12月28日在北京崇文门一家餐厅举行迎新年以及中国最为重要的节日春节前的迎新春聚会。难属们在身体健康状况允许的情况下，只要通知到大家都会积极参加。&lt;/p&gt;
-&lt;p&gt;“六四”惨案是每个家庭心中永远无法抹去的伤痛。每年的聚会，大家的见面都会给每个与会难属带去暖意，让他们受伤的心灵得到来自难属之间相同命运的情感慰藉，然而就是这一充满人性的关怀，被政府公安没有任何法律依据约谈似的行政手段给取消了。&lt;/p&gt;
-&lt;p&gt;36年过去了，我们这个苦难的群体很多失去孩子的父母亲们带着他们的遗憾离开了人世，还有一些妻子、丈夫、参加签名的伤残者也因病离开了人世，从道义、人性的角度上来看，他们的离世对于他们来说是很残忍的。&lt;/p&gt;
-&lt;p&gt;当年独自带着幼小的孩子咬牙用自己的肩膀扛起抚养孩子重担的年轻妻子们也都成为60岁以上的老年人。就是这样的一个弱势群体，在决定举行2026年新春聚会时，我们不仅没有看到对1989年学运政府乱杀无辜的屠城行为有诚意地启动解决六四惨案的方案与我们对话，看到的却是政府公安滥用手中的公权，阻扰公民正当社交权利的冰冷现实！&lt;/p&gt;
-&lt;p&gt;……&lt;/p&gt;
-&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/b5476cd84f5ef71dc4069533abb7daec4f9836a78e34614a097f25a75e255515.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;2014难属新春聚会照片&lt;/p&gt;
-&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/f76d6d0a52ac581658e8f27ebca8f495a4bb4a808a720afe2089a9287ae173dc.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;2017年难属新春聚会照片&lt;/p&gt;
-&lt;p&gt;&lt;img alt="img" src="https://yunxiansy.github.io/yunxian-feeds/media/4d5dee6eb097bd263a015dd1a1333dd7667f773ecae26d86e81703e027fa962f.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;2025年难属新春聚会照片&lt;/p&gt;
-&lt;p&gt;公道与正义是站在我们这边的，我们不会放弃我们的尊严和公民的权利！&lt;/p&gt;
-&lt;p&gt;天安门母亲群体&lt;/p&gt;
-&lt;p&gt;2026年1月14日&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h3&gt;&lt;a href="https://chinadigitaltimes.net/chinese/728438.html?utm_source=chatgpt.com"&gt;【CDT关注】柴静｜天安门广场中弹台湾记者：我看到了最后一刻&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;今年6月，独立媒体人柴静采访了台湾资深记者徐宗懋。&lt;/p&gt;
-&lt;p&gt;1989年6月4日清晨，任职于台湾《中国时报》、时年31岁的记者徐宗懋，在北京天安门广场附近遭遇了一场改变其一生的枪击。子弹从他的后颈部射入，穿过喉咙并击碎了数颗牙齿，最终从口部穿出，使他当场陷入生命危险。尽管经过当地医院的全力抢救，他保住了性命，但这次重伤给他留下了终身无法治愈的残疾，包括左半身麻痹与右半身丧失温觉，伴随而来的则是无时无刻不在折磨着他的剧烈神经痛。&lt;/p&gt;
-&lt;p&gt;面对三十余年的肉体折磨，他并未陷入自怜，反而将这次幸存视为一项未竟的使命。在他看来，能在如此近距离的枪击下生还，本身就意味着某种生命的尊严与责任。他妥善保存了当年的采访记录、现场照片，还有一本20岁北京女学生的手写日记，并将余生的每一天都视为履行历史见证者使命的契机。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代中文版</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:74cadec1-43e8-54cf-91d0-db92963579a3</id>
     <title>美国军事干预威胁之下的古巴</title>
     <updated>2026-12-24T16:14:11.000Z</updated>
@@ -1567,23 +1586,6 @@
       <title>端传媒</title>
       <link rel="self" href="https://theinitium.com/rss/"/>
       <link rel="alternate" href="https://theinitium.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:289a7523-edff-54ca-ba64-76b9d5df5f67</id>
-    <title>中國「想你」路牌遭官媒批評  網紅打卡能否真正帶動旅遊？</title>
-    <updated>2026-12-24T11:11:04.000Z</updated>
-    <author>
-      <name>BBC 中文（待测试）</name>
-    </author>
-    <published>2026-12-24T11:11:04.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cm5yy5p1ry5eo/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="时政"/>
-    <content type="html">有旅遊學者及業界人士向BBC中文分析，這類文宣雖然受到質疑，但因容易吸引遊客打卡、製作成本低，仍有一定吸引力。不過，能否將短暫的網絡熱度轉化為長遠的旅遊收益，關鍵仍在於當地能否提供獨特的旅遊體驗。</content>
-    <source>
-      <title>BBC 中文（待测试）</title>
-      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
     </source>
   </entry>
   <entry>
@@ -1671,23 +1673,6 @@
       <title>自由亚洲电台 RFA 中文（待测试）</title>
       <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
       <link rel="alternate" href="https://rfa.org"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:318a05af-9f9b-59b6-a15d-2d5300fca9f5</id>
-    <title>新加坡快速公路爆追截 警察擊斃巴士司機</title>
-    <updated>2026-12-24T06:00:28.000Z</updated>
-    <author>
-      <name>BBC 中文（待测试）</name>
-    </author>
-    <published>2026-12-24T06:00:28.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cmwyyx38r314o/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="时政"/>
-    <content type="html">新加坡警察表示，事件中有45輛車受損，21人受傷送院治療，沒有生命危險。</content>
-    <source>
-      <title>BBC 中文（待测试）</title>
-      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
     </source>
   </entry>
   <entry>
@@ -2781,40 +2766,6 @@ https://shows.acast.com/initium-reports/20261223-the-death-of-melbourne-hungrypa
     <link rel="alternate" href="https://rfa.org/mandarin/podcasts/yataibaodao/2026/12/15/taipei-shanghai-city-forum/"/>
     <category term="时政"/>
     <content type="html">&lt;p&gt;第十七届台北上海双城论坛16日登场，上海市副市长卢山访团15日下午抵达台北松山机场，台北市副市长林奕华前往接机，与卢山一同踏出机场。机场外独派团体“台湾国”及“台湾基进”，与亲共政党“中华统一促进党”（统促党）互相叫阵。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/b3dd1487ab57e05d7345f12ef150da2f6a97c8ffbc1d9bdd5ab7fc739a691fdd.jpg" alt="亲共政党“中华统一促进党”拉红布条欢迎上海访团。" height="4284" width="1500" /&gt;&lt;figcaption&gt;亲共政党“中华统一促进党”拉红布条欢迎上海访团。&lt;/figcaption&gt;&lt;small&gt;(记者张平摄影)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;统促党拉起红布条“热烈欢迎上海市卢副市长率团莅临”，并高喊“欢迎欢迎，热烈欢迎”；台湾国与台湾基进则喊“台湾中国，一边一国”，现场情绪相当高昂，访团则是在双方叫阵声中快步上车。&lt;/p&gt;&lt;p&gt;台湾国理事长陈峻涵痛批台北市长蒋万安连任后随即公开表态反对台独，是为双城论坛铺路，并以两人名字设计为抗议标语：“蒋万安卢山真面目，谋统一国共论双城 ”。&lt;/p&gt;&lt;h4&gt;&lt;b&gt;台“基进党”：中国单方面限制让两岸交流陷低谷&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;台湾基进党主席王兴焕表示，台湾跟中国的交流陷入低谷，是因为中国单方面的限制，并非台湾不愿意去做真正的文化、民生、商业等等交流，而是中国政府设定了种种统战框架，并送利给国民党，”所以真正阻碍交流的是中国政府与中国国民党”。&lt;/p&gt;&lt;p&gt;台湾基进秘书长马依翔也指出，台北上海双城论坛已办16年，应该检视双城论坛为台北市民带来什么样的政治与市政红利，他呼吁台北市政府与国民党，把两岸交流的红利全部拿出来比较，看看是不是“统战获利的多、台湾获利的少”。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/7f257dad5ffc8c14cbf25d29f013cc66bc5a14a3e4430edca34a4350ecc9529f.jpg" alt="独派团体“台湾国”及“台湾基进”在机场外抗议双城论坛。" height="4284" width="1500" /&gt;&lt;figcaption&gt;独派团体“台湾国”及“台湾基进”在机场外抗议双城论坛。&lt;/figcaption&gt;&lt;small&gt;(记者张平摄)&lt;/small&gt;&lt;/figure&gt;&lt;h4&gt;&lt;b&gt;晚宴圆山饭店登场　蒋万安：有“圆山”中聚，更见“卢”山真面目&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;访团抵达后随即前往民生水资源再生厂智慧取水站参观，再前往台北市立动物园，探望今年来自上海动物园的小猫熊“乐乐”与“甜甜”。晚间访团赴圆山大饭店出席欢迎晚宴。&lt;/p&gt;&lt;p&gt;台北市长蒋万安在晚宴致词时表示，“今天我们有圆（缘）山中聚，更见到卢（庐）山真面目”。蒋万安指出，此次相聚意义不同，因为交出了漂亮成绩单，得到市民肯定与支持，才能有机会再次齐聚一堂，“我一定会坚定的向前走！”&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/5fe1903bee7f422afa1ce3babcca05ee0a3d6c0d0f4f63149ba6d94d48016406.jpg" alt="台北市长蒋万安致词。" height="1542" width="1500" /&gt;&lt;figcaption&gt;台北市长蒋万安致词。&lt;/figcaption&gt;&lt;small&gt;(记者张平摄)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;另外，蒋万安也提及，今年为台北市立动物园迁园40周年，台湾也迎来上海两只可爱的小猫熊，“非常欢迎上海的朋友常常来到台北走走，也顺道来动物园看看它们”。&lt;/p&gt;&lt;p&gt;最后，蒋万安谈到经典剧场作品《暗恋桃花源》，指出这部戏剧今年入选美国《纽约时报》近百年来最重要的 20 部剧场作品。蒋万安以这部戏内容核心“两个剧组交错登台、抢剧场、抢空地，最后彼此体谅与理解”来形容上海与台北无论如何遇到再难的课题都难不倒。&lt;/p&gt;&lt;h4&gt;&lt;b&gt;卢山：越来越多台湾人至上海落户，让我们亲上加亲&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;卢山致词一开始便代表上海市长朱忠明与上海市政府，向蒋万安与台北市同仁表示感谢，并表示，在晚宴开始前，便与蒋万安在外头欣赏美丽台北夜色。卢山说：“今天天公作美。我相信天公也许知道，雨不是这次会见的主题，这次的主题是走亲戚、探朋友、促合作。”&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/8c4e34b29b0bd0e69ffcb745e565b3fd25ad07e938921eb23132eb3f05760a71.jpg" alt="上海市副市长卢山致词。" height="1980" width="1500" /&gt;&lt;figcaption&gt;上海市副市长卢山致词。&lt;/figcaption&gt;&lt;small&gt;(记者张平摄)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;卢山表示，上海到台北其实非常“亲近”，坐飞机最快只需一个多小时，中午在上海吃小笼包，晚上就能到台北夜市品一杯奶茶，“真切的感受到上海、台北的一日生活圈的魅力”。另外，此行他也感受到“亲切”，并举例上海和台北有不少地名相同，如南京路、重庆路、成都路，“那个时候大家会觉得就像在自己的城市、在自己的家门口去闲逛、去漫步。”卢山更指出，双方都已把对方写入自己城市地名、菜单中，“这不是巧合，这是两岸同根同源的历史文化链接。”&lt;/p&gt;&lt;p&gt;最后，卢山指出最后一个感受“亲”，是走亲戚，越来越多的台湾朋友每年来到上海，有观光访问、洽谈交流、商务合作，“特别是很多台北的青年选择了在上海落户、创业、就业，他们携手上海的青年朋友一起筑梦、追梦”。他称，一对对跨越海峡的两岸新人，“更让我们亲上加亲”。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/795e9d0dc627729baaa585b300a414abc0bac41cd8e6869b481069e57e21cd9c.jpg" alt="台北市长蒋万安赠送“鹊跃福临”蓝鹊与蝴蝶兰瓷器摆饰给上海市副市长卢山。" height="1980" width="1500" /&gt;&lt;figcaption&gt;台北市长蒋万安赠送“鹊跃福临”蓝鹊与蝴蝶兰瓷器摆饰给上海市副市长卢山。&lt;/figcaption&gt;&lt;small&gt;(记者张平摄)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;双方致词后，蒋万安赠送“鹊跃福临”，为蓝鹊与蝴蝶兰瓷器摆饰，呼应“2026台北上海城市论坛”主视觉中展翅飞翔的蓝鹊意象。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/313cecad8ae5ea2ee9f9b9f9bc4cbc74b64ac6ee42a220f9026d9db70caae63e.jpg" alt="上海市副市长卢山致赠“上海之门”，为上海外滩的手绘珐琅釉面砖拼贴画。" height="1980" width="1500" /&gt;&lt;figcaption&gt;上海市副市长卢山致赠“上海之门”，为上海外滩的手绘珐琅釉面砖拼贴画。&lt;/figcaption&gt;&lt;small&gt;(记者张平摄)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;而卢山则向蒋万安致赠“上海之门－手绘珐琅釉面砖拼贴画”，以“石库门”为观景框，运用纯手绘珐琅釉面砖拼贴成画，将跨越三个世纪的上海城市地标融于一景。而以“门”相赠，寓意双城敞开交流之门、常来常往。&lt;/p&gt;&lt;h4&gt;&lt;b&gt;上海市台办主任和副主任皆未获准入境&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;这次上海市台办主任和副主任皆未获准入境，创下双城论坛举办以来，上海市台办正副主任均无法来台的首例。台湾的陆委会回应质疑表示，入出境许可是政府的主权行为，不需说明，这是世界通例。台湾人如被中方拒绝入境，中方同样不会说明理由。&lt;/p&gt;&lt;p&gt;陆委会日前曾说明，自中国2024年发布《关于依法惩治“台独”顽固分子分裂国家、煽动分裂国家犯罪的意见》（惩独22条）后，对两岸交流互动造成负面影响，加上中国对台湾的跨国镇压事件层出不穷，因此原则上不再允许中国各地台办正副主任来台。不过，若经台商协会推荐、海基会审认，再由陆委会综合考量，仍有例外核准的机制。&lt;/p&gt;&lt;p&gt;双城论坛是目前两岸层级最高的官方交流平台，由台北与上海轮流主办。今年是台北市长蒋万安连任后首次在台北举行，因此格外受到关注，吸引大批媒体采访，包括之前较少出现的外媒。 &lt;/p&gt;</content>
-    <source>
-      <title>自由亚洲电台 RFA 中文（待测试）</title>
-      <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
-      <link rel="alternate" href="https://rfa.org"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:c2023a8c-15f1-5440-88b3-c2824d237b23</id>
-    <title>特朗普盼美国原油运往中国加工 北京能源采购陷两难</title>
-    <updated>2026-12-15T05:00:31.000Z</updated>
-    <author>
-      <name>自由亚洲电台 RFA 中文（待测试）</name>
-    </author>
-    <published>2026-12-15T05:00:31.000Z</published>
-    <link rel="alternate" href="https://rfa.org/mandarin/zhengzhi/waijiao/2026/12/15/us-china-crude-oil-purchases-trump-xi-jinping-g20-summit-trade-war/"/>
-    <category term="时政"/>
-    <content type="html">&lt;p&gt;美国总统特朗普本周一（12月14日）在佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会上表示，正寻求与北京达成一项石油交易，将美国原油运往中国炼制。美国对华原油出口已中断近两年。&lt;/p&gt;&lt;p&gt;美国能源信息署11月30日公布的最新数据显示，2023年4月，美国向中国出口原油3141万桶，2024年12月降至约205万桶。去年1月和2月分别出口约416万桶，此后直至今年9月，未见美国向中国出口原油的记录。&lt;/p&gt;&lt;p&gt;中国进口原油除了国有企业加工，民营企业也是买家。在中国，山东是地方炼油企业较为集中的省份，这些地方性炼油厂业内简称“地炼”。过去几年，当地不少民营炼油厂靠采购廉价伊朗原油维持利润。&lt;/p&gt;&lt;p&gt;据中国能源市场调查机构隆众资讯12月10日测算，山东独立炼厂使用常减压装置加工原油，每吨亏损462元人民币。近几个月，山东部分炼油企业买不到足够的伊朗低价原油，转向伊拉克等国采购，进货成本增加。&lt;/p&gt;&lt;h4&gt;&lt;b&gt;伊朗低价原油减少 山东地炼面临亏损压力&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;山东菏泽一民营地方炼油企业负责人孙先生15日告诉自由亚洲电台：“说实话，现在各家企业都在精打细算。伊朗低价油少了以后，山东转去买伊拉克和中东的油，每吨加工已经处于微亏状态。美国原油虽然品质好，但从墨西哥湾运过来海运费太高，如果不免关税、也没有明显的折让，单纯靠市场价买回来在国内卖汽柴油，地炼很难接得住。”&lt;/p&gt;&lt;p&gt;特朗普14日主持G20峰会首场全体会议时，称赞中国的炼油设施，希望与中国国家主席习近平达成协议。他说，把美国原油运到中国炼制，对两国都是一笔好买卖。&lt;/p&gt;&lt;p&gt;坐在特朗普身旁的习近平随后发言，呼吁各国扩大贸易合作，但没有回应特朗普的这项提议。&lt;/p&gt;&lt;p&gt;中国海关总署12月8日公布，今年前11个月，中国进口原油约4.5亿吨。其中11月份进口约5031万吨，比10月份增加近两成，日均进口量创今年2月以来新高。&lt;/p&gt;&lt;p&gt;山东能源行业专家许先生接受本台采访时说，山东各家炼油厂能否大量加工美国原油，要看当初建厂时采用什么设备。&lt;/p&gt;&lt;p&gt;许先生说：“从技术上讲，国内大型沿海炼厂加工美国轻质页岩油完全没问题，但传统地炼的设备主要是按中东、俄罗斯重质油设计的，直接大规模替换会导致部分装置闲置、折旧成本上升。这笔买卖要算得过来，关键看两点：双边关税能不能免掉，以及政策上会不会放开保税来料加工和成品油出口配额。”&lt;/p&gt;&lt;p&gt;据路透社11月19日报道，去年中国进口的原油中，13.6%来自伊朗。今年早些时候，部分伊朗原油每桶比布伦特原油便宜10至11美元。随着伊朗原油供应减少，中国地方炼油企业从9月至11月中旬已采购约3000万至4000万桶伊拉克原油，还从巴西、加拿大等国采购原油。&lt;/p&gt;&lt;p&gt;据隆众资讯12月10日公布的数据，山东独立炼厂当周每吨原油采购成本比前一周下降329元人民币，但炼油产品销售收入减少346元，常减压装置每吨炼油亏损扩大17元。&lt;/p&gt;&lt;p&gt;&lt;b&gt;石油采购成谈判筹码？&lt;/b&gt;&lt;/p&gt;&lt;p&gt;特朗普与习近平定于当地时间15日晚在迈阿密共进晚餐。两国现行贸易休战安排将于明年1月10日到期。&lt;/p&gt;&lt;p&gt;中国经贸与国际关系学者殷先生对本台说：“特朗普在这个时间点抛出石油合作，明显是想把能源当成接下来美中经贸谈判的筹码，顺便挤压俄罗斯和伊朗的出口空间。对我国来说，如果美方愿意在关税上做出对等让步，适当恢复采购美国原油作为贸易平衡手段是有可能的，但肯定不会完全替代现有的多元进口渠道，因为能源安全这根绳太重要了。”&lt;/p&gt;&lt;p&gt;早在特朗普第一个总统任期内，美国就要求中国增加采购能源产品。2020年1月15日，美中两国在华盛顿签署第一阶段经贸协议。根据协议，中国承诺以2017年的采购额为基数，在2020年和2021年两年内合计增购至少524亿美元的美国能源产品，包括原油、液化天然气及煤炭等。&lt;/p&gt;&lt;h4&gt;&lt;b&gt;北京顾虑能源受制于美国&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;旅美经济学者程晓农对本台表示，特朗普选择此时向中国推销原油，与伊朗对华石油供应减少有关。他认为，中国对原油的需求并未大幅下降，北京需要寻找新的进口来源。&lt;/p&gt;&lt;p&gt;程晓农说，俄罗斯短期内难以大幅增加对华原油供应，美国原油因而成为中国可以考虑的替代来源。不过，北京也担心将来在能源供应上受制于美国。&lt;/p&gt;&lt;p&gt;他说：“这里面的教训是说，两个对手国家，两个敌对国家，其中一个国家是不能靠那个国家提供战略资源来维持生存的。因为那等于是能源是命脉。我不能把命脉交到敌人手里头。所以中国也不想买美国的原油，问题是特朗普抓住这个机会了。”&lt;/p&gt;&lt;p&gt;程晓农表示，北京可能少量采购美国原油，以备不时之需。他说：“那中国现在就是两难啊！不要也不太好，要了也不太好，都不好。这涉及到中国的能源安全问题了啊！其实习近平上一次访美已经初步答应进口美国原油了。”&lt;/p&gt;&lt;p&gt;美国准备向中国出口多少原油，什么时候起运，炼成的汽油、柴油卖到哪里？特朗普都没有交代。对此，路透社询问白宫，美国政府将如何说服本国私营石油企业向中国供油。白宫没有进一步说明，只请记者参阅特朗普当天的讲话。&lt;/p&gt;</content>
-    <source>
-      <title>自由亚洲电台 RFA 中文（待测试）</title>
-      <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
-      <link rel="alternate" href="https://rfa.org"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:9e10dcf3-99b3-5612-a0c5-bfc52d56756a</id>
-    <title>美国与越、印完成贸易谈判 分析指G20回归经济中心</title>
-    <updated>2026-12-15T01:30:48.000Z</updated>
-    <author>
-      <name>自由亚洲电台 RFA 中文（待测试）</name>
-    </author>
-    <published>2026-12-15T01:30:48.000Z</published>
-    <link rel="alternate" href="https://rfa.org/mandarin/yataibaodao/2026/12/15/g20-tradeagreement-indai-vietnan/"/>
-    <category term="时政"/>
-    <content type="html">&lt;p&gt;在二十国集团（G20）迈阿密峰会首日下午，美国与越南、印度分别签署联合声明，宣布贸易协定谈判实质完成。&lt;/p&gt;&lt;p&gt;特朗普与越共中央总书记、国家主席苏林14日在峰会上签署联合声明。白宫说，协定最终敲定后，越南将取消对几乎所有美国工业品和农产品的关税，包括部分汽车、医疗器械和乳制品，并接受美国汽车的安全与排放标准，以利美国肉类和乙醇进口。&lt;/p&gt;&lt;p&gt;白宫当天公布的文件未列出美国对越南商品的最终税率。越方也确认，两国须完成各自的国内程序，再正式签署和实施协定。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/c5ae066e624015a626bc9303cfa32aa26c6d0b4234a519b6f7efb349ec282a5c.jpg" alt="美国总统特朗普与越南国家主席​​苏林在G20峰会期间签署贸易协定。" height="2656" width="1500" /&gt;&lt;figcaption&gt;美国总统特朗普与越南国家主席​​苏林在G20峰会期间签署贸易协定。&lt;/figcaption&gt;&lt;small&gt;(Jonathan Ernst/REUTERS)&lt;/small&gt;&lt;/figure&gt;&lt;h4&gt;&lt;b&gt;美、印贸易协议首阶段完成&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;稍后，美国贸易代表葛里尔和印度商务及工业部长戈亚尔也签署联合声明，宣布临时贸易协定谈判已实质完成。仪式在特朗普与印度总理莫迪见证下进行。这项临时协定是美印更广泛贸易谈判的第一阶段成果。&lt;/p&gt;&lt;p&gt;特朗普在签署仪式上谈及与莫迪的关系时说，两人之间的信任一直存在，但协议一直到最近才谈成。&lt;/p&gt;&lt;p&gt;葛里尔说，印度承诺取消或降低对美国工业品和多种农产品的关税。印方则表示，已为乳制品、肉类等敏感产业保留保护措施。美方此前提出，若达成协议，对印度商品的一项拟议关税可降至17%。当天公布的联合声明未列出最终税率或生效日期。印度商务及工业部表示，协定须待最终文本签署并完成国内法律程序后才会生效。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/71b920889752367170d21435c65301705ad2eb47e480cfea72e2862b1b2ed89e.jpg" alt="美国总统特朗普和印度总理莫迪在G20峰会上签署贸易协议。" height="2288" width="1500" /&gt;&lt;figcaption&gt;美国总统特朗普和印度总理莫迪在G20峰会上签署贸易协议。&lt;/figcaption&gt;&lt;small&gt;(Jonathan Ernst/REUTERS)&lt;/small&gt;&lt;/figure&gt;&lt;h4&gt;&lt;b&gt;学者：美国主导G20重回经济议题&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;佛罗里达国际大学国防与国家安全研究事务副教务长布莱恩·丰塞卡（Brian Fonseca）接受本台采访表示，这些行动展现美国试图让G20回归其最初的定位，也就是让它重新成为一个以经济为核心的论坛。&lt;/p&gt;&lt;p&gt;“过去几年，G20的议题逐渐超越经济范畴，开始关注全球贫困、全球冲突和气候等社会经济议题。这并不是说这些议题与经济没有交集，但我认为，由美国主导制定的这次议程，更加聚焦于经济增长、人工智能、科技监管，当然还有能源供应”，丰塞卡说。&lt;/p&gt;&lt;p&gt;中华战略暨兵棋研究协会理事长黄介正也分享了相似的观点，他认为总体来讲来讲，从过去大家都承认的全球化，到现在“碎片化”的国际贸易发展历程，中美双方、乃至于各国如何各自保卫自己的利益，“我觉得这个是一个重点”。 &lt;/p&gt;&lt;h4&gt;&lt;b&gt;美、土重谈F-35战机军售&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;特朗普下午也与土耳其总统埃尔多安会谈。他会后说，土耳其希望购买F-35及F-16战机，美土仍在谈判。特朗普称，安卡拉已就处理俄制S-400防空系统达成安排，为美国出售F-35创造可能的条件，但未说明这些系统将如何处置。土耳其2019年购入S-400后，美方于是将土耳其移出F-35供售许可名单。埃尔多安办公室说，他对重返该项目的谈判进展表示满意。&lt;/p&gt;&lt;p&gt;俄乌战争也是下午记者追问的议题。首场会议上，俄罗斯总统普京通过视频为俄方立场辩护，法国总统马克龙、英国首相伯纳姆等敦促他结束战争。未获邀出席峰会的乌克兰总统泽连斯基下午发文，感谢在会上声援乌克兰的领导人。特朗普在与苏林见面时回应记者说，结束战争需要俄乌双方参与。&lt;/p&gt;&lt;p&gt;14日晚，特朗普在棕榈滩的海湖庄园设宴招待与会领导人，也邀请科技界重量级人士。特朗普说，特斯拉首席执行官马斯克将出席。其他来宾名单还包括苹果董事长蒂姆·库克及OpenAI首席执行官萨姆·奥尔特曼。&lt;/p&gt;&lt;h4&gt;&lt;b&gt;峰会15日落幕 特朗普再会习近平&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;按白宫公布的美东时间行程，特朗普15日下午4时举行记者会说明成果，之后5时30分与习近平举行晚宴。&lt;/p&gt;&lt;p&gt;特朗普12月10日已公开表示会延长美中贸易休战。截至14日晚，两国尚未共同公布展延期限或条件。特朗普当天上午提出将美国原油运往中国炼制，也未公布合作细节。美方官员此前说，双方预计会谈到稀土供应链，但是否会谈及台湾和人工智能等议题仍待确认。&lt;/p&gt;</content>
     <source>
       <title>自由亚洲电台 RFA 中文（待测试）</title>
       <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
