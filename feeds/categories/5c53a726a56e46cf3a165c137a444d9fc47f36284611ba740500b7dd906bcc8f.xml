@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:57a556ca-6e33-5fdf-9728-6129eac03c87</id>
   <title>时政 — Feeds</title>
-  <updated>2027-01-01T02:36:29.000Z</updated>
+  <updated>2027-01-01T12:03:30.000Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -10,6 +10,281 @@
   <link rel="self" type="application/atom+xml" href="https://yunxiansy.github.io/yunxian-feeds/feeds/categories/5c53a726a56e46cf3a165c137a444d9fc47f36284611ba740500b7dd906bcc8f.xml"/>
   <link rel="alternate" type="text/html" href="https://yunxiansy.github.io/yunxian-feeds/"/>
   <subtitle>Distinct stored items belonging to 时政</subtitle>
+  <entry>
+    <id>urn:uuid:b642d749-554e-5119-a3b6-1341947f119f</id>
+    <title>印控克什米尔特大雪崩已确认31人丧生，尚有26人下落不明</title>
+    <updated>2027-01-01T12:03:30.000Z</updated>
+    <author>
+      <name>瑞迪</name>
+    </author>
+    <published>2027-01-01T12:03:30.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20270101-%E5%8D%B0%E6%8E%A7%E5%85%8B%E4%BB%80%E7%B1%B3%E5%B0%94%E7%89%B9%E5%A4%A7%E9%9B%AA%E5%B4%A9%E5%B7%B2%E7%A1%AE%E8%AE%A431%E4%BA%BA%E4%B8%A7%E7%94%9F%EF%BC%8C%E5%B0%9A%E6%9C%8926%E4%BA%BA%E4%B8%8B%E8%90%BD%E4%B8%8D%E6%98%8E"/>
+    <category term="时政"/>
+    <content type="html">2027年元旦，印度救援人员仍在在印控克什米尔一处偏远村庄搜救12月27日晚特大雪崩的可能幸存者。 法新社元月1日发自印度斯利那加的消息引述当地不同消息来源报道，目前已知有至少31人丧生，另有26人下落不明。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f80c3b2f-d668-556f-9f75-4a0f4019fb3b</id>
+    <title>俄乌新年停火第二天 双方互控违反协议</title>
+    <updated>2027-01-01T11:44:31.000Z</updated>
+    <author>
+      <name>娜塔莎</name>
+    </author>
+    <published>2027-01-01T11:44:31.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20270101-%E4%BF%84%E4%B9%8C%E4%BA%92%E6%8C%87%E8%BF%9D%E5%8F%8D%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE"/>
+    <category term="时政"/>
+    <content type="html">美联社与路透社报道，乌克兰和俄罗斯周五互相指责对方违反新年停火协议，双方称在停火期间发生数千起无人机袭击和炮击事件。不过，目前没有传出大规模空袭的消息。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4cf09e14-80db-54d3-a7b5-0d5026d925e6</id>
+    <title>以军袭击加沙致15人死亡，包括两名儿童</title>
+    <updated>2027-01-01T11:39:36.000Z</updated>
+    <author>
+      <name>娜塔莎</name>
+    </author>
+    <published>2027-01-01T11:39:36.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20270101-%E4%BB%A5%E5%86%9B%E8%A2%AD%E5%87%BB%E5%8A%A0%E6%B2%99%E8%87%B415%E4%BA%BA%E6%AD%BB%E4%BA%A1%EF%BC%8C%E5%8C%85%E6%8B%AC%E4%B8%A4%E5%90%8D%E5%84%BF%E7%AB%A5"/>
+    <category term="时政"/>
+    <content type="html">加沙地带救援部门表示，周五，以色列军队在加沙地带发动空袭和炮击，造成至少15人死亡，其中包括两名儿童。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b7989e8e-32b2-5679-8186-3b4e43247944</id>
+    <title>這一週，不漏讀： 特朗普攪動的歲末</title>
+    <updated>2027-01-01T11:00:00.000Z</updated>
+    <author>
+      <name>端傳媒編輯部</name>
+    </author>
+    <published>2027-01-01T11:00:00.000Z</published>
+    <link rel="alternate" href="https://theinitium.com/20260101-weekly/"/>
+    <category term="时政"/>
+    <content type="html">&lt;div&gt;&lt;div&gt;這一週，美軍空襲古巴，特朗普稱台灣「就是中國」，並再度調高對加拿大汽車關稅。俄烏則在新年短暫停火、交換戰俘，但和平仍未到來。無需擔心沒時間跟上新聞——每逢東亞時間週一、週五，定時開啟端周報，我們帶你快速掌握近期的新聞關鍵時刻。&lt;br /&gt;&lt;br /&gt;每份周報當中，端傳媒圖片編輯為我們精選數張全球新聞攝影作品，捕捉未及納入報導的事件瞬間。今天的題圖來自美聯社攝影記者Alberto Pezzali：2027年1月1日，英國倫敦施放煙火點亮夜空慶祝新年。&lt;/div&gt;&lt;/div&gt;&lt;hr /&gt;&lt;h2&gt;本周速遞要點｜Whatsnew Summary&lt;/h2&gt;&lt;h2&gt;&lt;strong&gt;☁&lt;/strong&gt;國際焦點&lt;/h2&gt;&lt;h3&gt;&lt;a href="https://theinitium.com/20261230-whatsnew-us-cuba-airstrikes-next-step/"&gt;&lt;strong&gt;美軍空襲古巴：特朗普與魯比奧要的是什麼？&lt;/strong&gt;&lt;/a&gt;&lt;/h3&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/b1f557744a51326a9786b3618adafbb894d64b4a4e4c3a63997c1279faa94bd2.jpg" alt="這一週，不漏讀： 特朗普攪動的歲末" /&gt;&lt;p&gt;12月28日，美國總統特朗普下令轟炸古巴哈瓦那海軍造船廠，聲稱古巴的無人機與飛彈計畫對美國本土構成直接威脅，但未公開足以佐證的情報。這是美國自1961年豬灣事件以來對古巴最重大的軍事行動。古巴隨即切斷與美國外交關係，中俄及多個拉美國家譴責美方違反國際法。&lt;/p&gt;&lt;p&gt;分析指出，國務卿魯比奧作為古巴裔美國人，是此次行動的關鍵推手，其政治生涯兩大抱負——推翻古巴政權與入主白宮——在此役中高度交織。副總統萬斯缺席記者會，凸顯兩人路線分歧，也為2028年共和黨總統初選埋下伏筆。亦有學者警告，美國以潛在攻擊性武器為由出兵，可能被中國援引於台灣問題之上。更多內容請點擊標題入內閱讀。&lt;/p&gt;
+&lt;div&gt;
+            
+            &lt;div&gt;
+                
+                    &lt;div&gt;
+                        &lt;a href="https://theinitium.com/plans/"&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/9d4ddb50ba5e559c935c28ad00428e0a163fcdbcafac6285356e50374f4e2885.png" alt="這一週，不漏讀： 特朗普攪動的歲末" /&gt;&lt;/a&gt;
+                    &lt;/div&gt;
+                
+                
+                    &lt;div&gt;
+                    
+                    
+                        &lt;a href="https://theinitium.com/plans/"&gt;
+                            查看年度回顧
+                        &lt;/a&gt;
+                        
+                    &lt;/div&gt;
+                
+            &lt;/div&gt;
+        &lt;/div&gt;</content>
+    <source>
+      <title>端传媒</title>
+      <link rel="self" href="https://theinitium.com/rss/"/>
+      <link rel="alternate" href="https://theinitium.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:997e89ca-5b6d-507f-a135-fe85233a33c4</id>
+    <title>习近平2026年的年终讲话，法媒从地缘政治与宏观经济的视角解读... ...</title>
+    <updated>2027-01-01T10:25:32.000Z</updated>
+    <author>
+      <name>夏榕</name>
+    </author>
+    <published>2027-01-01T10:25:32.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20270101-%E4%B9%A0%E8%BF%91%E5%B9%B32026%E5%B9%B4%E7%9A%84%E5%B9%B4%E7%BB%88%E8%AE%B2%E8%AF%9D%EF%BC%8C%E6%B3%95%E5%AA%92%E4%BB%8E%E5%9C%B0%E7%BC%98%E6%94%BF%E6%B2%BB%E4%B8%8E%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E%E7%9A%84%E8%A7%86%E8%A7%92%E8%A7%A3%E8%AF%BB"/>
+    <category term="时政"/>
+    <content type="html">大家好，新年快乐！2027元旦《费加罗报》国际版关注，中国国家主席习近平在12月31日的年终讲话中，盛赞了11月在中国举行的与美国总统特朗普和俄罗斯总统普京举行的“历史性”峰会的成果，也就是在峰会结束时发表了和平宣言。与此同时《回声报》的国际版则从习近平讲话中分析中国的经济前景。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:bc32b0ed-caf1-5f78-9464-f480fece9ec1</id>
+    <title>英國18歲或以下終身禁煙令元旦日實施</title>
+    <updated>2027-01-01T09:25:56.000Z</updated>
+    <author>
+      <name>BBC 中文（待测试）</name>
+    </author>
+    <published>2027-01-01T09:25:56.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="时政"/>
+    <content type="html">從2027年元旦日起，英國任何年滿18歲的人士，今後都無法合法購買香煙或煙草，政府旨在以此培育無煙一代。</content>
+    <source>
+      <title>BBC 中文（待测试）</title>
+      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5524443d-aaf7-5035-87aa-81cae830082a</id>
+    <title>赖清德元旦谈话吁维持台海和平现状</title>
+    <updated>2027-01-01T09:08:37.000Z</updated>
+    <author>
+      <name>娜塔莎</name>
+    </author>
+    <published>2027-01-01T09:08:37.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20270101-%E8%B5%96%E6%B8%85%E5%BE%B7%E5%85%83%E6%97%A6%E8%B0%88%E8%AF%9D%E5%90%81%E7%BB%B4%E6%8C%81%E5%8F%B0%E6%B5%B7%E5%92%8C%E5%B9%B3%E7%8E%B0%E7%8A%B6"/>
+    <category term="时政"/>
+    <content type="html">台湾总统赖清德周五发表元旦谈话，呼吁维护台海和平与现状；就在前一天，中国国家主席习近平则再次呼吁和平统一。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:3c1043d6-9caa-5f43-8065-56ef37cd81ee</id>
+    <title>歡迎2027！全球各地用煙火與希望迎接新年</title>
+    <updated>2027-01-01T08:32:28.000Z</updated>
+    <author>
+      <name>BBC 中文（待测试）</name>
+    </author>
+    <published>2027-01-01T08:32:28.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/c6lyyglkr95mo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="时政"/>
+    <content type="html">隨著紐西蘭奧克蘭天空塔的煙火綻放，全球各地接力迎接2027年的到來。BBC中文整理了數個全球城市的跨年畫面，看看世界各地的人民是如何告別2026，迎接新的一年。</content>
+    <source>
+      <title>BBC 中文（待测试）</title>
+      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:33d92a97-e4af-5033-9015-7fd7aeb27879</id>
+    <title>日本首相在新年之际引用中国儒家经典原文强调每天更新自我</title>
+    <updated>2027-01-01T07:46:50.000Z</updated>
+    <author>
+      <name>东京特约记者 楚良一</name>
+    </author>
+    <published>2027-01-01T07:46:50.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20270101-%E6%97%A5%E6%9C%AC%E9%A6%96%E7%9B%B8%E5%9C%A8%E6%96%B0%E5%B9%B4%E4%B9%8B%E9%99%85%E5%BC%95%E7%94%A8%E4%B8%AD%E5%9B%BD%E5%84%92%E5%AE%B6%E7%BB%8F%E5%85%B8%E5%8E%9F%E6%96%87%E5%BC%BA%E8%B0%83%E6%AF%8F%E5%A4%A9%E6%9B%B4%E6%96%B0%E8%87%AA%E6%88%91"/>
+    <category term="时政"/>
+    <content type="html">日本首相高市早苗在2027年1月1日元旦，在自己的社交媒体X上发文并引用中国儒家经典表示：“不会停止前进的步伐，将继续不断挑战。”</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:31fab2f1-83cf-5f5c-9614-352cd5d0fe42</id>
+    <title>港府唱好经济增长 港人未见红利先迎新一年加价潮</title>
+    <updated>2027-01-01T07:38:46.000Z</updated>
+    <author>
+      <name>香港特约记者 麦燕庭</name>
+    </author>
+    <published>2027-01-01T07:38:46.000Z</published>
+    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20270101-%E6%B8%AF%E5%BA%9C%E5%94%B1%E5%A5%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF-%E6%B8%AF%E4%BA%BA%E6%9C%AA%E8%A7%81%E7%BA%A2%E5%88%A9%E5%85%88%E8%BF%8E%E6%96%B0%E4%B8%80%E5%B9%B4%E5%8A%A0%E4%BB%B7%E6%BD%AE"/>
+    <category term="时政"/>
+    <content type="html">香港特首李家超在新一年贺词，一再强调香港经济增长势头强劲，但港人未感受经济红利，却先在新一年面对多项公共事业及交通服务带起的新一轮加价潮。港府除了批准多项公共服务加价，本身亦上调部分收费，且未见就此推出新的纾困措施以协助基层应付百物腾贵的新一年。有评论更预计，以港府现时的经济及规划，难望会「派钱」以刺激经济。</content>
+    <source>
+      <title>法国国际广播电台 RFI 中文（待测试）</title>
+      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
+      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e3fed652-4f37-5fb9-9344-2f53d8412e2d</id>
+    <title>廣州法院宣告恆大地產破產</title>
+    <updated>2027-01-01T06:25:28.000Z</updated>
+    <author>
+      <name>BBC 中文（待测试）</name>
+    </author>
+    <published>2027-01-01T06:25:28.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="时政"/>
+    <content type="html">去年8月，集團創始人許家印被深圳法院判處無期徒刑。是次再有旗下地產子公司被宣告破產，亦象徵該房地產巨頭帝國走向瓦解。</content>
+    <source>
+      <title>BBC 中文（待测试）</title>
+      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8ac17aff-49f9-5e97-a03e-17357a504333</id>
+    <title>美國為何禁止銷售中國汽車？</title>
+    <updated>2027-01-01T06:00:16.000Z</updated>
+    <author>
+      <name>BBC 中文（待测试）</name>
+    </author>
+    <published>2027-01-01T06:00:16.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="时政"/>
+    <content type="html">美國禁止中國汽車在美銷售至2042年，稱保護本土產業免於「滅絕級」威脅。北京批評保護主義，此舉或加劇美中關係緊張？</content>
+    <source>
+      <title>BBC 中文（待测试）</title>
+      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:fe6845b7-3893-51e8-ab13-f0a2c1ecd10b</id>
+    <title>演員興訴稱《GTA 6》角色與自己相似</title>
+    <updated>2027-01-01T05:14:28.000Z</updated>
+    <author>
+      <name>BBC 中文（待测试）</name>
+    </author>
+    <published>2027-01-01T05:14:28.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/c60rr5rgkqr2o/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="时政"/>
+    <content type="html">一名演員起訴《俠盜獵車手6》（GTA 6）的製作方，稱該遊戲其中一個角色的形像與自己高度相似。</content>
+    <source>
+      <title>BBC 中文（待测试）</title>
+      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:109338ed-668f-52d3-a27a-9df6aba9a079</id>
+    <title>從 Gucci 到 Lululemon：老闆失言如何損害企業生意？</title>
+    <updated>2027-01-01T04:18:17.000Z</updated>
+    <author>
+      <name>BBC 中文（待测试）</name>
+    </author>
+    <published>2027-01-01T04:18:17.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="时政"/>
+    <content type="html">公司領導人若發表不合言論可能會引發反彈，而要平息這些反彈則需耗費時日。</content>
+    <source>
+      <title>BBC 中文（待测试）</title>
+      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:3cd35743-f39b-5250-930a-013cca5ba9c9</id>
+    <title>鱿鱼极光：一个艺术家在马祖、福建上岸之后</title>
+    <updated>2027-01-01T03:52:41.000Z</updated>
+    <author>
+      <name>自由亚洲电台 RFA 中文（待测试）</name>
+    </author>
+    <published>2027-01-01T03:52:41.000Z</published>
+    <link rel="alternate" href="https://rfa.org/mandarin/ytbdzhuantixilie/2027/01/01/china-squid-jigging-vessel-light-pollution-environment/"/>
+    <category term="时政"/>
+    <content type="html">&lt;p&gt;夜幕低垂，两个钓客老练地在马祖岸边下竿，肉眼就看得到对岸的福建黄岐半岛。等了大半天，被铅锤拉紧的鱼线没有动静，两人百无聊赖闲扯钓鱼经，冷不防叹口气：“那边灯开了，我们这边就没鱼了！”&lt;/p&gt;&lt;p&gt;眼前水波粼粼，晃荡诡谲的绿光，中国捕鱿船成群结队出没近海。海钓老手懊丧地卷线、收竿，脸庞衬映些许惨绿，淡淡地说了一句：“今天就是钓了个寂寞。”&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/16fb0df24e23f7aaa6aa7d29b8feb8f9e9841d482d0d099e9e8c4756ee85a2c6.jpg" alt="每年6至10月，大批渔船群聚福建沿海，点亮绿光诱引鱿鱼。" height="4000" width="1500" /&gt;&lt;figcaption&gt;每年6至10月，大批渔船群聚福建沿海，点亮绿光诱引鱿鱼。&lt;/figcaption&gt;&lt;small&gt;(苏长庆摄影)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;2023年，台湾艺术家苏长庆用镜头记录了钓客的寂寞夜话。这一晚正逢涨潮，捕鱿船点亮刺眼的集鱼灯，他站在马祖北竿岛的芹壁沙滩捕捉不寻常的“鱿鱼极光”，一波波随着潮水“越界”，静卧海面的龟岛倏地被打亮，“绿光像是向我招手，很有诱惑力，也很诡异。”他紧盯屏幕拍得出神，潮水缓缓漫过脚踝、大腿，忽然蹦地一声，手上的相机落海，恍如被入侵的绿光吞噬。&lt;/p&gt;&lt;p&gt;“它的规模之大、距离之近，令人震惊。”他眼见海面被照亮，边界却更加模糊，“我决定去福建看一看”。&lt;/p&gt;&lt;h4&gt;&lt;b&gt;凝视视觉暴力的练习&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;九零后的苏长庆透过摄影、录像、光装置，以及两岸田野调查，集结成《沉眠之梦》生态艺术计划，追问光害污染、权力结构、地缘政治和生态冲击。2026年12月他拿下法国COAL环境与艺术奖（The COAL Prize）首奖，在七十个国家、逾九百件作品中脱颖而出，也让世界看见“伪极光”背后的复杂议题。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/1421e2da7ec69e2f0c83e5c98e09660c51186249a8ca00d30f25773b6df86065.jpg" alt="台湾艺术家苏长庆（中）获得法国COAL艺术与环境首奖，也是首位获此殊荣的东亚艺术家。" height="3000" width="1500" /&gt;&lt;figcaption&gt;台湾艺术家苏长庆（中）获得法国COAL艺术与环境首奖，也是首位获此殊荣的东亚艺术家。&lt;/figcaption&gt;&lt;small&gt;(@Adrienthibault/苏长庆提供)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;苏长庆大学念的是政治系，后来赴美攻读艺术创作，现就读威斯康辛大学麦迪逊分校的传播艺术博士。“我更在乎脉络和研究，看到一个现象，我习惯去拆解背后各种不同关系跟权力之间的角力。”他说，“我把这个动态浮上台面，也希望大家看到它。”&lt;/p&gt;&lt;p&gt;《沉眠之梦》正在台北市立美术馆和巴黎狩猎与自然博物馆展出，“这是一系列凝视视觉暴力的练习。”他一句话切入核心，“捕捞所需的渔火如何穿越边界，成为一套权力的修辞？这道光把什么照成风景，又把谁照成猎物？”&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/67278732549a4eaedf02d46b83c0696a05b0ed4f99315cee321e68d8d8bee6a3.jpg" alt="《沉眠之梦》正在台北市立美术馆展出，一盏集鱼灯晃荡波光，与墙面作品交相呼应。" height="3024" width="1500" /&gt;&lt;figcaption&gt;《沉眠之梦》正在台北市立美术馆展出，一盏集鱼灯晃荡波光，与墙面作品交相呼应。&lt;/figcaption&gt;&lt;small&gt;(齐行之摄影)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;打从2022年起，苏长庆的踏查足迹深入马祖列岛。这里曾是两岸对峙的前线，长期实施宵禁和灯火管制，岛上居民必须拉上窗帘、遮蔽灯火，避免对岸侦测。“那时候他们会自制油灯，屋子里仅有类似烛光的微弱光线。”他走进聚落跟居民聊天，“他们对于这段历史不会轻易说出来，但他们会跟我分享以前的夜空是怎样的。”&lt;/p&gt;&lt;p&gt;在巴黎的交流现场，这段故事让一位法国策展人联想起第一次世界大战的诱敌计划。“当时巴黎曾实施宵禁，法军在三十公里外的地方利用灯光和模拟巴黎的街道纹理，建造了一个假巴黎，来引诱德军轰炸。”苏长庆从不同的历史时空窥见隐身的生存战略。&lt;/p&gt;&lt;p&gt;“马祖居民其实在黑暗里面生活了很长一段时间，跟黑暗有一个很特别的关联。”他说，而今人造强光改变岛屿的夜间景观，“渗入居民的心理地景，成为一种无从回避、夜晚被占领的焦虑。”&lt;/p&gt;&lt;h4&gt;&lt;b&gt;我的光害你的风景&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;马祖人用“科幻片”形容中国捕鱿船的光害压迫感，对岸则掀起“福建极光村”风潮，网友在微博、微信、小红书追捧“看极光不用远赴北欧”“来福建看一场极光海”，旅游业者火热组团，船家也推出“灯光鱿鱼垂钓体验”，宛如一场海上派对。&lt;/p&gt;&lt;p&gt;2024年，苏长庆从马祖搭乘小三通航线，来到福建沿岸地区，与中国艺术家、研究者展开跨海田野调查。&lt;/p&gt;&lt;p&gt;他们走进渔村聚落，也造访极光村景点，连江县奇达村的旗冠顶是最火的朝圣地。“网红开心在打卡点拍照，从高处往下看，一整片的绿光非常震撼。”苏长庆看见人造极光背后的荒谬，光害被社群媒体转化为视觉奇景，甚至被包装成旅游看点。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/0fd8f2a8bbdbd6d12156942bb56573a26bc48a3fa99d6c452c256074549e5747.jpg" alt="鱿鱼也被福建当地人称作小管，船家也揽客垂钓、船上现吃。" height="4000" width="1500" /&gt;&lt;figcaption&gt;鱿鱼也被福建当地人称作小管，船家也揽客垂钓、船上现吃。&lt;/figcaption&gt;&lt;small&gt;(苏长庆提供)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;在他眼里，福建沿海星罗棋布的风力发电机，跟捕鱿船阵容形成强烈对照。中国以绿色减碳为名，大规模兴建风电，却不在乎集鱼灯的强度，每艘船挂上几十盏到上百盏灯，集体投射出大范围的光污染。&lt;/p&gt;&lt;p&gt;那段时间，苏长庆去了各个渔港，也住在港边，看着渔船夜间出港、白天停憩港区。“每一个峡湾至少有上百艘渔船，沿岸至少有数十个可以停泊的港口。”他说，“我大概可以理解为什么可以发出这么强的光线。”&lt;/p&gt;&lt;p&gt;他登上其中一艘渔船，航行到漆黑的海域，瞬间高功率的集鱼灯打开。“我当下真的觉得是一片白，不觉得那是绿色的光线，因为光真的太强了。”他提起直视那一刻的炫目，后来再看船上拍的照片，“原来我身处在非常高饱和的绿光，似乎已经超过相机能够表现的饱和度，有种感觉不知道是相机坏掉，还是我的眼睛坏掉了。”&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/725f959b2a999a3a13f1c97057d61f3706af0416473531e45b2e49ca1503faff.jpg" alt="捕鱿船开启高功率灯光，近距离直视是刺眼白光。" height="881" width="1500" /&gt;&lt;figcaption&gt;捕鱿船开启高功率灯光，近距离直视是刺眼白光。&lt;/figcaption&gt;&lt;small&gt;(苏长庆提供)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;一路上，他把一张张8X10彩色底片直接暴露在绿色渔火之下，从马祖岸边到福建船上，“绿色却在最靠近渔船时完全不见了，当然这是底片过曝的物理性反应。”他把这组作品命名为《Greenlessness》，每张底片有不同的显色，“记录光对世界造成的伤痕”。&lt;/p&gt;&lt;h4&gt;&lt;b&gt;不只鱿鱼成了猎物&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;“这些渔火有效吗？”他好奇问渔民，他们不假思索回说，“有效、有效，就是要开呀！”然而，他们也对中国近海的渔获量感到忧心，长期的大规模捕捞已让渔业资源衰退，迫使渔船向外海扩张。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/49a73e380eafb73b2a580a3cea1241a0a3c4ae4438f71aba4a5987bed3f6efe5.jpg" alt="诡谲绿光入侵马祖海面和天际，艺术家把这幅作品命名为《今日没有鱼》。" height="853" width="1500" /&gt;&lt;figcaption&gt;诡谲绿光入侵马祖海面和天际，艺术家把这幅作品命名为《今日没有鱼》。&lt;/figcaption&gt;&lt;small&gt;(苏长庆摄影)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;尽管集鱼灯的波长和蓝绿光谱可以有效吸引鱿鱼，被认为误捕其他物种的机率较低，但是当船只密集或亮度失控，对海洋和陆地的生态干扰难以避免。&lt;/p&gt;&lt;p&gt;走进台北的展场，场中摆了一盘黑黝的鱿鱼，黑色是遇到危险吐墨汁的抵抗，也是烤焦熟透的状态。“我们不断地向自然索取，也不断地透过灯光向黑夜索求。”苏长庆反思黑暗，暗夜庇护着栖地，生命得以休息、生存和不受打扰。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/4605e0f7db25604f1a29323c8cfef6d99553e7106439c7387d7494ed84e36e88.jpg" alt="展场中央摆了盘鱿鱼，暗自与环境对话。" height="3024" width="1500" /&gt;&lt;figcaption&gt;展场中央摆了盘鱿鱼，暗自与环境对话。&lt;/figcaption&gt;&lt;small&gt;(齐行之摄影)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;展场里一张梅花鹿照片引人伫足，绿光环伺下徒留剪影，恍若无所遁逃。“生命是否有权利不被照亮？”他提出深邃诘问，但也窥见无奈，“这些生物其实没有话语权。”&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/250d694c61b2a23477017757ef8b2e265222bd9876697b5fadd5e9492ccbdea6.jpg" alt="这一幕梅花鹿剪影看似美丽，背后是没被看见的生态陷阱。" height="4284" width="1500" /&gt;&lt;figcaption&gt;这一幕梅花鹿剪影看似美丽，背后是没被看见的生态陷阱。&lt;/figcaption&gt;&lt;small&gt;(齐行之摄影)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;台湾海峡两侧是候鸟迁徙的关键走廊，昔日，马祖因为战地管制，意外为“神话之鸟”黑嘴端凤头燕鸥保留了喘息空间，全球仅剩一百多只。十多年前，马祖发现特有种雌光萤，近年因栖地破碎、光害等问题，族群数量骤减。&lt;/p&gt;&lt;p&gt;科学家持续提出证据，光害会打乱昆虫和鸟类的导航、作息与食物链。当国际社会日益关注光交织出的生态陷阱，国际候鸟日喊出“熄灯，让候鸟安全回家”口号，反观福建沿海，集鱼灯形成人工极光，猎物肯定不只是鱿鱼了。&lt;/p&gt;&lt;h4&gt;&lt;b&gt;走进没被看见的真相&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;苏长庆将捕鱿船进逼的临场感放进展场，一段在马祖大坵岛拍摄的录像投放在大荧幕，“一片被绿色集鱼灯染亮的夜海之上，一艘无灯船只暗自从对岸缓缓驶近。”他意识到边界的“突现”，这条船未必在卫星地图上留下痕迹，而他的相机清楚记录了时间轨迹：2023年8月23日，22点47分。&lt;/p&gt;&lt;p&gt;时间拉回1958年，8月23日这一夜，中国对金门、马祖等地发起密集炮击，国共双方隔海交战，触发第二次台海危机。六十五年后，一位艺术家意外走进马祖暗夜，海面上演另一种压迫性，渔船大军照亮夜空，引擎发出野兽低吼般声浪。炮火和渔光，同样让夜色不安宁。&lt;/p&gt;&lt;p&gt;当观看者被迫直视光源，哪些真相才会浮现？苏长庆把没说出口的故事隐藏在《口袋星座》之中。作品将全球渔业观测（Global Fishing Watch）的卫星资料转化为闽台区域光害图，放进一百五十个太阳能钥匙圈内，只有在受光时，地图才会显影，起伏有致的展示台也暗藏玄机，源自马祖和福建的海底地形图，让参观者换个方式凝视“一张由捕捞、能源与边界绘成的光害地图”。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/64a5ae2b622bef31349a8ff0f6ac04030f37d4be4018741a06a74f5e2ae61d3e.jpg" alt="当光投射在太阳能钥匙圈上，渔船卫星资料瞬间显影。" height="4912" width="1500" /&gt;&lt;figcaption&gt;当光投射在太阳能钥匙圈上，渔船卫星资料瞬间显影。&lt;/figcaption&gt;&lt;small&gt;(@Adrienthibault/苏长庆提供)&lt;/small&gt;&lt;/figure&gt;&lt;p&gt;展场出口，迎面却是偌大的红绒黄流苏画框，贴上两张邮票般大小的照片，这件作品叫做《乡愁是…？》。&lt;/p&gt;&lt;p&gt;“我非常害怕坐船，但每次去马祖都刻意坐船，我想要感受1949年（大撤退）、明清时期或是更早之前，前人渡过黑水沟的感觉。”苏长庆苦笑每趟航程紧盯着椅背的呕吐袋，没有例外地晕吐，不过，“看久了就看出美感吧，右边照片是台湾到马祖的台马轮呕吐袋，左边是马祖到福建小三通的呕吐袋。”&lt;/p&gt;&lt;p&gt;他想起作家余光中在彼岸写下的诗作《乡愁》，“小时候，乡愁是一枚小小的邮票。”对他来说，红色绒布和黄色流苏有一种华国美学或是威权象征，他以此框起自己在海上的不稳与身份的晕眩，“吐出的是被迫排出的身份残渣，也是无法被消化的历史。”&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/80f0276ed34a90c81c01cedd44a876cbeb189b78e635de1c5621bcf6ac072a0a.jpg" alt="苏长庆以红绒黄流苏框起跨海田野调查的航程记忆。" height="4284" width="1500" /&gt;&lt;figcaption&gt;苏长庆以红绒黄流苏框起跨海田野调查的航程记忆。&lt;/figcaption&gt;&lt;small&gt;(齐行之摄影)&lt;/small&gt;&lt;/figure&gt;&lt;h4&gt;&lt;b&gt;带着问号走出《沉眠之梦》&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;从跨域艺术家的视角，苏长庆写下这段文字：“当光线被武器化、当观看成为控制，黑夜便是我们最后能够藏身的空间，也是拒绝被完全透明化的权利。在光线无所不在的时代，我们是否仍能选择不被看见？”&lt;/p&gt;&lt;p&gt;“《沉眠之梦》是一个尚未甦醒的梦：在那里，即使是影子，也可能开始发光。”他带着这一系列创作从台海走进世界，也希望观看者带着问号步出展场，继续反刍思考。&lt;/p&gt;&lt;p&gt;“我提出的只是一个很小的视角。”他缓缓说，“你吃的鱿鱼是在这种生产条件下捕捞的，你享用的资源在来源地发生什么事？像是iPhone、成衣、番茄、棉花，我们都应该要更理解，生活周围有很多事物值得被关注，这是一个互相依存的世界。”&lt;/p&gt;</content>
+    <source>
+      <title>自由亚洲电台 RFA 中文（待测试）</title>
+      <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
+      <link rel="alternate" href="https://rfa.org"/>
+    </source>
+  </entry>
   <entry>
     <id>urn:uuid:02ca5052-7f96-5777-bf90-c9eb7ae39ab6</id>
     <title>印控克什米爾雪崩造成嚴重傷亡</title>
@@ -1012,40 +1287,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:4533b1d0-5376-513a-a086-520d7cfbb1ba</id>
-    <title>俄乌进入新年停火 战俘交换持续推进</title>
-    <updated>2026-12-31T08:49:01.000Z</updated>
-    <author>
-      <name>娜塔莎</name>
-    </author>
-    <published>2026-12-31T08:49:01.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261231-%E4%BF%84%E4%B9%8C%E8%BF%9B%E5%85%A5%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB-%E6%88%98%E4%BF%98%E4%BA%A4%E6%8D%A2%E6%8C%81%E7%BB%AD%E6%8E%A8%E8%BF%9B"/>
-    <category term="时政"/>
-    <content type="html">据美联社报道，俄罗斯与乌克兰已进入新年停火期，并准备于周四完成一轮大规模战俘交换。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:35030f96-c7aa-5f5f-9dc4-1bc7849c12d6</id>
-    <title>专家警告特朗普空袭古巴恐被北京用来合理化对台施压</title>
-    <updated>2026-12-31T08:34:28.000Z</updated>
-    <author>
-      <name>台北特约记者 陈筱涵</name>
-    </author>
-    <published>2026-12-31T08:34:28.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261231-%E4%B8%93%E5%AE%B6%E8%AD%A6%E5%91%8A%E7%89%B9%E6%9C%97%E6%99%AE%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E6%81%90%E8%A2%AB%E5%8C%97%E4%BA%AC%E7%94%A8%E6%9D%A5%E5%90%88%E7%90%86%E5%8C%96%E5%AF%B9%E5%8F%B0%E6%96%BD%E5%8E%8B"/>
-    <category term="时政"/>
-    <content type="html">专家警告美国对古巴采取军事行动，可能让中国找到合理化武力犯台的借口。美国议员在空袭前就警告，美国对古巴动武，等于给中国国家主席习近平一张「进军台湾的许可证」。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:2d144a09-5c29-59a6-be1b-2e27a90e3ae1</id>
     <title>2026年度回顧｜端走過的新聞現場，你關注過的人與事</title>
     <updated>2026-12-31T08:31:42.000Z</updated>
@@ -1119,40 +1360,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:08c11213-cf55-51e2-9e33-9c70c1cb486a</id>
-    <title>港府称与缅甸加强打击电骗 惟「黑工」命案揭电骗网络在港活跃多年却未被发现</title>
-    <updated>2026-12-31T08:25:46.000Z</updated>
-    <author>
-      <name>香港特约记者 麦燕庭</name>
-    </author>
-    <published>2026-12-31T08:25:46.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261231-%E6%B8%AF%E5%BA%9C%E7%A7%B0%E4%B8%8E%E7%BC%85%E7%94%B8%E5%8A%A0%E5%BC%BA%E6%89%93%E5%87%BB%E7%94%B5%E9%AA%97-%E6%83%9F-%E9%BB%91%E5%B7%A5-%E5%91%BD%E6%A1%88%E6%8F%AD%E7%94%B5%E9%AA%97%E7%BD%91%E7%BB%9C%E5%9C%A8%E6%B8%AF%E6%B4%BB%E8%B7%83%E5%A4%9A%E5%B9%B4%E5%8D%B4%E6%9C%AA%E8%A2%AB%E5%8F%91%E7%8E%B0"/>
-    <category term="时政"/>
-    <content type="html">在港府提出加强港缅两地打击跨境诈骗的执法合作之际，飞鹅山非法劳工致命事故，却进一步揭露疑与东南亚诈骗园区有关联的商业网络，早已在香港活跃多年。涉事商人在港购入大量物业，关联企业与香港的洗黑钱案件及加密货币骗案亦有联系，被捕商人与香港政商界的合作关系也陆续曝光，引起外界关注港府打击跨境诈骗及追查相关资金流向的成效。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:7668186f-c8ec-523c-bcaf-bd4afa4f3187</id>
-    <title>特朗普簽署法律禁止中國電動車進口美國15年</title>
-    <updated>2026-12-31T07:27:38.000Z</updated>
-    <author>
-      <name>BBC 中文（待测试）</name>
-    </author>
-    <published>2026-12-31T07:27:38.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cx4gg2dnn8e2o/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="时政"/>
-    <content type="html">這項措施是華盛頓數十年來在汽車產業採取的最重大行動之一。</content>
-    <source>
-      <title>BBC 中文（待测试）</title>
-      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:927d1927-4a1c-5b88-8190-06dd08652cbd</id>
     <title>中国查抓VPN经营者　学者：既堵信息也防资金外流</title>
     <updated>2026-12-31T06:23:42.000Z</updated>
@@ -1167,40 +1374,6 @@
       <title>自由亚洲电台 RFA 中文（待测试）</title>
       <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
       <link rel="alternate" href="https://rfa.org"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:24794fe9-d150-5656-b47a-5ecccd2b15a5</id>
-    <title>美國領導層如何解釋對古巴的空襲？</title>
-    <updated>2026-12-31T06:02:32.000Z</updated>
-    <author>
-      <name>BBC 中文（待测试）</name>
-    </author>
-    <published>2026-12-31T06:02:32.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/ckreeq9wlpe4o/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="时政"/>
-    <content type="html">在外界連日猜測美國將會採取軍事行動後，特朗普表示，美軍已襲擊古巴首都哈瓦那的一處海軍設施。</content>
-    <source>
-      <title>BBC 中文（待测试）</title>
-      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:4f2f420f-e3e0-572c-b25f-2ece14479dc3</id>
-    <title>洩露錄音稱人類「愚蠢」並使用侮辱性言辭   Meta AI 主管致歉</title>
-    <updated>2026-12-31T05:41:10.000Z</updated>
-    <author>
-      <name>BBC 中文（待测试）</name>
-    </author>
-    <published>2026-12-31T05:41:10.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cwdrrg3dd2leo/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="时政"/>
-    <content type="html">Meta首席AI主管汪滔在私下場合稱人類「愚蠢」並使用侮辱性詞彙，錄音外洩後道歉但他表示言論被斷章取義，原意是在探討AI未來的挑釁性情景。</content>
-    <source>
-      <title>BBC 中文（待测试）</title>
-      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
     </source>
   </entry>
   <entry>
@@ -1340,25 +1513,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:c08b96c5-83f1-50e5-a5ba-c379160e027d</id>
-    <title>华为法国崭新工厂挂牌出售，中国汽车制造商的日子很不好过</title>
-    <updated>2026-12-30T23:48:22.000Z</updated>
-    <author>
-      <name>阿曼亭</name>
-    </author>
-    <published>2026-12-30T23:48:22.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261230-%E5%8D%8E%E4%B8%BA%E6%B3%95%E5%9B%BD%E5%B4%AD%E6%96%B0%E5%B7%A5%E5%8E%82%E6%8C%82%E7%89%8C%E5%87%BA%E5%94%AE%EF%BC%8C%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%88%B6%E9%80%A0%E5%95%86%E7%9A%84%E6%97%A5%E5%AD%90%E5%BE%88%E4%B8%8D%E5%A5%BD%E8%BF%87"/>
-    <category term="时政"/>
-    <content type="html">欢迎收听法国世界报摘要节目，今天，主要摘播该报刊出的两篇和中国有关的经济类文章。
- 
-第一篇文章事关华为在法国的一座全新的工厂正在挂牌出售。第一篇文章讲的是，2026年底，中国汽车制造商的日子很不好过。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:27b76e1c-0678-5b2b-b385-72573a791ebc</id>
     <title>五問美國空襲古巴：能複製委內瑞拉模式，還是陷入伊朗式泥沼？</title>
     <updated>2026-12-30T23:00:00.000Z</updated>
@@ -1393,57 +1547,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:e92658a2-fa1a-58ed-91f2-3ccbbf971ff4</id>
-    <title>乌克兰与俄罗斯新年停火协议生效前，互相发动致命袭击</title>
-    <updated>2026-12-30T22:16:35.000Z</updated>
-    <author>
-      <name>阿曼亭</name>
-    </author>
-    <published>2026-12-30T22:16:35.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261230-%E4%B9%8C%E5%85%8B%E5%85%B0%E4%B8%8E%E4%BF%84%E7%BD%97%E6%96%AF%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE%E7%94%9F%E6%95%88%E5%89%8D%EF%BC%8C%E4%BA%92%E7%9B%B8%E5%8F%91%E5%8A%A8%E8%87%B4%E5%91%BD%E8%A2%AD%E5%87%BB"/>
-    <category term="时政"/>
-    <content type="html">乌克兰与俄罗斯之间为期48小时的新年停火协议将于国际标准时间30日21时01分生效。周三，在协议生效前的几个小时里，双方互相发动了造成重大人员伤亡的袭击。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:3fe48a4a-e234-528c-a8cb-4acfb01bd0d0</id>
-    <title>纽时揭北京疑利用中国籍律师美人计接近驻京美国外交官</title>
-    <updated>2026-12-30T20:17:52.000Z</updated>
-    <author>
-      <name>华盛顿特约记者 陈米亚</name>
-    </author>
-    <published>2026-12-30T20:17:52.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261230-%E7%BA%BD%E6%97%B6%E6%8F%AD%E5%8C%97%E4%BA%AC%E7%96%91%E5%88%A9%E7%94%A8%E4%B8%AD%E5%9B%BD%E7%B1%8D%E5%BE%8B%E5%B8%88%E7%BE%8E%E4%BA%BA%E8%AE%A1%E6%8E%A5%E8%BF%91%E9%A9%BB%E4%BA%AC%E7%BE%8E%E5%9B%BD%E5%A4%96%E4%BA%A4%E5%AE%98"/>
-    <category term="时政"/>
-    <content type="html">一名曾任职美国知名律师事务所的中国籍女律师，涉嫌利用工作关系接近美国驻北京外交官，并透过发展恋爱关系，替中国情报人员取得接触美国政府官员的机会。美国联邦当局2024年曾向其任职的律师事务所发出警告，事务所其后迅速将她解雇，并配合政府调查。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:b675bbb1-7c37-52bd-bb7b-115fb46c347f</id>
-    <title>纽时年末新文：深挖黄乐搭上黄仁勋后2年半交易内幕</title>
-    <updated>2026-12-30T19:54:01.000Z</updated>
-    <author>
-      <name>法广</name>
-    </author>
-    <published>2026-12-30T19:54:01.000Z</published>
-    <link rel="alternate" href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261230-%E7%BA%BD%E6%97%B6%E6%B7%B1%E6%8C%96%E9%BB%84%E4%B9%90%E6%90%AD%E4%B8%8A%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%8E2%E5%B9%B4%E5%8D%8A%E4%BA%A4%E6%98%93%E5%86%85%E5%B9%95"/>
-    <category term="时政"/>
-    <content type="html">纽时（The New York Times）继续深挖黄乐搭上黄仁勋后2年半交易内幕，透过数百份Megaspeed内部文件及数十次访谈，重建并充实英伟达（Nvidia）执行长黄仁勋与中国籍女商人黄乐（Alice Huang）之间关系发展的时间链条。从而揭露黄仁勋对Megaspeed提供了多少协助、如何为这家公司牵线重要的商业伙伴，以及两家公司如何变得紧密交织。</content>
-    <source>
-      <title>法国国际广播电台 RFI 中文（待测试）</title>
-      <link rel="self" href="https://cn.rfi.fr/general/rss"/>
-      <link rel="alternate" href="https://www.rfi.fr/cn/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:6bf81711-d2b1-51f6-9286-7e458c0a525f</id>
     <title>一段婚外情的终结：间谍警告、特朗普的沉默与黄仁勋折戟</title>
     <updated>2026-12-30T17:50:34.000Z</updated>
@@ -1458,23 +1561,6 @@
       <title>纽约时报中文版（待测试）</title>
       <link rel="self" href="https://cn.nytimes.com/rss/"/>
       <link rel="alternate" href="https://cn.nytimes.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:a80ecedb-1353-56be-8c91-3cc77982aace</id>
-    <title>「極度失望」還是「充滿期待」：美國民眾如何看待轟炸古巴？</title>
-    <updated>2026-12-30T10:13:04.000Z</updated>
-    <author>
-      <name>BBC 中文（待测试）</name>
-    </author>
-    <published>2026-12-30T10:13:04.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/ck4ggpy2zp71o/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="时政"/>
-    <content type="html">部分美國民眾歡迎這次軍事行動，但也有人擔心，美國可能因此捲入另一場衝突。</content>
-    <source>
-      <title>BBC 中文（待测试）</title>
-      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
     </source>
   </entry>
   <entry>
@@ -1564,23 +1650,6 @@ https://shows.acast.com/initium-reports/20261230-initium-audio-chinese-espionage
     <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cqx22g63dpl4o/trad?at_medium=RSS&amp;at_campaign=rss"/>
     <category term="时政"/>
     <content type="html">美國向古巴開火，引發委內瑞拉似曾相識感。但古巴缺乏合適替代領導人、體制高度凝聚且反對派難以整合等，白宮因此難以複製對委內瑞拉的行動。</content>
-    <source>
-      <title>BBC 中文（待测试）</title>
-      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:60c7e3cc-97bd-5be4-b1ef-1e06710877ad</id>
-    <title>音樂劇《漢密爾頓》中國巡演未獲批，談推翻專制成禁忌？</title>
-    <updated>2026-12-30T06:59:20.000Z</updated>
-    <author>
-      <name>BBC 中文（待测试）</name>
-    </author>
-    <published>2026-12-30T06:59:20.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/c3lyyde0qg17o/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="时政"/>
-    <content type="html">百老匯音樂劇《漢密爾頓》原計劃2027年赴中國北京、上海等地巡演，但劇組日前宣佈演出未獲批，香港檔期亦被取消。當局未有告知原因。</content>
     <source>
       <title>BBC 中文（待测试）</title>
       <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
@@ -1860,14 +1929,14 @@ https://shows.acast.com/initium-reports/20261230-initium-audio-chinese-espionage
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:3bfc1478-69fe-5e3a-b788-c6ccede80621</id>
+    <id>urn:uuid:7e1c1bd0-b2dd-5b0b-8168-f804e87c0a24</id>
     <title>馬來西亞遣返緬甸移工：走出拘留所，走向債務與徵兵陰影｜Whatsnew</title>
     <updated>2026-12-29T11:25:00.000Z</updated>
     <author>
       <name>端傳媒編輯部</name>
     </author>
     <published>2026-12-29T11:25:00.000Z</published>
-    <link rel="alternate" href="https://theinitium.com/20261229-whatsnew-malaysia-deport-over-thousand-back-to-myanmar-2/"/>
+    <link rel="alternate" href="https://theinitium.com/20261229-whatsnew-malaysia-deport-over-thousand-back-to-myanmar/"/>
     <category term="时政"/>
     <content type="html">&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/1b30f4b54a482200cb4faf14ca1d4f4870723d65a121f62b6a3da43a72091cd2.jpg" alt="馬來西亞遣返緬甸移工：走出拘留所，走向債務與徵兵陰影｜Whatsnew" /&gt;&lt;p&gt;「每個人都剃了光頭，身穿印著『我愛緬甸』字樣的t恤。四五輛大巴載著他們在城裡游了一圈，還有警車開道。不知道情況的，還以為是什麼遠徵部隊凱旋。」12月15日，一位仰光市民在採訪中說道。&lt;/p&gt;&lt;p&gt;大巴上的人們並不是遠征部隊，而是被馬來西亞遣返的緬甸移工。在被拘捕之前，他們是馬來西亞海產品加工、建築工地、餐飲與服務等行業主要勞動力之一，遭到逮捕的原因通常包括：非法入境、簽證逾期、擅自更換雇主，以及實際從事的工作與勞工卡上登記的工作類別不符等。&lt;/p&gt;&lt;p&gt;根據緬甸本地媒體報道，12月2日，緬甸軍方派出兩艘海軍軍艦和一艘醫療船，於4天後抵達馬來西亞lumut港口，接收了1,450名被馬來西亞移民局拘留的緬籍人員，其中包括1,265名男性，152名女性，及33名年齡在13歲至17歲之間的未成年人。這三艘軍艦於12月12日早上7點左右抵達緬甸仰光市迪拉瓦港口，當天，有數百名被遣返者的家屬和朋友在現場聚集等待。&lt;/p&gt;&lt;p&gt;一位被遣返者家屬表示：「家屬去接人的時候要帶上自己的身份證，準備好（被遣返者的）戶口登記資料。」此外，許多被遣返者在入境緬甸之後，被統一安排進行生物信息採集，辦理新的數字身份證。&lt;/p&gt;&lt;p&gt;該身份系統於2023年被軍政府強制推行，並成為緬甸公民辦理出國證件的必要手續。該系統長期被反軍政府陣營批評，認為是軍方控制青壯年人口流動和進行強制徵兵的行政工具，許多在2023年之前出境或以非常規途徑出境的緬籍人員都不曾辦理該證件。&lt;/p&gt;&lt;p&gt;同時，在這批被遣返者中，來自若開邦和欽邦的部分人員，被緬甸當局安置在仰光市郊區的臨時營地中。這兩個地區的若開軍（Arakan Army）和欽人民軍（Chin People’s Army）目前正與緬甸軍方處於激烈的交戰狀態。&lt;/p&gt;&lt;p&gt;這是今年緬甸當局第二次使用海軍艦艇從馬來西亞接收被遣返的緬籍移工。9月29日，第一批被遣返者乘坐軍艦返回緬甸，共計1,476人，年齡在8歲至60歲之間，包括1,370名男性，79名女性，27名兒童。 &lt;/p&gt;&lt;p&gt;遣返行動的依據是馬來西亞與緬甸達成的雙邊協議。馬來西亞外交部表示，截至2026年8月31日，其移民拘留所已關押11,804名緬籍人員，面臨著容量和運營成本的巨大壓力。因此，該部門與緬甸當局在8月13日的外交照會中達成協議，由緬甸當局承擔費用，於2026年12月底之前接收至少5000名遣返人員。馬來西亞總理安華（Anwar Ibrahim）也表示，計劃在12月完成遣返緬籍人員6,803人。&lt;/p&gt;&lt;p&gt;根據緬甸外交部於12月14日發佈的數據：「2021年至2026年，緬甸海軍艦艇已經分三批遣返4,012名經核實無法承擔機票的緬甸國民。」同時，「2026年1月至10月底，每周航班共遣返9,514名經核實的緬甸國民。」這意味著，在被遣返者中存在著經濟能力差異——有能力承擔回國機票的被遣返者可以自行回國，而無力承擔機票者只能在拘留中心等待，直到緬甸當局協調軍艦前來接收。&lt;/p&gt;&lt;h2&gt;營地裡的審訊&lt;/h2&gt;&lt;p&gt;然而，緬甸當局於9月底以軍艦接收遣返人員的行動，在國際社會引發了嚴重爭議。緬甸流亡新聞機構BNI報道，於9月29日乘軍艦返回緬甸的緬籍人員中，有超過400名若開族歸國人員沒能立即回家。因為被當局懷疑可能與正在和緬甸軍方開戰的若開軍（AA）保持聯繫，他們被運送往仰光市郊區的秘密營地，經過1-2個月的審訊才陸續獲釋，期間被詢問是否與若開軍有關係，是否曾給若開軍捐款等問題，並嚴禁使用手機。&lt;/p&gt;&lt;p&gt;同時，該次遣返行動遭到聯合國難民署及人權組織的批評，一方面是擔憂被遣返者可能包含羅興亞難民；另一方面是認為緬甸國內持續內戰，不具備安全且可持續的遣返條件。對此，馬來西亞當局聲稱，該行動僅涉及未持有合法證件或非法入境的緬籍人員，不會波及持難民卡的庇護尋求者。 &lt;/p&gt;&lt;p&gt;對緬甸軍政府來說，這次遣返接收行動是其展示外交能力、治理能力及執政合法性的機會。一方面，緬甸外交部於12月14日發文表示，當局承擔了幫助被遣返者的責任，因為這些被遣返者「面臨經濟困難，無力承擔回國機票」；同時，親軍方媒體和自媒體發佈大量視頻，展示被遣返者在軍艦上唱歌的「快樂時光」，以及被遣返者在下船時頂禮緬甸國旗的畫面，一些被遣返者身著「我愛緬甸」T恤，在緬甸官方媒體的採訪中表示，在馬來西亞移民拘留中心生活了半年多，飲食和衛生條件非常惡劣，生病時無法就醫，因此「非常後悔當初出國」、「很高興終於能回國」、「感謝政府把我們接回來……」&lt;/p&gt;&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/a205390bd25ec3d040987510eacd84b6ae14d9efc3954931ae19a1a38c74372d.jpg" alt="馬來西亞遣返緬甸移工：走出拘留所，走向債務與徵兵陰影｜Whatsnew" loading="lazy" width="2000" height="1333" srcset="https://yunxiansy.github.io/yunxian-feeds/media/1aea031415c96e8df612c43e51cc124b9460da2852c377a9b22ef05182feaa66.jpg 600w, https://yunxiansy.github.io/yunxian-feeds/media/1828e167084c99f2428df21b55f4fd910ecf6b65a32721c886d97afad71eeac5.jpg 1000w, https://yunxiansy.github.io/yunxian-feeds/media/0ab91d563bf111634faed1c68672217f9d4f84edb6f8c0a88347c77c14e53c0e.jpg 1600w, https://yunxiansy.github.io/yunxian-feeds/media/b5977bee256de01d90a16ad208bb3b238a7605592b6343cd49e2e7b4bdcad8e3.jpg 2400w" /&gt;&lt;figcaption&gt;&lt;span&gt;2026年12月12日，緬甸仰光郊區丹林，人們在緬甸海軍基地外等候，迎接從馬來西亞返回的家人。攝：Thein Zaw/AP/達志影像&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;h2&gt;回得了家，還不了債&lt;/h2&gt;&lt;p&gt;「我相信他們那一刻的快樂是真的。」曾流亡海外的緬甸勞工權益行動者芮伊（化名）說道，「就像當我還在國外的時候，每一天都很難過，能夠回家當然很快樂。但這不意味著回家就有希望。無論是否走正規途徑，我們往往都要傾家蕩產、背負巨債才能出國，回來之後沒有好的收入，但債務還在。而且，這次被遣返者中，大多是青壯年男性，他們現在全都被軍方登記在冊了。即使這次真的能回家，他們也面臨被強制服兵役、送上前線的風險。而這正是很多人當初選擇離開的原因。」&lt;/p&gt;&lt;p&gt;自由亞洲緬文版於12月16日發佈的一篇報道中，一位於12月12日乘軍艦回到緬甸的年輕男性覺覺（化名）稱，為了逃避強制兵役，也為了擺脫失業困境，他於去年11月花費800萬緬幣，在中介的協助下偷渡抵達馬來西亞。「為了繞過沿途檢查站，不得不在泰國境內的山林中徒步10天。」但他剛入境馬來西亞就遭到了逮捕，隨後被送往移民拘留中心。而那800萬緬幣是家人通過高利貸借來的。該報道還指出，目前持有合法工作許可在馬來西亞工作的緬甸公民已經超過16萬人，而若將非法居留者以及申請難民身份的人也計算在內，在馬來西亞的緬甸人總數將超過60萬人。&lt;/p&gt;&lt;p&gt;覺覺的經歷是緬籍海外移工的普遍處境，芮伊提到的擔憂也並非空穴來風。緬甸國內就業機會自2021年軍事政變以來面臨持續萎縮。&lt;/p&gt;&lt;p&gt;根據緬甸工業、手工業和服務業工會聯合會（MICS-TUsF）今年10月提供的數據，隨著仰光工業園區大量工廠因經營困難而進行清算和關閉，約1萬名服裝廠工人面臨失業；同時，這些工業園區還面臨著嚴峻的治安惡化問題，男性青年遭綁架的事件時有發生，且此類綁架事件與緬甸軍方強制徵兵政策存在密切關聯。例如，一位來自瑞必達工業園區的工人告訴端，其兩位男性同事於半年前在工業園區失蹤，兩個月後短暫取得聯繫，通知家人自己正在馬圭省，經歷了兩個月軍事訓練，即將被送往前線；此外，即使被遣返者能夠在回國後找到工作，在緬幣貶值、通貨膨脹和極低工資的綜合擠壓之下，他們的收入也不能覆蓋出國時所背負的債務——根據緬甸團結工會（STUM）提供的數據，目前仰光周邊工業園區緬甸工人最高日薪為14000緬幣（緬幣每天都在貶值，於本文寫作時間，14000緬幣為2.6美元），而這還是需要通過集體罷工爭取而來的薪資水平。&lt;/p&gt;&lt;p&gt;因此，這一系列馬來西亞和緬甸兩國當局共同推進的遣返行動，處理的是馬來西亞移民拘留中心的運營壓力問題和緬甸軍政府合法性問題，而非意在解決被遣返者的安全和就業問題。實際上，當前大量緬籍人員以非正規途徑前往異國務工，即是緬甸當局一系列控制措施的結果，緬甸境內多年戰爭，導致大量流離失所者選擇成為移工，另一方面，處於服役年齡段的緬甸男性，即使擁有護照和簽證，也可能在緬甸機場遭到盤查和扣留，被迫選擇以非法方式出境。&lt;/p&gt;&lt;p&gt;一位來自緬甸最南部德林達依省的匿名學者告訴端：「被遣返的人，不能在規定期限內再次申請簽證，但他們還是會繼續去馬來西亞或泰國。我的一個侄子被遣返之後，不到一星期就又回去了馬來西亞，當然，不是靠正規途徑。」&lt;/p&gt;&lt;p&gt;在馬來西亞與緬甸政府通過雙邊協議推進移民遣返的同時，馬來西亞當局並未放鬆對境內非正規移民的執法，仍持續開展大規模搜捕和拘捕行動。今年12月初，馬來西亞移民局收到當地居民舉報，稱吉隆坡Jalan Klang Lama一帶「有大量外國人居住」，於是在12月9日晚，馬來西亞移民局聯合警察、市政廳、消防與救援局等多個部門開展了一場突擊執法行動。執法部門在搜捕行動中使用熱成像無人機，對建築物及其內部空間進行熱源掃描和人員活動監測，導致建築物內的移民無處隱匿。&lt;/p&gt;</content>
     <source>
@@ -2057,23 +2126,6 @@ https://shows.acast.com/initium-reports/20261230-initium-audio-chinese-espionage
     <link rel="alternate" href="https://theinitium.com/20261229-mainland-zhou-zijie-sorry-sir-i-recorded/"/>
     <category term="时政"/>
     <content type="html">&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/ca6ad650360ddcd52a69818f9efac1b49c1d7e151a5e043586cc48fc011fd284.jpg" alt="拍下白紙之後，與國保對話：導演周子傑的兩次紀錄" /&gt;&lt;p&gt;被警察找上門一年半後，周子傑回想，一切並非毫無預兆。&lt;/p&gt;&lt;p&gt;2025年6月，周子傑在北京參加聖經讀書會。周子傑不信上帝，但在一個半小時的聖經討論中，他聽得津津有味。他做出一個大膽的決定，現場放映自己正在製作的紀錄片片段。&lt;/p&gt;&lt;p&gt;牧師看完後說，這是一枚炸彈。牧師請在場的教徒祈禱，希望這段影片不要給周子傑帶來不幸。聚會的活動空間在商場裡，門外人來人往。一牆之隔，所有人拉著手，閉上眼，圍成一個環形祈禱。那一刻周子傑非常感動。&lt;/p&gt;&lt;p&gt;三個月後，2025年8月21日的傍晚，周子傑在成都的家門被敲響。他一按下門把，大門就被猛地拉開，九個警察穿著皮鞋踩進他家的木地板。有人舉報他「拍攝非法影片」。 &lt;/p&gt;</content>
-    <source>
-      <title>端传媒</title>
-      <link rel="self" href="https://theinitium.com/rss/"/>
-      <link rel="alternate" href="https://theinitium.com/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:94db3e23-f467-5a26-a0f2-fb9f5a7d13d2</id>
-    <title>【華爾街日報】川普警告稱，晶片法案將使中國進攻台灣「不可避免」</title>
-    <updated>2026-12-28T22:59:00.000Z</updated>
-    <author>
-      <name>端傳媒編輯部</name>
-    </author>
-    <published>2026-12-28T22:59:00.000Z</published>
-    <link rel="alternate" href="https://theinitium.com/20261229-wsj-trump-warns-chinese-attack-on-taiwan-inevitable-due-to-chip-bill/"/>
-    <category term="时政"/>
-    <content type="html">&lt;div&gt;&lt;div&gt;編按：《華爾街日報》是全球最具影響力的財經媒體之一，每日產出大量深度報導，涵蓋國際政治、商業財經與科技趨勢。在「WSJ守護精選」欄目中，端傳媒編輯每週二、四從中挑選涉及中國、科技、中美關係等華文讀者最關心議題的報導。&lt;/div&gt;&lt;/div&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/82e543de49ed7db379976a8cabd13eb558dbb63d467e9e20b43de61a5dd03596.jpg" alt="【華爾街日報】川普警告稱，晶片法案將使中國進攻台灣「不可避免」" /&gt;&lt;p&gt;美國總統川普(Trump)周日表示，他將允許美國晶片出口限制措施成為法律，儘管他先前曾私下警告議員，這項立法可能使中國進攻台灣變得「不可避免」，並可能引發第三次世界大戰。&lt;/p&gt;&lt;p&gt;該法案本月早些時候在參眾兩院均獲得一致通過。整個假日季，川普一直在此事上&lt;a href="https://cn.wsj.com/articles/%E5%B7%9D%E6%99%AE%E5%B0%8D%E9%99%90%E5%88%B6%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88%E6%8C%81%E4%BF%9D%E7%95%99%E6%85%8B%E5%BA%A6-30573d3e?ref=theinitium.com"&gt;舉棋不定&lt;/a&gt;，上周早些時候還表示會簽署，隨後又改變了立場。&lt;/p&gt;&lt;p&gt;「我會允許這項錯誤的立法繼續推進，但不會簽署，因為它對我們的國家以及國家安全實在太糟糕、太危險了，」川普在Truth Social上寫道。&lt;/p&gt;</content>
     <source>
       <title>端传媒</title>
       <link rel="self" href="https://theinitium.com/rss/"/>
@@ -2693,23 +2745,6 @@ https://shows.acast.com/initium-reports/20261230-initium-audio-chinese-espionage
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:1f0aaa27-9930-505a-bc3d-3054b4b99e2a</id>
-    <title>（独家）圣诞前夕 温州牧师黄益梓获刑六年半后上诉</title>
-    <updated>2026-12-21T07:36:35.000Z</updated>
-    <author>
-      <name>自由亚洲电台 RFA 中文（待测试）</name>
-    </author>
-    <published>2026-12-21T07:36:35.000Z</published>
-    <link rel="alternate" href="https://rfa.org/mandarin/shehui/2026/12/21/china-wenzhou-fengwo-church-pastor-huang-yizi-sentencing-crime-of-illegal-business-operations/"/>
-    <category term="时政"/>
-    <content type="html">&lt;p&gt;浙江温州基督教牧师黄益梓被以非法经营罪判处有期徒刑六年零六个月后，已提出上诉。黄益梓的家人向自由亚洲电台独家披露，宣判当天，黄益梓拒绝视频出庭，被人强行抬出监室。他一度从椅子上滑落地面以示抗议，随后被人拉起，强按在椅子上接受宣判。&lt;/p&gt;&lt;p&gt;今年12月8日，温州市平阳县人民法院通过视频连线方式，对已被羁押超过17个月的黄益梓宣判。案件涉及黄益梓向信徒赠送载有《圣经》及个人讲道内容的音频播放器。&lt;/p&gt;&lt;p&gt;黄益梓的一名家人星期日（12月20日）接受本台采访时表示，黄益梓要求亲自到法院出庭，但未获准许。&lt;/p&gt;&lt;p&gt;谈及平阳县看守所内的宣判经过，这名家人说：“他们后来把他从监室里面抬出来，几个人抬出来，硬是在这个看守所里面一个装有设备的、这个法院连线的这样设备这样的房间里面，把他强押在那里进行这个宣判，没有到法院。”&lt;/p&gt;&lt;p&gt;这名家人接着说：“黄益梓也抗议，抗议后来他就从这个凳子上故意滑跌到地上，进行这种的抗争，表达自己的抗议。但是他们后来把他拉起来，硬是按在这个凳子上，就把他压住在那里判。”&lt;/p&gt;&lt;p&gt;这名家人表示，宣判当天，家属解除了与辩护律师的委托关系。法院宣判时，律师并不在场。黄益梓在一审宣判后数日即提出上诉，目前仍被羁押在平阳县看守所。&lt;/p&gt;&lt;p&gt;谈及黄益梓目前的羁押处境，这名家人说：“但是他目前的《圣经》还拿不到，到现在《圣经》还读不了。我们因为他是一个传道人啊，肯定要《圣经》的。”&lt;/p&gt;&lt;h4&gt;&lt;b&gt;家属称黄益梓自费购买播放器赠送信徒&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;据其家人介绍，黄益梓所在的凤卧教会成立已有三十多年，目前有一百多名信徒。黄益梓经常外出讲道，部分信徒希望能反复收听他的讲道内容。&lt;/p&gt;&lt;p&gt;这名家人说：“无非就是一个牧师嘛，为了这个信徒喜欢听他讲道，然后买了一些圣经播放器，就有他的讲道内容的，送给他们。送给他们呢，法院就以这个来说他是未经许可出版电子出版物，这样子一个思路来弄他。”&lt;/p&gt;&lt;p&gt;家属表示，黄益梓的辩护律师在一审期间为其作无罪辩护，认为黄益梓赠送播放器是出于传教目的，并非为了营利，不具备非法经营罪的主客观构成要件。&lt;/p&gt;&lt;p&gt;家属还对法院认定的涉案金额提出异议。&lt;/p&gt;&lt;p&gt;这名家人说：“他把这些做播放器的这个人所做的所有的数额都加在他的头上。然后就说他受益是这样子。但是黄益梓他确实他本人就是为了传福音。”&lt;/p&gt;&lt;p&gt;据家属转述，黄益梓在庭审期间否认控罪，并就购买播放器的资金来源作出解释。&lt;/p&gt;&lt;p&gt;这名家人说：“这个当庭开庭的时候他都自己讲得非常明确地讲，他自己都没有把别人的钱拿过来，是自己掏钱给做播放器的这个人买过来送给别人的。（法院）说他未经许可出版。”&lt;/p&gt;&lt;p&gt;本台尚未取得黄益梓案的一审判决书。&lt;/p&gt;&lt;p&gt;现年52岁的黄益梓出生于基督教家庭，17岁开始传道，28岁成为牧师，30岁创办中华神州神学院，后担任温州市平阳县凤卧教会牧师。&lt;/p&gt;&lt;p&gt;去年6月26日，平阳县警方搜查黄益梓的住所并将他带走，随后以涉嫌非法经营罪将其刑事拘留。案件其后多次延期审理。&lt;/p&gt;&lt;h4&gt;&lt;b&gt;傅希秋指当局以经济罪名打压教会&lt;/b&gt;&lt;/h4&gt;&lt;p&gt;美国对华援助协会创办人傅希秋牧师接受本台采访时表示，黄益梓被判刑是中国当局今年所谓“圣诞审判”的一部分。&lt;/p&gt;&lt;p&gt;傅希秋说：“每年的就是圣诞节前后，中共都会选择这个时机，对这些被抓捕的家庭教会的领袖，进行大规模的审判行动。”&lt;/p&gt;&lt;p&gt;傅希秋质疑当局以非法经营罪判处黄益梓六年半徒刑的依据。&lt;/p&gt;&lt;p&gt;他说：“中共就是进一步的这个法律武器化，以法律的名义行这个宗教迫害之实的又一个这个案例。并且在本案当中很明显也没有所谓的这个非法经营的这个所谓的受害人啊。那么他害了谁呢？他卖了什么这个播放器呢？”&lt;/p&gt;&lt;p&gt;傅希秋说，当局对教会活动的限制已从宗教出版物延伸至信徒奉献和宗教教育。&lt;/p&gt;&lt;p&gt;他说：“现在甚至延伸到把这个基督教信仰当中的奉献都列为这个经济罪名，像诈骗啊。如果你在教会里有主日学，办理教会的这个暑期的学校，都会被视为非法经营。”&lt;/p&gt;&lt;p&gt;据傅希秋介绍，黄益梓首次服刑期间曾向一百多人传福音。他呼吁中国当局立即释放黄益梓。&lt;/p&gt;&lt;p&gt;&lt;b&gt;黄益梓曾因抵制强拆十字架获刑&lt;/b&gt;&lt;/p&gt;&lt;p&gt;据本台2015年3月24日报道，黄益梓因抵制当局强拆教堂十字架，被平阳县人民法院以“聚众扰乱社会秩序罪”判处有期徒刑一年。&lt;/p&gt;&lt;p&gt;在温州另一宗涉及基督教会的案件中，泰顺县雅阳镇雅中教会（又称雅阳教会）家属12月19日发出代祷信称，去年12月当局展开抓捕行动后，至今仍有20名教会成员被羁押。今年5月，雅中教堂遭强制拆除。&lt;/p&gt;</content>
-    <source>
-      <title>自由亚洲电台 RFA 中文（待测试）</title>
-      <link rel="self" href="https://www.rfa.org/mandarin/RSS"/>
-      <link rel="alternate" href="https://rfa.org"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:1fe07485-59c2-5514-9bec-89fea63a921f</id>
     <title>從農民工到零零後派對：「殺馬特」為何在中國重新流行？</title>
     <updated>2026-12-20T04:02:13.000Z</updated>
@@ -2737,23 +2772,6 @@ https://shows.acast.com/initium-reports/20261230-initium-audio-chinese-espionage
     <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/trad?at_medium=RSS&amp;at_campaign=rss"/>
     <category term="时政"/>
     <content type="html">美中元首在G20峰會期間展現友好姿態，但並未實現重大突破。分析指出，雙方結構性分歧難解，關係前景仍充滿不確定性。</content>
-    <source>
-      <title>BBC 中文（待测试）</title>
-      <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:3eaf2537-fc06-51e8-8a68-d8164b759b56</id>
-    <title>「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局</title>
-    <updated>2026-12-10T15:02:01.000Z</updated>
-    <author>
-      <name>BBC 中文（待测试）</name>
-    </author>
-    <published>2026-12-10T15:02:01.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/c6pw4ezx82wwo/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="时政"/>
-    <content type="html">在中國，高等教育一直被視為通往穩定生活、「上岸」的敲門磚。然而，2026年高校畢業生人數創下歷史新高，加上經濟增長放緩，城鎮青年失業率升至近19%。BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的畢業生，並調查央國企招聘陷阱的幕後操盤人。</content>
     <source>
       <title>BBC 中文（待测试）</title>
       <link rel="self" href="https://www.bbc.com/zhongwen/simp/index.xml"/>
