@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:9072992f-d3c2-5f93-b26d-7ae3c308b386</id>
   <title>AI — Feeds</title>
-  <updated>2027-01-02T01:55:34.870Z</updated>
+  <updated>2027-01-02T08:57:10.236Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -11,13 +11,124 @@
   <link rel="alternate" type="text/html" href="https://yunxiansy.github.io/yunxian-feeds/"/>
   <subtitle>Distinct stored items belonging to AI</subtitle>
   <entry>
-    <id>urn:uuid:64ff4492-b697-5bbb-ad9f-48b69293e53c</id>
-    <title>从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路</title>
-    <updated>2027-01-02T01:55:34.870Z</updated>
+    <id>urn:uuid:0f874105-68fd-573a-97a9-f6163a47cc43</id>
+    <title>如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界</title>
+    <updated>2027-01-02T08:57:10.236Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2027-01-02T01:55:34.870Z</published>
+    <published>2027-01-02T08:57:10.236Z</published>
+    <link rel="alternate" href="https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html"/>
+    <category term="AI"/>
+    <content type="html">&lt;blockquote&gt;
+&lt;p&gt;AI 能让代码写得更快，但在「不能出错」的分布式存储系统里，如何确保提效不变成风险？本文结合美团基础技术部在 AI 评审、问题排查和自动化开发中的真实实践，分享 AI 能帮上什么忙、容易在哪些地方犯错，以及哪些地方仍需要人来把关。比「多写代码」更重要的，是让代码和结论经得起验证。希望这些经验能为复杂系统中的 AI 应用提供参考，在享受效率提升的同时，守住质量与稳定性的底线。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2&gt;1. 背景：为什么分布式存储需要更审慎地使用 AI Coding&lt;/h2&gt;
+&lt;p&gt;今年年初以来，随着Agent的普及，AI Coding 在功能开发、测试生成、脚本编写和执行、问题排查这些场景里都已经用得上了：读代码更快，实现和测试可以先让它写一版，研发之外的一部分杂活也能交给它去跑。&lt;/p&gt;
+&lt;p&gt;效率上去了，质量上的账也要重新算。同样的人力，一个版本里能交付的功能更多，改动的代码也更多，就算 AI 写的代码千行缺陷率和人写的持平，一个版本累计引入的缺陷绝对数量照样会涨。所以 AI Coding 的目标不能只是更快地写代码，提速的同时，代码质量和验证充分性还得比常规研发要求得更高。&lt;/p&gt;
+&lt;p&gt;分布式存储把这个问题放大了。代码规模大，模块之间关系复杂，一致性、并发、持久化、故障恢复和性能每一项都碰得到。一处看上去很局部的改动，平时可能一切正常，等到节点重启、磁盘异常、网络抖动或者高并发的时候才暴露出来。出了问题，受影响的也不会只是某一个功能，而是上层业务的数据可用性和系统稳定性，严重时还会波及数据正确性。存储服务支撑着大量上层业务，故障影响面大，修复也困难，对缺陷的容忍度极低。&lt;/p&gt;
+&lt;p&gt;要满足这样的质量要求，光让 AI 生成代码不够，AI 评审（Code Review）、AI 测试与验证、AI Debug 和受控自动化也得一起建起来，AI 生成的代码才能放心地进入研发流程。本文结合存储团队在 AI 评审、AI Debug 和 AI 自动化上的实践，讨论在分布式存储这类复杂度高、容错低的系统里，怎样一边用 AI 提速，一边靠更严格的评审、测试、调试和自动化验证守住稳定性与数据正确性，希望对其他类似系统落地 AI Coding 也有参考价值。&lt;/p&gt;
+&lt;h2&gt;2. AI 评审（Code Review）：有益补充，但不能替代人对设计背景的判断&lt;/h2&gt;
+&lt;h3&gt;2.1 AI 评审擅长的地方&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;1. 能注意到跨文件一致性&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;例：ENABLE_UNITTEST 在三处调用点控制测试 mock 变体的编译分支，但 CMake 迁移把这个名字换成了 WITH_UNITTEST，旧名字再也没被赋过值。单看任何一个文件都挑不出毛病，这个 bug 只存在于文件和文件之间的落差里。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;2. 能构造可执行证据&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;例：AI 指出“这里没做边界检查”之后没有停下，接着构造了一个声明 1 GiB 数值、实际包体只有 5 字节的畸形包，打到真实的解码入口，把崩溃现场抓了出来。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;3. 会承认自己证明不了的部分&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;例：一处疑似的并发竞态，AI 只能靠代码走读找到可疑路径。它明确说，要证实这段交错时序需要 ThreadSanitizer，而当前的工具链跑不了，于是把这条标成“未验证”，没有直接定性为缺陷。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;4. AI 对一些常见竞态问题识别率高&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;例：一处“先读校验、再写推进”、中间没有互斥的更新，多次评审都稳定地识别了出来，给出的修复方向也一致（合并成单个原子操作）。这类常见的并发模式识别得很稳，可以固化成固定检查项。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;5. AI 不会漏掉 PR 中被删掉的代码&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;例：一次重构把某个接口合并成单次 RPC，顺手删掉了成功后清理本地缓存的旧逻辑。AI 指出这会留下一个短暂的时间窗口，期间可能读到过期的旧数据。而人对被删掉的行，本来就最不敏感。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;6. AI 会结合存量代码评审增量改动&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;例：评审之前，AI 会先分析存量代码。改动较大的 PR 里，新代码可能顺手修掉了一个原有问题，人工评审容易把这种顺带修复当成新问题反馈；AI 则会把“原本就有、这次已顺手修掉”的问题单独列出来，并声明不作为问题上报。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;7. AI 评审不会局限于代码层面的变更&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;例：某个 PR 里，三个仓库的构建文件互相用 feature 分支名引用对方，没有固定版本，合入顺序不对或者分支被清理，主干构建就断了。这属于“合并编排”层面的问题，只看 PR 页面的人恰好最容易漏掉，而 AI 把构建文件也当成了评审对象。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h3&gt;2.2 AI 评审容易出错的地方&lt;/h3&gt;
+&lt;p&gt;AI 的误判多数是因为看不到代码之外的东西，比如运维流程、设计决策和团队约定。我们的实践中也看到了AI 评审在修复建议、信噪比、定级和证据取舍上的问题。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1. 代码可达 ≠ 运维可达&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;例：报告把一处过期 epoch 的代码路径标成了现实风险。人工复核时没有质疑这段代码本身，质疑的是周围的系统到底会不会产生走到这个分支的输入："EPOCH_NOT_MATCH 只会在迁移分裂+1，分裂之后老的region就不存在了，迁移之后再迁移，src也不存在了，所以 EPOCH_NOT_MATCH 理论上走不到这个分支。"&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;同样的情况也出现在被报告标成竞态窗口的一天过期时间的问题上：“迁移是人工操作，线上不会存在迁移发起一天还没有成功的，需要人工介入，一天的过期时间就是解决这个问题的”。AI 能建模那个计时器，建模不了包在它外面的人工流程。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2. 把和一般实践不同的有意为之当成了缺陷&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;例：报告把在生产环境里直接调用 abort() 的一致性检查标成了正确性风险，建议改成记录 Error 日志，不要崩溃。实际我们选择了abort，因为存储系统是正确性高于可用性的，在特定场景下，我们宁可 abort，也不能让这个请求继续而产生非常难处理的脏数据。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;3. AI 评审附带的修复建议，本身也需要评审&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;例：AI 针对一个 32 位溢出给出的修复，是校验声明的 size 和实际收到的字节数是否一致。复核时发现 get_size() 返回的是 int，size 落在 2³¹ 到 2³² 之间会被截断成负数，这条校验本身就会静默失效。个例修好了，同一类问题并没有修好。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;4. 廉价的“请确认”条目挤占了真正的信号&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;例：AI 评审把线程池默认值、重命名的配置项、被移除的二级缓存刷新开关都标成了“待确认”。每一条最后得到的回复，依据的都是团队自己压测得出的历史数据，和代码缺陷无关："根据压测调整的，后台线程数调低是为了降低对前台的影响。"&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;5. AI 评审的问题定级失真&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;AI 缺少一道界限明确的质量门槛：同一类理论上可能的问题，这次被标成最高级，下次又可能被标成不重要。拿到一份 AI 报告，定级没法完全信，为了保险只能把所有问题挨个审一遍，反而很难聚焦到真正高等级的问题上。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;6. 把注释、头文件断言和设计文档当作证据&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;例：两份 AI 评审用的是同一个“场景 × 约束”框架，却给出了相反的结论。一份直接复述头文件里的断言判定实现是对的；另一份去核对了具体的实现，判定是错的。另一个例子是简单依赖设计文档，即迁移设计文档中要求的版本连续性校验，在代码里却没有任何引用。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;两份评审看的代码没有区别，区别在于有没有去验证这些“说明”本身。&lt;/p&gt;
+&lt;h3&gt;2.3 让评审结论可执行：构建测试、集成测试与运行时日志&lt;/h3&gt;
+&lt;p&gt;静态评审只能说明“代码里存在这条路径”。这条路径是否真的会出错、已有的保护能不能拦住、线上有没有发生过，还需要另外三类证据来回答。&lt;/p&gt;
+&lt;h4&gt;2.3.1 构建与单测：把推理变成红绿&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;实验&lt;/strong&gt;：AI对一个项目全仓评审的 117 个疑似问题，逐条写 gtest 验证，测试在 master 上失败即视为确认。结果：36 条红测试确认，3 条被证伪（误报），41 条只能靠源码确认，37 条未验证。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;判决确定&lt;/strong&gt;。变红的测试集中在三类：输入触发 abort、错误被吞掉后仍然报成功、解码越界。严重度按失败现象来定就行，不用再看 AI 的措辞。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;能证伪&lt;/strong&gt;。有 3 条发现被测试推翻了，这是静态评审很难给出的结论。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;能暴露 CI 自身的问题&lt;/strong&gt;。比如测试报告里硬编码了 failures="0"，失败用例也不进汇总，所以要让 AI 自己构建、看原始输出，不能只信 CI 的绿灯。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;边界&lt;/strong&gt;。竞态和 UAF 需要 sanitizer，时序问题需要调度控制，故障注入点、受限主机、时钟偏移这些条件也还有缺口，“未验证”那份清单其实就是测试基础设施要补的课。变红的测试也只能证明代码会出错，证明不了线上会产生那个输入：有一个数据迁移场景，测试确认会有数据过期问题，人工复核后发现，在人工操作的流程里，这个过期恰恰是有意设计的。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;2.3.2 贴近运行时的集成测试：主要价值是降误报&lt;/h4&gt;
+&lt;p&gt;比如我们有一个项目的类实现做了特殊考虑，使得我们可以在单进程里就拉起真实的 Raft 多节点集群，全仓验证所有需要“生产集群”的场景。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;让已有保护参与验证&lt;/strong&gt;。一个 AI 发现的问题称 leader 切换会导致删除丢数据，而已有的一条集成测试恰好在删除窗口切主，结果证明是安全的。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;裁决分歧&lt;/strong&gt;。比如“快照能否捕获 split 中间态”，两次 AI 评审的意见相反，走真实的 change_peer 入口、加同步点注入写一个测试，就能直接判定。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;fake/mock 的边界就是验证的边界。fake 要走真实入口、用生产配置，并写明替换了什么。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;例：分布式 KV 的 hang 告警 Bug 没被测出来，是因为测试用的设置和实际生产发生的不同；网络阶段的丢弃保护在单测里被手工喂了时间戳，线上路径却从来不设置。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h4&gt;2.3.3 运行时日志：从“可能发生”到“已经发生”&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;实验&lt;/strong&gt;：把一台存储节点 11 天的 WARN 日志（67.8 万行、34 个调用点）交给 AI 映射回源码，找到 5 个缺陷，对应的同学人工确认全部属实，没有误报。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;发现静态审查不会怀疑的问题&lt;/strong&gt;。例：“fail times 1”11 天只出现一次，说明计数器卡住了，hang 告警永远不会触发。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;证伪错误假设&lt;/strong&gt;。例：一个长达 19 分钟的响应，各阶段耗时之和与总耗时的比值恒为 1.0，由此排除了时钟错误，进而定位到发送阶段缺少丢弃保护。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;让定级有依据&lt;/strong&gt;。例：实测阶段耗时已经达到 1,156 秒，离存储这个耗时的 int32 溢出已经不到 2 倍。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;其中两个缺陷并不是日志直接触发的，而是 AI 为了解释日志去读相邻代码时发现的，同样属实，日志提供的真实配置和数量级，可能也让相邻代码的推理更准。这只是一个样本，不能说明总能零误报，但足以支持一个做法：&lt;strong&gt;能拿到运行时日志时，评审和 Debug 都应附上&lt;/strong&gt;。日志的局限是只覆盖执行过的路径，行号也可能与部署版本不符（需按消息文本定位）。&lt;/p&gt;
+&lt;h4&gt;2.3.4 小结&lt;/h4&gt;
+&lt;p&gt;证据 | 能回答 | 回答不了
+|&lt;/p&gt;</content>
+    <source>
+      <title>美团技术团队</title>
+      <link rel="self" href="https://tech.meituan.com/feed"/>
+      <link rel="alternate" href="https://tech.meituan.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:64ff4492-b697-5bbb-ad9f-48b69293e53c</id>
+    <title>从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路</title>
+    <updated>2027-01-02T08:57:10.236Z</updated>
+    <author>
+      <name>美团技术团队</name>
+    </author>
+    <published>2027-01-02T08:57:10.236Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;算法工程师的一天是“改代码—提交训练—等待—看日志—决定下一步”，过程中还经常被打断。我们团队从 Karpathy 的 AutoResearch 出发，经过三次架构重构，搭建出一套可在企业云端训练平台使用的算法研究自进化系统：系统从单线程 LOOP 探索升级为 CyclicGraph Engine 图探索架构，用状态机保证长周期运行的稳定性，并通过“业务知识库 + 真实大闭环 + 经验自动沉淀”实现系统自进化、越用越好用。&lt;/p&gt;
@@ -140,124 +251,13 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:0f874105-68fd-573a-97a9-f6163a47cc43</id>
-    <title>如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界</title>
-    <updated>2027-01-02T01:55:34.869Z</updated>
-    <author>
-      <name>美团技术团队</name>
-    </author>
-    <published>2027-01-02T01:55:34.869Z</published>
-    <link rel="alternate" href="https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html"/>
-    <category term="AI"/>
-    <content type="html">&lt;blockquote&gt;
-&lt;p&gt;AI 能让代码写得更快，但在「不能出错」的分布式存储系统里，如何确保提效不变成风险？本文结合美团基础技术部在 AI 评审、问题排查和自动化开发中的真实实践，分享 AI 能帮上什么忙、容易在哪些地方犯错，以及哪些地方仍需要人来把关。比「多写代码」更重要的，是让代码和结论经得起验证。希望这些经验能为复杂系统中的 AI 应用提供参考，在享受效率提升的同时，守住质量与稳定性的底线。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h2&gt;1. 背景：为什么分布式存储需要更审慎地使用 AI Coding&lt;/h2&gt;
-&lt;p&gt;今年年初以来，随着Agent的普及，AI Coding 在功能开发、测试生成、脚本编写和执行、问题排查这些场景里都已经用得上了：读代码更快，实现和测试可以先让它写一版，研发之外的一部分杂活也能交给它去跑。&lt;/p&gt;
-&lt;p&gt;效率上去了，质量上的账也要重新算。同样的人力，一个版本里能交付的功能更多，改动的代码也更多，就算 AI 写的代码千行缺陷率和人写的持平，一个版本累计引入的缺陷绝对数量照样会涨。所以 AI Coding 的目标不能只是更快地写代码，提速的同时，代码质量和验证充分性还得比常规研发要求得更高。&lt;/p&gt;
-&lt;p&gt;分布式存储把这个问题放大了。代码规模大，模块之间关系复杂，一致性、并发、持久化、故障恢复和性能每一项都碰得到。一处看上去很局部的改动，平时可能一切正常，等到节点重启、磁盘异常、网络抖动或者高并发的时候才暴露出来。出了问题，受影响的也不会只是某一个功能，而是上层业务的数据可用性和系统稳定性，严重时还会波及数据正确性。存储服务支撑着大量上层业务，故障影响面大，修复也困难，对缺陷的容忍度极低。&lt;/p&gt;
-&lt;p&gt;要满足这样的质量要求，光让 AI 生成代码不够，AI 评审（Code Review）、AI 测试与验证、AI Debug 和受控自动化也得一起建起来，AI 生成的代码才能放心地进入研发流程。本文结合存储团队在 AI 评审、AI Debug 和 AI 自动化上的实践，讨论在分布式存储这类复杂度高、容错低的系统里，怎样一边用 AI 提速，一边靠更严格的评审、测试、调试和自动化验证守住稳定性与数据正确性，希望对其他类似系统落地 AI Coding 也有参考价值。&lt;/p&gt;
-&lt;h2&gt;2. AI 评审（Code Review）：有益补充，但不能替代人对设计背景的判断&lt;/h2&gt;
-&lt;h3&gt;2.1 AI 评审擅长的地方&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;1. 能注意到跨文件一致性&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;例：ENABLE_UNITTEST 在三处调用点控制测试 mock 变体的编译分支，但 CMake 迁移把这个名字换成了 WITH_UNITTEST，旧名字再也没被赋过值。单看任何一个文件都挑不出毛病，这个 bug 只存在于文件和文件之间的落差里。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2. 能构造可执行证据&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;例：AI 指出“这里没做边界检查”之后没有停下，接着构造了一个声明 1 GiB 数值、实际包体只有 5 字节的畸形包，打到真实的解码入口，把崩溃现场抓了出来。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;strong&gt;3. 会承认自己证明不了的部分&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;例：一处疑似的并发竞态，AI 只能靠代码走读找到可疑路径。它明确说，要证实这段交错时序需要 ThreadSanitizer，而当前的工具链跑不了，于是把这条标成“未验证”，没有直接定性为缺陷。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;strong&gt;4. AI 对一些常见竞态问题识别率高&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;例：一处“先读校验、再写推进”、中间没有互斥的更新，多次评审都稳定地识别了出来，给出的修复方向也一致（合并成单个原子操作）。这类常见的并发模式识别得很稳，可以固化成固定检查项。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;strong&gt;5. AI 不会漏掉 PR 中被删掉的代码&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;例：一次重构把某个接口合并成单次 RPC，顺手删掉了成功后清理本地缓存的旧逻辑。AI 指出这会留下一个短暂的时间窗口，期间可能读到过期的旧数据。而人对被删掉的行，本来就最不敏感。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;strong&gt;6. AI 会结合存量代码评审增量改动&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;例：评审之前，AI 会先分析存量代码。改动较大的 PR 里，新代码可能顺手修掉了一个原有问题，人工评审容易把这种顺带修复当成新问题反馈；AI 则会把“原本就有、这次已顺手修掉”的问题单独列出来，并声明不作为问题上报。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;strong&gt;7. AI 评审不会局限于代码层面的变更&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;例：某个 PR 里，三个仓库的构建文件互相用 feature 分支名引用对方，没有固定版本，合入顺序不对或者分支被清理，主干构建就断了。这属于“合并编排”层面的问题，只看 PR 页面的人恰好最容易漏掉，而 AI 把构建文件也当成了评审对象。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h3&gt;2.2 AI 评审容易出错的地方&lt;/h3&gt;
-&lt;p&gt;AI 的误判多数是因为看不到代码之外的东西，比如运维流程、设计决策和团队约定。我们的实践中也看到了AI 评审在修复建议、信噪比、定级和证据取舍上的问题。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;1. 代码可达 ≠ 运维可达&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;例：报告把一处过期 epoch 的代码路径标成了现实风险。人工复核时没有质疑这段代码本身，质疑的是周围的系统到底会不会产生走到这个分支的输入："EPOCH_NOT_MATCH 只会在迁移分裂+1，分裂之后老的region就不存在了，迁移之后再迁移，src也不存在了，所以 EPOCH_NOT_MATCH 理论上走不到这个分支。"&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;同样的情况也出现在被报告标成竞态窗口的一天过期时间的问题上：“迁移是人工操作，线上不会存在迁移发起一天还没有成功的，需要人工介入，一天的过期时间就是解决这个问题的”。AI 能建模那个计时器，建模不了包在它外面的人工流程。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;2. 把和一般实践不同的有意为之当成了缺陷&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;例：报告把在生产环境里直接调用 abort() 的一致性检查标成了正确性风险，建议改成记录 Error 日志，不要崩溃。实际我们选择了abort，因为存储系统是正确性高于可用性的，在特定场景下，我们宁可 abort，也不能让这个请求继续而产生非常难处理的脏数据。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;strong&gt;3. AI 评审附带的修复建议，本身也需要评审&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;例：AI 针对一个 32 位溢出给出的修复，是校验声明的 size 和实际收到的字节数是否一致。复核时发现 get_size() 返回的是 int，size 落在 2³¹ 到 2³² 之间会被截断成负数，这条校验本身就会静默失效。个例修好了，同一类问题并没有修好。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;strong&gt;4. 廉价的“请确认”条目挤占了真正的信号&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;例：AI 评审把线程池默认值、重命名的配置项、被移除的二级缓存刷新开关都标成了“待确认”。每一条最后得到的回复，依据的都是团队自己压测得出的历史数据，和代码缺陷无关："根据压测调整的，后台线程数调低是为了降低对前台的影响。"&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;strong&gt;5. AI 评审的问题定级失真&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;AI 缺少一道界限明确的质量门槛：同一类理论上可能的问题，这次被标成最高级，下次又可能被标成不重要。拿到一份 AI 报告，定级没法完全信，为了保险只能把所有问题挨个审一遍，反而很难聚焦到真正高等级的问题上。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;6. 把注释、头文件断言和设计文档当作证据&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;例：两份 AI 评审用的是同一个“场景 × 约束”框架，却给出了相反的结论。一份直接复述头文件里的断言判定实现是对的；另一份去核对了具体的实现，判定是错的。另一个例子是简单依赖设计文档，即迁移设计文档中要求的版本连续性校验，在代码里却没有任何引用。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;两份评审看的代码没有区别，区别在于有没有去验证这些“说明”本身。&lt;/p&gt;
-&lt;h3&gt;2.3 让评审结论可执行：构建测试、集成测试与运行时日志&lt;/h3&gt;
-&lt;p&gt;静态评审只能说明“代码里存在这条路径”。这条路径是否真的会出错、已有的保护能不能拦住、线上有没有发生过，还需要另外三类证据来回答。&lt;/p&gt;
-&lt;h4&gt;2.3.1 构建与单测：把推理变成红绿&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;实验&lt;/strong&gt;：AI对一个项目全仓评审的 117 个疑似问题，逐条写 gtest 验证，测试在 master 上失败即视为确认。结果：36 条红测试确认，3 条被证伪（误报），41 条只能靠源码确认，37 条未验证。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;判决确定&lt;/strong&gt;。变红的测试集中在三类：输入触发 abort、错误被吞掉后仍然报成功、解码越界。严重度按失败现象来定就行，不用再看 AI 的措辞。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;能证伪&lt;/strong&gt;。有 3 条发现被测试推翻了，这是静态评审很难给出的结论。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;能暴露 CI 自身的问题&lt;/strong&gt;。比如测试报告里硬编码了 failures="0"，失败用例也不进汇总，所以要让 AI 自己构建、看原始输出，不能只信 CI 的绿灯。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;边界&lt;/strong&gt;。竞态和 UAF 需要 sanitizer，时序问题需要调度控制，故障注入点、受限主机、时钟偏移这些条件也还有缺口，“未验证”那份清单其实就是测试基础设施要补的课。变红的测试也只能证明代码会出错，证明不了线上会产生那个输入：有一个数据迁移场景，测试确认会有数据过期问题，人工复核后发现，在人工操作的流程里，这个过期恰恰是有意设计的。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h4&gt;2.3.2 贴近运行时的集成测试：主要价值是降误报&lt;/h4&gt;
-&lt;p&gt;比如我们有一个项目的类实现做了特殊考虑，使得我们可以在单进程里就拉起真实的 Raft 多节点集群，全仓验证所有需要“生产集群”的场景。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;让已有保护参与验证&lt;/strong&gt;。一个 AI 发现的问题称 leader 切换会导致删除丢数据，而已有的一条集成测试恰好在删除窗口切主，结果证明是安全的。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;裁决分歧&lt;/strong&gt;。比如“快照能否捕获 split 中间态”，两次 AI 评审的意见相反，走真实的 change_peer 入口、加同步点注入写一个测试，就能直接判定。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;fake/mock 的边界就是验证的边界。fake 要走真实入口、用生产配置，并写明替换了什么。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;例：分布式 KV 的 hang 告警 Bug 没被测出来，是因为测试用的设置和实际生产发生的不同；网络阶段的丢弃保护在单测里被手工喂了时间戳，线上路径却从来不设置。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h4&gt;2.3.3 运行时日志：从“可能发生”到“已经发生”&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;实验&lt;/strong&gt;：把一台存储节点 11 天的 WARN 日志（67.8 万行、34 个调用点）交给 AI 映射回源码，找到 5 个缺陷，对应的同学人工确认全部属实，没有误报。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;发现静态审查不会怀疑的问题&lt;/strong&gt;。例：“fail times 1”11 天只出现一次，说明计数器卡住了，hang 告警永远不会触发。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;证伪错误假设&lt;/strong&gt;。例：一个长达 19 分钟的响应，各阶段耗时之和与总耗时的比值恒为 1.0，由此排除了时钟错误，进而定位到发送阶段缺少丢弃保护。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;让定级有依据&lt;/strong&gt;。例：实测阶段耗时已经达到 1,156 秒，离存储这个耗时的 int32 溢出已经不到 2 倍。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;其中两个缺陷并不是日志直接触发的，而是 AI 为了解释日志去读相邻代码时发现的，同样属实，日志提供的真实配置和数量级，可能也让相邻代码的推理更准。这只是一个样本，不能说明总能零误报，但足以支持一个做法：&lt;strong&gt;能拿到运行时日志时，评审和 Debug 都应附上&lt;/strong&gt;。日志的局限是只覆盖执行过的路径，行号也可能与部署版本不符（需按消息文本定位）。&lt;/p&gt;
-&lt;h4&gt;2.3.4 小结&lt;/h4&gt;
-&lt;p&gt;证据 | 能回答 | 回答不了
-|&lt;/p&gt;</content>
-    <source>
-      <title>美团技术团队</title>
-      <link rel="self" href="https://tech.meituan.com/feed"/>
-      <link rel="alternate" href="https://tech.meituan.com/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:208b4fc1-be14-5ba4-b182-311eef3005bc</id>
     <title>美团 LongCat-2.5 正式开源：从看见，到抵达</title>
-    <updated>2027-01-02T01:55:34.868Z</updated>
+    <updated>2027-01-02T08:57:10.235Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2027-01-02T01:55:34.868Z</published>
+    <published>2027-01-02T08:57:10.235Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团正式开源 LongCat-2.5，采用 MIT 协议，支持商用推理部署与二次训练，无需额外授权。&lt;/p&gt;
@@ -302,11 +302,11 @@
   <entry>
     <id>urn:uuid:d42a0d5d-e892-5c41-a86b-4a737e96c64a</id>
     <title>美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型</title>
-    <updated>2027-01-02T01:55:34.868Z</updated>
+    <updated>2027-01-02T08:57:10.235Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2027-01-02T01:55:34.868Z</published>
+    <published>2027-01-02T08:57:10.235Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;美团正式发布 &lt;strong&gt;LongCat-2.5&lt;/strong&gt;，这是一个面向长程智能体任务的原生多模态模型。模型总参数量为 &lt;strong&gt;1.6 万亿&lt;/strong&gt;，每个 token 激活约 &lt;strong&gt;480 亿&lt;/strong&gt;参数，在 LongCat-2.0 的基础上进一步强化了原生视觉理解与智能体编程能力。&lt;/p&gt;
@@ -400,11 +400,11 @@
   <entry>
     <id>urn:uuid:46633898-3ef5-540c-879c-336d230fbac6</id>
     <title>《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践</title>
-    <updated>2027-01-02T01:55:34.867Z</updated>
+    <updated>2027-01-02T08:57:10.234Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2027-01-02T01:55:34.867Z</published>
+    <published>2027-01-02T08:57:10.234Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;《Agent评测白皮书》系列关注如何将评测方法落到实际项目中。在系列第一篇《&lt;a href="https://tech.meituan.com/2026/09/10/Agent-Evaluation-White-Paper-01.html" target="_blank"&gt;Agent评测全览&lt;/a&gt;》中，我们介绍了评测体系的整体构成，以及评测体系与 Agent 相互促进的两条迭代闭环。&lt;/p&gt;
@@ -580,11 +580,11 @@
   <entry>
     <id>urn:uuid:7eaa0935-6a2f-5673-88e7-683e09a0e958</id>
     <title>EMNLP 2026 | 美团技术团队学术论文精选</title>
-    <updated>2027-01-02T01:55:34.866Z</updated>
+    <updated>2027-01-02T08:57:10.233Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2027-01-02T01:55:34.866Z</published>
+    <published>2027-01-02T08:57:10.233Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;EMNLP 2026 是国际计算语言学协会（Association for Computational Linguistics, ACL）举办的自然语言处理经验方法会议，是自然语言处理与计算语言学领域的国际顶级学术会议之一。&lt;/p&gt;
@@ -702,11 +702,11 @@
   <entry>
     <id>urn:uuid:556de742-95ca-5d02-91f9-cc1c6d44dbe0</id>
     <title>从模仿到自我纠错：Keeta客服模型的RSI实践</title>
-    <updated>2027-01-02T01:55:34.862Z</updated>
+    <updated>2027-01-02T08:57:10.231Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2027-01-02T01:55:34.862Z</published>
+    <published>2027-01-02T08:57:10.231Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。归因把工具和 SOP 的问题剔出去，只让模型学自己的错；修复按事发时的 SOP 构造，训练混合多个 SOP 版本，让模型照着输入里的规则办事；OPSD 的特权信息则是巡检的归因信息。五轮迭代后，31B 模型的 Bad Case 率下降到了线上强模型的一半以下，在线上满意度小幅超过线上强模型&lt;/p&gt;
@@ -895,98 +895,13 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:8da2d2f9-d306-5257-8d89-14540aa84ab4</id>
-    <title>从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践</title>
-    <updated>2027-01-02T01:55:34.861Z</updated>
-    <author>
-      <name>美团技术团队</name>
-    </author>
-    <published>2027-01-02T01:55:34.861Z</published>
-    <link rel="alternate" href="https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html"/>
-    <category term="AI"/>
-    <content type="html">&lt;p&gt;美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。&lt;/p&gt;
-&lt;p&gt;本文根据QCon 全球软件开发大会分享内容《从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践》整理而成。&lt;/p&gt;
-&lt;h2&gt;一、背景与问题：从面向人的复杂 GUI 流程到面向 Agent 的 AI Native 流程&lt;/h2&gt;
-&lt;h3&gt;1.1 美团数据研发的发展历程&lt;/h3&gt;
-&lt;p&gt;美团的数据研发经历了逐步从平台化建设，演进到AI智能 SQL 辅助阶段，再进入面向完整研发流程的数据垂域 Agent 探索的过程，目前正逐步全面进入Agent全流程阶段。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;2014 年至 2022 年，平台化研发阶段&lt;/strong&gt;。以数据仓库、数据湖和数据中台为核心载体，建设统一的数据存储、计算与服务体系，将分散数据源整合为集中管理的数据资产。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;2023 年至 2026 年 4 月，SQL 智能辅助阶段&lt;/strong&gt;。围绕 Text2SQL / NL2SQL，将自然语言转换为结构化查询，降低数据探查与开发的技术门槛。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;2026 年 5 月起，进入数据垂域 Agent 阶段&lt;/strong&gt;。建设数据全流程Agent，平台能力被封装为可复用、可编排的工具，连接内部研发系统。用户说目标，Agent拆步骤、调API、实现全流程交付。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;1.2 数据生产方式变化&lt;/h3&gt;
-&lt;p&gt;在传统的数据生产流程中，一次研发过程通常涉及 &lt;strong&gt;6+ 个系统、20+ 次操作&lt;/strong&gt;。为了了解一张表的完整信息，需要查看 10+ 个标签页；到了数据标准化环节，50+ 个指标、维度和字段还需要逐个绑定。这些页面承载了必要的平台能力，但它们的组织方式主要服务于人的阅读和操作。AIDE 则以 AI-Native 的建设思路，围绕 Agent 完成任务所需的信息、工具和执行约束设计流程，同时将原平台中的核心能力改造并集成为内置工具。&lt;/p&gt;
-&lt;p&gt;在新的流程中，核心流程工具配套定制了新的GUI，通过面向 Agent 的接口提供表结构、依赖关系、权限和操作前置条件。相关表信息可以通过一次命令获取，研发操作精简为 5 个命令，主要由 Agent 推进；标准化绑定与注册通过 &lt;strong&gt;3 步批量完成&lt;/strong&gt;。与面向人的 GUI 流程相比，不仅更换操作入口，信息组织、工具接口和任务执行路径都相应调整。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/456e35543e080b4cca67ce3d95512c944f898da3e08bdaf471c1573b25513e4f.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h3&gt;1.3 数据生产 Agent 的交付关键点&lt;/h3&gt;
-&lt;p&gt;AIDE 把可重复的操作交给工具，把需要业务判断或承担生产责任的环节保留为明确的确认点，以人机协同的方式执行。流程重构改变的是执行方式，而不是降低交付要求，可信交付首先需要明确人机边界，结合操作对象、影响范围和可恢复性，划定自动执行与人工确认的范围。执行依据还需要区分记忆、知识和系统当前状态，及时核对人员、权限及资产变化。开发记录和人工纠错经过审核后进入知识沉淀，供后续任务复用。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/8efbefb1b57d89f686058f72c96968df58a05a2dcc79b6a981746fdd2e7c4424.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h2&gt;二、AIDE 技术路线选择：工具先行，知识跟上&lt;/h2&gt;
-&lt;h3&gt;2.1 AIDE核心理念和架构设计&lt;/h3&gt;
-&lt;p&gt;立项初期，团队内部对“数据开发 Agent 到底如何才能做好、能解决什么问题”的讨论比较激烈。业界产品陆续发布后，大家不约而同地识别出了同一类问题——架构趋同、能力局限和知识管理薄弱。这说明这些痛点不是个例，而是数据开发场景下通用 Agent 的结构性短板。这也进一步坚定了 AIDE 的设计方向。&lt;/p&gt;
-&lt;p&gt;AIDE架构设计的核心理念：&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;人机协同而非全自动&lt;/strong&gt;：在关键决策节点保留人工确认机制。在数据开发领域，完全无人值守的自动化既不现实也不安全，关键是找到人机分工的最优边界。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;规范即配置&lt;/strong&gt;：规范是过程中的实时约束。系统支持多层级的规范配置（全局、业务线、项目组），确保生成的代码和配置天然符合团队规范。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;过程即资产&lt;/strong&gt;：开发过程中的关键操作会自动记录并关联到万象元数据体系中，形成可追溯的开发上下文。同时，AIDE 的记忆系统会持续沉淀用户的操作偏好和踩坑经验，为后续的影响分析和知识复用提供基础。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h3&gt;2.2 整体架构与核心设计&lt;/h3&gt;
-&lt;p&gt;在架构上设计划分 User 体系、Rule 体系与资产体系。User 体系提供身份、角色、习惯和经验等个体增强信息；Rule 体系管理当前生效的规范，资产体系提供表、字段、血缘、权限和状态等平台事实。这些信息可以协同使用，但不能互相替代。例如，用户过去访问过某张表，可以帮助 Agent 理解其工作习惯，却不能证明当前仍有访问权限。历史知识描述过某个字段，也不能代替对当前表结构的查询。对于权限、结构和运行状态，应以平台当前事实为准；对于业务含义，需再结合知识和用户上下文进行判断。下图为AIDE的整体架构图，接下来将详细介绍核心设计和实现。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/6fb665c233ceacff4b73828d0dcfd6de7800fe8cc6017b04ce54b4a565b41020.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h3&gt;2.3 标准流程与非标流程&lt;/h3&gt;
-&lt;p&gt;不同业务的建模方式、历史约束和开发规范并不相同。&lt;strong&gt;标准场景可以采用稳定的流程骨架；非标与探索性任务则需要结合业务定义执行路径&lt;/strong&gt;。平台提供基础能力，业务配置适合自身场景的流程。对于非标与探索性任务，业务 BP 与数据开发人员共同定义适用流程，Agent 结合场景知识推进。未纳入内置流程的任务仍可使用平台提供的事实和工具，并不意味着全部退回人工操作。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/2c523e8636740df181251e566111f21ced9c8a23a9b1d0f8d4854a08df5a5b1f.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h3&gt;2.4 多 Agent 协同与专家委派&lt;/h3&gt;
-&lt;p&gt;AIDE 采用单 Agent 主控、专家按需委派机制。主 Agent 保持任务目标、业务口径、进度和确认结果的连续上下文，并核对专家返回的结果，不让多个专家轮流接管完整任务。只有子任务边界清楚、需要专门能力或独立执行环境时，才考虑委派。专家处理问题的依据包括工具、领域知识和长期运营经验。是否委派，要比较专家带来的收益与上下文传递、过程跟踪和结果核对的成本。简单、连续的任务通常留在主 Agent 中推进。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/a253683c44d8d7e852a261d1ce1403ddc7e7fb85055c79236c78528752ed1ddd.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h2&gt;三、AIDE 数据研发交付实践：让 Agent 在可控约束下完成生产&lt;/h2&gt;
-&lt;h3&gt;3.1 跨系统交付中的人机分工&lt;/h3&gt;
-&lt;p&gt;进入真实生产，需求澄清、方案设计、开发、测试与上线之间存在依赖关系，某个环节结果不明确，后续执行就缺少可靠依据。规划用于保持任务阶段和依赖关系，为减少执行轮次增加后偏离任务的情况，AIDE 在流程中设置了确认点和执行约束。用户根据任务需要参与方案确认，并确认关键开发变更及异常情况；Agent 负责连续推进、补充信息、生成方案和代码、调用平台能力等。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/5ff929957a3624f4df8b34d8ac8d560a43e6ddfbb38f9f5c01580fd1f0f61082.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h3&gt;3.2 约束执行与风险拦截&lt;/h3&gt;
-&lt;p&gt;区分两类校验。业务确认回答方案和口径是否符合目标，平台校验回答当前操作是否具备权限、是否满足规范、是否执行成功。&lt;strong&gt;用户确认不能替代平台安全检查，模型判断也不能替代真实的测试和状态查询&lt;/strong&gt;。只有不同校验承担清晰的职责，任务链上的结果才有可核对的依据。对于生产场景，风险操作需要进行分级与拦截，风险分级决定哪些操作可以自动推进，哪些需要确认。低风险、无需人工判断的动作可自动执行；需要业务判断的方案、SQL 或修复方案，以及关键上线变更，按场景和平台要求由用户确认。权限不足或安全校验不通过时，由平台阻断。无法明确判断时，交回人工处理。&lt;/p&gt;
-&lt;h3&gt;3.3 验证、有限重试与退出机制&lt;/h3&gt;
-&lt;p&gt;代码生成之后，AIDE 增加 Agent 自检，再调用平台能力进行测试和验证，此过程自检的问题检出率约为 20%。模型调用重试与业务修复分别受约束，模型 API 的可重试错误采用退避策略，并设置最大重试次数；业务修复次数由具体场景规则决定，引擎另设执行轮数上限。写操作超时可能已经生效，应先查询平台状态，确认操作未完成或可安全重复后，再决定是否重试。达到次数或轮数上限、用户停止或出现不可恢复失败时，结束当前自动执行。缺少信息、权限、确认或审批时，保留进度并暂停交接，待条件满足后继续。停止 Agent 不等于取消后台已有的任务，退出时仍需核实这些任务的实际状态。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/998bfd7ec8c6ce23f8b79f519cca5b86c128104c62b8e7d1f425bd0250492980.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h2&gt;四、知识飞轮与治理：以业务域组织可信的语义层&lt;/h2&gt;
-&lt;h3&gt;4.1 语义层建设：资产知识、业务实体与显式映射&lt;/h3&gt;
-&lt;p&gt;知识“域”按场景、分工或主题组织知识，通过纳入范围、标签和排除规则圈定适用内容，并配置召回策略，供多个知识服务复用。&lt;strong&gt;域提供组织与使用边界，域内的语义内容解释业务含义，两者承担不同职责&lt;/strong&gt;。不是所有知识域都必须采用相同结构，也不是每个专家都需要独立维护一套业务定义。&lt;/p&gt;
-&lt;p&gt;语义层内容由三部分构成：数据资产知识、业务实体知识，以及两者之间的显式映射。数据资产知识描述指标、维度、表、模型、数据集和看板的定义与关系，资产白皮书可以通过自动编译或人工补充形成。业务实体知识解释订单、商品、商家等对象的定义、别名、属性、关系和必要规则。显式映射进一步说明某个对象、属性或关系对应哪些资产，以及在什么业务条件下使用它们。&lt;/p&gt;
-&lt;h3&gt;4.2 开发即沉淀：从个人经验到团队共识&lt;/h3&gt;
-&lt;p&gt;AIDE 将知识建设嵌入开发流程。方案设计、开发和测试过程中产生的信息，结合相关元数据与背景，被编译为面向模型检索的结构化知识文档（LLM Wiki）和资产白皮书。后续任务由此能够追溯字段含义、加工关系和历史决策，而不是每次从头寻找分散的文档。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/e96aef684e0c6e832e7564e2f81c78061b6d130f7e9a15b53d655ec0f52339f3.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;个人开发经验先服务具体任务，经实际使用和确认、明确适用范围与负责人后，再贡献到团队或领域。文档共享前需要审核，业务语义提案由业务与数据 Owner 确认。执行规范作为系统约束单独管理，不能被一次知识召回覆盖。&lt;/p&gt;
-&lt;h3&gt;4.3 反馈与治理：怎样避免越积累越不可靠？&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;自动更新解决时效问题，不自动保证业务正确&lt;/strong&gt;。上线代码变化时，相关知识需要更新；但代码已经上线，不代表其口径必然正确。如果错误随代码被编译进知识库，后续任务仍可能反复引用。被采纳、被纠错的知识都需要留下反馈，确认后的问题进入评测，并推动定义、映射或召回策略修正。&lt;/p&gt;
-&lt;p&gt;通过场景知识建设与召回策略的组合改进，准确率从 73% 提升至 90%+。&lt;/p&gt;
-&lt;h2&gt;五、可持续优化设计与效果：如何从一次成功走向持续可靠？&lt;/h2&gt;
-&lt;h3&gt;5.1 数据总线驱动的持续改进&lt;/h3&gt;
-&lt;p&gt;数据总线将会话、任务、代码版本、工具返回、交付状态和用户反馈关联起来，并统一时间、状态与错误的记录方式。一次任务的执行过程由此可以回放，关键决策依据和最终交付状态也能对应到具体记录。这条改进链不只关注最终答案，还关注任务的执行过程。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/69860dcc2515544758fa5f844ea5ed4d54722168d094ac97457ed860d4fa020b.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h3&gt;5.2 三层评测体系&lt;/h3&gt;
-&lt;p&gt;AIDE 的评测分三层。L1 用 ELT-Bench、LiveSQL Bench 等公开基准和固定核心任务集做回归，看已知能力是否退化；L2 从线上请求分类采样构建端到端评测集，看真实任务能否达到交付质量，并评测知识库、专家、客服等过程能力；L3 在线上运行中经会话采集清洗、信号检测、LLM Judge 与多模型校准定位根因，发现离线样例尚未覆盖的问题。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/25f955a231626e4ad3002bff7759ef1d0fa396f01df677ea1e467309feadaab9.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;h3&gt;5.3 美团内部落地效果&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;规模与应用&lt;/strong&gt;： AIDE 目前的 7 日留存率约 70%+，其中数据开发角色留存率约 90%+，自上线以来，通过 AIDE 完成安全生产约 13 万次，回滚率保持与人工 Coding 基本持平。应用已从首批试点扩展到更多业务方向，为进一步验证数字员工持续交付和跨场景复用奠定基础。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;业务价值&lt;/strong&gt;：随着数字员工独立交付能力成熟，一线临时活动有望减少因需求周期过长而错过窗口的情况，小业务能够获得更及时的数据支持，业务想法更快进入验证与行动；研发与 BP 也有更多空间投入复杂问题、数据治理和新的业务探索。&lt;strong&gt;价值既看既有需求的交付改善，也看过去来不及做、无力做的需求是否得到支持&lt;/strong&gt;。&lt;/p&gt;
-&lt;h2&gt;六、总结与展望：AIDE虚拟专家生态矩阵&lt;/h2&gt;
-&lt;p&gt;能力建设也在逐渐从数据开发岗位延伸到产品、运营和分析等角色。下一步，我们将在真实业务中验证更多角色能否稳定完成数据工作，再把过程中的经验沉淀为更多可复用的虚拟专家能力，将成熟能力开放给公司生态。&lt;/p&gt;
-&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/258bec57771c02d6b73b13b6a4a4d94ce4f7c9e96ce00c310e2ae2e93e634f6f.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;对应到阶段，是由“数据领域 Agent”走向“数据领域专家矩阵”，让更多角色在明确职责和质量边界内参与数据工作。长期来看是把数据能力从主要依赖研发集中交付的专业生产力，逐步转变为业务、运营、产运分析与研发在统一规范和质量责任下全公司各角色都能参与的数据生产力；数据研发更聚焦复杂建模、跨域治理和高价值问题。&lt;/p&gt;</content>
-    <source>
-      <title>美团技术团队</title>
-      <link rel="self" href="https://tech.meituan.com/feed"/>
-      <link rel="alternate" href="https://tech.meituan.com/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:52179204-e81e-5929-962c-5420cabeb7d1</id>
     <title>让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践</title>
-    <updated>2027-01-02T01:55:34.860Z</updated>
+    <updated>2027-01-02T08:57:10.230Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2027-01-02T01:55:34.860Z</published>
+    <published>2027-01-02T08:57:10.230Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html"/>
     <category term="AI"/>
     <content type="html">&lt;p&gt;本文分享美团在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。&lt;/p&gt;
@@ -1084,13 +999,98 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:f9f6534d-3701-5ca0-a2b4-fd5d06454144</id>
-    <title>《Agent评测白皮书》业务实践篇：美团闪购商家知识库的评测闭环与演进</title>
-    <updated>2027-01-02T01:55:34.859Z</updated>
+    <id>urn:uuid:8da2d2f9-d306-5257-8d89-14540aa84ab4</id>
+    <title>从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践</title>
+    <updated>2027-01-02T08:57:10.230Z</updated>
     <author>
       <name>美团技术团队</name>
     </author>
-    <published>2027-01-02T01:55:34.859Z</published>
+    <published>2027-01-02T08:57:10.230Z</published>
+    <link rel="alternate" href="https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html"/>
+    <category term="AI"/>
+    <content type="html">&lt;p&gt;美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。&lt;/p&gt;
+&lt;p&gt;本文根据QCon 全球软件开发大会分享内容《从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践》整理而成。&lt;/p&gt;
+&lt;h2&gt;一、背景与问题：从面向人的复杂 GUI 流程到面向 Agent 的 AI Native 流程&lt;/h2&gt;
+&lt;h3&gt;1.1 美团数据研发的发展历程&lt;/h3&gt;
+&lt;p&gt;美团的数据研发经历了逐步从平台化建设，演进到AI智能 SQL 辅助阶段，再进入面向完整研发流程的数据垂域 Agent 探索的过程，目前正逐步全面进入Agent全流程阶段。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;2014 年至 2022 年，平台化研发阶段&lt;/strong&gt;。以数据仓库、数据湖和数据中台为核心载体，建设统一的数据存储、计算与服务体系，将分散数据源整合为集中管理的数据资产。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;2023 年至 2026 年 4 月，SQL 智能辅助阶段&lt;/strong&gt;。围绕 Text2SQL / NL2SQL，将自然语言转换为结构化查询，降低数据探查与开发的技术门槛。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;2026 年 5 月起，进入数据垂域 Agent 阶段&lt;/strong&gt;。建设数据全流程Agent，平台能力被封装为可复用、可编排的工具，连接内部研发系统。用户说目标，Agent拆步骤、调API、实现全流程交付。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;1.2 数据生产方式变化&lt;/h3&gt;
+&lt;p&gt;在传统的数据生产流程中，一次研发过程通常涉及 &lt;strong&gt;6+ 个系统、20+ 次操作&lt;/strong&gt;。为了了解一张表的完整信息，需要查看 10+ 个标签页；到了数据标准化环节，50+ 个指标、维度和字段还需要逐个绑定。这些页面承载了必要的平台能力，但它们的组织方式主要服务于人的阅读和操作。AIDE 则以 AI-Native 的建设思路，围绕 Agent 完成任务所需的信息、工具和执行约束设计流程，同时将原平台中的核心能力改造并集成为内置工具。&lt;/p&gt;
+&lt;p&gt;在新的流程中，核心流程工具配套定制了新的GUI，通过面向 Agent 的接口提供表结构、依赖关系、权限和操作前置条件。相关表信息可以通过一次命令获取，研发操作精简为 5 个命令，主要由 Agent 推进；标准化绑定与注册通过 &lt;strong&gt;3 步批量完成&lt;/strong&gt;。与面向人的 GUI 流程相比，不仅更换操作入口，信息组织、工具接口和任务执行路径都相应调整。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/456e35543e080b4cca67ce3d95512c944f898da3e08bdaf471c1573b25513e4f.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3&gt;1.3 数据生产 Agent 的交付关键点&lt;/h3&gt;
+&lt;p&gt;AIDE 把可重复的操作交给工具，把需要业务判断或承担生产责任的环节保留为明确的确认点，以人机协同的方式执行。流程重构改变的是执行方式，而不是降低交付要求，可信交付首先需要明确人机边界，结合操作对象、影响范围和可恢复性，划定自动执行与人工确认的范围。执行依据还需要区分记忆、知识和系统当前状态，及时核对人员、权限及资产变化。开发记录和人工纠错经过审核后进入知识沉淀，供后续任务复用。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/8efbefb1b57d89f686058f72c96968df58a05a2dcc79b6a981746fdd2e7c4424.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h2&gt;二、AIDE 技术路线选择：工具先行，知识跟上&lt;/h2&gt;
+&lt;h3&gt;2.1 AIDE核心理念和架构设计&lt;/h3&gt;
+&lt;p&gt;立项初期，团队内部对“数据开发 Agent 到底如何才能做好、能解决什么问题”的讨论比较激烈。业界产品陆续发布后，大家不约而同地识别出了同一类问题——架构趋同、能力局限和知识管理薄弱。这说明这些痛点不是个例，而是数据开发场景下通用 Agent 的结构性短板。这也进一步坚定了 AIDE 的设计方向。&lt;/p&gt;
+&lt;p&gt;AIDE架构设计的核心理念：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;人机协同而非全自动&lt;/strong&gt;：在关键决策节点保留人工确认机制。在数据开发领域，完全无人值守的自动化既不现实也不安全，关键是找到人机分工的最优边界。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;规范即配置&lt;/strong&gt;：规范是过程中的实时约束。系统支持多层级的规范配置（全局、业务线、项目组），确保生成的代码和配置天然符合团队规范。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;过程即资产&lt;/strong&gt;：开发过程中的关键操作会自动记录并关联到万象元数据体系中，形成可追溯的开发上下文。同时，AIDE 的记忆系统会持续沉淀用户的操作偏好和踩坑经验，为后续的影响分析和知识复用提供基础。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3&gt;2.2 整体架构与核心设计&lt;/h3&gt;
+&lt;p&gt;在架构上设计划分 User 体系、Rule 体系与资产体系。User 体系提供身份、角色、习惯和经验等个体增强信息；Rule 体系管理当前生效的规范，资产体系提供表、字段、血缘、权限和状态等平台事实。这些信息可以协同使用，但不能互相替代。例如，用户过去访问过某张表，可以帮助 Agent 理解其工作习惯，却不能证明当前仍有访问权限。历史知识描述过某个字段，也不能代替对当前表结构的查询。对于权限、结构和运行状态，应以平台当前事实为准；对于业务含义，需再结合知识和用户上下文进行判断。下图为AIDE的整体架构图，接下来将详细介绍核心设计和实现。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/6fb665c233ceacff4b73828d0dcfd6de7800fe8cc6017b04ce54b4a565b41020.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3&gt;2.3 标准流程与非标流程&lt;/h3&gt;
+&lt;p&gt;不同业务的建模方式、历史约束和开发规范并不相同。&lt;strong&gt;标准场景可以采用稳定的流程骨架；非标与探索性任务则需要结合业务定义执行路径&lt;/strong&gt;。平台提供基础能力，业务配置适合自身场景的流程。对于非标与探索性任务，业务 BP 与数据开发人员共同定义适用流程，Agent 结合场景知识推进。未纳入内置流程的任务仍可使用平台提供的事实和工具，并不意味着全部退回人工操作。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/2c523e8636740df181251e566111f21ced9c8a23a9b1d0f8d4854a08df5a5b1f.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3&gt;2.4 多 Agent 协同与专家委派&lt;/h3&gt;
+&lt;p&gt;AIDE 采用单 Agent 主控、专家按需委派机制。主 Agent 保持任务目标、业务口径、进度和确认结果的连续上下文，并核对专家返回的结果，不让多个专家轮流接管完整任务。只有子任务边界清楚、需要专门能力或独立执行环境时，才考虑委派。专家处理问题的依据包括工具、领域知识和长期运营经验。是否委派，要比较专家带来的收益与上下文传递、过程跟踪和结果核对的成本。简单、连续的任务通常留在主 Agent 中推进。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/a253683c44d8d7e852a261d1ce1403ddc7e7fb85055c79236c78528752ed1ddd.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h2&gt;三、AIDE 数据研发交付实践：让 Agent 在可控约束下完成生产&lt;/h2&gt;
+&lt;h3&gt;3.1 跨系统交付中的人机分工&lt;/h3&gt;
+&lt;p&gt;进入真实生产，需求澄清、方案设计、开发、测试与上线之间存在依赖关系，某个环节结果不明确，后续执行就缺少可靠依据。规划用于保持任务阶段和依赖关系，为减少执行轮次增加后偏离任务的情况，AIDE 在流程中设置了确认点和执行约束。用户根据任务需要参与方案确认，并确认关键开发变更及异常情况；Agent 负责连续推进、补充信息、生成方案和代码、调用平台能力等。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/5ff929957a3624f4df8b34d8ac8d560a43e6ddfbb38f9f5c01580fd1f0f61082.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3&gt;3.2 约束执行与风险拦截&lt;/h3&gt;
+&lt;p&gt;区分两类校验。业务确认回答方案和口径是否符合目标，平台校验回答当前操作是否具备权限、是否满足规范、是否执行成功。&lt;strong&gt;用户确认不能替代平台安全检查，模型判断也不能替代真实的测试和状态查询&lt;/strong&gt;。只有不同校验承担清晰的职责，任务链上的结果才有可核对的依据。对于生产场景，风险操作需要进行分级与拦截，风险分级决定哪些操作可以自动推进，哪些需要确认。低风险、无需人工判断的动作可自动执行；需要业务判断的方案、SQL 或修复方案，以及关键上线变更，按场景和平台要求由用户确认。权限不足或安全校验不通过时，由平台阻断。无法明确判断时，交回人工处理。&lt;/p&gt;
+&lt;h3&gt;3.3 验证、有限重试与退出机制&lt;/h3&gt;
+&lt;p&gt;代码生成之后，AIDE 增加 Agent 自检，再调用平台能力进行测试和验证，此过程自检的问题检出率约为 20%。模型调用重试与业务修复分别受约束，模型 API 的可重试错误采用退避策略，并设置最大重试次数；业务修复次数由具体场景规则决定，引擎另设执行轮数上限。写操作超时可能已经生效，应先查询平台状态，确认操作未完成或可安全重复后，再决定是否重试。达到次数或轮数上限、用户停止或出现不可恢复失败时，结束当前自动执行。缺少信息、权限、确认或审批时，保留进度并暂停交接，待条件满足后继续。停止 Agent 不等于取消后台已有的任务，退出时仍需核实这些任务的实际状态。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/998bfd7ec8c6ce23f8b79f519cca5b86c128104c62b8e7d1f425bd0250492980.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h2&gt;四、知识飞轮与治理：以业务域组织可信的语义层&lt;/h2&gt;
+&lt;h3&gt;4.1 语义层建设：资产知识、业务实体与显式映射&lt;/h3&gt;
+&lt;p&gt;知识“域”按场景、分工或主题组织知识，通过纳入范围、标签和排除规则圈定适用内容，并配置召回策略，供多个知识服务复用。&lt;strong&gt;域提供组织与使用边界，域内的语义内容解释业务含义，两者承担不同职责&lt;/strong&gt;。不是所有知识域都必须采用相同结构，也不是每个专家都需要独立维护一套业务定义。&lt;/p&gt;
+&lt;p&gt;语义层内容由三部分构成：数据资产知识、业务实体知识，以及两者之间的显式映射。数据资产知识描述指标、维度、表、模型、数据集和看板的定义与关系，资产白皮书可以通过自动编译或人工补充形成。业务实体知识解释订单、商品、商家等对象的定义、别名、属性、关系和必要规则。显式映射进一步说明某个对象、属性或关系对应哪些资产，以及在什么业务条件下使用它们。&lt;/p&gt;
+&lt;h3&gt;4.2 开发即沉淀：从个人经验到团队共识&lt;/h3&gt;
+&lt;p&gt;AIDE 将知识建设嵌入开发流程。方案设计、开发和测试过程中产生的信息，结合相关元数据与背景，被编译为面向模型检索的结构化知识文档（LLM Wiki）和资产白皮书。后续任务由此能够追溯字段含义、加工关系和历史决策，而不是每次从头寻找分散的文档。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/e96aef684e0c6e832e7564e2f81c78061b6d130f7e9a15b53d655ec0f52339f3.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;个人开发经验先服务具体任务，经实际使用和确认、明确适用范围与负责人后，再贡献到团队或领域。文档共享前需要审核，业务语义提案由业务与数据 Owner 确认。执行规范作为系统约束单独管理，不能被一次知识召回覆盖。&lt;/p&gt;
+&lt;h3&gt;4.3 反馈与治理：怎样避免越积累越不可靠？&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;自动更新解决时效问题，不自动保证业务正确&lt;/strong&gt;。上线代码变化时，相关知识需要更新；但代码已经上线，不代表其口径必然正确。如果错误随代码被编译进知识库，后续任务仍可能反复引用。被采纳、被纠错的知识都需要留下反馈，确认后的问题进入评测，并推动定义、映射或召回策略修正。&lt;/p&gt;
+&lt;p&gt;通过场景知识建设与召回策略的组合改进，准确率从 73% 提升至 90%+。&lt;/p&gt;
+&lt;h2&gt;五、可持续优化设计与效果：如何从一次成功走向持续可靠？&lt;/h2&gt;
+&lt;h3&gt;5.1 数据总线驱动的持续改进&lt;/h3&gt;
+&lt;p&gt;数据总线将会话、任务、代码版本、工具返回、交付状态和用户反馈关联起来，并统一时间、状态与错误的记录方式。一次任务的执行过程由此可以回放，关键决策依据和最终交付状态也能对应到具体记录。这条改进链不只关注最终答案，还关注任务的执行过程。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/69860dcc2515544758fa5f844ea5ed4d54722168d094ac97457ed860d4fa020b.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3&gt;5.2 三层评测体系&lt;/h3&gt;
+&lt;p&gt;AIDE 的评测分三层。L1 用 ELT-Bench、LiveSQL Bench 等公开基准和固定核心任务集做回归，看已知能力是否退化；L2 从线上请求分类采样构建端到端评测集，看真实任务能否达到交付质量，并评测知识库、专家、客服等过程能力；L3 在线上运行中经会话采集清洗、信号检测、LLM Judge 与多模型校准定位根因，发现离线样例尚未覆盖的问题。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/25f955a231626e4ad3002bff7759ef1d0fa396f01df677ea1e467309feadaab9.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3&gt;5.3 美团内部落地效果&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;规模与应用&lt;/strong&gt;： AIDE 目前的 7 日留存率约 70%+，其中数据开发角色留存率约 90%+，自上线以来，通过 AIDE 完成安全生产约 13 万次，回滚率保持与人工 Coding 基本持平。应用已从首批试点扩展到更多业务方向，为进一步验证数字员工持续交付和跨场景复用奠定基础。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;业务价值&lt;/strong&gt;：随着数字员工独立交付能力成熟，一线临时活动有望减少因需求周期过长而错过窗口的情况，小业务能够获得更及时的数据支持，业务想法更快进入验证与行动；研发与 BP 也有更多空间投入复杂问题、数据治理和新的业务探索。&lt;strong&gt;价值既看既有需求的交付改善，也看过去来不及做、无力做的需求是否得到支持&lt;/strong&gt;。&lt;/p&gt;
+&lt;h2&gt;六、总结与展望：AIDE虚拟专家生态矩阵&lt;/h2&gt;
+&lt;p&gt;能力建设也在逐渐从数据开发岗位延伸到产品、运营和分析等角色。下一步，我们将在真实业务中验证更多角色能否稳定完成数据工作，再把过程中的经验沉淀为更多可复用的虚拟专家能力，将成熟能力开放给公司生态。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://yunxiansy.github.io/yunxian-feeds/media/258bec57771c02d6b73b13b6a4a4d94ce4f7c9e96ce00c310e2ae2e93e634f6f.png" alt="" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;对应到阶段，是由“数据领域 Agent”走向“数据领域专家矩阵”，让更多角色在明确职责和质量边界内参与数据工作。长期来看是把数据能力从主要依赖研发集中交付的专业生产力，逐步转变为业务、运营、产运分析与研发在统一规范和质量责任下全公司各角色都能参与的数据生产力；数据研发更聚焦复杂建模、跨域治理和高价值问题。&lt;/p&gt;</content>
+    <source>
+      <title>美团技术团队</title>
+      <link rel="self" href="https://tech.meituan.com/feed"/>
+      <link rel="alternate" href="https://tech.meituan.com/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f9f6534d-3701-5ca0-a2b4-fd5d06454144</id>
+    <title>《Agent评测白皮书》业务实践篇：美团闪购商家知识库的评测闭环与演进</title>
+    <updated>2027-01-02T08:57:10.229Z</updated>
+    <author>
+      <name>美团技术团队</name>
+    </author>
+    <published>2027-01-02T08:57:10.229Z</published>
     <link rel="alternate" href="https://tech.meituan.com/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html"/>
     <category term="AI"/>
     <content type="html">&lt;h2&gt;前言：背景与挑战&lt;/h2&gt;
@@ -1245,6 +1245,125 @@
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:51b1d1f8-fcf9-5704-b7cb-0f9341242015</id>
+    <title>爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力</title>
+    <updated>2027-01-01T14:33:22.000Z</updated>
+    <author>
+      <name>量子位的朋友们</name>
+    </author>
+    <published>2027-01-01T14:33:22.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2027/01/520632.html"/>
+    <category term="AI"/>
+    <content type="html">全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:380f0c5b-52af-5677-845a-53b9db196439</id>
+    <title>把AI训疯的研究，顶会ICLR给全满分</title>
+    <updated>2027-01-01T08:24:00.000Z</updated>
+    <author>
+      <name>听雨</name>
+    </author>
+    <published>2027-01-01T08:24:00.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2027/01/520618.html"/>
+    <category term="AI"/>
+    <content type="html">岁月静好的数据也能训出“降临派”AI。</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e3479aa8-314f-5603-aa12-fd0e08393251</id>
+    <title>一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了</title>
+    <updated>2027-01-01T08:22:55.000Z</updated>
+    <author>
+      <name>听雨</name>
+    </author>
+    <published>2027-01-01T08:22:55.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2027/01/520603.html"/>
+    <category term="AI"/>
+    <content type="html">16张卡单月抠出10万利润</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0b4bb90c-c979-58a7-b287-31aa62b14356</id>
+    <title>越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器</title>
+    <updated>2027-01-01T07:36:24.000Z</updated>
+    <author>
+      <name>田, 晏林</name>
+    </author>
+    <published>2027-01-01T07:36:24.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2027/01/520542.html"/>
+    <category term="AI"/>
+    <content type="html">刚道歉又翻车了……</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1548a9f7-3ea4-5de2-887b-f491d61d8b18</id>
+    <title>OpenAI也在偷偷回传用户隐私数据……</title>
+    <updated>2027-01-01T07:35:00.000Z</updated>
+    <author>
+      <name>田, 晏林</name>
+    </author>
+    <published>2027-01-01T07:35:00.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2027/01/520518.html"/>
+    <category term="AI"/>
+    <content type="html">敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:03d5eea3-ace8-520b-9ba1-47eb23cef62d</id>
+    <title>中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善</title>
+    <updated>2027-01-01T07:33:15.000Z</updated>
+    <author>
+      <name>田, 晏林</name>
+    </author>
+    <published>2027-01-01T07:33:15.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2027/01/520502.html"/>
+    <category term="AI"/>
+    <content type="html">每天摄入的热量少了，身体里的什么变了？</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:62bbf06e-a850-59ca-b3a9-b76a4c77ac96</id>
+    <title>开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行</title>
+    <updated>2027-01-01T07:31:09.000Z</updated>
+    <author>
+      <name>田, 晏林</name>
+    </author>
+    <published>2027-01-01T07:31:09.000Z</published>
+    <link rel="alternate" href="https://www.qbitai.com/2027/01/520456.html"/>
+    <category term="AI"/>
+    <content type="html">Siri这下怕是真要提前退休了。</content>
+    <source>
+      <title>量子位</title>
+      <link rel="self" href="https://www.qbitai.com/feed"/>
+      <link rel="alternate" href="https://www.qbitai.com"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:95000891-12d8-5502-842b-a2c3892428f8</id>
     <title>这年头具身大模型的就业面，属实有点广了啊…</title>
     <updated>2026-12-31T08:16:03.000Z</updated>
@@ -1289,125 +1408,6 @@
     <link rel="alternate" href="https://www.qbitai.com/2026/12/520392.html"/>
     <category term="AI"/>
     <content type="html">唐诗、宋词、元曲、明清小说、AI短剧。</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:579fa9ea-c7c2-5b07-b23c-10013d33d4cb</id>
-    <title>清华三兄弟：Skydive还需要更本质的创新</title>
-    <updated>2026-12-31T07:40:32.000Z</updated>
-    <author>
-      <name>闻乐</name>
-    </author>
-    <published>2026-12-31T07:40:32.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/520348.html"/>
-    <category term="AI"/>
-    <content type="html">时空稀疏视觉大模型XeeAGI，面世了</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:a999e3b5-c49a-51bc-a268-8870ac1d0a46</id>
-    <title>全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！</title>
-    <updated>2026-12-31T06:30:02.000Z</updated>
-    <author>
-      <name>衡宇</name>
-    </author>
-    <published>2026-12-31T06:30:02.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/520322.html"/>
-    <category term="AI"/>
-    <content type="html">连10后都进命题组了</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:47817855-0269-580e-9587-d349b7150fc9</id>
-    <title>Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」</title>
-    <updated>2026-12-31T05:28:39.000Z</updated>
-    <author>
-      <name>量子位的朋友们</name>
-    </author>
-    <published>2026-12-31T05:28:39.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/520317.html"/>
-    <category term="AI"/>
-    <content type="html">Manifold AI流形空间宣布完成超 3 亿元 A1轮融资</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:c48f6f48-799a-5431-a520-48b45831ae32</id>
-    <title>国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo</title>
-    <updated>2026-12-31T05:21:39.000Z</updated>
-    <author>
-      <name>量子位的朋友们</name>
-    </author>
-    <published>2026-12-31T05:21:39.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/520306.html"/>
-    <category term="AI"/>
-    <content type="html">Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:f4674986-3c35-5a75-8fdf-548f04ae5832</id>
-    <title>200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了</title>
-    <updated>2026-12-31T03:41:23.000Z</updated>
-    <author>
-      <name>林, 方舟</name>
-    </author>
-    <published>2026-12-31T03:41:23.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/520277.html"/>
-    <category term="AI"/>
-    <content type="html"/>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:a5394451-0f25-5111-a9ba-7812eae5ef18</id>
-    <title>威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地</title>
-    <updated>2026-12-31T03:16:53.000Z</updated>
-    <author>
-      <name>量子位的朋友们</name>
-    </author>
-    <published>2026-12-31T03:16:53.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/520260.html"/>
-    <category term="AI"/>
-    <content type="html">让前沿模型真正服务于生产</content>
-    <source>
-      <title>量子位</title>
-      <link rel="self" href="https://www.qbitai.com/feed"/>
-      <link rel="alternate" href="https://www.qbitai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:de89cb67-1c6e-5591-a669-6b734ed95143</id>
-    <title>这款空间相机抢先打入硅谷供应链，数据荒有解了！</title>
-    <updated>2026-12-30T13:32:06.000Z</updated>
-    <author>
-      <name>杰西卡</name>
-    </author>
-    <published>2026-12-30T13:32:06.000Z</published>
-    <link rel="alternate" href="https://www.qbitai.com/2026/12/520243.html"/>
-    <category term="AI"/>
-    <content type="html">鸡蛋大小，5毫米精度，30米测距不衰减</content>
     <source>
       <title>量子位</title>
       <link rel="self" href="https://www.qbitai.com/feed"/>
